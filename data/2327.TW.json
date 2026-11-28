@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-05-28",
-      "close": 742.0,
-      "volume": 23497917,
-      "rsi": 87.29,
-      "ma5": 684.8,
-      "ma20": 488.45,
-      "ma60": 349.2583
-    },
-    {
       "date": "2026-05-29",
       "close": 738.0,
       "volume": 27645131,
@@ -1181,6 +1172,11 @@
   ],
   "news": [
     {
+      "title": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周卡位營邦、國巨* | 台股擂台 | 證券 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43ZF9pTzVJRGJWUl9TdnV0WmZKS1oxWWpUVTlOZWhCYlRtbnQtZ0hiREFreURoeVl0OUt6aVZ4aHZjTlJrRWFRZXNhZ3AyNEVEaDRBMVFEc3hBdGZw?oc=5",
+      "date": "2026-11-29T01:17:51+08:00"
+    },
+    {
       "title": "最新布局曝光！主動式ETF 00991A砍光國巨*等「這3檔」 改押AI伺服器、連接器 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPekZ3N25yS0NaMWZ3N3ZmQ3VWdXJZZE5DT21qZFlhUlpnQndNLWRrRjVIaWZJeVZSejVHczEyTjIzVTN1Rk1qSXhXejZxU1I3ZTNuamRtTUVMbmRLcGxFSkJNSEpaNVhNU1BQVVJIT0tRSERLX2NYOWdOcmhSYkdJcTVManFfaTlQY2RscF9xWGxaNkdUYkdVcEd2ZXN2VDN1OXl2dDB1UjFPajBVRmpTYnZSVzNGMHFFMEZFV1RleGVPR01pdnBBTjJwa1Fia0FqekN4b19OR0hva21WLXdtU3YzdGdCcmhWNXlQTmlZV0U1Q1pNWU9PNTVEUFJhVXhHc0RfSUZwMWc4LThESXZiaDU3OFJ6d1d1aVZiaHN6dWhJNVo4SDloTkxveVY1Zw?oc=5",
       "date": "2026-11-28T15:13:36+08:00"
@@ -1199,12 +1195,7 @@
       "title": "《投信賣超4-3》廣達(878)、國巨*(750)、台日韓(730) - 富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMlVWSGVkcGVsTWdJR3VfdlBaMHlGM3lsUGstWVpETjZPUTU3Nm9nN1FaWml4eVJXVE84WG04YkpMLTFmUUZvWFdNMlRmR2FwTkl1MXhmMWNZbXhxZlVNWHBVbXZ3LWdNTXRaRjdnUGp2a0lSbVVKZjRJbVR6cEJ6QXdLUGVLakw4?oc=5",
       "date": "2026-11-28T09:06:00+08:00"
-    },
-    {
-      "title": "2327 國巨* - 同學問為什麼阿北不買記憶體去買被動元件- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jUGplV2xqWFN3aEtkQVdMbEQ3SHVQTE1DWWE4blg3SWJTd3pUTmdzbENrQlBnYXl2eTFIOW9NdjJjMkVJMVNYMVhFRXlrS3ZyNkxrYVNpOTc?oc=5",
-      "date": "2026-11-27T16:12:41+08:00"
     }
   ],
-  "updatedAt": "2026-11-28T16:23:57.886869+08:00"
+  "updatedAt": "2026-11-29T04:17:12.601487+08:00"
 }

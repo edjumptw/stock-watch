@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 211.28,
-      "high": 215.52,
-      "low": 211.22,
-      "date": "2026-05-28",
-      "close": 214.25,
-      "volume": 143996000,
-      "rsi": 52.6,
-      "ma5": 215.31,
-      "ma20": 214.8795,
-      "ma60": 196.0482
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 214.58,
       "high": 217.86,
       "low": 211.13,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "Nvidia GB300 NVL72 據報現身上海 出口管制成效再受質疑 - unwire",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDBYWS1wamJMczJBSDFfZkpsN1ZDQ2laUlhyYUZpZUhRNDI0N25SWHFqSnN1bHFPbEtGWUp4OExrZE1zbjdSeHBiZzNkcy1McGlrVEt1LUk3YWI5S0N0NFZCR2hXQ3dhU0U4eDNDaWxHZlIzX3BQOFp3SHFfTV9CZzY0NHFWbjlKMDdHUXpvUQ?oc=5",
-      "date": "2026-11-28T15:46:43+08:00"
+      "title": "NVIDIA黃仁勳復職引爆逾30%暴漲：領導真空已解還是隱憂未除？ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPekx6aHA1Y1NWdXAwLWV4R0twTWhta083MlZyMlNJdVo3VlNjZGh6bnVuTHhycFYwZmxrZV9ZWU4yS1pzeUhKSGFNN2l0RFNYRjZScjdzeEhDZFFsbnRpVHJwQ1lmZnU3RXk3LVYwMVBwLU5OMWxWZVU5WXB4ODRGS0JPak9RQXFmdVpZd2VOR25mRzR4a1dyOTZCRHk5S0VFQVlWUjJ5ekVUM3BvbDhrYzZfQ2VHb0ZQTmVhcF9Oem1icGw4WG9ZcWktS01paGc?oc=5",
+      "date": "2026-11-29T04:02:20+08:00"
     },
     {
-      "title": "Nvidia 據報要求夥伴暫停向東南亞四國出貨 AI 伺服器 評估美國出口規定合規狀況 - Techapple.com",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wenJmTnlYak93TUxfMTcxT1lDZDB6cjB5QThXTWtNWWZiZ0J3cHRlak5TM0xPN3dndS1pZEFrRFdVSklIeUVlOUo2cjE?oc=5",
-      "date": "2026-11-28T14:30:00+08:00"
+      "title": "黃仁勳驚天復位！Nvidia暴漲31%背後：AI霸權信心回來了，風險也跟著回來 - 美股放大鏡",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTBfYlVRY0l4VG1jd0s1SGE1d1ZCbDJsN3R0MnZZUldwRlA3MjRjMHVGNmN5U3NwRWhUMjh5ZTQxUW5nLWdsa0xhWGNsSThjeGdRUUJ3V0pfVTV2NmdJeHQyVHdjU0RERjJra0tHUEVYNzRlYkd3aHB6V0xfdnpYdnJ3VmlKQ2E2a2ctR2ZBbXFwSjMw?oc=5",
+      "date": "2026-11-29T04:00:25+08:00"
     },
     {
-      "title": "Nvidia 據報暫停向東南亞 4 國發貨 GPU 伺服器部署或延誤 - unwire PRO",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcnQtaFMyOUZGZDVWNEc1Y0xWbTFkSmpIQjNzMGZLMmFRZUI0eGtMSmZ5NHpEang5N2REYkNaY0RtclpINFBBcUNjZ09zZWJWaGc0emk3U01hdm1vdWZvZzhyQzhyTEdhczFUWkNpRldiaG80RWRES1g1YlJoS1ZoSG1B?oc=5",
-      "date": "2026-11-28T13:02:00+08:00"
+      "title": "FT專欄作家：黃仁勳不是喬布斯 Nvidia風暴反映矽谷變形 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QdUVScEVkeno4V0xfMnpCdXU3N2R1dUZfTmRLUXNRVVk4R2F1YkJUUkI0Vmlld2dFSWpteXRTSFlmcnhQZW8xYlJPcUQwaUNKdW13ajZNVUZDYVE1ajFiQ2dB0gFnQVVfeXFMTkNzNWxmNHhsY0otaENYU2psT2R3MHhqUWlXRkh2YzlTNVNFN2FFVTlic3hCU09rTW40dFh5SzBMbnZweWRETEpldGhnRU85d1NYMTJjLVdkdDBpU0dUYkU5NFRpbkFjUQ?oc=5",
+      "date": "2026-11-29T02:04:41+08:00"
     },
     {
-      "title": "標普考慮調降 NVIDIA?信用評等，公司治理疑慮恐波及 AI?基礎設施融資 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByWG03U2dfcWF1UmxSbktiLTR1T1AwVGJIM0RncUFaT1pYNjZSMm03aEtvTlpIbWhOVnJDMWFlRTI3a3BtOWFnS1FiMDU?oc=5",
-      "date": "2026-11-28T12:57:26+08:00"
+      "title": "NVIDIA風暴是矽谷「變形」縮影？從賈伯斯到黃仁勳 3大轉變令人憂心 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QY1RmUHBpVmViOFdhY3BBczVIUmtMX0VnNjRKY0dSZ1pYMWNjQWRTMjY0TDhaUTRIdVU0aXp0WEZJZXFtM1FkTVVoMDg?oc=5",
+      "date": "2026-11-28T22:14:57+08:00"
     },
     {
-      "title": "標普考慮調降 NVIDIA 信用評等，公司治理疑慮恐波及 AI 基礎設施融資 - INSIDE",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWFQdXdueUtwZ3d2VmQ2eG05dGhaTkNmMzN5WFlxdVZzZlVTMGF5eVJaTG1jUG9SMzBhTmNjZlZJRUFIMWw5WjUwTTM4WHZacmJtWlhfR3QtUFBaZGxUVTI0Zi1JdzRfeG41cW5CT2xLV1p4bklTdmRDa3c1cFZqM21Mb0dFMWdWMVNFQWV2VmNLa2M3LWstWVpHbXpuSGFNNTVwR01aMUZ5d2pKM1lF?oc=5",
-      "date": "2026-11-28T12:41:30+08:00"
+      "title": "Kioxia 攜手 NVIDIA！利用 144 顆 SSD 擴充 GPU 可存取資料容量，規模上看 1.1 PB - 三嘻行動哇 Yipee!",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOVS1ERDRZcEZ6Nkx1ZDk1Q011eEU5VXMtUkVKX3V2ZVp0bkMzOWpJaHU3YlBRTVBiX3R1bHYzMjZJTnlsdHNuUTZ5QkNqajNEcGowSlNDd3R4UlRvUVBENWM2SEJiR0hTZHZOaTFiX3F1TEdycWxOQzhmdXBSbnNpM1lGZkV6UFlYR0MyT1YzUy1xOV93WFozbC01VzkxaE5yeVVwb01lbzVOSm1RNjdpMVN0bXZ0V1RSNmcxU2F5U3F1R2JiYlptX25CVTVFQjh5ZHZlYmdSYWFfcHpvXzhHc21xUld2Nk1fd3gteGZ3MHVnSllrN3laeGtFSEhTMlFmSnFxNVkzSGFkTjZ5ajl3Wjl3dlhpVmozN0lvaXlyc1dISXIwaUIxSnptT3FDa0xWNXVUMDZWdEd3SFFKS0V1cG9SbmhodmhsdDdEMQ?oc=5",
+      "date": "2026-11-28T19:45:57+08:00"
     }
   ],
-  "updatedAt": "2026-11-28T16:24:00.962409+08:00"
+  "updatedAt": "2026-11-29T04:17:15.916395+08:00"
 }

@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-05-28",
-      "close": 627.0,
-      "volume": 33518574,
-      "rsi": 68.96,
-      "ma5": 611.6,
-      "ma20": 543.2,
-      "ma60": 438.6917
-    },
-    {
       "date": "2026-05-29",
       "close": 611.0,
       "volume": 41562162,
@@ -1181,6 +1172,11 @@
   ],
   "news": [
     {
+      "title": "CoWoS訂單大外溢！日月光投控營收拚翻倍 外資看好封測雙雄 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsZ25yYVRDMVhRQmc4bVhraHJuZmhBWjdwd3JaRDNvUmNWSFo4OUtqajJKTEFsYVhVRWEzNVlualp3Z1UtS1libTg0WDc?oc=5",
+      "date": "2026-11-28T17:17:48+08:00"
+    },
+    {
       "title": "3711 日月光投控- 下場不一定賺，看穩再出手- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kc1Rfb0M2RFB5OFhlWWxLaC04ZmJGb0xNOUVrLUlLWXA2S1I0T21ybjgtVDdrNDlmTGJldUc3NmllR2pWMHpzWmZjTm8yeFJ0VU5ScDF3b18?oc=5",
       "date": "2026-11-27T16:41:44+08:00"
@@ -1199,12 +1195,7 @@
       "title": "瑤池金母最新操作！00981A單日加碼11檔「狂敲緯創、日月光逾4千張」 - TVBS",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oZW1uWjVzM1ZVekdCd0E4UW5ZVVlyajVxRFV4bGZVOGVldWM2NktpVDZDVTRnUC1fYVZZU1dCWTYzdEdpc0pfWHhBVFpaRUk?oc=5",
       "date": "2026-11-27T11:39:00+08:00"
-    },
-    {
-      "title": "目標價飆上908元！外資狂挺「封測雙雄」！先進封裝營收拚翻倍、京元電最高上看360元 - FTNN新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mcWlrcDJmRUN6SEdMMm9DbHFvU3dlUGtEbm55Ym01NmZ2YThSQWdBRW5MVWNQYldvQXppQXd6U1RsYUNFQ1dsU0VvRQ?oc=5",
-      "date": "2026-11-27T11:25:00+08:00"
     }
   ],
-  "updatedAt": "2026-11-28T16:24:00.546522+08:00"
+  "updatedAt": "2026-11-29T04:17:15.410529+08:00"
 }
