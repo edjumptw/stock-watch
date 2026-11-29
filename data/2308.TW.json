@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-05-29",
-      "close": 2445.0,
-      "volume": 16536758,
-      "rsi": 66.15,
-      "ma5": 2399.0,
-      "ma20": 2194.0,
-      "ma60": 1813.3333
-    },
-    {
       "date": "2026-06-01",
       "close": 2420.0,
       "volume": 8049328,
@@ -1172,30 +1163,30 @@
   ],
   "news": [
     {
-      "title": "台達電跌破千、萬金股慘遭腰斬！基本面失靈真相曝光？老先覺杜金龍：股價領先4個月，長多只剩這3檔資優生！ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oYml0SjIxUlpPOHRzSUhXLW9EazNyZjJPM2hOcXVfWjFBR3ZYSDAzRGhsQmdXSF9jcUN1a1Z4UjNwckJvTjRCclNCVDc5OGc?oc=5",
-      "date": "2026-11-28T20:30:05+08:00"
+      "title": "AI基建夯 台達電、光寶科搶商機 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GczhScVI0anpyQW9UYndCMWNaMzExbXBxR0w1V1M5czgxUXJidmRDMTYwRzJFdm9IRUM2bTlwQWwyZ2FZbThxRk5MZzE4cTZVX1dSVnNUWml0cFNWZTE5ODJOM3VNTVR1YXk4?oc=5",
+      "date": "2026-11-30T04:10:00+08:00"
     },
     {
-      "title": "現在只能買台積電？杜金龍低檔首選「它」：股性更活、空間更大！欣興、台達電暴跌腰斬，現在能撿嗎？ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iWGhOU0owaDdFZnlIVEJ4MS1EQ2x6MGFyNkJNYjBIR0V2YXBTTklGbUdVMmpnemZXdXNWcjY1ODdtNW52MG11eUNJdnhBdlk?oc=5",
-      "date": "2026-11-28T20:00:05+08:00"
+      "title": "AI基建夯台達電、光寶科搶商機- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fNFdDSGRoSXpnRVpObUtMTWtZN19NX2xfQzhXaXhpOF9IempkWmZlMURfcE5aUy1HY2NrMEFBSnlPbW9DdWwwMFlrQVU1SVZmcU9UZlZacUtIclVBY1ZR?oc=5",
+      "date": "2026-11-30T03:00:00+08:00"
     },
     {
-      "title": "台積電除息倒數聯準會12月9日決議升息市場押99%機率再升一碼AI供應鏈雙法說！台達電和廣達12月9日同日出招中油油價連11周凍漲｜投資早知道 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiqAZBVV95cUxPeU5EeTc5TWtUbENsOUFjVWJGb3BFTWtoeVNzZXBIejZiNkV2b0tRUDh5RjFlTmhveHhpU3lIaGhSbllHc1VhdFg0RVlONElvZ0VUWU5mYmdtUkVISHByNjZsaXZnUGhDaEEtVExQdV83WXhiODFvblZ3dUNSTjc3MGJqSjhCWjBBUXVPTzJ3aThxcGRYN2pXY0NyajB6ZGc1cV9FSVROWnR6dVRUa05rbGo3OVFCTVVGVF9LVkI5bDE0UWhDQk1yMkRZb1FfYXplQzR6aGtjM1FpVmxwRzZ5RGdWRTIzcmhkeFhfVXdBNnZ2VWdFbUJMZ1dVMXNNMFl2Tmtod2VEU3lGajhscDljLXhWQjMzeFhxYUJxV2JHX0F1WkdQZDMyQkNOakxZMklDSXdZSllaUHZVRThiaXd3UUtHbEpCWUZFazRXUWJ5SlJEQ29ZZWowa1dfc3BUa3ZOYkRZS2htbXR4WHcyUEFubUhibEp6U1BCTkFUVl9wbEpRSWdlaDA3bGNpTzBFekthMmQtRExoYkU5M3Zmc0VyREU2c1NnWTdCNEFXR1pxN192Vi1WT3lzMkVSUmJwSm10VVV4VElRQ3BORmptcVhVNW9vcGVEanU3QlFfb3l4TzRoWDNMV001cWRYU0Q3ODNrSUFELVNOQTVOZGJBZGRncG9KbHlfMGFhYVctSThTcm9nTUZ3am9mRGFpYnpoaFZVTWNaWU1MNFpLakxlS0pLdktFRDBDaGlGX2loVHRBNVV3c1RJa1pfQnYzdHBET3ZPVXVSTS1SbWhMNkJ6TnMzenVJbDhfQUZlbUc4ckE2ek16ekg2ZC1HRTZyR25fb0ctMElSR2hwbXVEUHJlcURlem9pTWxwTl9lUWpuSUhBNzFyaEhRX1ZNY0sycW5makpKa0E2ZzAxcEtXN0d6N3JvemxJTl9vLWtpdEhydnVJdWxRSFMzeGJaWXdURnAtZW5mNUEwYnpBWnpBcmNBWVdCN3gzOVhZTFZWRzB2Yk5hR0xaVFRxLTNUbHR5U2h4VlFUaEJEcTVTdjVnUThlRmFfWk5HdWI0MU5s?oc=5",
-      "date": "2026-11-28T19:52:16+08:00"
+      "title": "不是台積！選後籌碼15檔 投信買最多是它 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42emlEeVloTnd0T0ktNVJzSEx4SW9WTXoxQmtpRTdTRmdvckllb1FDcTE2QVBRd01Rc1BNOGg2RTA3WndjNk1FQncxeUFBN2pGdzdrbnRQSnB4VHVG?oc=5",
+      "date": "2026-11-30T03:00:00+08:00"
     },
     {
-      "title": "德州資料中心解禁，一些思考分享😊 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oY1g5Slkwa2FKZlJZZEpYLVJqekpQOVFJWGFHRGprOFFlb0NhSXlpdWpBRjVIRjhJemJ5emxvZlEtQWtNUHZ6S3BoZUZjTVNfSlpYZjk2Sk4?oc=5",
-      "date": "2026-11-28T14:40:20+08:00"
+      "title": "亞馬遜re:Invent 2026本周登場 台達電、jpp、良維動起來 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NeEtOOEpGcWk0SnZBcUZONUdjRXE4M3pBRUVhaGNMS01EdndqOGctUEI5LXY3djBheEFLQmVWTTY4U3pEVWZCdDV6UzJqQjVU0gFWQVVfeXFMTnhZaFJiM0thZ1ZIY0JzUmJxVVMwckxzcWt5WHJiRFVuM3RlcHVhQUw2R2lfNUdiVm9WT0p2MGZSUmdENndmOExlWmtEWFJ5c1B6QzRHYlE?oc=5",
+      "date": "2026-11-30T02:30:38+08:00"
     },
     {
-      "title": "最新消息：德州解除對逾 1,800 個資料中心專案的凍結。 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSWFlLWlZ1cnQxNWNESV9xZGl3MG5aeko1RXRUU1d6bnBmODdhRF9KenV2bFBRLWY4VklJcmxnaVdVSVgydzdiTDljOW10UnNCZlBibmRoclM?oc=5",
-      "date": "2026-11-28T13:50:13+08:00"
+      "title": "台達電、南亞跌深反彈誰會先噴？阮慕驊挑南亞，楚狂人：「上面都是冤魂！」 - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFT3RCVDRUOEhMRXE2UTJKTDRoZW15NFdmc1RCcVd6dDhxQTBTMmduVTIwTnl4Ty1oUDFaa2dWdXJMU1VVQWZtQ2xubk0?oc=5",
+      "date": "2026-11-29T18:58:52+08:00"
     }
   ],
-  "updatedAt": "2026-11-29T04:17:13.420012+08:00"
+  "updatedAt": "2026-11-30T04:40:02.263656+08:00"
 }

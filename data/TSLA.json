@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 439.85,
-      "high": 441.07,
-      "low": 428.14,
-      "date": "2026-05-29",
-      "close": 435.79,
-      "volume": 45176800,
-      "rsi": 60.04,
-      "ma5": 435.57,
-      "ma20": 421.3945,
-      "ma60": 392.8598
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 427.49,
       "high": 429.6,
       "low": 415.43,
@@ -1699,30 +1686,30 @@
   ],
   "news": [
     {
-      "title": "Tesla私家車迎頭撞2司機傷 - 東方日報",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPY09zQ1ZNVXZxaHRteHF0WmhOSG9WX1h2azFXX1NDa3NYVnU5V0ZwRjVleEJxWlNDWFZCSFZkdnRCZUxMUEs1RlR2Q2xTR3NKeF9vY3R0amQ2Y21hVnp5WVFUWWp6TGk5dmFwZFhOX0JjYzhmeTJ4cUdvYjYzc2QyZnhqNF9RVTRnalpqZjBJUGFubnk1NjhHWVVqbFNCeXpocmhfeDlGWWVrSEl2d08yVDlCeGtLLUxYM3ZJR0VKcHVGSktfcEo1YnhmcXBRSjFEYngxSGpjVW1aVDVjbnVfbW9mcmFzWGZXNHl4REpac1Q2OVBkZm1EZHdISF9zal9NUWVRRUF1ajNIakFjcTg0cjVKY1JGUkE?oc=5",
-      "date": "2026-11-29T03:35:10+08:00"
-    },
-    {
-      "title": "歐盟批准再推遲兩週，特斯拉174萬份FSD付費指標如何變現？ - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1g0NDBGRk0yWXRfc0pibDVUWmIyOXNGR3NBZ1p0OFY2MzZPczkwT0FmWU01QWRBUV9PLWFMRS1pU3M1YkdmakJ0aDRWNU1nUFl2UjZBNFRvcnhfYV9fVUM2U3ZlUTNNZkZEalBILWZzUGxxTTNNNDJYYTIxVkhiOU52dVdHUWVvNUY2LWFtOF9Oc084eWdMc0E2bzFtQQ?oc=5",
-      "date": "2026-11-28T15:48:01+08:00"
-    },
-    {
-      "title": "特斯拉 Cybertruck 停產倒數瘋狂調價，比一年前更貴、配備卻縮水！ - T客邦",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWdoZEQ4c3Z6eS1naVRaZUwxaWxDeDRBaHdGY2N3U2ZucFVaV29RcTlDMC1NVTVuV1h2eWJleFltLXRVVmVIX0JpXzQ5TW05c1Y4Xy1wbGVsU1BHWFN2TFpCRE1TMS16cGlEeDNhQ05GSWtNNkxpMkxaYWdMODVKZWRkT1V6aWZnMW04V1pWSkgyaDFGVFZmSzJR?oc=5",
-      "date": "2026-11-28T13:30:00+08:00"
-    },
-    {
       "title": "【TSLA】Tesla擬收購德國工具機製造商EMAG 製造Optimus精密零件 - 香港經濟日報HKET",
       "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOSGhFdDJzUUlJVkNJekUwNGtkWGJycU40emN5SjVseGF0NzdJeHlCanRta0hxTEpQdzJVTll1b3pwT3RJdGVZVkdOMmRHZmktX2stVnFvcG9ubTlHWU5GMkZITkdSeUh1ME93Rjg3LXRaZW1vaFdtY3kteHZTUUQyRUNqamdpSGU1MVp2MDEySXpKNUxndncxNW04dHI0SGJYN2F1dXBhVVBxcWVmNWc1MTZXNlJOakpUNXJYY19KSXFxRXE1ajJwbDFXbWR3YW9YeDFLdUd0M2JNcHdpa01jMDRuckNhc3R4SnFzZGh2TFNmWXBWY3ZYU0JKRlQ0cG9VaGNSTmVza0JubHE3WjZ6ek1SUWp1dWFSNUVURXNjV3EyN3c4UlF6U3NnMGRnU1EwcWJER0g5VUtOTk9iRHlUcE1IQjBudFQzcTFHamMwVWtlclU5eFdqOGpOTQ?oc=5",
       "date": "2026-11-28T12:59:25+08:00"
     },
     {
-      "title": "馬斯克再放話 要賣給你沒有方向的車 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GNzlva0t0UVhjVk56UTNJc2RWaHg2RjNjT0ZGTHkwY3hSRzhkdC16aVRaemhCSk1IVWNLbE5mU1RKSzFBRHFKQ1NzSGRGZWhOaDQxcFZZMm1SOFZZ?oc=5",
-      "date": "2026-11-28T11:00:00+08:00"
+      "title": "馬斯克嘲激光雷達是傻子 Tesla堅持純視覺 中國車企推千線規格 - 香港01",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNNmVVTlNDVWstVHNqSDM3M2xTTU1QWXhrUXh0cUJXcVozcU1rX1l4LTh3d0p4OUNTbUhQbUJ3Q2hFY3BoMm4wcE9zTXhxb2ctWjhYQ0paSURjQXVZRmdnZlBhUmIwUFNjT1BMb1NXUzBDU3FGMkdfcWVlVWlGcmFBUTRMeGhOMXFDeTdNVXNjRjFIdlFTblFSY2x2V29oZm1pbTRlcklTbzdDcUlZNU5ET3pENjJpNmZGel9hOEE4alRGVEZWQXBWaEZZR3RDTGxMdmMzYTg1WGZVR1RtOE0xakpaUElDU3VVN1Q5Zy1QSzlIU0J5YVpJLUxvck5iV0RMZmZuLWZDZ0NzVHNfa1hWM2RET05WNkswR2ktZkpIYmJISEE3RmhRQ3YwOTRvSW9xcmZ0cEx2N2NaR1l0dExzMmFvVHAyVXFTcW1VbW1DbmQxRldfR1NzMDF1MGdVZVFOTk1tZ3FvOVQ0LU9YVHJ2bGVlV0NUS094QktiVERsUDZCV0ZTVEdYRHBkTkFQRkludDVfdmlKYTl0UHc4QllyMnlYZTVFNVY3N3M4?oc=5",
+      "date": "2026-11-28T07:00:22+08:00"
+    },
+    {
+      "title": "西沙路Tesla疑閃避動物與私家車迎頭撼 兩司機俱傷送院 - on.cc東網",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXM4WlZqUEtaR25KY19sRnFETkJJOWFUTFVDRVVIWDlqQ0FtWUhzMUFjQTRjWVdwRTNXVnBubnBFZnpySUdOdkZSZnQzeXoxalhVSzlwRlZycUYzZGVNUU9IWGNJTHBfR2U4bUxyQnBNTWJxMlhBUG9sZ01DTGxMLUZJdG9SVDc1TUJkdGVMVQ?oc=5",
+      "date": "2026-11-28T05:00:44+08:00"
+    },
+    {
+      "title": "【23:35 即時新聞】Tesla(TSLA)勁揚5% 機器人計程車題材獲華爾街翻多加持 - 美股放大鏡",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2tZVV82Ymx0S05NbDNtUkF5OHNMZEk1d0ZFQ2g3TVlZNjdXaUpXSHQ5YlhrMXYzOXVwdG05Y1FvMjhyVVYxTkMyNmtGRVlkVXJGajdmeXI1X19WdUtWeVV1aFh2eTZhOG9Fcjh6alo2SUxXZ29WT29qZmZmQU5fZU0wZkVRaXoxRXpfMXdFaVBzcV9P?oc=5",
+      "date": "2026-11-27T23:35:55+08:00"
+    },
+    {
+      "title": "Tesla Inc(TSLA)股票11月27日盤中上漲3.43%：背後推手曝光 - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPajMxVDA0VW11ZTIzaVFGMDJTWm1Cd1VWbm42XzZyWHU5STdMODNmQ01FYXNXaktsZ29oWnpSbXJVcXU2bjNXdU1qSlEwTkg3bkl6RmU2TVJlT2tPWlVEZ0czU3BXSXNleV9IZmVtYUhzRXQ3NjQ0S3VLYTlEX1pvNVEyOFluVmQ3SzdWZ2ppT1JNMWh0T0E?oc=5",
+      "date": "2026-11-27T23:25:53+08:00"
     }
   ],
-  "updatedAt": "2026-11-29T04:17:19.463019+08:00"
+  "updatedAt": "2026-11-30T04:40:10.535327+08:00"
 }

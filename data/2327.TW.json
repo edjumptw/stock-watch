@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-05-29",
-      "close": 738.0,
-      "volume": 27645131,
-      "rsi": 86.28,
-      "ma5": 706.6,
-      "ma20": 509.5,
-      "ma60": 356.8833
-    },
-    {
       "date": "2026-06-01",
       "close": 790.0,
       "volume": 30698081,
@@ -1172,14 +1163,19 @@
   ],
   "news": [
     {
-      "title": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周卡位營邦、國巨* | 台股擂台 | 證券 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43ZF9pTzVJRGJWUl9TdnV0WmZKS1oxWWpUVTlOZWhCYlRtbnQtZ0hiREFreURoeVl0OUt6aVZ4aHZjTlJrRWFRZXNhZ3AyNEVEaDRBMVFEc3hBdGZw?oc=5",
-      "date": "2026-11-29T01:17:51+08:00"
+      "title": "潛在漲幅高達193%！「被動元件大廠」單季EPS刷新紀錄 投信不買單連砍20刀丟包3.3萬張 - FTNN新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IcTRZWGkzT3NHMGJ5UVFLQXREUmpLMlhHcHJubjluUUZjZTAzanJJeXctUHVqR01uTnRZUEpFeFJmM0Ztc2VpRW43WQ?oc=5",
+      "date": "2026-11-29T19:03:00+08:00"
+    },
+    {
+      "title": "2327 國巨* - 又要往300以下走嗎- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tYTBhQnNfckpGODRZdVVJeGE0OE53TTdyZ2Q5N0tXN0I2NFhvUTIxMUdqeHhlREJwYzVDdW5Zak9mMEl0ZTd5Q25yZUU1OUdNcTU0NklWRW0?oc=5",
+      "date": "2026-11-28T18:37:23+08:00"
     },
     {
       "title": "最新布局曝光！主動式ETF 00991A砍光國巨*等「這3檔」 改押AI伺服器、連接器 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPekZ3N25yS0NaMWZ3N3ZmQ3VWdXJZZE5DT21qZFlhUlpnQndNLWRrRjVIaWZJeVZSejVHczEyTjIzVTN1Rk1qSXhXejZxU1I3ZTNuamRtTUVMbmRLcGxFSkJNSEpaNVhNU1BQVVJIT0tRSERLX2NYOWdOcmhSYkdJcTVManFfaTlQY2RscF9xWGxaNkdUYkdVcEd2ZXN2VDN1OXl2dDB1UjFPajBVRmpTYnZSVzNGMHFFMEZFV1RleGVPR01pdnBBTjJwa1Fia0FqekN4b19OR0hva21WLXdtU3YzdGdCcmhWNXlQTmlZV0U1Q1pNWU9PNTVEUFJhVXhHc0RfSUZwMWc4LThESXZiaDU3OFJ6d1d1aVZiaHN6dWhJNVo4SDloTkxveVY1Zw?oc=5",
-      "date": "2026-11-28T15:13:36+08:00"
+      "date": "2026-11-28T15:10:00+08:00"
     },
     {
       "title": "國家隊本週10大買賣超出爐！單週狂砸1577億台達電、聯電、中華電入榜反手賣信驊、國巨 - 上市櫃 - 旺得富理財網",
@@ -1190,12 +1186,7 @@
       "title": "國巨等3檔掰了！00991A最新操作曝光 重押金像電連買3天 - TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3T2lrRUdJZTl0Ym1LaXFNMTQ3WU9tVWJieGtnZ3VzMnRuMFR4aXRncUs4YzZ6SXZ2bDZWRjJoYnZfTVN1cHhZRXRDa2NVSTA?oc=5",
       "date": "2026-11-28T10:05:00+08:00"
-    },
-    {
-      "title": "《投信賣超4-3》廣達(878)、國巨*(750)、台日韓(730) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMlVWSGVkcGVsTWdJR3VfdlBaMHlGM3lsUGstWVpETjZPUTU3Nm9nN1FaWml4eVJXVE84WG04YkpMLTFmUUZvWFdNMlRmR2FwTkl1MXhmMWNZbXhxZlVNWHBVbXZ3LWdNTXRaRjdnUGp2a0lSbVVKZjRJbVR6cEJ6QXdLUGVLakw4?oc=5",
-      "date": "2026-11-28T09:06:00+08:00"
     }
   ],
-  "updatedAt": "2026-11-29T04:17:12.601487+08:00"
+  "updatedAt": "2026-11-30T04:40:01.075510+08:00"
 }
