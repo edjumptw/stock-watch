@@ -75,7 +75,7 @@
       "date": "2026-06-04",
       "close": 2385.0,
       "volume": 25054494,
-      "rsi": 63.99,
+      "rsi": 64.0,
       "ma5": 2380.0,
       "ma20": 2286.25,
       "ma60": 2086.3333
@@ -219,7 +219,7 @@
       "date": "2026-06-29",
       "close": 2370.0,
       "volume": 33267315,
-      "rsi": 52.89,
+      "rsi": 52.9,
       "ma5": 2396.0,
       "ma20": 2369.25,
       "ma60": 2225.0833
@@ -336,7 +336,7 @@
       "date": "2026-07-17",
       "close": 2290.0,
       "volume": 75253147,
-      "rsi": 40.97,
+      "rsi": 40.98,
       "ma5": 2412.0,
       "ma20": 2428.25,
       "ma60": 2323.75
@@ -1163,30 +1163,30 @@
   ],
   "news": [
     {
-      "title": "美國廠賺得回來？ 台積電擴產3關卡：成本、人才與AI需求反轉（二） - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWW9zNVVwY0ZrdHRxalVUY1RqVTQ0eGhwZGV0OERUZ2JmM3RXX3VBWktwdHFRMXVZc2QzUkVTNm9mWFNIa0I0RGhQWUQ?oc=5",
-      "date": "2026-11-30T04:17:02+08:00"
+      "title": "全球市值10強有8家是它的客戶！台積電成為科技業造王者，當年那群工程師做對了什麼？ - 數位時代",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85N0U4dGV2YkV6clFuNHpoXzFZTnVCZzJGMmhyb0dfak1XVWlqdGstMGNWRFpTbnFQb2JpcUx2ZTM3OThRVVNpZnhFNHU4YXNhdGlERXdTdUQwZzlkT2xhQUNWYVRkWjFn?oc=5",
+      "date": "2026-12-01T02:22:30+08:00"
     },
     {
-      "title": "台積電選前神祕買盤曝光！10天砸1516億 葉育碩：選後是否延續成焦點 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94cjFXZVVhWUN6U29HWDlqTlhqeFhienJhRnhRRFY2Ty1FamluNU5WOGo4elZqNUJiZGIwRjRFVFdEZjBxd0JEUXd4WQ?oc=5",
-      "date": "2026-11-30T03:37:07+08:00"
+      "title": "TWA00 加權指數- 選前外資狂倒台積電！謝金河揭真相：跌破「這價位」是絕佳買點... - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Id1JQMS1LSy1hWEZ4cV96QVVRMGpoZWRWdHg2X3NPU2xiRjA1WjN3WjNGTkRoU3U2ekkycGxWRjJyMFFkcVZwZUFQd1lRaHpiUy1yMXl1a1I?oc=5",
+      "date": "2026-12-01T01:46:58+08:00"
     },
     {
-      "title": "DIGITIMES Today：台積電美國擴產變化| 車用、工控類比晶片2027恐無料可用| 無人機量產帶動「非紅電池」需求 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1VzU054RDlwekdvaDI0OEpDd0NfeG93bm9NMFZEZEpYVFRSZ3U4MTlLTVB5R1pHZnR4al9pTlFYNExuU2VfTHBxZjNmMlRscVNzcEFfa1FKdXU0RnJuM05tWEtqMU93Y2xqdk10c00xN3BsRG1TRVdaSVNQSGNtRnBENFhuSDZLS2taaERn?oc=5",
-      "date": "2026-11-30T03:12:08+08:00"
+      "title": "2330 台積電 - 再挺黃仁勳！川普：輝達將推二款新AI 晶片功能遠超現行- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5INHNMTkhfZHlNQ0lKZ2hDN3lBZmd1RHFidjdfZWJ6WmZwbEJIY25rMVhDVDVISm42R01ka2hyYTMyU3VmU2ZSMHczOFZlb1VwSGV0Q3psdDY?oc=5",
+      "date": "2026-12-01T01:43:29+08:00"
     },
     {
-      "title": "AI 多元應用需求驅動獲利爆發 台積電年營收三年內衝9.9兆 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vR3pXZndtWUVaNnFQU044ZVAxY3dWUTE0TjdpZTVmU2ROdG5HQ19fYm9lRlVTU1A5RzVSNFFHU1ZqdFZJRWtNdkRRaVM?oc=5",
-      "date": "2026-11-30T02:49:24+08:00"
+      "title": "2330 台積電 - 12月台股上漲機率約75%(全年最高) - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80am9PZE9GSVQtR0J4V2lKMEJiRVhwd21hbE1DbFdxR3ZaQWxST0hxMV9LVG1QZTZ1QmRFdXJrYXRoVEJsOHZmcmdzeGN4djNNVDBmZzZfNXI?oc=5",
+      "date": "2026-12-01T01:17:44+08:00"
     },
     {
-      "title": "蘋果將成台積A14首發客戶 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hWHFEbUtNc0tvV2NKdTAtQ2JaYkVHQWV3X2JYaGkybnkxVDQybkVydVB5YVNPbjY5TVQwVUtLbUlvUkVuLTdCeXdna3dtQ0RZZG12RnMtSFkzUdIBX0FVX3lxTFBfNDM5bjc2Q25lNWtaTllNQlVHZWc1UVNWWEZvMGZHcEh2azBzZmNwUk05N3hZTVp4Q213SmVEOE9HU2xjY3lqNUNRXzV5SWdxTDI4SXdINkNTU2hqNXM0?oc=5",
-      "date": "2026-11-30T02:41:01+08:00"
+      "title": "快訊／黃仁勳將出席聽證會！費半勁揚、台指期小跌 台積電ADR漲4% - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPZXIwSHBBU2lBMElpTDlkdnJzM1ZaVmFsdkJoeXVFc0VPQkhGUDNDbVpOTk96bGN3T1BvVUxfS1FtbExncTZqQXpISXF1SjlvenVURkxtYVYwYXJJLU5NcE9VVHhQQlJqVzRLZlJGc2I5UmhaNDduX0t2V3ZFXzIxSTBPcGJONHE5elNBem1WMnRTMzRrR3YwVk5taU1NemZZWFRnQVdyRUpGOXo2TFJZRHFXZFdTVUlfel9Ob0VSVjhjOTVHZnJNc3cxYWRBYzlhZXgwZ0xLZ0ZxazhwSWdzMEp3YXBfUDNkQnlpVTBIUGpSVUkzdUtFNmRELW5uUlJzMS0wYV82V2k0ZmRmOTNUTjVRT1Z1ZjRacXI4UzFiMkgydkhpQy0wWktUdjRQY0NQUUxNeHZ3TG9ETVFVemozRVZuM3FsZ0VxLS1LMGVCWllyLXZzUkxDSU81VnVxcmF4ZkVyNzdCNUVtclhtYWR1a0pFMHVuVDZBMHZzU2JR?oc=5",
+      "date": "2026-12-01T01:07:00+08:00"
     }
   ],
-  "updatedAt": "2026-11-30T04:40:03.156059+08:00"
+  "updatedAt": "2026-12-01T02:59:42.315390+08:00"
 }
