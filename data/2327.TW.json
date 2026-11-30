@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-11-27",
-  "dateTaipei": "2026-11-27T00:00:00+08:00",
-  "close": 344.0,
-  "change": 4.5,
-  "changePct": 1.3255,
-  "volume": 41065422,
+  "date": "2026-11-30",
+  "dateTaipei": "2026-11-30T00:00:00+08:00",
+  "close": 373.0,
+  "change": 29.0,
+  "changePct": 8.4302,
+  "volume": 53093380,
   "bias": "中性",
-  "performance20": -31.47,
-  "volumeRatio": 0.92,
+  "performance20": -25.18,
+  "volumeRatio": 1.19,
   "recommendation": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 379.9,
+        "price": 373.625,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 498.5,
+        "price": 453.0,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9192
+    "volumeRatio": 1.193
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -31.47%。",
-    "本日成交量為前 20 日均量的 0.92 倍，量能接近平常。",
-    "RSI(14) 為 38.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -25.18%。",
+    "本日成交量為前 20 日均量的 1.19 倍，量能接近平常。",
+    "RSI(14) 為 44.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1159,9 +1159,23 @@
       "ma5": 328.7,
       "ma20": 379.9,
       "ma60": 502.9833
+    },
+    {
+      "date": "2026-11-30",
+      "close": 373.0,
+      "volume": 53093380,
+      "rsi": 44.47,
+      "ma5": 341.3,
+      "ma20": 373.625,
+      "ma60": 499.7333
     }
   ],
   "news": [
+    {
+      "title": "年底集團股目標價一次看！法人喊「這被動元件大廠」600元、明年EPS估暴增91％ 鴻海上看345元、潛在漲幅逾5成 - FTNN新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4SUQ1QVVTbHRBd20xeGlobEpkc2VIM2dFWF8xWEw2OFFEV0J4SnhSam9ueXZCYjI0QWpLb3oyRktNSDhRMjRoSkhTOA?oc=5",
+      "date": "2026-12-01T06:50:00+08:00"
+    },
     {
       "title": "集團股發威鴻海、國巨權證火- 日報 - 工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwLUV4ckNWaDhYWlFGd0RyUE5WVTN0SS1NWnBaNGZyQWZwVUtlcDZQVDZzd2s0VnBNdWx2ZDNwM3M4MzcwMWNTeDJtSG1MTDMzdlFDVkJJMVNZVnpNUDNj?oc=5",
@@ -1181,12 +1195,7 @@
       "title": "2327 國巨* - 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55ME1yd2t1Smc3bUs0dEduQlZ6NENReDRaMGlESVRLRGpSNml3eW9iSlR3U1Ytd1p6azU0M3FFcEV2b0Z5YTNNbUViNnl2ajRDQzFSV0NPSzY?oc=5",
       "date": "2026-11-30T22:18:16+08:00"
-    },
-    {
-      "title": "2327 國巨* - 【最新消息】超跌績優成長股中，9檔站回5日線，萬海仍待止跌- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yZHVQT1l4SDVkaGVxOG54VVpMNG82NnRGODhWak9iMGdPV1gyZFhIc2M4bGptdkcySzB0Z3NSdFdHNnFmbEFmbGk0QVAzaU9mbjg2TW1WNTI?oc=5",
-      "date": "2026-11-30T20:05:54+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T04:16:13.781939+08:00"
+  "updatedAt": "2026-12-01T06:54:41.509531+08:00"
 }

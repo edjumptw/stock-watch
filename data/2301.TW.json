@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-11-27",
-  "dateTaipei": "2026-11-27T00:00:00+08:00",
-  "close": 195.5,
-  "change": -3.0,
-  "changePct": -1.5113,
-  "volume": 16366704,
+  "date": "2026-11-30",
+  "dateTaipei": "2026-11-30T00:00:00+08:00",
+  "close": 210.5,
+  "change": 15.0,
+  "changePct": 7.6726,
+  "volume": 28447027,
   "bias": "中性",
-  "performance20": -18.71,
-  "volumeRatio": 0.93,
+  "performance20": -13.55,
+  "volumeRatio": 1.65,
   "recommendation": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 209.65,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 175.5,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 211.3,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 239.0,
+        "source": "近 20 日最高收盤價"
       },
       {
-        "price": 243.5,
-        "source": "近 20 日最高收盤價"
+        "price": 255.8083,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9309
+    "volumeRatio": 1.65
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -18.71%。",
-    "本日成交量為前 20 日均量的 0.93 倍，量能接近平常。",
-    "RSI(14) 為 40.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -13.55%。",
+    "本日成交量為前 20 日均量的 1.65 倍，交易較熱絡。",
+    "RSI(14) 為 46.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1159,6 +1163,15 @@
       "ma5": 194.5,
       "ma20": 211.3,
       "ma60": 257.3083
+    },
+    {
+      "date": "2026-11-30",
+      "close": 210.5,
+      "volume": 28447027,
+      "rsi": 46.63,
+      "ma5": 199.5,
+      "ma20": 209.65,
+      "ma60": 255.8083
     }
   ],
   "news": [
@@ -1173,6 +1186,11 @@
       "date": "2026-11-30T18:11:03+08:00"
     },
     {
+      "title": "《華僑及外國人賣超2-2》全球非(5271)、光寶科(5233) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLUUyb01mUnpIOEdTRERKb25ONlE5NG9fZUhscmN5TGR6Q1J6WmR6N3hBcTBpQThZTjNkN0oxN3dOUXExdlVISXpzZWdkS2FRZTNGNnRPcTFsbi0tUC12NklmZF96ZFFycXY4Mm9tUk1iUV9TSTFFZEJUdXVRUF9XTThXRE5LWGFO?oc=5",
+      "date": "2026-11-30T16:30:00+08:00"
+    },
+    {
       "title": "台達電、光寶科搶攻800V電源大餅！AI用電量將飆破9500億度 2027年迎出貨新動能 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQUUNwRmwzVEVKZnJ0b25CUmduajJvVjFtSEdPcDZFa2tfdVYyMWxsaE1FdzUwalJWb1hHZFhyUUtwMlIyUzhuZU02UVBxejd3MXhveDBmOUs5VnFHLUpIVXlCVHdaVXowTGhsSm9NZTNHNXlmUkRtR3BCcHVCbU9Jem9mV1MxUHc5cTJpLUQyc2ZvVnlPaDJsaThzVTdTNThHSGsxT18zbDlVVTYzNzc4dkpkVFgtYVFGWkJ0VWdCWTU4MUpuNUJjYUZoak43REtIWDV0THE1TkJlOGdxS2tMSlNVMEp3akNqSUtnSDhkNm5QX3JqdUMwVWZZakJZdm92c0ItbF9PX3BmY1FwdHFfQmlHX2lYRWRQUV9tMW5GT00xeVBPM0tOaWR3ZWhVcDBtX0RuNEY4aVVzRnRZUjVfY3YxZldQcHFIbUdoUFlKNHZEMGk3a3Q2YnpxeVI0MEVONk1zRW1nYVVmQzJLOXhraVduS3REQ3VqN2xBemdIZUN3MkxyZmRjQkkzTUpxNHRVd3JDWl9hbGhZVExxV0E5U3VNNVh6Mk5kcDh1OExpWVAwNlEyTkE?oc=5",
       "date": "2026-11-30T10:17:18+08:00"
@@ -1181,12 +1199,7 @@
       "title": "權證市場焦點－光寶科 獲利看增 - 中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pN0t3WV82bjNVZnBZUEQ3bWdlaWUxYUttQVJhZk9jbjZWSGNnVXlrSVZORmhDNGYzTzJFcjNSTkgyVjYtX2N2eW5YbktaeElaX0NqT0wxSGlHOVZKX2ZyZThqVDlOcHhqb280?oc=5",
       "date": "2026-11-30T04:10:00+08:00"
-    },
-    {
-      "title": "光寶科獲利看增- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZTXlTZkl2SWYzVElaRG53eXlCNHBDNnlrdjFQaWhYQXRzRFJIeEtWOGNJMV9Hb0N4ejNLM0kxdEM1RlNpWHNLTGJ4THJ3Y08xZUFIMVBZekUwSy1tRW4w?oc=5",
-      "date": "2026-11-30T03:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T04:16:32.007142+08:00"
+  "updatedAt": "2026-12-01T06:54:44.233991+08:00"
 }

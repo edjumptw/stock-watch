@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-11-27",
-  "dateTaipei": "2026-11-27T00:00:00+08:00",
-  "close": 1125.0,
-  "change": 5.0,
-  "changePct": 0.4464,
-  "volume": 14494019,
+  "date": "2026-11-30",
+  "dateTaipei": "2026-11-30T00:00:00+08:00",
+  "close": 1165.0,
+  "change": 40.0,
+  "changePct": 3.5556,
+  "volume": 22020698,
   "bias": "中性",
-  "performance20": -15.73,
-  "volumeRatio": 0.71,
+  "performance20": -14.02,
+  "volumeRatio": 1.09,
   "recommendation": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 1128.0,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 900.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 1137.5,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 1295.0,
+        "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1355.0,
-        "source": "近 20 日最高收盤價"
+        "price": 1534.9167,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7125
+    "volumeRatio": 1.0928
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -15.73%。",
-    "本日成交量為前 20 日均量的 0.71 倍，量能較平淡。",
-    "RSI(14) 為 42.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -14.02%。",
+    "本日成交量為前 20 日均量的 1.09 倍，量能接近平常。",
+    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1159,6 +1163,15 @@
       "ma5": 1075.0,
       "ma20": 1137.5,
       "ma60": 1546.5833
+    },
+    {
+      "date": "2026-11-30",
+      "close": 1165.0,
+      "volume": 22020698,
+      "rsi": 45.43,
+      "ma5": 1110.0,
+      "ma20": 1128.0,
+      "ma60": 1534.9167
     }
   ],
   "news": [
@@ -1175,7 +1188,7 @@
     {
       "title": "台達電斥資14億東莞大擴產 下個據點…將落腳大馬 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwaGlfVlpLMXM2MnJZYkIwR0NiZU5wZng3TFBYODBtV3dKekh0SDJhMWRiaUg5eDFINURPaDRKc0FKQ0lHV2tUNmRyaExUNGVQ0gFWQVVfeXFMUFJXdXdzNFh4RGZ6LVB1NTJJc1RWOWpfRnh5TUc4SU5sVTVCTV91VVVyMk9MRXhja1ZUV21kNFhYcjczWUJ6YTA5T3pqWTFlMWZNa3VMdnc?oc=5",
-      "date": "2026-12-01T01:29:39+08:00"
+      "date": "2026-12-01T00:16:48+08:00"
     },
     {
       "title": "台達電為何股價腰斬？鈊象卻抗跌，崇越如何看？本益比給答案！-阿格力 - CMoney投資網誌",
@@ -1188,5 +1201,5 @@
       "date": "2026-11-30T22:55:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T05:29:51.635685+08:00"
+  "updatedAt": "2026-12-01T06:54:42.518530+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-11-27",
-  "dateTaipei": "2026-11-27T00:00:00+08:00",
-  "close": 2180.0,
-  "change": 35.0,
-  "changePct": 1.6317,
-  "volume": 37731063,
+  "date": "2026-11-30",
+  "dateTaipei": "2026-11-30T00:00:00+08:00",
+  "close": 2280.0,
+  "change": 100.0,
+  "changePct": 4.5872,
+  "volume": 57542449,
   "bias": "中性",
-  "performance20": -8.02,
-  "volumeRatio": 0.83,
+  "performance20": -2.15,
+  "volumeRatio": 1.26,
   "recommendation": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 2210.5,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 2000.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 2213.0,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 2369.8333,
+        "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 2372.5,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 2395.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8304
+    "volumeRatio": 1.2552
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.02%。",
-    "本日成交量為前 20 日均量的 0.83 倍，量能接近平常。",
-    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -2.15%。",
+    "本日成交量為前 20 日均量的 1.26 倍，交易較熱絡。",
+    "RSI(14) 為 52.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1159,34 +1163,43 @@
       "ma5": 2147.0,
       "ma20": 2213.0,
       "ma60": 2372.5
+    },
+    {
+      "date": "2026-11-30",
+      "close": 2280.0,
+      "volume": 57542449,
+      "rsi": 52.08,
+      "ma5": 2197.0,
+      "ma20": 2210.5,
+      "ma60": 2369.8333
     }
   ],
   "news": [
     {
-      "title": "2330 台積電 - 大摩：美股6月以來的修正已結束！最新看好哪10檔股票？ - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BYWFMNnJldHVfSUstSlFJd1UtQnM5amx6am9NeDlJVWJKQ1NwSXVoamp3aGc5cy01MDdMTF9jbEpfalF2ZFJBcjA0ejUzcUN1SzJXbFQwY3A?oc=5",
-      "date": "2026-12-01T04:16:17+08:00"
+      "title": "美股11月最後交易日收紅、三大指數月線收黑 台積電ADR漲3.40％ - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0WWhjaVRhMk8wdEE4NnlGUTd6SjQwUjN2bjVHQm5tSlBjTUlFbXBrNFpmUGlSM25WQUtCR3Bubk95MHNZSTgzaVc2ajVXS0lpdm1YYkpFVGw?oc=5",
+      "date": "2026-12-01T06:49:46+08:00"
     },
     {
-      "title": "2330 台積電 - 新手與領航員的重要性． - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KVVVWdlgxZUZ4aUVOWlZRX3dwVUxkUE1wY0dfbTdKV3lTVGRWTDZOQTNtVTJpTzZjZERPRUc3NWpNNmo0dGdOTEZsVVJoUjNtS3hvSTVFNnM?oc=5",
-      "date": "2026-12-01T03:12:32+08:00"
+      "title": "美股四大指數收紅！費半領漲2.74％ 台積電漲逾3％ - ETtoday新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mbTZHMDI0Z1NSaGo4T2FpTGF4YUZoNlUtUGQzazNOUHNnT1BlQTAzek9LOEFhWFh2Q2ZLZDJ4bUFyOGtnM3QwQks2YmQ1RWFFZDRzdFlmQTVKdXJBcWfSAUtBVV95cUxOaTRxMzc4UG9OcUNFYk9IemNZLTVDOTYwRDNMdnNQYjVhcEcwVGFYUVk5bE1EV1FIWDBvcTlGNU45WWZ3di1NUW5yTms?oc=5",
+      "date": "2026-12-01T06:32:00+08:00"
     },
     {
-      "title": "全球市值10強有8家是它的客戶！台積電成為科技業造王者，當年那群工程師做對了什麼？ - 數位時代",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85N0U4dGV2YkV6clFuNHpoXzFZTnVCZzJGMmhyb0dfak1XVWlqdGstMGNWRFpTbnFQb2JpcUx2ZTM3OThRVVNpZnhFNHU4YXNhdGlERXdTdUQwZzlkT2xhQUNWYVRkWjFn?oc=5",
-      "date": "2026-12-01T02:22:30+08:00"
+      "title": "美股｜AI交易熱！4大指數收紅 Anthropic狂飆近16％ 台積電ADR漲逾3％ - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaM2FiMWdPWkRvbnVOampfaFFuRmpzQ2FzT3ZCZ3gyMG40bUhiQWh5VHZ0clgzbnVrREcydlR3elIwMGNLemhIdHJidTdEVDV6eVI5cllveHgxV2stTDZB?oc=5",
+      "date": "2026-12-01T06:31:00+08:00"
     },
     {
-      "title": "TWA00 加權指數- 選前外資狂倒台積電！謝金河揭真相：跌破「這價位」是絕佳買點... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Id1JQMS1LSy1hWEZ4cV96QVVRMGpoZWRWdHg2X3NPU2xiRjA1WjN3WjNGTkRoU3U2ekkycGxWRjJyMFFkcVZwZUFQd1lRaHpiUy1yMXl1a1I?oc=5",
-      "date": "2026-12-01T01:46:58+08:00"
+      "title": "2026政經大事》黃仁勳牽動資金鏈！四大CSP巨擘資本支出創新高、台積電大舉擴廠 AI燒錢大賽何時回本？ - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OcHBwUE00czlqVDM3bEdBQUpfVEZOSTIzMkhDX1BPSzV0YUdqTk1IR0pIUGhOUjRIdFVNcWFlOEJvaEdzWGwtMXpPanFST1Nqa0IyM0xYN2NMUnVvX2Zr?oc=5",
+      "date": "2026-12-01T06:03:00+08:00"
     },
     {
-      "title": "2330 台積電 - 再挺黃仁勳！川普：輝達將推二款新AI 晶片功能遠超現行- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5INHNMTkhfZHlNQ0lKZ2hDN3lBZmd1RHFidjdfZWJ6WmZwbEJIY25rMVhDVDVISm42R01ka2hyYTMyU3VmU2ZSMHczOFZlb1VwSGV0Q3psdDY?oc=5",
-      "date": "2026-12-01T01:43:29+08:00"
+      "title": "2330 台積電 - 大家早安 美國指數供參考! - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WSVY0ZGt6UVRCTXpUblNtODc5UTJZc29kYkJid2dMNGtaTVgtSGl0dUwtU01FUFdoaTc1TzhTVUVXa2tJdHJXc2twQ2xTaEsyU3Fpa0lUUl8?oc=5",
+      "date": "2026-12-01T05:36:17+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T05:29:52.184673+08:00"
+  "updatedAt": "2026-12-01T06:54:43.362376+08:00"
 }

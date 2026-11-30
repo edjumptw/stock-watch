@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-11-27",
-  "dateTaipei": "2026-11-27T00:00:00+08:00",
-  "close": 514.0,
-  "change": 3.0,
-  "changePct": 0.5871,
-  "volume": 17107717,
+  "date": "2026-11-30",
+  "dateTaipei": "2026-11-30T00:00:00+08:00",
+  "close": 563.0,
+  "change": 49.0,
+  "changePct": 9.5331,
+  "volume": 31829739,
   "bias": "中性",
-  "performance20": -23.05,
-  "volumeRatio": 0.61,
+  "performance20": -16.47,
+  "volumeRatio": 1.17,
   "recommendation": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 548.8,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 457.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 554.35,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 627.0,
+        "source": "近 20 日最高收盤價"
       },
       {
-        "price": 630.1,
+        "price": 629.3167,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6132
+    "volumeRatio": 1.1711
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -23.05%。",
-    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
-    "RSI(14) 為 42.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -16.47%。",
+    "本日成交量為前 20 日均量的 1.17 倍，量能接近平常。",
+    "RSI(14) 為 49.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1159,9 +1163,23 @@
       "ma5": 505.0,
       "ma20": 554.35,
       "ma60": 630.1
+    },
+    {
+      "date": "2026-11-30",
+      "close": 563.0,
+      "volume": 31829739,
+      "rsi": 49.3,
+      "ma5": 521.2,
+      "ma20": 548.8,
+      "ma60": 629.3167
     }
   ],
   "news": [
+    {
+      "title": "《日月光投控》盤中發出起漲訊號、盤後又入選「主動式ETF加碼」 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IcE9uTmM4NERBMTJkNkg3V2lncVd3WFViQWgwQjAxVnV1ZVhndFZKMjhpWTgwNUZrbnN0LUpDclBrYVlTM3NWMWZNMUVNU09pWXBFUG5tSjU?oc=5",
+      "date": "2026-12-01T05:23:57+08:00"
+    },
     {
       "title": "日月光投控：矽品精密工業9/30~11/30取得營業用機器設備6批，計約13.69億元 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNakdhZW1UcWRIYW0zekVZazU4d094STB2bGhhbzJOQnh1WDI2eFdWWTlYQ01ldUh5c3FOQk5rX0NhXzBXUnpxbFk4aUdTVEFCWGxsN2NvSjl3WnliYURsVlRBWm1WUlYxcy05SDNyWHh3b21GZ2JYazdEUzBLQUwxMzk0WExYLUZidE83X092a1NxUQ?oc=5",
@@ -1179,14 +1197,9 @@
     },
     {
       "title": "盤中速報 - 日月光投控(3711)股價拉至漲停，漲停價565.0元，成交15,716張 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuak91V2I2ZGhrSWpVZkctb0VvemlNbEVOT241US1uTzEzQWFJdXR2SjVQOGdMaDhOeTdEaUFva1BkZVFIaWUwNWZ5Y3EwSlo4Y3pTbUlKUG81YkxwYV9SQ2MzNlI?oc=5",
-      "date": "2026-11-30T11:34:00+08:00"
-    },
-    {
-      "title": "日月光投控：日月光半導體製造8/5~11/27取得供營業用機器設備一批，計約10.22億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2ZlZWhFZFZUY1pjdlVUZlh3eHFVMVJVc08xWk95TXN2TmFRdm0xOEgwMEVudjdzYkR4c0k1TVJBVjI3WlNZdFhsbHQzeXNOUmdrb3pOU00xZGota3RpaXRRZmVBWHc0RWtxZ3BqejVnZWlmTzJiRlNBV0d5dXprRUQ5UVB4Z1JVM005WWN2aWFDSUxnR20yekdmWHU?oc=5",
-      "date": "2026-11-30T11:02:57+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vLTRYazRDN2F1V0Ryb3oxRGZEdXREZkRkYnNiLUtfMWNDNjlxdUZyUTl0MFV5cEZHdm14ZXBQSWUzbjQ5U1UwSjJSajZJMW1lUGxzaUN6dnpxYl9zbVduTjFkc1I?oc=5",
+      "date": "2026-11-30T12:38:16+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T05:29:53.557249+08:00"
+  "updatedAt": "2026-12-01T06:54:44.913070+08:00"
 }
