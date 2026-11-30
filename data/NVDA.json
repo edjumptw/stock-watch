@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-11-27",
-  "dateTaipei": "2026-11-28T05:00:00+08:00",
-  "close": 150.49000549316406,
-  "change": 1.19,
-  "changePct": 0.7971,
-  "volume": 185759600,
-  "bias": "中性",
-  "performance20": -29.57,
-  "volumeRatio": 0.53,
+  "date": "2026-11-30",
+  "dateTaipei": "2026-12-01T05:00:00+08:00",
+  "close": 152.5500030517578,
+  "change": 2.06,
+  "changePct": 1.3689,
+  "volume": 278289756,
+  "bias": "偏弱",
+  "performance20": -25.45,
+  "volumeRatio": 0.78,
   "recommendation": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 169.319,
+        "price": 166.7145,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 205.2517,
+        "price": 203.9867,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5293
+    "volumeRatio": 0.7809
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -29.57%。",
-    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
-    "RSI(14) 為 38.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -25.45%。",
+    "本日成交量為前 20 日均量的 0.78 倍，量能較平淡。",
+    "RSI(14) 為 39.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1682,34 +1682,47 @@
       "ma5": 149.15,
       "ma20": 169.319,
       "ma60": 205.2517
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 147.34,
+      "high": 153.467,
+      "low": 146.88,
+      "date": "2026-11-30",
+      "close": 152.55,
+      "volume": 278289756,
+      "rsi": 39.32,
+      "ma5": 154.554,
+      "ma20": 166.7145,
+      "ma60": 203.9867
     }
   ],
   "news": [
     {
+      "title": "英偉達擬設合規主管向黃仁勳彙報 監督獨立性受質疑 - RFI",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSWxibkItM3lwNzFWZ3YtakZMRl9pWk92bDM3MlJIQ3YzZVV6cThWdk01dGlXdGFQU0FucVZlUHBtZldGQkE2SWlaYTBlM2ltNkxnS3dJRXVPX0liOTBMQXdEQmFuX0RBVlRYUU1HS2xrWmRvQVM0MFJ5MTRfazVzeVY0NTIyc2pkR09RZTF4cmthVDdqWlpXRHZYT0V5WVNYRDY0VHFLQVlRakF2M3lHQnBGSUFVdTNZSUlfSGRKcV9pLWFzSXU4b3lqQjNWMWljTGhaaXRjQkFSdG16S2tTVHFCb2wzZWEtb2phTWs5Rk9kOTZWd0FLX3VkaVQ4emcyN3N0YldFcWNHY2gwdzhzcWFGYjY5cFMtcGVEVkJrekdTWlFMa1hRbTJfeVJuMmFfT3RDQnNFSFRPWjlWTWJlQWRPT19NRnpyeVZfTFdEQTVOQUVqREk2YzBHWVR4X2QwTjd3dTZtbTFPcG5rUjFVODJDWDg?oc=5",
+      "date": "2026-12-01T05:24:52+08:00"
+    },
+    {
+      "title": "Nvidia大規模布局以色列AI設施 計畫配置逾20萬顆GPU - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qM3czSjZNZVJrT0Q2VDUzZDlaR2ctd1VJQ19WVVlRUFdqckp4OUFqWHlzM0RZcU44QlZheUdmeVZrUGxRdlFJcDZFQW1NeTljU3hjUm5FQlAzSERnYVhJcHRn0gFnQVVfeXFMUENpdThaYkpWVlVpMjViZjJGakV5RWo0U1hOaUFPaFQyYVJhTXZUSnY2MVQ1OUNCVlBQTV9iRjllYU9uQUVZR2EtVkVpR25VUGUzaTNqb3VmSFNxMmZodGJlZ3ZKN3RNZw?oc=5",
+      "date": "2026-12-01T05:10:55+08:00"
+    },
+    {
+      "title": "Nvidia's rough-and-tumble reputation in Washington won't help it with lawmakers - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHluWmZYZlVkVFl2ZXY2ai1SMEhUUzBDMWhockxLQXR1REQtSFJwQ0RiTUI1cGFXSjF4WDNwMUtaV3ExZWFQdm15eE5KaldjS0tOR1Q3UEpUeWI4T1dBeVhpOGpRTG15dVB6bFFZV3pIOW5UM2NDZjBoUHBINzdQd0dldk95UDJFdDZz?oc=5",
+      "date": "2026-12-01T04:35:15+08:00"
+    },
+    {
+      "title": "川普家族與Nvidia至少10條財務連結，黃仁勳回任引爆利益衝突爭議 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHTnlETVRPMHJ2Vm1Fdnh2Zk85NHpHMlFucDBDS2dYaFJhaUhPXzFhN1FhUFFleThZclM4a1VfN1M4WEdrUV9ra1B2T09xblV5UUJtdDVTbF9Ocm9zN2tYQm5uVU1KN2NuN2toS2hQUmJBVktCY1JmaFV3?oc=5",
+      "date": "2026-12-01T04:25:00+08:00"
+    },
+    {
       "title": "AI帝國燒錢失控？從Nvidia到Oracle，美股科技巨頭踩下融資急煞車 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONE83MkNaYjZUM2VqQlV0UnJ4TlNfbUhFNS11THJOZVVYcjQ2SXlNeDRTVkRnZkttYms1b2trSnQ0LWJBNGVKZVdfZ1pIbzZneUlnajJseDZtbkMwc3dhRTh1RkZXSjNLOUpYSkpYUDBDS1RPSEd6VU9FcG5ZWkhmQ2w2ZnEwSWRFOVJHRl8yY0tiZEY1MVk0Nnhfd0ZLb2NLbVRHb2E5T09fTTJCQ3gxZHE0bkdHWllnemF0Y3JoR01ac2NRbFlDWWlLRDdvX2M?oc=5",
       "date": "2026-12-01T03:00:23+08:00"
-    },
-    {
-      "title": "NVIDIA徵求合規長 要敢與黃仁勳對峙？雙重報告線引爆治理信任危機 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2J2X1ZoY1lINlRQMHBMMDVIaUZuLTNzR0hReVcyTE9RaHBDdnpTTExUekVmdGZLeUZVSzczVmNKSHh6Ukg4bUplSDlzaC1GVFVGQmZ6OTlQMmtWQmpEV0NwNkhHbDh0LVhHUUJvZ2k1RFlTQ1E5REZZbXhPdHN2cFk1YURJRk1LV21uSnJiY1lQZ0V2M21ZR0F3MHVUalQySnJnODFDdHZMcTNRMXdMX3d0TGVmanRVVWhqSDJOZ25VNGQ3c3dQMEwyb25UOGs?oc=5",
-      "date": "2026-12-01T02:37:22+08:00"
-    },
-    {
-      "title": "AI算力新戰局：SpaceX暴賺租GPU、Google改造搜尋、以色列豪砸Nvidia晶片 誰掌控下一代雲端霸權？ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTZ2ZTFwT253c2ZsMXBUYklVeTdNdWI1TXZJclpLR0hpVjJ5X1Fsd1JVcFVyVklDZG9DUkZIM21pMXdEZTllbktXLWhRZEJsY3hxRDFiZ0pqMXBGZkhvVzYyZlhRYlRNaW4tVTF3aExRZ0J2SHZXSExaMGg3N00wckVIYVpqbnF2cTlSV3BhSWFKOWRDdl9UUGlXMF9zM083MXpGVkdWRHJPY1E1QkxHdVNaT0szamcxUUxTeDNPbG45RFVTV2Q0dVd0dU9iZGM?oc=5",
-      "date": "2026-12-01T02:00:23+08:00"
-    },
-    {
-      "title": "DeepSeek點出Nvidia晶片瓶頸 李開復曝黃仁勳曾登門請教 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxSnZKeFJJbXUwM21WYnBleE9TaGV6a2V3WHNNN3JfcEs1NFVtclR4V3hCXzlldnNRQXVLcDNySzUwSGlqNm9XUmU1RU5RbmJPSnRLNEptcTI3RlNDZG9PT0h30gFnQVVfeXFMTTc1eGM2N0N1SHJqa3hFTW9mMXE4ZE8yVWM2QnB1WF85cEhid3lTcjlSclg5cnFWQ1I5Z2p2clVKeVlueGhyTElDTEpnbE13U09pdXh4Y1cxMDFpdXZmT3hGZHRtVUZVUQ?oc=5",
-      "date": "2026-12-01T02:00:00+08:00"
-    },
-    {
-      "title": "紐時：川普家族與Nvidia關係引發質疑與批評 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2X3VKQWRhOEsydWZpMGFMcmR0NDJEWDRMY3RxNVFrUmNEY182VEwya2lZTjJNYVV5ZXVKMVRnaDVWSmtvX1czaXE4MWI1c1loWlZPYnRHYmxHbm1VV2pQeWJB0gFnQVVfeXFMTS1MYzNlRDFCQkdKTVJ1VWQ3OUFuQ3J3cDE2cEttNmlmdFNjbFQ3M0RvLS1ZWU1ZMHNNVWY3OGFqeDJMZ0JnNWhQczVqRWZxU3BtSk1RU215VW9LUFp3aG02SWtoeGl3SQ?oc=5",
-      "date": "2026-12-01T01:58:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T03:40:45.365504+08:00"
+  "updatedAt": "2026-12-01T05:29:54.328733+08:00"
 }

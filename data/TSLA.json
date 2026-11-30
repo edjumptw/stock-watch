@@ -4,45 +4,45 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-11-27",
-  "dateTaipei": "2026-11-28T05:00:00+08:00",
-  "close": 400.0,
-  "change": 19.86,
-  "changePct": 5.2244,
-  "volume": 26634600,
-  "bias": "中性",
-  "performance20": -0.82,
-  "volumeRatio": 0.75,
+  "date": "2026-11-30",
+  "dateTaipei": "2026-12-01T05:00:00+08:00",
+  "close": 413.7300109863281,
+  "change": 13.73,
+  "changePct": 3.4325,
+  "volume": 45246416,
+  "bias": "偏強",
+  "performance20": 3.48,
+  "volumeRatio": 1.27,
   "recommendation": {
-    "date": "2026-11-27",
-    "action": "續抱",
-    "summary": "已有持股可續抱，盯住月線與下方支撐。",
+    "date": "2026-11-30",
+    "action": "分批買進",
+    "summary": "均線向上且量能適中，可考慮小額分批布局。",
     "reasons": [
-      "收盤站在月線之上，月線也未低於季線，趨勢仍有支撐。",
-      "RSI 介於 40 至未滿 75；已有持股可續抱，尚未持股先等更合適的分批買點。"
+      "短中長均線依序向上排列，收盤仍在月線之上。",
+      "RSI 介於 40 至 65，成交量為前 20 日均量的 0.8 至未滿 1.5 倍，可考慮小額分批買進，跌破支撐再重新評估。"
     ],
     "support": [
       {
-        "price": 381.9825,
+        "price": 382.6785,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 375.458,
+        "price": 376.0807,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
     "resistance": [
       {
-        "price": 403.82,
+        "price": 413.73,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7488
+    "volumeRatio": 1.2653
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -0.82%。",
-    "本日成交量為前 20 日均量的 0.75 倍，量能較平淡。",
-    "RSI(14) 為 56.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +3.48%。",
+    "本日成交量為前 20 日均量的 1.27 倍，交易較熱絡。",
+    "RSI(14) 為 60.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1682,6 +1682,19 @@
       "ma5": 379.22,
       "ma20": 381.9825,
       "ma60": 375.458
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 415.23,
+      "high": 417.0,
+      "low": 404.11,
+      "date": "2026-11-30",
+      "close": 413.73,
+      "volume": 45246416,
+      "rsi": 60.01,
+      "ma5": 392.802,
+      "ma20": 382.6785,
+      "ma60": 376.0807
     }
   ],
   "news": [
@@ -1701,15 +1714,15 @@
       "date": "2026-12-01T02:16:47+08:00"
     },
     {
-      "title": "SpaceX特斯拉擬換股合併 月內達協議 - 信報網站",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOSnhkUkZqT2NqWEFHbjBCeWc1QmpuREFHRkM1VDdKUVZ5OENmX25UaWY2QzMwbmNwUXlaWmdVQld4YzhaaGxYUlU3MExJSURsM0VlWmROUEk4WDBiZ20taUczcTVLMTZJSF9wTUVfNjVFSzFmWEdhWWRyZTZxX0FwMVcxTFhuV3dGdHZMZldBaW9Oa2k2VHpkWGxXc25UWWQ5UVd5NVZfVWwyVDJ0bXhwalVqaFZqX0pocWdHUFZ5eTlCSkd5Vl9uWGgxR2VDajc1Tm1mTlJibGVUQnNENElkZTZ0UVRKTFhhekJ2eFNxQ0dVMVBEMzFZbFc0RlBGaWFJcWtnY1N0SVpCM2VrXzNRQWdtcw?oc=5",
-      "date": "2026-12-01T01:59:42+08:00"
-    },
-    {
       "title": "Tesla擬收購德國百年機械廠EMAG 加速人形機器人量產 - DIGITIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5bmlqN3VGOGFWVUVFbEJRQ1pPVlRrajdvUEdFUU1rbTcyYkkzWl9sWjRZSnFyZVlCM2RNc1U1RTR4QkNJYWl0Q0FSMkJLUEE2RkdVdUJHZGh3Qk1TSV9NbVdtVDFaNm0ydm1B?oc=5",
       "date": "2026-12-01T00:39:02+08:00"
+    },
+    {
+      "title": "特斯拉與SpaceX股票上漲 合併談判傳聞甚囂塵上 - Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wOVJEdFRrdTdmV0dpV3V0MS1fQnlzV3ZJZi1zSmNMbjRNQXhTdTl3UzFhVzVWMmowS3NNUld6MFN0VnQ5VHlydW5DV3I4aEZVdFlsMmFwUQ?oc=5",
+      "date": "2026-11-30T23:28:50+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T04:16:38.104403+08:00"
+  "updatedAt": "2026-12-01T05:29:56.782622+08:00"
 }

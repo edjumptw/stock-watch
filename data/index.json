@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:16:42.783545+08:00",
+  "updatedAt": "2026-12-01T05:30:01.134929+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -2358,6 +2358,11 @@
       ],
       "news": [
         {
+          "title": "緯穎、台達電 AI成長動能爆發 - 中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uRHVxYlpsMFlwdVVPa01Eb1daTU9NVlpOdE4wU1ducGRKdHhUU1FnVUx2M2FFeVNYTU9GVS1oUVpqaDVuX3N3XzFvQS1DTUhXYVcwcHYybjFkWmNsLThRcG5KTHdsSWlaWDhF?oc=5",
+          "date": "2026-12-01T04:10:00+08:00"
+        },
+        {
           "title": "緯穎、台達電AI成長動能爆發- 日報 - 工商時報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NOEVSdGd4bUtUVERVeHlHU0RqRklvVW9wYnFKM2FnckJPckFMQm1vbndKTjBET1pmaENkbXJxSTFTUlZNeVV2M0NCZ3YtZEF1cy1mSXd4YWNZMDFjVzM0?oc=5",
           "date": "2026-12-01T03:00:00+08:00"
@@ -2376,14 +2381,9 @@
           "title": "AI資料中心需求燒不停 台達電豪砸14.1億元東莞蓋新廠 - BigGo 財經",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lNE9nQ25Bd3Y4a1BIcTAwRUJpUV9acTZMb0ZCWjJmN1QtWkl6aHg5Njh1Umg2ZEpZZldsdFAtVURHRDM1bHFZZUFWN01LYlJZM1lzQXM4bDYyNXkyakVnaW4tZWF5R3NaRVNkclMzMUhiQUIxamloUER3?oc=5",
           "date": "2026-11-30T22:55:00+08:00"
-        },
-        {
-          "title": "台達電：台達電子(東莞)決議興建廠房，暫估工程總價款約2.86億人民幣 - 台視全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXRlNG5qaEZra1RiS2tjaURVcTRsS3Q1Nk5wTGlrMTBYcC1PQXdUczJrSDg3TjhTajJrX1ZKdWhRaWltNFUwVTVicFVnWDh2MVJXb25kb0lpNjJCdE5INkdVdkYtNlJkOWQ2UXQwRjdUbmFZbEVuUEhRYXRDS2h2ZmNnaXp5QnM1bHJWNzZmVTlHZw?oc=5",
-          "date": "2026-11-30T21:05:15+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T04:16:30.554060+08:00"
+      "updatedAt": "2026-12-01T05:29:51.635685+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3550,14 +3550,14 @@
       ],
       "news": [
         {
+          "title": "2330 台積電 - 大摩：美股6月以來的修正已結束！最新看好哪10檔股票？ - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BYWFMNnJldHVfSUstSlFJd1UtQnM5amx6am9NeDlJVWJKQ1NwSXVoamp3aGc5cy01MDdMTF9jbEpfalF2ZFJBcjA0ejUzcUN1SzJXbFQwY3A?oc=5",
+          "date": "2026-12-01T04:16:17+08:00"
+        },
+        {
           "title": "2330 台積電 - 新手與領航員的重要性． - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KVVVWdlgxZUZ4aUVOWlZRX3dwVUxkUE1wY0dfbTdKV3lTVGRWTDZOQTNtVTJpTzZjZERPRUc3NWpNNmo0dGdOTEZsVVJoUjNtS3hvSTVFNnM?oc=5",
           "date": "2026-12-01T03:12:32+08:00"
-        },
-        {
-          "title": "2330 台積電 - 台股11月護國神山撐盤高含「積」ETF 抗跌悍將- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aVUgzc1YteURxc3ZGLU1TOFBVWnhWd3llWTQ2bjliTmI2NWVjcUpTWDVxQ2VYTzlfX1JJS01ESGZpNllzczhCS05UODh2RWhHaEd5dFNIbEI?oc=5",
-          "date": "2026-12-01T03:01:32+08:00"
         },
         {
           "title": "全球市值10強有8家是它的客戶！台積電成為科技業造王者，當年那群工程師做對了什麼？ - 數位時代",
@@ -3575,7 +3575,7 @@
           "date": "2026-12-01T01:43:29+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T03:40:43.407312+08:00"
+      "updatedAt": "2026-12-01T05:29:52.184673+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -5950,16 +5950,16 @@
         },
         {
           "title": "盤中速報 - 日月光投控(3711)股價拉至漲停，漲停價565.0元，成交15,716張 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vLTRYazRDN2F1V0Ryb3oxRGZEdXREZkRkYnNiLUtfMWNDNjlxdUZyUTl0MFV5cEZHdm14ZXBQSWUzbjQ5U1UwSjJSajZJMW1lUGxzaUN6dnpxYl9zbVduTjFkc1I?oc=5",
-          "date": "2026-11-30T12:38:16+08:00"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuak91V2I2ZGhrSWpVZkctb0VvemlNbEVOT241US1uTzEzQWFJdXR2SjVQOGdMaDhOeTdEaUFva1BkZVFIaWUwNWZ5Y3EwSlo4Y3pTbUlKUG81YkxwYV9SQ2MzNlI?oc=5",
+          "date": "2026-11-30T11:34:00+08:00"
         },
         {
           "title": "日月光投控：日月光半導體製造8/5~11/27取得供營業用機器設備一批，計約10.22億元 - 台視全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmw1RGQyOEdpbFg5NGt2WUppUVJoREZPOWlSWGFwNXJaOVRIQ0ZWbmlNaGUxZDB4aU1WSGg5MlhjTjVtaFZsa000R3FfeEFTVDliaTBEZmV6QTBHUGNmNjNaSlN3WUg5bjR5UjZPZ2ZodWMxTnhWMXFBSC1VQlhsQkw0X1l3MFowR1ZBRFJaMXRsZw?oc=5",
-          "date": "2026-11-30T11:06:20+08:00"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2ZlZWhFZFZUY1pjdlVUZlh3eHFVMVJVc08xWk95TXN2TmFRdm0xOEgwMEVudjdzYkR4c0k1TVJBVjI3WlNZdFhsbHQzeXNOUmdrb3pOU00xZGota3RpaXRRZmVBWHc0RWtxZ3BqejVnZWlmTzJiRlNBV0d5dXprRUQ5UVB4Z1JVM005WWN2aWFDSUxnR20yekdmWHU?oc=5",
+          "date": "2026-11-30T11:02:57+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T03:40:44.707144+08:00"
+      "updatedAt": "2026-12-01T05:29:53.557249+08:00"
     },
     {
       "symbol": "NVDA",
@@ -5967,17 +5967,17 @@
       "query": "NVIDIA",
       "currency": "USD",
       "source": "Yahoo Finance",
-      "date": "2026-11-27",
-      "dateTaipei": "2026-11-28T05:00:00+08:00",
-      "close": 150.49000549316406,
-      "change": 1.19,
-      "changePct": 0.7971,
-      "volume": 185759600,
-      "bias": "中性",
-      "performance20": -29.57,
-      "volumeRatio": 0.53,
+      "date": "2026-11-30",
+      "dateTaipei": "2026-12-01T05:00:00+08:00",
+      "close": 152.5500030517578,
+      "change": 2.06,
+      "changePct": 1.3689,
+      "volume": 278289756,
+      "bias": "偏弱",
+      "performance20": -25.45,
+      "volumeRatio": 0.78,
       "recommendation": {
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "action": "觀望",
         "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
         "reasons": [
@@ -5992,20 +5992,20 @@
         ],
         "resistance": [
           {
-            "price": 169.319,
+            "price": 166.7145,
             "source": "MA20（近 20 日收盤均價）"
           },
           {
-            "price": 205.2517,
+            "price": 203.9867,
             "source": "MA60（近 60 日收盤均價）"
           }
         ],
-        "volumeRatio": 0.5293
+        "volumeRatio": 0.7809
       },
       "commentary": [
-        "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -29.57%。",
-        "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
-        "RSI(14) 為 38.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+        "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -25.45%。",
+        "本日成交量為前 20 日均量的 0.78 倍，量能較平淡。",
+        "RSI(14) 為 39.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
         {
@@ -7645,36 +7645,49 @@
           "ma5": 149.15,
           "ma20": 169.319,
           "ma60": 205.2517
+        },
+        {
+          "source": "Yahoo Finance",
+          "open": 147.34,
+          "high": 153.467,
+          "low": 146.88,
+          "date": "2026-11-30",
+          "close": 152.55,
+          "volume": 278289756,
+          "rsi": 39.32,
+          "ma5": 154.554,
+          "ma20": 166.7145,
+          "ma60": 203.9867
         }
       ],
       "news": [
         {
+          "title": "英偉達擬設合規主管向黃仁勳彙報 監督獨立性受質疑 - RFI",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSWxibkItM3lwNzFWZ3YtakZMRl9pWk92bDM3MlJIQ3YzZVV6cThWdk01dGlXdGFQU0FucVZlUHBtZldGQkE2SWlaYTBlM2ltNkxnS3dJRXVPX0liOTBMQXdEQmFuX0RBVlRYUU1HS2xrWmRvQVM0MFJ5MTRfazVzeVY0NTIyc2pkR09RZTF4cmthVDdqWlpXRHZYT0V5WVNYRDY0VHFLQVlRakF2M3lHQnBGSUFVdTNZSUlfSGRKcV9pLWFzSXU4b3lqQjNWMWljTGhaaXRjQkFSdG16S2tTVHFCb2wzZWEtb2phTWs5Rk9kOTZWd0FLX3VkaVQ4emcyN3N0YldFcWNHY2gwdzhzcWFGYjY5cFMtcGVEVkJrekdTWlFMa1hRbTJfeVJuMmFfT3RDQnNFSFRPWjlWTWJlQWRPT19NRnpyeVZfTFdEQTVOQUVqREk2YzBHWVR4X2QwTjd3dTZtbTFPcG5rUjFVODJDWDg?oc=5",
+          "date": "2026-12-01T05:24:52+08:00"
+        },
+        {
+          "title": "Nvidia大規模布局以色列AI設施 計畫配置逾20萬顆GPU - 世界新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qM3czSjZNZVJrT0Q2VDUzZDlaR2ctd1VJQ19WVVlRUFdqckp4OUFqWHlzM0RZcU44QlZheUdmeVZrUGxRdlFJcDZFQW1NeTljU3hjUm5FQlAzSERnYVhJcHRn0gFnQVVfeXFMUENpdThaYkpWVlVpMjViZjJGakV5RWo0U1hOaUFPaFQyYVJhTXZUSnY2MVQ1OUNCVlBQTV9iRjllYU9uQUVZR2EtVkVpR25VUGUzaTNqb3VmSFNxMmZodGJlZ3ZKN3RNZw?oc=5",
+          "date": "2026-12-01T05:10:55+08:00"
+        },
+        {
+          "title": "Nvidia's rough-and-tumble reputation in Washington won't help it with lawmakers - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHluWmZYZlVkVFl2ZXY2ai1SMEhUUzBDMWhockxLQXR1REQtSFJwQ0RiTUI1cGFXSjF4WDNwMUtaV3ExZWFQdm15eE5KaldjS0tOR1Q3UEpUeWI4T1dBeVhpOGpRTG15dVB6bFFZV3pIOW5UM2NDZjBoUHBINzdQd0dldk95UDJFdDZz?oc=5",
+          "date": "2026-12-01T04:35:15+08:00"
+        },
+        {
+          "title": "川普家族與Nvidia至少10條財務連結，黃仁勳回任引爆利益衝突爭議 - BigGo 財經",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHTnlETVRPMHJ2Vm1Fdnh2Zk85NHpHMlFucDBDS2dYaFJhaUhPXzFhN1FhUFFleThZclM4a1VfN1M4WEdrUV9ra1B2T09xblV5UUJtdDVTbF9Ocm9zN2tYQm5uVU1KN2NuN2toS2hQUmJBVktCY1JmaFV3?oc=5",
+          "date": "2026-12-01T04:25:00+08:00"
+        },
+        {
           "title": "AI帝國燒錢失控？從Nvidia到Oracle，美股科技巨頭踩下融資急煞車 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONE83MkNaYjZUM2VqQlV0UnJ4TlNfbUhFNS11THJOZVVYcjQ2SXlNeDRTVkRnZkttYms1b2trSnQ0LWJBNGVKZVdfZ1pIbzZneUlnajJseDZtbkMwc3dhRTh1RkZXSjNLOUpYSkpYUDBDS1RPSEd6VU9FcG5ZWkhmQ2w2ZnEwSWRFOVJHRl8yY0tiZEY1MVk0Nnhfd0ZLb2NLbVRHb2E5T09fTTJCQ3gxZHE0bkdHWllnemF0Y3JoR01ac2NRbFlDWWlLRDdvX2M?oc=5",
           "date": "2026-12-01T03:00:23+08:00"
-        },
-        {
-          "title": "NVIDIA徵求合規長 要敢與黃仁勳對峙？雙重報告線引爆治理信任危機 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2J2X1ZoY1lINlRQMHBMMDVIaUZuLTNzR0hReVcyTE9RaHBDdnpTTExUekVmdGZLeUZVSzczVmNKSHh6Ukg4bUplSDlzaC1GVFVGQmZ6OTlQMmtWQmpEV0NwNkhHbDh0LVhHUUJvZ2k1RFlTQ1E5REZZbXhPdHN2cFk1YURJRk1LV21uSnJiY1lQZ0V2M21ZR0F3MHVUalQySnJnODFDdHZMcTNRMXdMX3d0TGVmanRVVWhqSDJOZ25VNGQ3c3dQMEwyb25UOGs?oc=5",
-          "date": "2026-12-01T02:37:22+08:00"
-        },
-        {
-          "title": "AI算力新戰局：SpaceX暴賺租GPU、Google改造搜尋、以色列豪砸Nvidia晶片 誰掌控下一代雲端霸權？ - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTZ2ZTFwT253c2ZsMXBUYklVeTdNdWI1TXZJclpLR0hpVjJ5X1Fsd1JVcFVyVklDZG9DUkZIM21pMXdEZTllbktXLWhRZEJsY3hxRDFiZ0pqMXBGZkhvVzYyZlhRYlRNaW4tVTF3aExRZ0J2SHZXSExaMGg3N00wckVIYVpqbnF2cTlSV3BhSWFKOWRDdl9UUGlXMF9zM083MXpGVkdWRHJPY1E1QkxHdVNaT0szamcxUUxTeDNPbG45RFVTV2Q0dVd0dU9iZGM?oc=5",
-          "date": "2026-12-01T02:00:23+08:00"
-        },
-        {
-          "title": "DeepSeek點出Nvidia晶片瓶頸 李開復曝黃仁勳曾登門請教 - 世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxSnZKeFJJbXUwM21WYnBleE9TaGV6a2V3WHNNN3JfcEs1NFVtclR4V3hCXzlldnNRQXVLcDNySzUwSGlqNm9XUmU1RU5RbmJPSnRLNEptcTI3RlNDZG9PT0h30gFnQVVfeXFMTTc1eGM2N0N1SHJqa3hFTW9mMXE4ZE8yVWM2QnB1WF85cEhid3lTcjlSclg5cnFWQ1I5Z2p2clVKeVlueGhyTElDTEpnbE13U09pdXh4Y1cxMDFpdXZmT3hGZHRtVUZVUQ?oc=5",
-          "date": "2026-12-01T02:00:00+08:00"
-        },
-        {
-          "title": "紐時：川普家族與Nvidia關係引發質疑與批評 - 世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2X3VKQWRhOEsydWZpMGFMcmR0NDJEWDRMY3RxNVFrUmNEY182VEwya2lZTjJNYVV5ZXVKMVRnaDVWSmtvX1czaXE4MWI1c1loWlZPYnRHYmxHbm1VV2pQeWJB0gFnQVVfeXFMTS1MYzNlRDFCQkdKTVJ1VWQ3OUFuQ3J3cDE2cEttNmlmdFNjbFQ3M0RvLS1ZWU1ZMHNNVWY3OGFqeDJMZ0JnNWhQczVqRWZxU3BtSk1RU215VW9LUFp3aG02SWtoeGl3SQ?oc=5",
-          "date": "2026-12-01T01:58:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T03:40:45.365504+08:00"
+      "updatedAt": "2026-12-01T05:29:54.328733+08:00"
     },
     {
       "symbol": "TSLA",
@@ -7682,45 +7695,45 @@
       "query": "Tesla",
       "currency": "USD",
       "source": "Yahoo Finance",
-      "date": "2026-11-27",
-      "dateTaipei": "2026-11-28T05:00:00+08:00",
-      "close": 400.0,
-      "change": 19.86,
-      "changePct": 5.2244,
-      "volume": 26634600,
-      "bias": "中性",
-      "performance20": -0.82,
-      "volumeRatio": 0.75,
+      "date": "2026-11-30",
+      "dateTaipei": "2026-12-01T05:00:00+08:00",
+      "close": 413.7300109863281,
+      "change": 13.73,
+      "changePct": 3.4325,
+      "volume": 45246416,
+      "bias": "偏強",
+      "performance20": 3.48,
+      "volumeRatio": 1.27,
       "recommendation": {
-        "date": "2026-11-27",
-        "action": "續抱",
-        "summary": "已有持股可續抱，盯住月線與下方支撐。",
+        "date": "2026-11-30",
+        "action": "分批買進",
+        "summary": "均線向上且量能適中，可考慮小額分批布局。",
         "reasons": [
-          "收盤站在月線之上，月線也未低於季線，趨勢仍有支撐。",
-          "RSI 介於 40 至未滿 75；已有持股可續抱，尚未持股先等更合適的分批買點。"
+          "短中長均線依序向上排列，收盤仍在月線之上。",
+          "RSI 介於 40 至 65，成交量為前 20 日均量的 0.8 至未滿 1.5 倍，可考慮小額分批買進，跌破支撐再重新評估。"
         ],
         "support": [
           {
-            "price": 381.9825,
+            "price": 382.6785,
             "source": "MA20（近 20 日收盤均價）"
           },
           {
-            "price": 375.458,
+            "price": 376.0807,
             "source": "MA60（近 60 日收盤均價）"
           }
         ],
         "resistance": [
           {
-            "price": 403.82,
+            "price": 413.73,
             "source": "近 20 日最高收盤價"
           }
         ],
-        "volumeRatio": 0.7488
+        "volumeRatio": 1.2653
       },
       "commentary": [
-        "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -0.82%。",
-        "本日成交量為前 20 日均量的 0.75 倍，量能較平淡。",
-        "RSI(14) 為 56.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+        "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +3.48%。",
+        "本日成交量為前 20 日均量的 1.27 倍，交易較熱絡。",
+        "RSI(14) 為 60.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
         {
@@ -9360,6 +9373,19 @@
           "ma5": 379.22,
           "ma20": 381.9825,
           "ma60": 375.458
+        },
+        {
+          "source": "Yahoo Finance",
+          "open": 415.23,
+          "high": 417.0,
+          "low": 404.11,
+          "date": "2026-11-30",
+          "close": 413.73,
+          "volume": 45246416,
+          "rsi": 60.01,
+          "ma5": 392.802,
+          "ma20": 382.6785,
+          "ma60": 376.0807
         }
       ],
       "news": [
@@ -9379,17 +9405,17 @@
           "date": "2026-12-01T02:16:47+08:00"
         },
         {
-          "title": "SpaceX特斯拉擬換股合併 月內達協議 - 信報網站",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOSnhkUkZqT2NqWEFHbjBCeWc1QmpuREFHRkM1VDdKUVZ5OENmX25UaWY2QzMwbmNwUXlaWmdVQld4YzhaaGxYUlU3MExJSURsM0VlWmROUEk4WDBiZ20taUczcTVLMTZJSF9wTUVfNjVFSzFmWEdhWWRyZTZxX0FwMVcxTFhuV3dGdHZMZldBaW9Oa2k2VHpkWGxXc25UWWQ5UVd5NVZfVWwyVDJ0bXhwalVqaFZqX0pocWdHUFZ5eTlCSkd5Vl9uWGgxR2VDajc1Tm1mTlJibGVUQnNENElkZTZ0UVRKTFhhekJ2eFNxQ0dVMVBEMzFZbFc0RlBGaWFJcWtnY1N0SVpCM2VrXzNRQWdtcw?oc=5",
-          "date": "2026-12-01T01:59:42+08:00"
-        },
-        {
           "title": "Tesla擬收購德國百年機械廠EMAG 加速人形機器人量產 - DIGITIMES",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5bmlqN3VGOGFWVUVFbEJRQ1pPVlRrajdvUEdFUU1rbTcyYkkzWl9sWjRZSnFyZVlCM2RNc1U1RTR4QkNJYWl0Q0FSMkJLUEE2RkdVdUJHZGh3Qk1TSV9NbVdtVDFaNm0ydm1B?oc=5",
           "date": "2026-12-01T00:39:02+08:00"
+        },
+        {
+          "title": "特斯拉與SpaceX股票上漲 合併談判傳聞甚囂塵上 - Business Insider Taiwan",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wOVJEdFRrdTdmV0dpV3V0MS1fQnlzV3ZJZi1zSmNMbjRNQXhTdTl3UzFhVzVWMmowS3NNUld6MFN0VnQ5VHlydW5DV3I4aEZVdFlsMmFwUQ?oc=5",
+          "date": "2026-11-30T23:28:50+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T04:16:38.104403+08:00"
+      "updatedAt": "2026-12-01T05:29:56.782622+08:00"
     }
   ]
 }
