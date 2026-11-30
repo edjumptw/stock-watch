@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:59:53.094621+08:00",
+  "updatedAt": "2026-12-01T03:40:53.304410+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1166,6 +1166,11 @@
       ],
       "news": [
         {
+          "title": "集團股發威鴻海、國巨權證火- 日報 - 工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwLUV4ckNWaDhYWlFGd0RyUE5WVTN0SS1NWnBaNGZyQWZwVUtlcDZQVDZzd2s0VnBNdWx2ZDNwM3M4MzcwMWNTeDJtSG1MTDMzdlFDVkJJMVNZVnpNUDNj?oc=5",
+          "date": "2026-12-01T03:00:00+08:00"
+        },
+        {
           "title": "三星電機拒絕降價！MLCC 轉賣方市場 國巨、華新科等受惠 - 聚財網",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mdnRfZk9UR1FBMjVqRk1TUV92ZGhydGQ3M0xtTkNOdEJxQjNlZC1qalNWVVlCcWZlSWJUbUVFN0FMMFlzdDQ3bm16Mjk?oc=5",
           "date": "2026-12-01T02:27:26+08:00"
@@ -1184,14 +1189,9 @@
           "title": "2327 國巨* - 【最新消息】超跌績優成長股中，9檔站回5日線，萬海仍待止跌- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yZHVQT1l4SDVkaGVxOG54VVpMNG82NnRGODhWak9iMGdPV1gyZFhIc2M4bGptdkcySzB0Z3NSdFdHNnFmbEFmbGk0QVAzaU9mbjg2TW1WNTI?oc=5",
           "date": "2026-11-30T20:05:54+08:00"
-        },
-        {
-          "title": "11／30台股雷達｜台股回歸基本面台玻、長榮航、國巨帶量衝原因一次看- 證券 - 工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52NU85ZzFzRmQ1cm55YldlNGg0WjlSd3ZjRGF3NnZKeG15UlVscEtlbGJ0QllTX3R4TTM5YnprQllTRXlPODZMMUJjY2lUTnk0MmRfdEdneXRoSHUyc2FB?oc=5",
-          "date": "2026-11-30T18:57:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T02:59:40.758599+08:00"
+      "updatedAt": "2026-12-01T03:40:42.072280+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -2358,6 +2358,11 @@
       ],
       "news": [
         {
+          "title": "緯穎、台達電AI成長動能爆發- 日報 - 工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NOEVSdGd4bUtUVERVeHlHU0RqRklvVW9wYnFKM2FnckJPckFMQm1vbndKTjBET1pmaENkbXJxSTFTUlZNeVV2M0NCZ3YtZEF1cy1mSXd4YWNZMDFjVzM0?oc=5",
+          "date": "2026-12-01T03:00:00+08:00"
+        },
+        {
           "title": "台達電斥資14億東莞大擴產 下個據點…將落腳大馬 - UDN",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwaGlfVlpLMXM2MnJZYkIwR0NiZU5wZng3TFBYODBtV3dKekh0SDJhMWRiaUg5eDFINURPaDRKc0FKQ0lHV2tUNmRyaExUNGVQ0gFWQVVfeXFMUFJXdXdzNFh4RGZ6LVB1NTJJc1RWOWpfRnh5TUc4SU5sVTVCTV91VVVyMk9MRXhja1ZUV21kNFhYcjczWUJ6YTA5T3pqWTFlMWZNa3VMdnc?oc=5",
           "date": "2026-12-01T01:29:39+08:00"
@@ -2376,14 +2381,9 @@
           "title": "擴產停不下來 台達電再砸14.1億元東莞建新廠 - 鏡報",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yMmxVamxkQW4wejV1U0h0cUJnWlFtQWxaNTNXYklEV2RGMWRIWlJPMm9zNzFtS2JGbk5FNTNROWQxLTZZbUNfVU1QMnZ0R0laazJn?oc=5",
           "date": "2026-11-30T21:31:00+08:00"
-        },
-        {
-          "title": "台達電：台達電子(東莞)決議興建廠房，暫估工程總價款約2.86億人民幣 - 台視全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXRlNG5qaEZra1RiS2tjaURVcTRsS3Q1Nk5wTGlrMTBYcC1PQXdUczJrSDg3TjhTajJrX1ZKdWhRaWltNFUwVTVicFVnWDh2MVJXb25kb0lpNjJCdE5INkdVdkYtNlJkOWQ2UXQwRjdUbmFZbEVuUEhRYXRDS2h2ZmNnaXp5QnM1bHJWNzZmVTlHZw?oc=5",
-          "date": "2026-11-30T21:05:15+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T02:59:41.695453+08:00"
+      "updatedAt": "2026-12-01T03:40:42.892509+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3550,6 +3550,16 @@
       ],
       "news": [
         {
+          "title": "2330 台積電 - 新手與領航員的重要性． - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KVVVWdlgxZUZ4aUVOWlZRX3dwVUxkUE1wY0dfbTdKV3lTVGRWTDZOQTNtVTJpTzZjZERPRUc3NWpNNmo0dGdOTEZsVVJoUjNtS3hvSTVFNnM?oc=5",
+          "date": "2026-12-01T03:12:32+08:00"
+        },
+        {
+          "title": "2330 台積電 - 台股11月護國神山撐盤高含「積」ETF 抗跌悍將- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aVUgzc1YteURxc3ZGLU1TOFBVWnhWd3llWTQ2bjliTmI2NWVjcUpTWDVxQ2VYTzlfX1JJS01ESGZpNllzczhCS05UODh2RWhHaEd5dFNIbEI?oc=5",
+          "date": "2026-12-01T03:01:32+08:00"
+        },
+        {
           "title": "全球市值10強有8家是它的客戶！台積電成為科技業造王者，當年那群工程師做對了什麼？ - 數位時代",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85N0U4dGV2YkV6clFuNHpoXzFZTnVCZzJGMmhyb0dfak1XVWlqdGstMGNWRFpTbnFQb2JpcUx2ZTM3OThRVVNpZnhFNHU4YXNhdGlERXdTdUQwZzlkT2xhQUNWYVRkWjFn?oc=5",
           "date": "2026-12-01T02:22:30+08:00"
@@ -3563,19 +3573,9 @@
           "title": "2330 台積電 - 再挺黃仁勳！川普：輝達將推二款新AI 晶片功能遠超現行- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5INHNMTkhfZHlNQ0lKZ2hDN3lBZmd1RHFidjdfZWJ6WmZwbEJIY25rMVhDVDVISm42R01ka2hyYTMyU3VmU2ZSMHczOFZlb1VwSGV0Q3psdDY?oc=5",
           "date": "2026-12-01T01:43:29+08:00"
-        },
-        {
-          "title": "2330 台積電 - 12月台股上漲機率約75%(全年最高) - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80am9PZE9GSVQtR0J4V2lKMEJiRVhwd21hbE1DbFdxR3ZaQWxST0hxMV9LVG1QZTZ1QmRFdXJrYXRoVEJsOHZmcmdzeGN4djNNVDBmZzZfNXI?oc=5",
-          "date": "2026-12-01T01:17:44+08:00"
-        },
-        {
-          "title": "快訊／黃仁勳將出席聽證會！費半勁揚、台指期小跌 台積電ADR漲4% - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPZXIwSHBBU2lBMElpTDlkdnJzM1ZaVmFsdkJoeXVFc0VPQkhGUDNDbVpOTk96bGN3T1BvVUxfS1FtbExncTZqQXpISXF1SjlvenVURkxtYVYwYXJJLU5NcE9VVHhQQlJqVzRLZlJGc2I5UmhaNDduX0t2V3ZFXzIxSTBPcGJONHE5elNBem1WMnRTMzRrR3YwVk5taU1NemZZWFRnQVdyRUpGOXo2TFJZRHFXZFdTVUlfel9Ob0VSVjhjOTVHZnJNc3cxYWRBYzlhZXgwZ0xLZ0ZxazhwSWdzMEp3YXBfUDNkQnlpVTBIUGpSVUkzdUtFNmRELW5uUlJzMS0wYV82V2k0ZmRmOTNUTjVRT1Z1ZjRacXI4UzFiMkgydkhpQy0wWktUdjRQY0NQUUxNeHZ3TG9ETVFVemozRVZuM3FsZ0VxLS1LMGVCWllyLXZzUkxDSU81VnVxcmF4ZkVyNzdCNUVtclhtYWR1a0pFMHVuVDZBMHZzU2JR?oc=5",
-          "date": "2026-12-01T01:07:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T02:59:42.315390+08:00"
+      "updatedAt": "2026-12-01T03:40:43.407312+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -4742,32 +4742,32 @@
       ],
       "news": [
         {
+          "title": "800VDC明年量產、再添新CSP客戶！「電源大廠」明年EPS上修至14.05元投信連買6日再砸15.1億元 - FTNN新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81UWl3WUNJMnFJdThVMHJfNGJUdmttTFhpeVhid2hmbVVtMnEyZ1hDeWNNZ29oOFlXUXdwSW05aDAtcTlITEVBTlVhTQ?oc=5",
+          "date": "2026-11-30T19:00:00+08:00"
+        },
+        {
+          "title": "【00400A】11/30 操作日報｜經理人新建倉光寶科，狂敲網通與封測 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95M1g3bDJZVWw4Sml6TzhMZW5WWWpHbHJjMDFGUWVRZm9RRzNnQU5udVZIR1RybHh1aEJyV1psUmxhbnJVQ25Wcm05SWM1ZnM1U2k2T0tUQVhzOFlJZTduSGhFc3lnR3YzZU5FbDI5U2pQY2dNRVJ4OElXUXEydw?oc=5",
+          "date": "2026-11-30T18:11:03+08:00"
+        },
+        {
+          "title": "《華僑及外國人賣超2-2》全球非(5271)、光寶科(5233) - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLUUyb01mUnpIOEdTRERKb25ONlE5NG9fZUhscmN5TGR6Q1J6WmR6N3hBcTBpQThZTjNkN0oxN3dOUXExdlVISXpzZWdkS2FRZTNGNnRPcTFsbi0tUC12NklmZF96ZFFycXY4Mm9tUk1iUV9TSTFFZEJUdXVRUF9XTThXRE5LWGFO?oc=5",
+          "date": "2026-11-30T16:30:00+08:00"
+        },
+        {
           "title": "台達電、光寶科搶攻800V電源大餅！AI用電量將飆破9500億度 2027年迎出貨新動能 - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQUUNwRmwzVEVKZnJ0b25CUmduajJvVjFtSEdPcDZFa2tfdVYyMWxsaE1FdzUwalJWb1hHZFhyUUtwMlIyUzhuZU02UVBxejd3MXhveDBmOUs5VnFHLUpIVXlCVHdaVXowTGhsSm9NZTNHNXlmUkRtR3BCcHVCbU9Jem9mV1MxUHc5cTJpLUQyc2ZvVnlPaDJsaThzVTdTNThHSGsxT18zbDlVVTYzNzc4dkpkVFgtYVFGWkJ0VWdCWTU4MUpuNUJjYUZoak43REtIWDV0THE1TkJlOGdxS2tMSlNVMEp3akNqSUtnSDhkNm5QX3JqdUMwVWZZakJZdm92c0ItbF9PX3BmY1FwdHFfQmlHX2lYRWRQUV9tMW5GT00xeVBPM0tOaWR3ZWhVcDBtX0RuNEY4aVVzRnRZUjVfY3YxZldQcHFIbUdoUFlKNHZEMGk3a3Q2YnpxeVI0MEVONk1zRW1nYVVmQzJLOXhraVduS3REQ3VqN2xBemdIZUN3MkxyZmRjQkkzTUpxNHRVd3JDWl9hbGhZVExxV0E5U3VNNVh6Mk5kcDh1OExpWVAwNlEyTkE?oc=5",
           "date": "2026-11-30T10:17:18+08:00"
         },
         {
-          "title": "光寶科獲利看增- 日報 - 工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZTXlTZkl2SWYzVElaRG53eXlCNHBDNnlrdjFQaWhYQXRzRFJIeEtWOGNJMV9Hb0N4ejNLM0kxdEM1RlNpWHNLTGJ4THJ3Y08xZUFIMVBZekUwSy1tRW4w?oc=5",
-          "date": "2026-11-30T03:00:00+08:00"
-        },
-        {
-          "title": "光寶科獲TCSA三大獎永續治理串聯全球布局- 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRENhSllKTUVLdE1CekRRUFd1MVlFdUN6RmZZeXRYS3NabTg4bEN6VTh1WFYyc3NMSzA5M250dzhyM3hKSzRwNHpqb2JPaF9rM3RZSWVhLXhya3dodWlxUXV5M2tWQlZ6VmVxMV9GMzlRN1VDNWV3U3RfcVFfR0t3ZGwwSk1xNm1oeWRHZVp4Ri1KQQ?oc=5",
-          "date": "2026-11-25T16:14:00+08:00"
-        },
-        {
-          "title": "光寶科奪三項台灣企業永續獎，導入 AI 強化全球職安管理 - TechNews 科技新報",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZXlZWmllSGsxV1ZueWxFOEVEbFRzbnVnX1l1QTJqd1cwcEwwcDJLc1g0MXpZS3hBMEhJcV9kQV9uWU13bXlKUnpOUG55M2JCS3VIbXFnYzk4OFVaTXA5YkcwN3hjdkhwalJ1dVJHcnRWdmx0U19OUE1PZzFzTGstclQzQ1hlcl94dUVhQ2hqOFo3S25sbmJnNEhsb2U5S19rSGFGdG9TT0c4c0hnanc?oc=5",
-          "date": "2026-11-25T15:24:52+08:00"
-        },
-        {
-          "title": "光寶科榮獲TCSA三項大獎 永續治理串聯全球布局 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81dGVHUkpUamtnN2F1Qll4UVlTbUZLM3NxWm1jVS1PVFc3Z19Yb0E2VXJfc3hCdUtxR1A1dXN0U3k0TklTWXNXYTI0cmsxdmM?oc=5",
-          "date": "2026-11-25T14:40:05+08:00"
+          "title": "權證市場焦點－光寶科 獲利看增 - 中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pN0t3WV82bjNVZnBZUEQ3bWdlaWUxYUttQVJhZk9jbjZWSGNnVXlrSVZORmhDNGYzTzJFcjNSTkgyVjYtX2N2eW5YbktaeElaX0NqT0wxSGlHOVZKX2ZyZThqVDlOcHhqb280?oc=5",
+          "date": "2026-11-30T04:10:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T02:59:42.974266+08:00"
+      "updatedAt": "2026-12-01T03:40:44.034727+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -5950,16 +5950,16 @@
         },
         {
           "title": "盤中速報 - 日月光投控(3711)股價拉至漲停，漲停價565.0元，成交15,716張 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuak91V2I2ZGhrSWpVZkctb0VvemlNbEVOT241US1uTzEzQWFJdXR2SjVQOGdMaDhOeTdEaUFva1BkZVFIaWUwNWZ5Y3EwSlo4Y3pTbUlKUG81YkxwYV9SQ2MzNlI?oc=5",
-          "date": "2026-11-30T11:34:00+08:00"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vLTRYazRDN2F1V0Ryb3oxRGZEdXREZkRkYnNiLUtfMWNDNjlxdUZyUTl0MFV5cEZHdm14ZXBQSWUzbjQ5U1UwSjJSajZJMW1lUGxzaUN6dnpxYl9zbVduTjFkc1I?oc=5",
+          "date": "2026-11-30T12:38:16+08:00"
         },
         {
           "title": "日月光投控：日月光半導體製造8/5~11/27取得供營業用機器設備一批，計約10.22億元 - 台視全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2ZlZWhFZFZUY1pjdlVUZlh3eHFVMVJVc08xWk95TXN2TmFRdm0xOEgwMEVudjdzYkR4c0k1TVJBVjI3WlNZdFhsbHQzeXNOUmdrb3pOU00xZGota3RpaXRRZmVBWHc0RWtxZ3BqejVnZWlmTzJiRlNBV0d5dXprRUQ5UVB4Z1JVM005WWN2aWFDSUxnR20yekdmWHU?oc=5",
-          "date": "2026-11-30T11:02:57+08:00"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmw1RGQyOEdpbFg5NGt2WUppUVJoREZPOWlSWGFwNXJaOVRIQ0ZWbmlNaGUxZDB4aU1WSGg5MlhjTjVtaFZsa000R3FfeEFTVDliaTBEZmV6QTBHUGNmNjNaSlN3WUg5bjR5UjZPZ2ZodWMxTnhWMXFBSC1VQlhsQkw0X1l3MFowR1ZBRFJaMXRsZw?oc=5",
+          "date": "2026-11-30T11:06:20+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T02:59:43.613423+08:00"
+      "updatedAt": "2026-12-01T03:40:44.707144+08:00"
     },
     {
       "symbol": "NVDA",
@@ -7649,6 +7649,11 @@
       ],
       "news": [
         {
+          "title": "AI帝國燒錢失控？從Nvidia到Oracle，美股科技巨頭踩下融資急煞車 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONE83MkNaYjZUM2VqQlV0UnJ4TlNfbUhFNS11THJOZVVYcjQ2SXlNeDRTVkRnZkttYms1b2trSnQ0LWJBNGVKZVdfZ1pIbzZneUlnajJseDZtbkMwc3dhRTh1RkZXSjNLOUpYSkpYUDBDS1RPSEd6VU9FcG5ZWkhmQ2w2ZnEwSWRFOVJHRl8yY0tiZEY1MVk0Nnhfd0ZLb2NLbVRHb2E5T09fTTJCQ3gxZHE0bkdHWllnemF0Y3JoR01ac2NRbFlDWWlLRDdvX2M?oc=5",
+          "date": "2026-12-01T03:00:23+08:00"
+        },
+        {
           "title": "NVIDIA徵求合規長 要敢與黃仁勳對峙？雙重報告線引爆治理信任危機 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2J2X1ZoY1lINlRQMHBMMDVIaUZuLTNzR0hReVcyTE9RaHBDdnpTTExUekVmdGZLeUZVSzczVmNKSHh6Ukg4bUplSDlzaC1GVFVGQmZ6OTlQMmtWQmpEV0NwNkhHbDh0LVhHUUJvZ2k1RFlTQ1E5REZZbXhPdHN2cFk1YURJRk1LV21uSnJiY1lQZ0V2M21ZR0F3MHVUalQySnJnODFDdHZMcTNRMXdMX3d0TGVmanRVVWhqSDJOZ25VNGQ3c3dQMEwyb25UOGs?oc=5",
           "date": "2026-12-01T02:37:22+08:00"
@@ -7667,14 +7672,9 @@
           "title": "紐時：川普家族與Nvidia關係引發質疑與批評 - 世界新聞網",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2X3VKQWRhOEsydWZpMGFMcmR0NDJEWDRMY3RxNVFrUmNEY182VEwya2lZTjJNYVV5ZXVKMVRnaDVWSmtvX1czaXE4MWI1c1loWlZPYnRHYmxHbm1VV2pQeWJB0gFnQVVfeXFMTS1MYzNlRDFCQkdKTVJ1VWQ3OUFuQ3J3cDE2cEttNmlmdFNjbFQ3M0RvLS1ZWU1ZMHNNVWY3OGFqeDJMZ0JnNWhQczVqRWZxU3BtSk1RU215VW9LUFp3aG02SWtoeGl3SQ?oc=5",
           "date": "2026-12-01T01:58:00+08:00"
-        },
-        {
-          "title": "黃仁勳赴國會前夕 輝達大動作升級國安與法遵機制 - 世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxNEpFNGtyNDBMY3JZek1wNm4zLUtnSnd5VHptQ3hiMVpBQ2tTMlM2UWEyVUFTOVVfMnROU2NiVU9rcVV2RDBMN28yUlM5b1JTLXdWM3VEWGdKNG9GdmxUNVR30gFnQVVfeXFMT2pzVjZHd2xNYjRlRU9EeGhqN1JvSVdNb0swSW84bkRzTVNmWW1JWms1TFZvcWZ5dFRmZGRHandCbnE3NGhwbGQ2Mzg0aU1vUUtmLVoxNnlRNU9QSnJPR1BYQnN4QXgtaw?oc=5",
-          "date": "2026-12-01T01:57:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T02:59:44.237052+08:00"
+      "updatedAt": "2026-12-01T03:40:45.365504+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9369,6 +9369,11 @@
           "date": "2026-12-01T02:16:47+08:00"
         },
         {
+          "title": "SpaceX特斯拉擬換股合併 月內達協議 - 信報網站",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOSnhkUkZqT2NqWEFHbjBCeWc1QmpuREFHRkM1VDdKUVZ5OENmX25UaWY2QzMwbmNwUXlaWmdVQld4YzhaaGxYUlU3MExJSURsM0VlWmROUEk4WDBiZ20taUczcTVLMTZJSF9wTUVfNjVFSzFmWEdhWWRyZTZxX0FwMVcxTFhuV3dGdHZMZldBaW9Oa2k2VHpkWGxXc25UWWQ5UVd5NVZfVWwyVDJ0bXhwalVqaFZqX0pocWdHUFZ5eTlCSkd5Vl9uWGgxR2VDajc1Tm1mTlJibGVUQnNENElkZTZ0UVRKTFhhekJ2eFNxQ0dVMVBEMzFZbFc0RlBGaWFJcWtnY1N0SVpCM2VrXzNRQWdtcw?oc=5",
+          "date": "2026-12-01T01:59:42+08:00"
+        },
+        {
           "title": "Tesla擬收購德國百年機械廠EMAG 加速人形機器人量產 - DIGITIMES",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5bmlqN3VGOGFWVUVFbEJRQ1pPVlRrajdvUEdFUU1rbTcyYkkzWl9sWjRZSnFyZVlCM2RNc1U1RTR4QkNJYWl0Q0FSMkJLUEE2RkdVdUJHZGh3Qk1TSV9NbVdtVDFaNm0ydm1B?oc=5",
           "date": "2026-12-01T00:39:02+08:00"
@@ -9382,14 +9387,9 @@
           "title": "New developments in the largest merger in history? SpaceX and Tesla reportedly set to reach an agreement as early as year-end - 富途牛牛",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbllIWEVaazViLU8tb0ZJajROYTZ5M2NhTmtnRHNpSXR4alJtZ2RiT21MWFNDbk9nZG9hT1Z4UHNiT1RRWF9rZTl4OFhONTRxUFgxcEZjcmFRTEJZdGRmaDA5Z185UU15djlZSEk0UncxZGR2YTM2TXZUaTR3d0NrRVMweDZDYWJGMHYyVGNpMEVmakg4YWdYcmdQcFBRS0ZuQ2UtUXV3?oc=5",
           "date": "2026-11-30T21:05:00+08:00"
-        },
-        {
-          "title": "CLSA將Tesla評等從「持有」調升至「優於大盤」，目標價從400美元調升至520美元 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdndVT1hKZlB0VHNTUmV6NWN1dzVEd1cwZGFJejdpRmktajZJTVVjRTVYU2t1N3NjN2hySDNnd1dwTlBYanYwQUpzelYxczdLaGRWZjJpdHgwREQwNFRvSWUtc0xwdWllX093Tg?oc=5",
-          "date": "2026-11-30T20:49:29+08:00"
         }
       ],
-      "updatedAt": "2026-12-01T02:59:48.816744+08:00"
+      "updatedAt": "2026-12-01T03:40:48.881875+08:00"
     }
   ]
 }
