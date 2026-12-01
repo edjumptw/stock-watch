@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-01",
-  "dateTaipei": "2026-12-01T00:00:00+08:00",
-  "close": 387.0,
-  "change": 14.0,
-  "changePct": 3.7534,
-  "volume": 60844497,
+  "date": "2026-11-30",
+  "dateTaipei": "2026-11-30T00:00:00+08:00",
+  "close": 373.0,
+  "change": 29.0,
+  "changePct": 8.4302,
+  "volume": 53093380,
   "bias": "中性",
-  "performance20": -14.57,
-  "volumeRatio": 1.34,
+  "performance20": -25.18,
+  "volumeRatio": 1.19,
   "recommendation": {
-    "date": "2026-12-01",
+    "date": "2026-11-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 370.325,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 296.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 449.0,
-        "source": "近 20 日最高收盤價"
+        "price": 373.625,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 497.1833,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 453.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.3357
+    "volumeRatio": 1.193
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -14.57%。",
-    "本日成交量為前 20 日均量的 1.34 倍，交易較熱絡。",
-    "RSI(14) 為 47.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -25.18%。",
+    "本日成交量為前 20 日均量的 1.19 倍，量能接近平常。",
+    "RSI(14) 為 44.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,15 +1168,6 @@
       "ma5": 341.3,
       "ma20": 373.625,
       "ma60": 499.7333
-    },
-    {
-      "date": "2026-12-01",
-      "close": 387.0,
-      "volume": 60844497,
-      "rsi": 47.12,
-      "ma5": 350.5,
-      "ma20": 370.325,
-      "ma60": 497.1833
     }
   ],
   "news": [
@@ -1196,7 +1183,7 @@
     },
     {
       "title": "《投信賣超6-3》國巨*(1193)、華碩(1170)、漢翔(1122) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWEhlaktsV1F6SHZNT1pQWnBNNG1XSGZjVy12TGZBbXJKSVZfWEFiSHRTNC1FZ1FCd1VrdjRveWJJN3FKejRmaDRZZGxLZGdzc3hKaEV5aEMxU1cyM21JV3RfSk15VzNzLXdOWnpuNGRmZHpoXzYtYjVlU21hS2kyM0ljemVnbzBs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUZhT0dBeXlzQ3RBdU1zWEhCazFUa2stSExYU2RibW5rOGtvdWNhWWhCTzY2Y2dGanY1cGV1MktBb05rSS1vSGlvTjVkMmdrdGVZaXQ5OGNkeGVreGJPWGJIMmJ4VHo4dkVHb3JyNkh3aFExR1BkSTFyZDlieE9TbGctcWV4cW4w?oc=5",
       "date": "2026-12-01T16:03:00+08:00"
     },
     {
@@ -1210,5 +1197,5 @@
       "date": "2026-12-01T15:33:08+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T18:12:30.013703+08:00"
+  "updatedAt": "2026-12-02T00:36:26.179979+08:00"
 }
