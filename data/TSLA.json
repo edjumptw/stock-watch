@@ -9,10 +9,10 @@
   "close": 413.7300109863281,
   "change": 13.73,
   "changePct": 3.4325,
-  "volume": 45642813,
+  "volume": 46424800,
   "bias": "偏強",
   "performance20": 3.48,
-  "volumeRatio": 1.28,
+  "volumeRatio": 1.3,
   "recommendation": {
     "date": "2026-11-30",
     "action": "分批買進",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.2764
+    "volumeRatio": 1.2983
   },
   "commentary": [
     "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +3.48%。",
-    "本日成交量為前 20 日均量的 1.28 倍，交易較熱絡。",
+    "本日成交量為前 20 日均量的 1.30 倍，交易較熱絡。",
     "RSI(14) 為 60.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1685,12 +1685,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 415.23,
+      "open": 415.02,
       "high": 417.0,
       "low": 404.11,
       "date": "2026-11-30",
       "close": 413.73,
-      "volume": 45642813,
+      "volume": 46424800,
       "rsi": 60.01,
       "ma5": 392.802,
       "ma20": 382.6785,
@@ -1698,6 +1698,16 @@
     }
   ],
   "news": [
+    {
+      "title": "SpaceX與Tesla合併可能於今年底或明年初達成協議 - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQm9RUUxqV25fbVRraUh0ZzNfYnMxZFI3VXY2RWRjcDdTSlBwYWtMZjBtNVNITmVYQUxvYkRTVU9QV3dSS2hVWUVaWldMT0FqNE5iaEpOcXRvSVp3VEZOUlBqcGVCS2xJM1h6LXlhYzU4VU1yWWVMRWZ6T0xkakotVm1lZGNIRGNyeU5SQ3FCdHhMNFdoMXJBc2tjM3FXY0wwSWc?oc=5",
+      "date": "2026-12-01T09:43:00+08:00"
+    },
+    {
+      "title": "法國汽車行業協會（PFA）：特斯拉(TSLA.O)11月在法國的註冊量增長478.94%。 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV09aal9NNlc2UWp6RUR3X2ZGMFRvd00zVHVOOVlCY3B3S3duQl9kU2p5eVIycl9CWFlwOUJJRC1aTUJabzdCaWpDTGZDU0VBd1JrYjh6dUpXY0QtMXdkY3BqT0dva2dyS1lBRlpadHRpM1ZPRHdmZ2NYdEtsSk9qV1ZBYlRqMEthSTVQRWdUelhDbm1LbGZDVTZIQm85VE1JYWFoVTlLZEF6S2Fna0JRMUctU0xpRVVJLUd3T3R3ZnZ5Zw?oc=5",
+      "date": "2026-12-01T08:44:50+08:00"
+    },
     {
       "title": "Samsung 加入人形機械人大戰挑戰Tesla Optimus！傳 CES 2027 首度亮相「巧手」竟用Galaxy 摺機技術製造 - ezone.hk",
       "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQMHFXWC1leWQzZnkydVVRS2ZyUnNaYXhNSHgyOVFnaW9jeE5wRDhfdkdsc3NjY0JVWnJKeUUzU1FKUWtuLXVPMC12MFVlY3c1QmFEVHM0UWFjWHg2ZXR4eTMtYWFlMkpQNjVIaHpTeGFPSW5QNmw5VjBLemR2M05mRDFOYlkzYkNybHF5czZqV1lCdEItUk1nOFpKWVp0cVRLeU5aS1lka1YxY2twd2g2cU54SUpJVWpiTmZobUl4OUYtZV84WEpnS3lvOWFIT19xODlwczRTNHA2aWdzQUFjQ0k0dEh0WmdXbVlsdW50eFh1M01jVlFqdkNPNlktaklZSEN6aUpONlhRaERFczF0YUVqTS1BU2hVTHc2eEhWVnlwVXZ6YkxlUy14M0cybjBhU1VEcVAxMHg5UjE1empfOEp2Q0t0Y3BhY3lWUVFaaDlhU2VCNktwZEx5MTdmTW9xYnJReF9Mc2gxNzUwZXJ1VUpNdDJHb3NVd0w0NEM2SGdsNDVmMWh2QlRsV0FnYmRQa0pMcEZUWHB4MEJOeEtnWlpZQjFRMllscl9XZVBuRGd1RV9l?oc=5",
@@ -1712,17 +1722,7 @@
       "title": "美股日誌｜道指5連升 Tesla與SpaceX合體有進展 Anthropic創收市新高 - 星島頭條",
       "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQamFQZDBsWlU5OTVadFFkOGpkS1VzaVNhWmh5VGJvVXR4RVhLTFJNeVAtRmJyUHJUQmFZVjZUOTF6SlNCNzRFNE9SaE4ydVJoNWdmTTgxMlVSbWZrenp5NVg1Y00xeEZZVG1ZZThkUTNKcjJRZXhYcEY4UWJsZC12N0ZWV1RvaERSM2MwYmZvZnZiYnBDbHVPc2FIeWRuZ2ZuWnkzV25SOE9WZW4zWEYtMmpFYnd3aVFEbVJoYmU4czViaGdXQ25GbkZQVlB0NzhmVDV6ekF3YnU3emVUSGJYX2lCYTVEQkpzMmFpUTh3RGlPaXNHVjhmUGY0WERjZ1N2NHVIbVFXVDcyUGZlMEFKZnFjMmk3TGlDVlFHYmZvVVlDRjlfVlN4MmEyenU2MUFpSEhTYU9wRTl3RFlJTVU4aEItTHNDd1ZwOE1TSUtQR19rcWVxeGlUckx2N0lvYW8?oc=5",
       "date": "2026-12-01T05:44:21+08:00"
-    },
-    {
-      "title": "Tesla Semi 充電成本顯示相較柴油卡車具顯著經濟優勢 - Techritual",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNmxJcGdyWTZDazNBX0dPWWRxblRzYmZQdEluWXVfcFNuRHAwNG1HQXZ2Rjhkb2dCUUp0b0V4UEUyOHB0S2FVT1k2XzM2Zndfd3ZIcjgzV1k?oc=5",
-      "date": "2026-12-01T03:29:02+08:00"
-    },
-    {
-      "title": "特斯拉股價上漲 據報該公司與SpaceX合併之日將近 - Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPU0RFWjNHcVF4al9idWxGbVZlc21ZT1gxUTNiRWdSVzZiMGkwSUNMbmh0alNnVmtMUjB2eUhvM2FXR3dRWEdVQTZWM19QdjBIZnJiMFlPRkxvZG82YlYyNlJ5eGdWOWR5UnFwcmpaR0NHdHNGSThQOW51ZnRCRkNJc29MQkx2ZnMtQU9Na2pnNkZXaTFiVnNWQnJoNXJMOURydHNJQnctVkpiX01ZWnMxc2Q5RmdpamxuOTdKSEpZcGNfQU1Sa3RMTDJMQWIzWXhpOTd6c1FHQV9xdEF2amlpU2VycExrTU9sa1hOVkY2VE8xRFY3U0RWbTctc2ZJWkxWalNycm82LXlGanZ3TXNzaE9XMlFGRDRlcFhQS0JWRzF2YVVYY2dudWM3ckR6RXdfb21UeE5NN2x0dGk3WjMxWEFEVHZkV25IU2pn?oc=5",
-      "date": "2026-12-01T03:07:50+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T08:02:50.677874+08:00"
+  "updatedAt": "2026-12-01T10:30:30.570229+08:00"
 }
