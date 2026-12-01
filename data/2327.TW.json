@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-11-30",
-  "dateTaipei": "2026-11-30T00:00:00+08:00",
-  "close": 373.0,
-  "change": 29.0,
-  "changePct": 8.4302,
-  "volume": 53093380,
+  "date": "2026-12-01",
+  "dateTaipei": "2026-12-01T00:00:00+08:00",
+  "close": 387.0,
+  "change": 14.0,
+  "changePct": 3.7534,
+  "volume": 60844497,
   "bias": "中性",
-  "performance20": -25.18,
-  "volumeRatio": 1.19,
+  "performance20": -14.57,
+  "volumeRatio": 1.34,
   "recommendation": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 370.325,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 296.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 373.625,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 449.0,
+        "source": "近 20 日最高收盤價"
       },
       {
-        "price": 453.0,
-        "source": "近 20 日最高收盤價"
+        "price": 497.1833,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.193
+    "volumeRatio": 1.3357
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -25.18%。",
-    "本日成交量為前 20 日均量的 1.19 倍，量能接近平常。",
-    "RSI(14) 為 44.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -14.57%。",
+    "本日成交量為前 20 日均量的 1.34 倍，交易較熱絡。",
+    "RSI(14) 為 47.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1172,43 @@
       "ma5": 341.3,
       "ma20": 373.625,
       "ma60": 499.7333
+    },
+    {
+      "date": "2026-12-01",
+      "close": 387.0,
+      "volume": 60844497,
+      "rsi": 47.12,
+      "ma5": 350.5,
+      "ma20": 370.325,
+      "ma60": 497.1833
     }
   ],
   "news": [
     {
-      "title": "低軌衛星飛高高！「這檔」連拔4根挾穩懋、昇達科等10檔漲停 國巨、台燿勁揚6% - FTNN新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCZTdKZldtRk9FaGpCcTQtbkJlNGRxUW9rQWx5UzZidjRhTGp5UE1UOXZpdTRTTEl3T2dqU1AxS2FEUHRZZUpjWTVFQQ?oc=5",
-      "date": "2026-12-01T10:20:00+08:00"
+      "title": "1802 台玻- 🥰週三台玻富喬國巨南亞華通兆赫環科敬鵬穩懋事欣科燿華定穎， - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XemUydGtjeUxLb1Y5SDlMbjlPRjdJMmE0eGNVcHZhTExnZ3BKYmlCNlpLOEE2bWRtUkl1Sk5oQWttR19xajlzMTZKS2toZEhLY29FcWxBVFQ?oc=5",
+      "date": "2026-12-01T17:50:48+08:00"
     },
     {
-      "title": "三星電機拒降價成「被動元件春燕」？華新科漲停、國巨漲半根直逼400元 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQdU9mR1gxMEMzYXh1ZzBiOHRHNWxqelhlbXgtOHFoYnowSEFWNGYwd1I1V0ctZDlaS0FNYWlEaWowV2ZRSG5zWHdpTUU4aE1ZUjN2clRqa1p6WkVHTU55YmZNSmcweTFTeWh1NlkyZmN2ZkR3Y09HQXZVRkF6RE41eWJUbFNpeEI0WG9iVHBiVnlTZ1cxQ0lGRnhVc3BOSmpLb3dlZ1RzWnU2QW4ycnd4SjBvRDZ6QmM5aVV1X2pyNHdsaVQyQS13cWxBR0laV2NMNnhaR3ZkSHd0bDA4V1BlVmh4Y3RVNGh2ZG1TQzZsRDhqcmlleDVxd0VFcEJ5dE1YcU9tMHNVWVV2THpHbHVjYmJUQ3BqMTNudHp2LUtwVTNNYkd0SGtHZWNzQllpbXV2aUFOOW1mMEV1R3A2YjlxYjVpaV9uZGN1bmlfc3NiWFhHenJVS0RBZy0ycEJnYU1ReVAxMnYtczdOUzB2Nl9sSGFGQy0wOEdCbERqRE02V1Q1YVFtQkRpclVtWDdOYjNGY01LV3RRLTVOMFBvWkowNUxGQ0sxOXNBVWYxSGRRNG5mNXhTamtDalh2X085WVBjWlNrYlRuNmxMSEh1MHlNUUtVYw?oc=5",
-      "date": "2026-12-01T09:57:04+08:00"
+      "title": "年底作帳+紅包行情開跑、鎖定被錯殺的大成長飆股、光聖⊕、建榮⊕、華新科⊕、國巨 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjaFlkbWI5UDlNZFd4b3M0RTJabzI3dVdoNXl4VldNeWMtRG0tMjZGQTNlR0ZwSDNHQjVKSDc4TnZRcGF0MEc5N3hzM0t3dEE?oc=5",
+      "date": "2026-12-01T17:16:10+08:00"
     },
     {
-      "title": "村田停產、三星調價，MLCC缺貨潮：國巨、華新科同步受惠轉單，陸廠驗證過關添變數｜產業熱話｜豐雲學堂2026 年 11 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxQQnV6bjNCWC1YUElNekJzdzF4ZWdtOTdvbm9ZaWF2R191UEVKUmowTkc0ZEVSTHNwQjVia1ZPSGhtTG9kZndDMG5kdFpaRTJnbVFaLUdhUHJuM19xMVZaWFFGQzE0cDl1UEtYVloyR0FldF9mVFVwZWNPcnN1UHF1U3FIQ2x0WnMxX3lBWUEycm5aVFJUVmw1Vkx5ZXVHR0tKY2M4QmdBQVBSM1FUNkVNdGtlWmZVSGVlWDNJNFNudnlTcDVfNDVVX0xNYmgzblR3N3dHa1pYR0pJR2FHRHd2TmRrNlh2Z096OTFndDBXdXFFbXI5Y3o5T3UwZEhHWWVzNWcwdGpRdVkxclFzZmVxRlJxendNLXRKRjREZG95aUtfMjZfOVcyT3poU0R6WDJCWV9fR195dk5kQ2FmVUxjN0JZeUFKUUZDcWUtcWZvVWNvdkR4bkJZejRIZVljTEF3QXRNUzdpM2lhNnNqNGZSQk9RbXh6T1BLYVhvT2VWd0dXNUYySFN0RXJybnVQdjF5WTBZT1VJUHVvMjB5N0N5X1pwYmhIZGdwM2o5THRHTURwRndVaVp6Z0VOYVBvT204RnRzZUtmWUZXYlpjZDZ6QTI2aE5sQTZwWC1ZRkhTeVJRTEl0bHhaRHZEUWtiVHFaTTVDNFdiRW9oaWV3cXFDbk5tSnRWNDlsZlNySm80c1BoY0MxLXl6VGZuMFVYbWNmbDVCNURrVkprOUNSRVE?oc=5",
-      "date": "2026-12-01T09:38:25+08:00"
+      "title": "《投信賣超6-3》國巨*(1193)、華碩(1170)、漢翔(1122) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWEhlaktsV1F6SHZNT1pQWnBNNG1XSGZjVy12TGZBbXJKSVZfWEFiSHRTNC1FZ1FCd1VrdjRveWJJN3FKejRmaDRZZGxLZGdzc3hKaEV5aEMxU1cyM21JV3RfSk15VzNzLXdOWnpuNGRmZHpoXzYtYjVlU21hS2kyM0ljemVnbzBs?oc=5",
+      "date": "2026-12-01T16:03:00+08:00"
     },
     {
-      "title": "年底集團股目標價一次看！法人喊「這被動元件大廠」600元、明年EPS估暴增91％ 鴻海上看345元、潛在漲幅逾5成 - FTNN新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4SUQ1QVVTbHRBd20xeGlobEpkc2VIM2dFWF8xWEw2OFFEV0J4SnhSam9ueXZCYjI0QWpLb3oyRktNSDhRMjRoSkhTOA?oc=5",
-      "date": "2026-12-01T06:50:00+08:00"
+      "title": "年底作帳+紅包行情開跑、鎖定被錯殺的大成長飆股、光聖⊕、建榮⊕、華新科⊕、國巨 | 陳學進的貼文 - 鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oVGMxbFFRSTdkV25mVTh5VEdOb0wxSDFRelJMRC1FTkJyUTVlUUtldzFIVjBlVE1CcUNEdjNkVmkzdHB4c20yTQ?oc=5",
+      "date": "2026-12-01T15:46:05+08:00"
     },
     {
-      "title": "集團股發威 鴻海、國巨權證火 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1XzlYNFBKSWxxX1M0cmtpSXAxdi1ja1BsdE0wLV9ZY0NKTlBDcnlhcUhVc1c0bmtSaFJCMnF5M1ZtUHBBb0hNMmw0cVB6cFd3Z2FPLUJycE0tQUtBTmYxUFE0amduM2s2YzVr?oc=5",
-      "date": "2026-12-01T04:10:00+08:00"
+      "title": "被房地產耽擱的投顧？「這建設大廠」處分聯發科持股認賠5千萬元 國巨*買在山頂如今剩338元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQTDVyMnV1Uk5INlA5Z3FqY0NyaWUzVHM3YzB3elhZbl9Ra0w2TERrZTNFOVZHTy1qSjlJbFFQeGd3Y2RaSEdSSWFDZzRXZm5BQUs4Z1dHMk8wVVo2ZXV4ZWZoZi1TQ3lSMFg0TGg3Zm5yVzlOTDZlUF84Y0hocFI0aHBoOGR5Q3ZNV0JjYTVHa2toTFY0Vk9UZUoxMzhtUTlFMFUtbk05cU9HUXF5UkZwQWdybVFIamRjZHZVZ3RoN3NVT3ZwM285RmVjZkhjcVFTSThFVnJJYWFrRC1ES0xjc29HbUdaR2xhYXNRanJCaU15OTN0NU1ScmJrNjRzMy1FSmJtbTFBTEZlb1pmcWdkMzZPdGUtdHhTd0xqTWNPOV9LbWNQbFpoZnppb2x2RnVLeXR1emdObjBHWlJWaE44eE1jREoycUdCNE9YTUZnTGNMSWpQTWFCWEpfV1BkQUhjWHE3T1ZRX2VZajc4Z0tBLUZQWmh0Zjc3dTJPN1d0WUMxX2haOUtmWUEtNlVMR09JTE5Vc0FKUFFhZGhVb3RXS210VnpKSTY4djc5TXdMUUtZYk5UMjNqX3JDRHFyV0FVWmRPbXpzOGxJUnA3V1Z3TnhHY2l3ZlBaNVViTmRDWFFLZEwtUXg5YnZBWFRXQ0MtcklFVzkydG5HZVNGbUxzVG1NMExFRXkwa2lNb0JlWmxYUGN6S2c?oc=5",
+      "date": "2026-12-01T15:33:08+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T10:30:21.908116+08:00"
+  "updatedAt": "2026-12-01T18:12:30.013703+08:00"
 }
