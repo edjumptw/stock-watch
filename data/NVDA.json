@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
+      "title": "【NVDA】傳特朗普擬讓美政府取得英偉達股權 市場關注會否沿用Intel換股模式 - 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQejVHVEY0WHpabnRPcXVobXNTNi02aFJUQWNTRzh6eDhFLTMtZEZKY1pXTy1FRnhmNjVnOWFBeW1ZdVNwZW5ONF9Bcng4Y1RMWGJvTUdjd2NoYmdyTkt3VDdQQlJUVnk2SFBHVkUycGNOX3luYlJQSUMyUy04UWhINEpGVzRqX1FhOWVaM1BvbGFNQQ?oc=5",
+      "date": "2026-12-01T19:27:55+08:00"
+    },
+    {
+      "title": "AI 太空軍備賽！Nvidia 把資料中心送上軌道，華爾街卻怕「燒錢遊戲」失控 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KTmoybkZfUEdCRUxGc1FSM0h4ZlMtczhtNnhLVkpkMWl0N0pvaDJ3Qm5JVEtqa2JVUXoydktWNm9DaWNCYXB6UE4wT1pWOTNNamJzRzV3NnM1YjdKczYzU0NzRHpBV0U?oc=5",
+      "date": "2026-12-01T19:00:32+08:00"
+    },
+    {
+      "title": "川普喊話政府入股 Nvidia、太空資料中心震撼登場：AI 國安與資本市場風險全面引爆 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTVQ5V2owc0FsZndvTGFiZjRnNWJ1a0xXX3JoT3dRVXVnS1kwNHdRaERfZWFWREs4bFVNeFViUEFpQXJiZXlaa1ZLLXFtTEtVN3lzOWlZclU3WXZIZm94bWw0TUEzZDhHSEk1NnlocXZ2R0lBRC1OeVJnbllLamI4eFR0aFFNX0JTOERfZWFn?oc=5",
+      "date": "2026-12-01T19:00:24+08:00"
+    },
+    {
+      "title": "NVDA 輝達- AI股回神？期貨開紅盤、NVIDIA微漲但監管與募資陰霾未散- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hWHB4ZkhFWWd0S3I1S0dLUEdWdEgxVlJyYi02cTRSX3NPZjhSNjhSb05uTHpEaTFvWi1VSXhpcW5rYUhxX19ETm9ROU8wVWJCX012MzdpRzg?oc=5",
+      "date": "2026-12-01T18:53:43+08:00"
+    },
+    {
       "title": "AI股回神？期貨開紅盤、NVIDIA微漲但監管與募資陰霾未散 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDgyRHhTdFFqeHprcG1zR2czd2QzUTNrZTljaUpRSHpqdjF1QkNBTS1hcG5jRXN4QjU1RTRkV3FFTGxVSWs4eWo3OE0wakFpWVZIelJ2eGN1TWtuVEtsa2FDRU1kd1JwRTVQVXBldVA3MmtPUHo0NzE3YUFRcUFSdTR6WDFGVTFMMXpOU1ZB?oc=5",
       "date": "2026-12-01T18:53:35+08:00"
-    },
-    {
-      "title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82Slc5Yk1EVF9ELU5UZ19mTFF0X2p0NC05ajFGY3Y5bm9kQjZFZVVHdExqMmYzaXNfSjlTRGxCOHdOb09YaG1YOGE5b09wYmV0X3BBU1BDemlmU1g4WFlNWmVCZzhUUENSY1dRQzk0T1o2WGxteDkxV0s0UlNjUQ?oc=5",
-      "date": "2026-12-01T18:48:51+08:00"
-    },
-    {
-      "title": "鴻海成輝達DSX POD首家製造商 劉揚偉：已做好規模化量產準備 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mWUl1UmtuM0t5RFF4a1RpbW1rcXYwdnhObExmN3dXVDMwQkdJZG9TNEJGMzJnV2xReFAzMGYwV0RVaFBkaTNYMXhQV3ZMTFE?oc=5",
-      "date": "2026-12-01T18:47:35+08:00"
-    },
-    {
-      "title": "NVIDIA 晶片交易內幕曝光 Megaspeed 涉133億美元合約牽涉阿里巴巴 - GameApps.hk",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU3pNeEtfRV9HUkFzWXpUdVJzdTV1OTltX3haSmJNQ01vYjF1d1IxTXd0aDBrcjNFbTIycVc5V3pOR05EUjYweW1ZR2F2dW1iZTBTLUlVcHVtN1NxUXFZTUIwazBxU3VQWUVJOXlaQkFxNm12NWxQZmF0bGg2OUVZS1hYUjhWN2NnV0VmZU13?oc=5",
-      "date": "2026-12-01T18:37:08+08:00"
-    },
-    {
-      "title": "美元自20月高點回落 美就業資料、聯準會與Nvidia聽證成市場分水嶺 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMGx2bFdYSFZZay03RHdOUVBzSXJCc1FJSmF2d3E5SlVGZDIwLThCelR2YmVzbzlUU3pPNFpJbjQteVRuN1ZlWW4yQWh0Q3M2R0NqTWVQbjl0S3dTdzI5cXBIRUxETnI4YnF1c1NyM3NWOWJvUDAyQW0yZHZqaFpEUkp4czk3Rzc2WkZZOUlR?oc=5",
-      "date": "2026-12-01T18:25:44+08:00"
     }
   ],
-  "updatedAt": "2026-12-01T18:58:44.499657+08:00"
+  "updatedAt": "2026-12-01T19:57:37.683028+08:00"
 }
