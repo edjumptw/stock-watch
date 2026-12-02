@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:03:10.765230+08:00",
+  "updatedAt": "2026-12-03T01:36:21.117578+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1186,7 +1186,7 @@
         {
           "title": "禾伸堂.國巨展望在27年！ 國泰：維持與買進 | 民視新聞網 - LINE TODAY",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sSjRxSzNrUUZCclBfS1p3OVN5MnlKWFhIVHhBWWRCYjlEODhhUjBJcWZJbGQtOFR4VmdhdVpLM3ZsRi1CSWhELU1uUjZHck9xaFJuZjZ3?oc=5",
-          "date": "2026-12-02T18:28:06+08:00"
+          "date": "2026-12-02T19:09:59+08:00"
         },
         {
           "title": "禾伸堂.國巨展望在27年！ 國泰：維持與買進 - 民視新聞網",
@@ -1204,7 +1204,7 @@
           "date": "2026-12-02T16:19:03+08:00"
         }
       ],
-      "updatedAt": "2026-12-03T01:02:59.134825+08:00"
+      "updatedAt": "2026-12-03T01:36:10.210933+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -3589,9 +3589,14 @@
       ],
       "news": [
         {
-          "title": "快訊／賣壓又來了！輝達領跌科技股 台積電ADR跌逾2%、台指期小漲 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EUGFNd1pZaGJwQXp6V1pxazE1aUhLcFhDSzN1TGxUZ2ZYYThhOTJMUWU5ZzZVMTJSY2NTWkFkTEJkMnVMWDJPWmxIcw?oc=5",
-          "date": "2026-12-03T00:56:18+08:00"
+          "title": "OpenAI 自研 Jalapeño 晶片傳部署軟銀資料中心！點名台積電、鴻海、廣達 - 鏈新聞 ABMedia",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YVW9pS1RJWGNNU3FlVVQ4RXBWemFTRGE4NkJJMjJBaF93RkZLZkFrd2p6M2FqYUNHZUtKTDZkRVFMSldFcmdUVFI3YmJwUFROOXk3VWtn?oc=5",
+          "date": "2026-12-03T01:15:02+08:00"
+        },
+        {
+          "title": "快訊／賣壓又來了！輝達領跌科技股 台積電ADR跌逾2%、台指期小漲 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNNWhaX2YzLWtoRVZzcXI1ajE3SXVRSVRSY0QwbGVsUjNSbVVNbi1QeERtSUtTWHZaRUM5Mlk0MXZOMnU4dlBuQUpOOF8wTjVvX1luaUxNMzd4d2ppYlhxWXB2RFBjSS1haEM2a2tsYklXNHA2ZjBYcHoxRnRtTjhraVVTME1lOVFTLVJsMk9ldzNlRHFVYXlfY0Zoc1g0X1g3Vi1CRnBVSkZsM1ViQ3BlR1JDVFBPd2hJTHV4eGdxU1lJVF83R0NwcGhXN282dWxSMml2WlppQU9aR1Q2d0hReHlybF9JWW5Id0Nkc2lTd1hLcnVueC1TTUxUVm43T1lZMjZ1Zk1CZ0tjdlcyTjV0MENkUm5tY3VpNEd1aVB5N09JZDBWVGt4UVJFdkVQdVNkTDNwaEhBR3ZlRjIwS09LSEF4eGtBTGF4Tm5jQ0lkZ2hNR2ZoenNpS0VrUGgzTTdVSjhNNEx5am5XX3RHekM3RGRoZGVGYjBCdmRJMlNB?oc=5",
+          "date": "2026-12-03T00:59:00+08:00"
         },
         {
           "title": "台積電ADR跌1%！美股四大指數跌多漲少「費半崩2%」 輝達下探150.31美元重摔3.91% - Yahoo股市",
@@ -3607,14 +3612,9 @@
           "title": "台股2027將衝上5萬3000點？專家喊台積電目標「這價位」：明年什麼都貴 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPS2txNWN5VTJ1aDlDYnZsZ2dzZXhsY0JYblk4UjZvQ3lvMHBwM1ZEWVFmRjJLTkxEMDRRT1U4ZnBpQjl6WjVnczNMVC1mTGUyQjRsU0ZxczBYTnZQNEsxVm5mWHZjTThQeVoyMU01MEhrblVnQzRLUnFleGJEOC1EbXQ5eGJNNnREWktiajhqZ2FZS3J2cVJqdUc1c2FLUFV3cW9qNnZJS2NIdmtBVGdUVElXOFQ2YWNSZThTWWtxaXQ2Z2tQc3NuQ0YtN0pCYmhnY0FrbmtVeEd2VGNVQ1VVV2p3VjFEOVJqTHllT29HeTlPWTQtTXdZVkNsOFdmRllySXJ3WWVfV01QTllCRE4wS0NKTEgzNU9JM1dKYWFHZXJ6bFhxZThaaUEtbl80bFlNTWI3MDNJUUdpU0oybkd3WjlmdThiXzRJUlJoVzJxTXdnRGY1STN0NUQ4YUY5TEhPZEtRMThPNFJnME1SSWstRXB0LVNyNHUta3llYWwtdWV0dHc?oc=5",
           "date": "2026-12-02T22:32:45+08:00"
-        },
-        {
-          "title": "2330 台積電 - 散戶被搞到神經質了，小跌當崩盤小漲當噴盤😂 - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FTzNzLUNQSURYcXlVLURtbjlDVTVNbGtBMWpFamJqblBqck9QSFRuUXhQVGxxNzItOUcyc2hoSXdoLVJDUm53WkYzcGNxcWFzYklBZ3BnZnM?oc=5",
-          "date": "2026-12-02T22:20:29+08:00"
         }
       ],
-      "updatedAt": "2026-12-03T01:03:00.779149+08:00"
+      "updatedAt": "2026-12-03T01:36:11.927522+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -4814,12 +4814,12 @@
           "date": "2026-12-02T08:05:23+08:00"
         },
         {
-          "title": "輝達GTC登場！00952早卡位AI工廠商機！鴻海、緯創、光寶科供應鏈全面備戰 - 觀傳媒",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1VFVyQWlfczZjX2ptNE93ZmZMSUFRNjNadXlqZmhzdzg1SnJwWWdqZ0VnR2E0TUQxdDY1cmdLbEladFpvdmh2WlB2RHJySmlYYmZOSTZrTQ?oc=5",
-          "date": "2026-12-01T17:38:16+08:00"
+          "title": "光寶科Q4營收估季增，明年AI營收占比上看五成 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOSHpRdVpMYWpXRzZSNU9tQzZ0aGhMTHY2NHBHUEZCSkUyclBXNzVsSDFfN3JubkF4RUl6QndHYlU5eUZaOW05czZ6dFRGSlJqLTNoZGdyZEdMdl9ocXRvdTVnemlFNHlGakR5MGtLZ2dtLUZ4QmdmNEItb3RTOE4zalBVcXdaNGM0NWhLU2MyN21sQ1RlVFNnRWhvRW1sYmt1RjJHYUwzU2VlckxuZTgtNmtNQUJVNW04UlJiUXNsODlkZkJwMlJ1a1FfMDJldlp3VDdlRE9Xc1N3eFVMTFJDanlBSjhIUEQ1RHJmV0RWMDd1MDNEWnlUajZWNld4VHNIY2ZTbU9YUEY3MVJqVFNGd2ZxU2JnVFRBTmh1RDU3bEhzd2xtWGlSbWZid0FERlVPcHJqSG9CanIxdw?oc=5",
+          "date": "2026-12-01T13:02:33+08:00"
         }
       ],
-      "updatedAt": "2026-12-03T01:03:01.490041+08:00"
+      "updatedAt": "2026-12-03T01:36:12.737815+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -7727,6 +7727,21 @@
       ],
       "news": [
         {
+          "title": "美國AI晶片管制牽動大馬資料中心 要求掌握NVIDIA買家資訊 - DIGITIMES",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFeFZiSHZzOUlHQU5vX2VYTFg1bzhMeFdjcHNjU0lMVmxtRHFrQXZ6d2RTejNMR2ZPZ0RxZUR6MHR0NGJCOF9VOXZxNFdEbU1nVmhKUFQtbWx0WG95NDRFM0piTFA1bUZaWjNV?oc=5",
+          "date": "2026-12-03T01:14:42+08:00"
+        },
+        {
+          "title": "AI軍備競賽變「金流共生鏈」：Amazon硬碰NVIDIA，SpaceX搖身變雲端金主 - 美股放大鏡",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlJLdFJNb0hQbmQ4cjRuSUdEVFVwYkg0VC00T1BBQTJ2dm9oNWtkaFdrSVYyTTFfN0pHT1Y1U1RmdDkzdmoya1FEeU11dVR4Qnd0a2NuZFJTQkowMC1oY19EVnItdmdMY3NjaElYbzBDN2VheTlfMnZ6U3pISEd6LTExQVhubmhHVnlXc2o1aWFiZTl3?oc=5",
+          "date": "2026-12-03T01:00:27+08:00"
+        },
+        {
+          "title": "NVIDIA、SpaceX押注太空算力 從技術願景到商業落地仍有長路 - DIGITIMES",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03Z0xXWEkzVEtUUk9aQkxSUi1BSkJvLXo4S2VuSTRpdmF4YldYZDZwX3lWUC01RVlZWlk4SUFFOWdSX1pJNVQ2WndQWGExUWdqdnVobjdRc3NOTjNidlZUMHVPWjJ4Y0tCcERn?oc=5",
+          "date": "2026-12-03T00:58:32+08:00"
+        },
+        {
           "title": "黃仁勳再訪國會後現身GTC大會 Nvidia法律總顧問接受閉門約談 (00:20) - 20261203 - 國際 - 明報新聞網",
           "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNNXU1Vy1rcjdfeEc3RFBseGxIcjFLMGdtckh5RHJHNXl4ZVNKWTVXZE5haktHSzBpLW56WGZWQUlmNUI2V2YtUV9MdEhyS1RKUnkyUnFjQVdRYklZYlpjQk41V2Y1d3V0c0pTRGNWTXFMSzhJVjNQNWNpa05GTUMyWnltX01vbWJSMDZDRkdDcFJKYzdkVkUyOFZmV3h3T2l1eVBlT01aR1RYTkVjMFhFSFRHNzNFUms3WkE1bGZGY1VVeWdiTDFUMEtUbnQtSEJvZHZHNmMwX09Jb3NsaWcxOFFZQ2tCV3k1UlZJdEZVTndxYkpGZ1RrY2Z5ZFQtZ29sa1BGZGxpZkRvZlFKZVQ5SnplZXl3bldMbEVSQXV5UmJlWl9iVEZVX3RfZHM0c0c2eEpVbnpIeVk4UjlST0VZT3hpNmI4MUVyc2hYei1qVXBDUVVvR3dWei1UWngyY1NBRDg1OWdnSmlFYzdmcG55TkxZZEJneHhreGJaRzY3U19hNWxFZU5LOUFzbnoxSmctcXhac3NUdk5GMzhBcFpjbWs5RHJSMzgwWHN5bGtBUHg?oc=5",
           "date": "2026-12-03T00:20:12+08:00"
@@ -7735,24 +7750,9 @@
           "title": "【23:16 即時新聞】Amkor Technology(AMKR) 早盤重挫逾5%／雖入列NVIDIA美國供應鏈題材但股價壓回 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGQ5aFZBOHlXeGhuT0xHVExScHZVN0pxemd0N0NjeGE5X0s1LUZXaGtTdzExa0xxNnd6RGxsaXlpUFU4bXdJQ0VYaURReVM4T0RjRXF6RC1ValFpU3A1SzJHckJRNER0XzVwNG1TdVZDWUxvZXdSTWR4WGdfU0dOQzVHN1UxVUtLVUtWYktR?oc=5",
           "date": "2026-12-02T23:16:46+08:00"
-        },
-        {
-          "title": "NVIDIA尋全球最難當法遵長 專家揭條件：隨時準備走人 - DIGITIMES",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yS2VHRExqeHp5MUtOcFlKZm0yMWFnSFF6eW1tX2xmX1g1ajkzdEZfX1pJRWxRZFFFZkptZ0dYY0hsVjF4UGRDeFdwWVplV3cwcm9IUFJXWG41dmVaQUYzd0JDYUlaVl9PbFBz?oc=5",
-          "date": "2026-12-02T23:00:00+08:00"
-        },
-        {
-          "title": "NVDA 輝達- Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtRXBNNjhLTnYzQzQyUkowcmxHQnFsR2lhXzFhNzlrVGNfN0d6bmNQeUF3cnlPY1E3cFdqc28tdldQTlJHM2NYQ1Q0NWpzUlNrUkdZazRzSzY?oc=5",
-          "date": "2026-12-02T22:51:44+08:00"
-        },
-        {
-          "title": "黃仁勳國會證詞驚爆：承認「高階AI晶片被轉運到中國」──NVIDIA面臨國安、合規與調查風暴 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb0RETnJfVHozREFKc2R5MDRLSzQzWUVPN084TGxKYmFyU3JrOUNqNG51Y09tcjZSd1JZZTQxYk9BeGdiNlJYLTVfS1NLNXpwYkRfQlBVV2kxemNGMktxbnAzNVdySXNIZnZDbjhYSlhwUmZfdDBCZnE0SWlMWklxeURzc0lpQUxJYkhsSkZ3?oc=5",
-          "date": "2026-12-02T22:23:38+08:00"
         }
       ],
-      "updatedAt": "2026-12-03T01:03:02.961148+08:00"
+      "updatedAt": "2026-12-03T01:36:14.286157+08:00"
     },
     {
       "symbol": "TSLA",
