@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-11-30",
-  "dateTaipei": "2026-11-30T00:00:00+08:00",
-  "close": 210.5,
-  "change": 15.0,
-  "changePct": 7.6726,
-  "volume": 28447027,
+  "date": "2026-12-01",
+  "dateTaipei": "2026-12-01T00:00:00+08:00",
+  "close": 215.0,
+  "change": 4.5,
+  "changePct": 2.1378,
+  "volume": 25965153,
   "bias": "中性",
-  "performance20": -13.55,
-  "volumeRatio": 1.65,
+  "performance20": -5.7,
+  "volumeRatio": 1.5,
   "recommendation": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 209.65,
+        "price": 209.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 255.8083,
+        "price": 254.1417,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.65
+    "volumeRatio": 1.4975
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -13.55%。",
-    "本日成交量為前 20 日均量的 1.65 倍，交易較熱絡。",
-    "RSI(14) 為 46.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -5.70%。",
+    "本日成交量為前 20 日均量的 1.50 倍，交易較熱絡。",
+    "RSI(14) 為 48.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -223,7 +223,7 @@
       "date": "2026-06-29",
       "close": 211.5,
       "volume": 21480315,
-      "rsi": 48.56,
+      "rsi": 48.55,
       "ma5": 213.6,
       "ma20": 220.35,
       "ma60": 197.6833
@@ -1172,18 +1172,27 @@
       "ma5": 199.5,
       "ma20": 209.65,
       "ma60": 255.8083
+    },
+    {
+      "date": "2026-12-01",
+      "close": 215.0,
+      "volume": 25965153,
+      "rsi": 48.38,
+      "ma5": 201.7,
+      "ma20": 209.0,
+      "ma60": 254.1417
     }
   ],
   "news": [
     {
+      "title": "光寶科推單櫃AI推論方案不等新機房，首案用德州太陽能據點 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oRGhzTV9UM2ljbjZ3QkhOUnB2a3VfeFVISjE1Ty0tdDVEcjkweTBoZnplN2thaFZsNWtpeGI5dWhoMmM0Nl94a01JMXh6R2M?oc=5",
+      "date": "2026-12-02T08:30:22+08:00"
+    },
+    {
       "title": "輝達GTC登場！00952早卡位AI工廠商機！鴻海、緯創、光寶科供應鏈全面備戰 - 觀傳媒",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1VFVyQWlfczZjX2ptNE93ZmZMSUFRNjNadXlqZmhzdzg1SnJwWWdqZ0VnR2E0TUQxdDY1cmdLbEladFpvdmh2WlB2RHJySmlYYmZOSTZrTQ?oc=5",
       "date": "2026-12-01T17:38:16+08:00"
-    },
-    {
-      "title": "低軌衛星重回盤面焦點！SpaceX打造衛星群計畫「2檔供應商」超旺 它被法人喊出540元目標價 - FTNN新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jSTk1aGlxQ3l5R1lpRlZSMEpvb0tEWFBydzJjNWZ4RzUtd0hzLU9LV0s0LTVBNGVUcG1fY21DcnhCUW8xVnF1Uk05dw?oc=5",
-      "date": "2026-12-01T16:32:00+08:00"
     },
     {
       "title": "《投信買超10-2》光寶科(4152)、華通(3878)、長榮航(3385) - 富聯網",
@@ -1201,5 +1210,5 @@
       "date": "2026-12-01T11:36:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-02T00:36:28.194613+08:00"
+  "updatedAt": "2026-12-02T10:06:48.901927+08:00"
 }

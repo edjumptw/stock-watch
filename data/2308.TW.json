@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-11-30",
-  "dateTaipei": "2026-11-30T00:00:00+08:00",
+  "date": "2026-12-01",
+  "dateTaipei": "2026-12-01T00:00:00+08:00",
   "close": 1165.0,
-  "change": 40.0,
-  "changePct": 3.5556,
-  "volume": 22020698,
+  "change": 0.0,
+  "changePct": 0.0,
+  "volume": 17704871,
   "bias": "中性",
-  "performance20": -14.02,
-  "volumeRatio": 1.09,
+  "performance20": -8.27,
+  "volumeRatio": 0.88,
   "recommendation": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1128.0,
+        "price": 1122.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,15 +36,15 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1534.9167,
+        "price": 1525.5,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.0928
+    "volumeRatio": 0.8764
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -14.02%。",
-    "本日成交量為前 20 日均量的 1.09 倍，量能接近平常。",
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.27%。",
+    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
     "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1172,34 +1172,43 @@
       "ma5": 1110.0,
       "ma20": 1128.0,
       "ma60": 1534.9167
+    },
+    {
+      "date": "2026-12-01",
+      "close": 1165.0,
+      "volume": 17704871,
+      "rsi": 45.43,
+      "ma5": 1126.0,
+      "ma20": 1122.75,
+      "ma60": 1525.5
     }
   ],
   "news": [
     {
+      "title": "美眾院鬆綁能源基建 進補台廠這8檔 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HbXhFY0dJNE1KSklhUzllbElmZi13RW81dHZHY2ZpNDRqUTRSWllfc2tQTzZTNDZiVE0xVlUzQTFZRGQyQzgwSkJyZw?oc=5",
+      "date": "2026-12-02T09:39:21+08:00"
+    },
+    {
+      "title": "年底反攻號角響！台股狂飆逾千點攻上42600點 台積電漲65元 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zZ2Itc291R2RfaE1yY01tT2ZtNmZ3UzAtVm5adkt3VnRRUDcycUs3c2tBZlNiNjNhc2dhajlRN1dXSE5ENVNCdzFQYUtmMXM?oc=5",
+      "date": "2026-12-02T09:05:00+08:00"
+    },
+    {
+      "title": "美國AI基建大開綠燈！國會拍板能源改革「重電四雄」、台達電迎資料中心商機- 證券 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tSTZBdGJ1ZzNVcFlDN0ZEaHRiWjJDYlYtSFBDS3JlZTVtb0JzeGh5alh5cVhkSEgyX1IyV2pkVUhjX29yS2FQNnpsMHg0YUluQ0ZSOFBnRC1JcWVzR3BB?oc=5",
+      "date": "2026-12-02T09:01:00+08:00"
+    },
+    {
       "title": "杜金龍持股99%「大家笑我套牢」大賺後公開退場計畫：富邦金台達電...傻抱不動受傷最重「反彈先砍這檔」 - 今周刊",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3Z4VDZRNDZQalVsM1FUUDNTV0RReTRBcjlaRVJZaXZnRnk2U05WcWhvQXBUdHMwRnI2cFVfYlpCMFJsWkpXUDlKb0ZVY3FKcGZmeEdlM1lyTkp5aThVeDVwZ05fdGoyVVN0VkJMUU1HaU14WmlDS2x4alNUcDlWbw?oc=5",
-      "date": "2026-12-01T23:49:52+08:00"
-    },
-    {
-      "title": "台達電、上銀 認購熱 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54VWU2a3N0dHJjTU0wOWJ1TzVsVnVuVEJkZFlMcmdQMkU3MXpJaXRTNzMtVDlNR2Q4cGQ3bl80S1M3TjBnRk10NDViZFdHdU5pR1o0YmZoRmxVd9IBX0FVX3lxTE5IMzRNVHZSTnBtUmJqSW9PeTRHcXRuSDFKN05mRzEtUlRBT0RZTkdCYTFKZ0NFaGI2dzEzSHl1S3FJVXIyUEx3cjQ1U1ZORkR2WHY0cDRaVWVweExGenRF?oc=5",
-      "date": "2026-12-01T23:39:52+08:00"
-    },
-    {
-      "title": "台達電 本公司代子公司Delta International Holding LimitedB.V.公告決議召集115年股東常會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ea3BLWXdyeS1IRjZxcG5peFd0cmstdFpET29ZWTZrUmtHYlprbFhPU1Vld09KTFhsUnBIRGk3S2VpSVFPZlg5NDZaVGVJeTlVMWNtaXIyT0c?oc=5",
-      "date": "2026-12-01T18:17:43+08:00"
-    },
-    {
-      "title": "台達電 本公司代子公司Delta International Holding LimitedB.V.公告115年股東常會重要決議事項 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pR2ZWYThIaDMxem4yZ0hPbHl3ZXp5S3k2T1pUOHFValNSdVBfaVV2cFAxQklUb2xfYnV6WFhEVndhYUxvZ1h1TnliNWUyQVpNelhpOGNrMXE?oc=5",
-      "date": "2026-12-01T18:17:40+08:00"
+      "date": "2026-12-02T07:48:33+08:00"
     },
     {
       "title": "《自營商賣超29-23》台達電(20)、美國科(19)、美元指(19) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnZfVjQ3RERhQTRoSmhuOUUxMnJaYl90T0JMcnBsb3V4VDI4cm1BMFBRdUxLU0NXelZ4c1BlS2Z6dnFXXzc5TXBHaW5POHhlemoteF9FZkkyU29ySjc5ZFNxdjM4YTk3OENrYVZsMGlvekJEQnJNTHF2WDNkZzF4RlcyUmp3aXJH?oc=5",
-      "date": "2026-12-01T16:30:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdFdjeV9fY2l3U05yVXowWVBETDhITThEcGlCMy1mMDFzUmZ0UU1WYXNEZGdsZ1lsZjZfbVB3dkVxa2hEaG9TTTZrSmo3RUlyUjhJZFktZkJGNjZDR2kxSXdBcDh6WWdTalJnbmFrMDB5cS1EOVNYRXA5ckctRnZ6TlJKNWdtVTJP?oc=5",
+      "date": "2026-12-02T07:35:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-02T00:36:27.114410+08:00"
+  "updatedAt": "2026-12-02T10:06:47.575553+08:00"
 }
