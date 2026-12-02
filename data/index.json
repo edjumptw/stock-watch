@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:36:21.117578+08:00",
+  "updatedAt": "2026-12-03T02:19:20.271010+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1189,8 +1189,8 @@
           "date": "2026-12-02T19:09:59+08:00"
         },
         {
-          "title": "禾伸堂.國巨展望在27年！ 國泰：維持與買進 - 民視新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQR0o2NXRJS1RobGhuSXVnejI4VjJ3bEI3TUxwSTJsYjlpWWxMSDNiWVd0YVhKbF9QUEtQU0xES19BbzQ5Y1Z3TVR0RlVSazJWTnNBajhQdzVtc0dDbXVfYw?oc=5",
+          "title": "禾伸堂.國巨展望在27年！ 國泰：維持與買進 - 民視財經網",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42ZHRvampCNm42U2M4QURxdE9FMFhjUjd1SlIwZVBjWDEteVRJamtVem5rU1EteENHMDM4TW41Y1BSeS1tRDhXN0FwQUg2WENKTk13OFBCcGJna0dHaEFhaFdvOU1kdw?oc=5",
           "date": "2026-12-02T18:24:51+08:00"
         },
         {
@@ -1204,7 +1204,7 @@
           "date": "2026-12-02T16:19:03+08:00"
         }
       ],
-      "updatedAt": "2026-12-03T01:36:10.210933+08:00"
+      "updatedAt": "2026-12-03T02:19:10.117922+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -3589,6 +3589,11 @@
       ],
       "news": [
         {
+          "title": "訂單多到接不完！「這大廠」吃到台積電擴廠紅利 明年EPS衝117元 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPc1IwUDE5cmprTVU1RWhuQkViOXg1azFHOE11Qlg2MHF2Y3FaUDhWb3BUYURobVVYMWxyc0dxdkYzbnRQZEEwNktNRGlPQnFURHozNGRZczN2SkZyRS15NDN2NndlTk80VnJEbkVXeVhIM2RSQ1hiMVJZN2hPc3NSZUlYNF9CSU0xUFZKMS1jUDRkcVkzbEtWeks1dUVRVG9MempUYm95cnpreGo5c1huLVRXMm4tQ3ZlaV96Wk5oN0ZsQzRRcFVhWkZyb1E1dEJ0aWRfcXg4NHlpOHFTTGE4bWRoVkVPME9xZDVoNUdEM1lSdFdFRl9EeHlCQ2FhYnRQNlFYWUtTN0p5RWoxOE5YS0dNOHplV2FrbEY4akpkN21WdEd4akR1WTJXRHljNUN5bGk2cTJkSWlVVlE4UWNWQmN2VnBRdWVPLXdGdEU5eVpnMl9RenBaYzNMUlYzc05WbWJsY1UxV2NoQlBvR2x6LU12SQ?oc=5",
+          "date": "2026-12-03T02:05:00+08:00"
+        },
+        {
           "title": "OpenAI 自研 Jalapeño 晶片傳部署軟銀資料中心！點名台積電、鴻海、廣達 - 鏈新聞 ABMedia",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YVW9pS1RJWGNNU3FlVVQ4RXBWemFTRGE4NkJJMjJBaF93RkZLZkFrd2p6M2FqYUNHZUtKTDZkRVFMSldFcmdUVFI3YmJwUFROOXk3VWtn?oc=5",
           "date": "2026-12-03T01:15:02+08:00"
@@ -3607,14 +3612,9 @@
           "title": "2330 台積電 - 現買現套，明天若拉不動無法自救，千萬別跳水，那這筆單容易- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03OW81dExZNnhjeHAxTGxPTUlkYkd1NzJzU1VSaDJDd1JlU2ladFN5R1BPNzdFM1pnUFRkNzNQTS1OY2c3R0tzN3FYSkFLNHZieGZLdm1fck4?oc=5",
           "date": "2026-12-02T22:37:15+08:00"
-        },
-        {
-          "title": "台股2027將衝上5萬3000點？專家喊台積電目標「這價位」：明年什麼都貴 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPS2txNWN5VTJ1aDlDYnZsZ2dzZXhsY0JYblk4UjZvQ3lvMHBwM1ZEWVFmRjJLTkxEMDRRT1U4ZnBpQjl6WjVnczNMVC1mTGUyQjRsU0ZxczBYTnZQNEsxVm5mWHZjTThQeVoyMU01MEhrblVnQzRLUnFleGJEOC1EbXQ5eGJNNnREWktiajhqZ2FZS3J2cVJqdUc1c2FLUFV3cW9qNnZJS2NIdmtBVGdUVElXOFQ2YWNSZThTWWtxaXQ2Z2tQc3NuQ0YtN0pCYmhnY0FrbmtVeEd2VGNVQ1VVV2p3VjFEOVJqTHllT29HeTlPWTQtTXdZVkNsOFdmRllySXJ3WWVfV01QTllCRE4wS0NKTEgzNU9JM1dKYWFHZXJ6bFhxZThaaUEtbl80bFlNTWI3MDNJUUdpU0oybkd3WjlmdThiXzRJUlJoVzJxTXdnRGY1STN0NUQ4YUY5TEhPZEtRMThPNFJnME1SSWstRXB0LVNyNHUta3llYWwtdWV0dHc?oc=5",
-          "date": "2026-12-02T22:32:45+08:00"
         }
       ],
-      "updatedAt": "2026-12-03T01:36:11.927522+08:00"
+      "updatedAt": "2026-12-03T02:19:12.012583+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7727,32 +7727,32 @@
       ],
       "news": [
         {
+          "title": "AI狂潮點火資料中心軍備競賽：Amazon宣戰Nvidia、硬體成本壓頂考驗獲利 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWhMOVppVWFwMVBVSFdycXNTYk5DVU55LV9DUzUxUVZXaW1aQXdhSFhVOUo0WkxhT3JTQ0lhem4wY211X3Fja2N4T05wb0F6a2cwTFB4UzBEY2hzWGJQZDFIQlI4VDZIUkU0V1ZZS0xXRG1SakVDVFFBZkZjT3p4OXRDMHhybmdxVlBrTHBn?oc=5",
+          "date": "2026-12-03T02:00:26+08:00"
+        },
+        {
+          "title": "【01:51 即時新聞】Cerebras Systems(CBRS) 大漲逾5%／延續與Nvidia 結盟利多與晶片族群熱度 - 美股放大鏡",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObXFsZ3hVMDZ2WVRnU3ZVcjN5QjhMdWVKV2pPQUFNWnN5aC1UXzljemZQbzVOSjFBVDlqM0stem8zV2dJaGhJX0dzakhIbExqRzRmcjNSNGdqRWp3RkpuRUZDOUNmZkFVUGIxQ252Nk1DYXJHR0VybHh4dXVjRkpTemQ5VmxQalBiMnIxRE80aWNHN1Rf?oc=5",
+          "date": "2026-12-03T01:51:37+08:00"
+        },
+        {
           "title": "美國AI晶片管制牽動大馬資料中心 要求掌握NVIDIA買家資訊 - DIGITIMES",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFeFZiSHZzOUlHQU5vX2VYTFg1bzhMeFdjcHNjU0lMVmxtRHFrQXZ6d2RTejNMR2ZPZ0RxZUR6MHR0NGJCOF9VOXZxNFdEbU1nVmhKUFQtbWx0WG95NDRFM0piTFA1bUZaWjNV?oc=5",
           "date": "2026-12-03T01:14:42+08:00"
         },
         {
-          "title": "AI軍備競賽變「金流共生鏈」：Amazon硬碰NVIDIA，SpaceX搖身變雲端金主 - 美股放大鏡",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlJLdFJNb0hQbmQ4cjRuSUdEVFVwYkg0VC00T1BBQTJ2dm9oNWtkaFdrSVYyTTFfN0pHT1Y1U1RmdDkzdmoya1FEeU11dVR4Qnd0a2NuZFJTQkowMC1oY19EVnItdmdMY3NjaElYbzBDN2VheTlfMnZ6U3pISEd6LTExQVhubmhHVnlXc2o1aWFiZTl3?oc=5",
+          "title": "AI軍備競賽變「金流共生鏈」：Amazon硬碰NVIDIA，SpaceX搖身變雲端金主 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0FUVkoyb3d2TWFSOHBDRXdNdjF4VkpHWjZpcXRXN3N0UnYxejNsZUI1aEh6WkRqbGtYLVMya3JIWjZ4cWRMOFFZSTB2UjdJMDJQdVhJd24td0d0b1RzOGxFYy0zTlNBTDZHMDF0WDRqZ1MxUkptRF95SDBfbDRVZjMzcVM3ZFNMRDVEcnVB?oc=5",
           "date": "2026-12-03T01:00:27+08:00"
         },
         {
           "title": "NVIDIA、SpaceX押注太空算力 從技術願景到商業落地仍有長路 - DIGITIMES",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03Z0xXWEkzVEtUUk9aQkxSUi1BSkJvLXo4S2VuSTRpdmF4YldYZDZwX3lWUC01RVlZWlk4SUFFOWdSX1pJNVQ2WndQWGExUWdqdnVobjdRc3NOTjNidlZUMHVPWjJ4Y0tCcERn?oc=5",
           "date": "2026-12-03T00:58:32+08:00"
-        },
-        {
-          "title": "黃仁勳再訪國會後現身GTC大會 Nvidia法律總顧問接受閉門約談 (00:20) - 20261203 - 國際 - 明報新聞網",
-          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNNXU1Vy1rcjdfeEc3RFBseGxIcjFLMGdtckh5RHJHNXl4ZVNKWTVXZE5haktHSzBpLW56WGZWQUlmNUI2V2YtUV9MdEhyS1RKUnkyUnFjQVdRYklZYlpjQk41V2Y1d3V0c0pTRGNWTXFMSzhJVjNQNWNpa05GTUMyWnltX01vbWJSMDZDRkdDcFJKYzdkVkUyOFZmV3h3T2l1eVBlT01aR1RYTkVjMFhFSFRHNzNFUms3WkE1bGZGY1VVeWdiTDFUMEtUbnQtSEJvZHZHNmMwX09Jb3NsaWcxOFFZQ2tCV3k1UlZJdEZVTndxYkpGZ1RrY2Z5ZFQtZ29sa1BGZGxpZkRvZlFKZVQ5SnplZXl3bldMbEVSQXV5UmJlWl9iVEZVX3RfZHM0c0c2eEpVbnpIeVk4UjlST0VZT3hpNmI4MUVyc2hYei1qVXBDUVVvR3dWei1UWngyY1NBRDg1OWdnSmlFYzdmcG55TkxZZEJneHhreGJaRzY3U19hNWxFZU5LOUFzbnoxSmctcXhac3NUdk5GMzhBcFpjbWs5RHJSMzgwWHN5bGtBUHg?oc=5",
-          "date": "2026-12-03T00:20:12+08:00"
-        },
-        {
-          "title": "【23:16 即時新聞】Amkor Technology(AMKR) 早盤重挫逾5%／雖入列NVIDIA美國供應鏈題材但股價壓回 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGQ5aFZBOHlXeGhuT0xHVExScHZVN0pxemd0N0NjeGE5X0s1LUZXaGtTdzExa0xxNnd6RGxsaXlpUFU4bXdJQ0VYaURReVM4T0RjRXF6RC1ValFpU3A1SzJHckJRNER0XzVwNG1TdVZDWUxvZXdSTWR4WGdfU0dOQzVHN1UxVUtLVUtWYktR?oc=5",
-          "date": "2026-12-02T23:16:46+08:00"
         }
       ],
-      "updatedAt": "2026-12-03T01:36:14.286157+08:00"
+      "updatedAt": "2026-12-03T02:19:14.538587+08:00"
     },
     {
       "symbol": "TSLA",
