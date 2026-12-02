@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-01",
-  "dateTaipei": "2026-12-01T00:00:00+08:00",
-  "close": 1165.0,
-  "change": 0.0,
-  "changePct": 0.0,
-  "volume": 17704871,
+  "date": "2026-12-02",
+  "dateTaipei": "2026-12-02T00:00:00+08:00",
+  "close": 1125.0,
+  "change": -40.0,
+  "changePct": -3.4335,
+  "volume": 15557178,
   "bias": "中性",
-  "performance20": -8.27,
-  "volumeRatio": 0.88,
+  "performance20": -7.79,
+  "volumeRatio": 0.76,
   "recommendation": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1122.75,
+        "price": 1118.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1525.5,
+        "price": 1514.9167,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.8764
+    "volumeRatio": 0.7631
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.27%。",
-    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
-    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.79%。",
+    "本日成交量為前 20 日均量的 0.76 倍，量能較平淡。",
+    "RSI(14) 為 42.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1181,23 @@
       "ma5": 1126.0,
       "ma20": 1122.75,
       "ma60": 1525.5
+    },
+    {
+      "date": "2026-12-02",
+      "close": 1125.0,
+      "volume": 15557178,
+      "rsi": 42.94,
+      "ma5": 1140.0,
+      "ma20": 1118.0,
+      "ma60": 1514.9167
     }
   ],
   "news": [
+    {
+      "title": "台股盤中高低震盪1771點翻黑下跌288點，台積電逆勢上漲-財經焦點情報站 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZEZ0SHNtMkdUSjJVb3FIX1FtYXdRQkRSc242NnlPWmdJOHc0VDZJRExMWngwNmJKYTdQVFlxYmVPWmVoam5xdklLVGtwT1NIZkt1S25FeGpXQnkyTzlKSVVkVHNNR05SeEc1YzE0YUlBWmdJa1Iwa2JWaGx2ZTMzLWhB?oc=5",
+      "date": "2026-12-02T14:23:37+08:00"
+    },
     {
       "title": "杜金龍持股99%「大家笑我套牢」大賺後公開退場計畫：富邦金台達電...傻抱不動受傷最重「反彈先砍這檔」 - 今周刊",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3Z4VDZRNDZQalVsM1FUUDNTV0RReTRBcjlaRVJZaXZnRnk2U05WcWhvQXBUdHMwRnI2cFVfYlpCMFJsWkpXUDlKb0ZVY3FKcGZmeEdlM1lyTkp5aThVeDVwZ05fdGoyVVN0VkJMUU1HaU14WmlDS2x4alNUcDlWbw?oc=5",
@@ -1203,12 +1217,7 @@
       "title": "1,115點漲幅全沒了！台股極限洗盤兇手抓到了鴻海、廣達、台達電全翻黑「4大低基期題材股」成避風港- 上市櫃 - 旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51SnlxMGZMaTlCcTRISk5VUV9VTTJJYVNTTm05OEVzU0lYRnJFMFhXT3Zxc0VIQ2RfNU93dzN2dDdSb3RPaXI4eWZpMDhzd0g1LXF2WTgwZjhIRkxCczhTSWkwWFJmUWVQeEE?oc=5",
       "date": "2026-12-02T12:53:17+08:00"
-    },
-    {
-      "title": "台達電Q4營收估雙位數季增，明年關注HVDC進展 - MoneyDJ",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbGMzSWNhMjFzU0JrTzZvNGFIQTBPeWhPZVlSZ3hpWEVMUDFKRXNSOTBUM3lTaVVfdFJPUWE5dkp6NUtJc3l0ZXB5RFZvMS1JNEFfd1MwMG9JbUxBcmpLTFpicngyckF1X1o0bVY0RFkxWHpKc25Zc0NwV0lwYnhRWVNOVWhOZDB4aVNfbHVRX1pjUQ?oc=5",
-      "date": "2026-12-02T12:17:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-02T13:53:50.085301+08:00"
+  "updatedAt": "2026-12-02T15:17:34.312128+08:00"
 }
