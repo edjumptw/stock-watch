@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 374.0,
-  "change": -13.0,
-  "changePct": -3.3592,
-  "volume": 44262690,
+  "date": "2026-12-01",
+  "dateTaipei": "2026-12-01T00:00:00+08:00",
+  "close": 387.0,
+  "change": 14.0,
+  "changePct": 3.7534,
+  "volume": 59735491,
   "bias": "中性",
-  "performance20": -16.7,
-  "volumeRatio": 0.95,
+  "performance20": -14.57,
+  "volumeRatio": 1.31,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-01",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 366.575,
+        "price": 370.325,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,31 +32,22 @@
     ],
     "resistance": [
       {
-        "price": 424.5,
+        "price": 449.0,
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 494.9,
+        "price": 497.1833,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9539
+    "volumeRatio": 1.3114
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -16.70%。",
-    "本日成交量為前 20 日均量的 0.95 倍，量能接近平常。",
-    "RSI(14) 為 45.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -14.57%。",
+    "本日成交量為前 20 日均量的 1.31 倍，交易較熱絡。",
+    "RSI(14) 為 47.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-01",
-      "close": 790.0,
-      "volume": 30698081,
-      "rsi": 88.19,
-      "ma5": 726.4,
-      "ma20": 531.875,
-      "ma60": 365.7333
-    },
     {
       "date": "2026-06-02",
       "close": 846.0,
@@ -1181,21 +1172,22 @@
       "ma5": 350.5,
       "ma20": 370.325,
       "ma60": 497.1833
-    },
-    {
-      "date": "2026-12-02",
-      "close": 374.0,
-      "volume": 44262690,
-      "rsi": 44.98,
-      "ma5": 363.5,
-      "ma20": 366.575,
-      "ma60": 494.9
     }
   ],
   "news": [
     {
-      "title": "禾伸堂.國巨展望在27年！ 國泰：維持與買進 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOenZhMXAzS1FLTW1JbVVjdmhHM1BKSWl5blJjNW9rREYzSFBqMEZibkQtNHEyWGZvT19KSkFpeExIN1B0Ymg0cHY3c3BseGFZRHFsdkswR3VqaDNLRUYzSlRIeVRJSHMyY1NvZTVJQnJrVFZrN1RTUVBkUlBoQlA4eVBrbDhMTDh0cDBKNlhWZU5tRnpzWWxZS3F1ZDVTclk1QTU1bDB3MmJucUp0X0lUbjZGOElOZHZ3VlVscVBUZzlOMWNnRmF1X3Z0S0tzNXZpWDQwSkFSVXBuNXJxTmhscjJTeVhFT04wUHRnRHVJamQyRDhxci1qbTNTUXAtWXJyRXNrY05wNVB6N0pOYnhtWDRCSmN0dmQxb000a3VrMldrZw?oc=5",
+      "title": "EPS估達35元！「被動元件大廠」目標價喊上835元 吃日韓外溢大單、Q4漲價20%挹注營運 - FTNN新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GalM4TEZ3SEhyTFJROE9CX2kwbHREcU5peHhkUndPN3dnbnE3QWNTc0Y4ajVMR3dzc3B1YmxNbEhNNDNZVGQ5ak5vUQ?oc=5",
+      "date": "2026-12-02T21:42:00+08:00"
+    },
+    {
+      "title": "禾伸堂.國巨展望在27年！ 國泰：維持與買進 | 民視新聞網 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sSjRxSzNrUUZCclBfS1p3OVN5MnlKWFhIVHhBWWRCYjlEODhhUjBJcWZJbGQtOFR4VmdhdVpLM3ZsRi1CSWhELU1uUjZHck9xaFJuZjZ3?oc=5",
+      "date": "2026-12-02T18:28:06+08:00"
+    },
+    {
+      "title": "禾伸堂.國巨展望在27年！ 國泰：維持與買進 - 民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQR0o2NXRJS1RobGhuSXVnejI4VjJ3bEI3TUxwSTJsYjlpWWxMSDNiWVd0YVhKbF9QUEtQU0xES19BbzQ5Y1Z3TVR0RlVSazJWTnNBajhQdzVtc0dDbXVfYw?oc=5",
       "date": "2026-12-02T18:24:51+08:00"
     },
     {
@@ -1204,20 +1196,10 @@
       "date": "2026-12-02T17:46:30+08:00"
     },
     {
-      "title": "00918配1.55元當AI年終！阿格力：7月高檔出清國巨聯電今年含息報酬51.22％勝大盤| 存股族愛ETF | 股市 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12WUFZVkJQY28tUERtbmg2Z3Zxa3VGSVRhZWtpWFVtX0ZXM0dobkNLVHRnZG11WGUtb2NuNjZiV0diRGpmSzFrS3dwOTdMenJ3WjZJ?oc=5",
-      "date": "2026-12-02T17:05:21+08:00"
-    },
-    {
-      "title": "國巨*開高走低慘遭空襲！股價失守400元股民哀號 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uOC1zaGMzRG1heTY0WmtmaDJRRWl2WXJ2Mm90NTQ5c2RaWklST2M3aFZpRHduZnV3NXhYdGJaOC1Ldm01S1Q5YXI3SjY?oc=5",
-      "date": "2026-12-02T16:28:43+08:00"
-    },
-    {
-      "title": "國巨死命爬回400元又綠了！4天狂飆25%後翻黑跌3.36% 單日振幅逾9%、成交168億 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNa01sWThjOERPUEFwbU1QX1ZNQm9RRUxyc0NpRVlXdjh0LXN3S1hXX0NySFlCaFZvR3lRempWSk9QU2FxcUxZbTlGVExUZXNiblUtUlRvcEtMdzBHRUhtZXFHNU5wNC1sN2J3R3REX3JrVEo2dlgtQ0gtVlR5WG1fSHZGSm9xU3p0NDNjZzVvMjJnZWxOal9OMnlqYzZGMVFBb2wxdTJhMjRhSWdVb2hGLUxqUUR3bXJmaDZVUGYwa0ctV3RiVlNqWDdlWW5ROVNoV2xqcklvbVhQRzNJTk9ONzFZSXFWX1YwbEVXeWRLZEp4X0NuU0VTQmtpYUwzZWZDSjNjUmJ2WEdBZ0N4QnNQeVA4OEdqbm1mVmlKa3k3Mkpybms3VzhSczctVXVHcFpmbEdURk1UdjYwZ0lqdkJtb2cxdDA5Rk5SelFLV1Fvay02cU1qSHlkNHZvSEZuTnRLamhka2NDbFJhcHphMzQ3Q2dLeU5Tdw?oc=5",
-      "date": "2026-12-02T14:48:24+08:00"
+      "title": "國巨*開高走低慘遭空襲！股價失守400元股民哀號 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Fa3phS3F5T3NxM052dVBHeEFzNmEwd3FSQ18yWnF1NDdyMVc5SlFXQUxwOE9KR1ctMFJyUWFPNU1kLTRHdmRESWtuNTNKT2JpcHF2UnpxQ1hpa0R1UF9V0gFkQVVfeXFMT0FlLVo0Nm9UVTZHWmFFa0lUdVhwSUVQX3k1VDV5ai1sNGJFYmd1dU1MWjM3ekVKOHpXYVBSZ19iakpDcVlCNE9OSjlqUHh0VWpESVp2aE9zUWtzYUlCNHE2eVNISg?oc=5",
+      "date": "2026-12-02T16:19:03+08:00"
     }
   ],
-  "updatedAt": "2026-12-02T18:58:37.723927+08:00"
+  "updatedAt": "2026-12-03T01:02:59.134825+08:00"
 }

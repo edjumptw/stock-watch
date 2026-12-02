@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 1125.0,
-  "change": -40.0,
-  "changePct": -3.4335,
-  "volume": 15557178,
+  "date": "2026-12-01",
+  "dateTaipei": "2026-12-01T00:00:00+08:00",
+  "close": 1165.0,
+  "change": 0.0,
+  "changePct": 0.0,
+  "volume": 17704871,
   "bias": "中性",
-  "performance20": -7.79,
-  "volumeRatio": 0.76,
+  "performance20": -8.27,
+  "volumeRatio": 0.88,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-01",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1118.0,
+        "price": 1122.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,27 +36,18 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1514.9167,
+        "price": 1525.5,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7631
+    "volumeRatio": 0.8764
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.79%。",
-    "本日成交量為前 20 日均量的 0.76 倍，量能較平淡。",
-    "RSI(14) 為 42.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.27%。",
+    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
+    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-01",
-      "close": 2420.0,
-      "volume": 8049328,
-      "rsi": 64.51,
-      "ma5": 2425.0,
-      "ma20": 2204.0,
-      "ma60": 1832.75
-    },
     {
       "date": "2026-06-02",
       "close": 2360.0,
@@ -1181,27 +1172,18 @@
       "ma5": 1126.0,
       "ma20": 1122.75,
       "ma60": 1525.5
-    },
-    {
-      "date": "2026-12-02",
-      "close": 1125.0,
-      "volume": 15557178,
-      "rsi": 42.94,
-      "ma5": 1140.0,
-      "ma20": 1118.0,
-      "ma60": 1514.9167
     }
   ],
   "news": [
     {
-      "title": "杜金龍持股99%「大家笑我套牢」大賺後公開退場計畫：富邦金台達電...傻抱不動受傷最重「反彈先砍這檔」 - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3Z4VDZRNDZQalVsM1FUUDNTV0RReTRBcjlaRVJZaXZnRnk2U05WcWhvQXBUdHMwRnI2cFVfYlpCMFJsWkpXUDlKb0ZVY3FKcGZmeEdlM1lyTkp5aThVeDVwZ05fdGoyVVN0VkJMUU1HaU14WmlDS2x4alNUcDlWbw?oc=5",
-      "date": "2026-12-02T18:08:58+08:00"
+      "title": "2308 台達電- 回顧，巴菲特今年的感恩節信件😊 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yeU1vS1VsVmMwdEl5TlY1TkREOXZZY1pVWHdsdGNlN2xKU2Iza09GTmhyUVBhZjVhR05zRnhrOWRPMWZDQ2tFb3JvemwyODRvUVZEd2xQczg?oc=5",
+      "date": "2026-12-02T20:45:21+08:00"
     },
     {
-      "title": "12/2 00403A 台達電減 420 張 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4TTBVMXpvaTB1X0hCRVQteGNSV1dkdkt2UXFCQnVvaFhxeXBwNjFpbkptX1luaHJfVEFSRUVGeE40M0UteFpqYnNEOV9UTnRjcVJXdF9WanE?oc=5",
-      "date": "2026-12-02T17:29:49+08:00"
+      "title": "2308 台達電 - 這支賠26%，為何我還沒停損？ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hLTAzZXNWQUJfVm5IbGlxdFE5VHVXMUhxSkxISG13cGdmTXJuaVFqUzdOOGZmR3cyNFgxbldjRERHYkU2cjJvN1lkbU1LOW9ES2ZVWE9KNmc?oc=5",
+      "date": "2026-12-02T19:42:45+08:00"
     },
     {
       "title": "【即時新聞】台達電受惠輝達AI工廠加速落地，10月營收逾746億創新高！ - CMoney投資網誌",
@@ -1214,10 +1196,10 @@
       "date": "2026-12-02T15:40:00+08:00"
     },
     {
-      "title": "台股盤中高低震盪1771點翻黑下跌288點，台積電逆勢上漲-財經焦點情報站 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZEZ0SHNtMkdUSjJVb3FIX1FtYXdRQkRSc242NnlPWmdJOHc0VDZJRExMWngwNmJKYTdQVFlxYmVPWmVoam5xdklLVGtwT1NIZkt1S25FeGpXQnkyTzlKSVVkVHNNR05SeEc1YzE0YUlBWmdJa1Iwa2JWaGx2ZTMzLWhB?oc=5",
-      "date": "2026-12-02T14:23:37+08:00"
+      "title": "台股跌288點收在41252點 台積電上漲30元 - 台視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UVVliX3JjelBHRTZvM2s4dTFiLU5WaGJSMmVqZzdUSFRJai12cDdsS1VwVlRIc2JlRGNGTHdnajVHMlJqc3hkSl9pRF8zODdCOXFWUFBUTQ?oc=5",
+      "date": "2026-12-02T13:25:47+08:00"
     }
   ],
-  "updatedAt": "2026-12-02T18:58:38.311975+08:00"
+  "updatedAt": "2026-12-03T01:03:00.032316+08:00"
 }

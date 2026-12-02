@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 564.0,
-  "change": -7.0,
-  "changePct": -1.2259,
-  "volume": 21057226,
+  "date": "2026-12-01",
+  "dateTaipei": "2026-12-01T00:00:00+08:00",
+  "close": 571.0,
+  "change": 8.0,
+  "changePct": 1.421,
+  "volume": 34848763,
   "bias": "中性",
-  "performance20": -10.05,
-  "volumeRatio": 0.75,
+  "performance20": -7.31,
+  "volumeRatio": 1.26,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-01",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 543.4,
+        "price": 546.55,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,31 +32,22 @@
     ],
     "resistance": [
       {
-        "price": 617.0,
+        "price": 627.0,
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 628.6,
+        "price": 629.0167,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7529
+    "volumeRatio": 1.2644
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -10.05%。",
-    "本日成交量為前 20 日均量的 0.75 倍，量能較平淡。",
-    "RSI(14) 為 49.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -7.31%。",
+    "本日成交量為前 20 日均量的 1.26 倍，交易較熱絡。",
+    "RSI(14) 為 50.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-01",
-      "close": 601.0,
-      "volume": 22430270,
-      "rsi": 62.63,
-      "ma5": 618.4,
-      "ma20": 553.65,
-      "ma60": 447.4417
-    },
     {
       "date": "2026-06-02",
       "close": 590.0,
@@ -1181,18 +1172,19 @@
       "ma5": 529.4,
       "ma20": 546.55,
       "ma60": 629.0167
-    },
-    {
-      "date": "2026-12-02",
-      "close": 564.0,
-      "volume": 21057226,
-      "rsi": 49.39,
-      "ma5": 544.6,
-      "ma20": 543.4,
-      "ma60": 628.6
     }
   ],
   "news": [
+    {
+      "title": "幣安 12/3 上線聯發科、鴻海、日月光投控永續合約 - 動區動趨",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZVAxdXVFTUVuZHNmRDIwajYyVDNqN09CTFFWaVBidnJNWjR6ZHBnNWxSZ3p3T19pUkp0Y3FSTlBQNDM0aE05S21fdzZZMFZwM1I1LS1SYXlhTHU1WlF2NzJvVERoOGIzYUxVdzNUVUdhVzhmdHh4UG5mQVR1SzFveG0tVkpWd09SN3Z0WFY1U01aS290NFFTQ1VlbS1odW1XdWQzME1feXQ?oc=5",
+      "date": "2026-12-02T21:14:10+08:00"
+    },
+    {
+      "title": "日月光投控：日月光半導體製造6/25~12/2取得供營業用機器設備一批，計約10億元 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dqcDJwbFZCNnp1VHFPeWtGdG5xNFVXSUtLQmtjaXctMUpnQUFEb3dYNkdxTVFCckgzVjBfV0dJYVZQOENmNk5SeURRZkRrSGVBUFBUczI5UkE5WG1ueHFuQTlqSGVSc0VfLUJUTHh0dUpyX3FlNDh3MDBGU1k4U0JXUU9uY3k5ZF92X0daQVhVdw?oc=5",
+      "date": "2026-12-02T21:09:06+08:00"
+    },
     {
       "title": "币安合约将上线联发科、鸿海、日月光投控TradFi永续合约 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40cXI4SHZlRzZvalNLQnk1V1A4RlpyakxfTWdrVW1sYmp4WFJVX1dYZUNyUktvM21NYVV1RDQxYjJTZDdWdFFWTWpIWENQQ2pwOWlVSE80M3Z6aVB0N2F2YjlXU0lCUQ?oc=5",
@@ -1207,17 +1199,7 @@
       "title": "觀點投書：全台日照中心遍地開花，別讓「準時開飯」成為高齡衰弱的起點 | 曾浩愷 | 評論 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aOVkxMVlaem5FZi1nVXNxTDEwaDh6MExQck84NFAyUlVMX0ZNSE5pNDh1OHRNNG1vek5HS3o3b29IOGJqMFNxUUtFVVRXQQ?oc=5",
       "date": "2026-12-02T05:25:00+08:00"
-    },
-    {
-      "title": "(3711)日月光投控法說會 2026/12、日月光投控財報、日月光投控展望、日月光投控財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Mk0zcTF6OU5WMUJXN25HdEg5blYtam1kQnVHN1ZINzBuR0NRXzMzaDVSQXhMTE5lZm1YRUIxLWZ2enhKd3JkZTM5dXpKdDFVQUEtZkJkVlpKeVFQRkHSAWNBVV95cUxQQkF1WDBvUThUOHUtT1NxTkpDVjA5N0NrNDlsbVVsVVB4dVdCZWNHWkFwNjdqOTBwZWJ1SG54dTJFQkozLWVMWTdoTkFqT05TdVdzRnJIeDlKdmZsc2tYc1B0Q28?oc=5",
-      "date": "2026-12-02T00:35:58+08:00"
-    },
-    {
-      "title": "日月光投控子公司114/12/17~115/12/1取得供營業用之機器設備一批，計約10.13億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVpieHNrOVBuNUxQQXhZMlV1QjRLNS1HNTkyMzJpVEx3Qy1OVUxqLXBLQUJHWW5DLVdteGdDUV84cERDb2szZDdoYVBRZUVRUS1PNG5vVG9tc1I0bmpBa0tNVG4yRGRhX3NpbnRFVWhBTUNYcWwwTzlFRGZTbWlGRlFTZE9FZ2htY3FKSUVTSWpPQQ?oc=5",
-      "date": "2026-12-01T19:02:23+08:00"
     }
   ],
-  "updatedAt": "2026-12-02T18:58:40.298153+08:00"
+  "updatedAt": "2026-12-03T01:03:02.300357+08:00"
 }

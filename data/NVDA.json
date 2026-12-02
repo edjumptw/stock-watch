@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 215.73,
-      "high": 224.87,
-      "low": 215.7,
-      "date": "2026-06-01",
-      "close": 224.36,
-      "volume": 212850700,
-      "rsi": 60.39,
-      "ma5": 215.442,
-      "ma20": 216.7535,
-      "ma60": 197.2002
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 227.18,
       "high": 232.28,
       "low": 221.35,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "Stocks to Watch: Nvidia, Marvell Technology, Airbus -- WSJ - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0ZybjllZktwLW5za21DemFNZkVZRGI2VUdCSjltZENlZzdlTWZRRXJ4QXRkTnI1bDRkT2FYMHpielRhYngteGFrZFY5Zm90d2JScWVCdlZBVUI5Tk5fY1cyYUZaSDYzbWVMYVNBZjRaUE1ycDFqY3B2S2lLc1ZQb0hfcG1rZmxnV1FQMzVLQVRHcml5NGp2V1Jldw?oc=5",
-      "date": "2026-12-02T18:44:50+08:00"
+      "title": "黃仁勳再訪國會後現身GTC大會 Nvidia法律總顧問接受閉門約談 (00:20) - 20261203 - 國際 - 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNNXU1Vy1rcjdfeEc3RFBseGxIcjFLMGdtckh5RHJHNXl4ZVNKWTVXZE5haktHSzBpLW56WGZWQUlmNUI2V2YtUV9MdEhyS1RKUnkyUnFjQVdRYklZYlpjQk41V2Y1d3V0c0pTRGNWTXFMSzhJVjNQNWNpa05GTUMyWnltX01vbWJSMDZDRkdDcFJKYzdkVkUyOFZmV3h3T2l1eVBlT01aR1RYTkVjMFhFSFRHNzNFUms3WkE1bGZGY1VVeWdiTDFUMEtUbnQtSEJvZHZHNmMwX09Jb3NsaWcxOFFZQ2tCV3k1UlZJdEZVTndxYkpGZ1RrY2Z5ZFQtZ29sa1BGZGxpZkRvZlFKZVQ5SnplZXl3bldMbEVSQXV5UmJlWl9iVEZVX3RfZHM0c0c2eEpVbnpIeVk4UjlST0VZT3hpNmI4MUVyc2hYei1qVXBDUVVvR3dWei1UWngyY1NBRDg1OWdnSmlFYzdmcG55TkxZZEJneHhreGJaRzY3U19hNWxFZU5LOUFzbnoxSmctcXhac3NUdk5GMzhBcFpjbWs5RHJSMzgwWHN5bGtBUHg?oc=5",
+      "date": "2026-12-03T00:20:12+08:00"
     },
     {
-      "title": "標題 : 美企禁運衝擊：騰訊、阿里、位元組擬將NVIDIA預算轉向國產晶片 供應缺口恐拖慢中國AI進度 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3NlbkFrOHFRWWJ3T1hua1c4QkNYT1ZBWHB2Z0hqUWc5UXJQNm13UkVZd2RTRndRS3RQZXFhRHMxVUJCXzNEUllqaWNzUzVBbENjV2ZPR0FCQ1hQVE91Z0NtUG5nQWlUV0pZQVRxWkpzQS04SklaMmwyN2lfeFJaMDVBME1jSlQ0NjdvNmlB?oc=5",
-      "date": "2026-12-02T18:24:00+08:00"
+      "title": "【23:16 即時新聞】Amkor Technology(AMKR) 早盤重挫逾5%／雖入列NVIDIA美國供應鏈題材但股價壓回 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGQ5aFZBOHlXeGhuT0xHVExScHZVN0pxemd0N0NjeGE5X0s1LUZXaGtTdzExa0xxNnd6RGxsaXlpUFU4bXdJQ0VYaURReVM4T0RjRXF6RC1ValFpU3A1SzJHckJRNER0XzVwNG1TdVZDWUxvZXdSTWR4WGdfU0dOQzVHN1UxVUtLVUtWYktR?oc=5",
+      "date": "2026-12-02T23:16:46+08:00"
     },
     {
-      "title": "Amazon 計劃在未來兩年內增設 200 萬塊 NVIDIA GPU 以擴大計算資源供應 - Techritual",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtSl9LUWVqV3ZDZlllNkRDNmJOQ203U1pmVUlnTHhkVF9ITXM5OG5CMldoazlTWWsyZnRCQVltRnBXNGxmbnd2UWZVdkVVc3pySjNNMHlwRGc?oc=5",
-      "date": "2026-12-02T18:20:29+08:00"
+      "title": "NVIDIA尋全球最難當法遵長 專家揭條件：隨時準備走人 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yS2VHRExqeHp5MUtOcFlKZm0yMWFnSFF6eW1tX2xmX1g1ajkzdEZfX1pJRWxRZFFFZkptZ0dYY0hsVjF4UGRDeFdwWVplV3cwcm9IUFJXWG41dmVaQUYzd0JDYUlaVl9PbFBz?oc=5",
+      "date": "2026-12-02T23:00:00+08:00"
     },
     {
-      "title": "NVIDIA RTX 60「Rubin」傳已有時程規劃！GPU Die 可能涵蓋 GR202、GR203、GR204、GR206 - XFastest",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5NUlzbXFiblNHc09ScWdpQzQzaWtRS3FGaWRWVWdLR2l0dUx0Um5YOTBHb1BhXzdGOFlMNzQ0Z0RuOHZWWFVFNlFkNmRCaE16MDBKRFhVR0tKaXM?oc=5",
-      "date": "2026-12-02T17:53:28+08:00"
+      "title": "NVDA 輝達- Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtRXBNNjhLTnYzQzQyUkowcmxHQnFsR2lhXzFhNzlrVGNfN0d6bmNQeUF3cnlPY1E3cFdqc28tdldQTlJHM2NYQ1Q0NWpzUlNrUkdZazRzSzY?oc=5",
+      "date": "2026-12-02T22:51:44+08:00"
     },
     {
-      "title": "CEO NVIDIA phủ nhận rò rỉ tin mật trong phiên điều trần kín ở Hạ Viện - 公視新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PajBZQWlDaDFfWHY1SEZEOC1iNXZYRTItc2hYRkZvbjJvVHdkVVNtQTcwOU96SHNfbi03WVNwaG9GUjVFbDlnemF2RS1DNnM?oc=5",
-      "date": "2026-12-02T17:45:23+08:00"
+      "title": "黃仁勳國會證詞驚爆：承認「高階AI晶片被轉運到中國」──NVIDIA面臨國安、合規與調查風暴 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb0RETnJfVHozREFKc2R5MDRLSzQzWUVPN084TGxKYmFyU3JrOUNqNG51Y09tcjZSd1JZZTQxYk9BeGdiNlJYLTVfS1NLNXpwYkRfQlBVV2kxemNGMktxbnAzNVdySXNIZnZDbjhYSlhwUmZfdDBCZnE0SWlMWklxeURzc0lpQUxJYkhsSkZ3?oc=5",
+      "date": "2026-12-02T22:23:38+08:00"
     }
   ],
-  "updatedAt": "2026-12-02T18:58:41.022370+08:00"
+  "updatedAt": "2026-12-03T01:03:02.961148+08:00"
 }

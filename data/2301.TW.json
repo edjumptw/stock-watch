@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 209.5,
-  "change": -5.5,
-  "changePct": -2.5581,
-  "volume": 17877258,
+  "date": "2026-12-01",
+  "dateTaipei": "2026-12-01T00:00:00+08:00",
+  "close": 215.0,
+  "change": 4.5,
+  "changePct": 2.1378,
+  "volume": 25965153,
   "bias": "中性",
-  "performance20": -7.3,
-  "volumeRatio": 1.02,
+  "performance20": -5.7,
+  "volumeRatio": 1.5,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-01",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 208.175,
+        "price": 209.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,27 +36,18 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 252.65,
+        "price": 254.1417,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.0173
+    "volumeRatio": 1.4975
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -7.30%。",
-    "本日成交量為前 20 日均量的 1.02 倍，量能接近平常。",
-    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -5.70%。",
+    "本日成交量為前 20 日均量的 1.50 倍，交易較熱絡。",
+    "RSI(14) 為 48.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-01",
-      "close": 234.5,
-      "volume": 34990362,
-      "rsi": 65.35,
-      "ma5": 237.0,
-      "ma20": 214.35,
-      "ma60": 178.0333
-    },
     {
       "date": "2026-06-02",
       "close": 227.5,
@@ -1181,15 +1172,6 @@
       "ma5": 201.7,
       "ma20": 209.0,
       "ma60": 254.1417
-    },
-    {
-      "date": "2026-12-02",
-      "close": 209.5,
-      "volume": 17877258,
-      "rsi": 46.37,
-      "ma5": 205.8,
-      "ma20": 208.175,
-      "ma60": 252.65
     }
   ],
   "news": [
@@ -1197,6 +1179,11 @@
       "title": "《投信買超9-2》光寶科(5087)、臻鼎KY(5045)、台灣50(4310) - 富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdlRWX2w5MVotLVJUR0dVQ1A1X2dZSzJXa3NkVS1JbWhtMWRRbE4xWFcwSURmbWtGSGJ0enBralI0cTN4anAycnUzSm90X1ZZSzNDOTJfQWdkeWhQUEx2WGtSbEw2NUtORjUtMXl5YVF1a2U0X3NSaUFCNkctUldLUHdjYWU1VVp6?oc=5",
       "date": "2026-12-02T15:46:00+08:00"
+    },
+    {
+      "title": "光寶科:本公司代子公司LITE-ON CHINA HOLDING CO. LTD.公告現金股利除息基準日 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HM1U2ODQzdlpUUzY1bkpGSkwxd0RmR1BsbEhPcndSejZpM25KTFhvTWtZb285cFRrVUdsUzBpQWc5STZGVDB4MG9hb0F4MEE?oc=5",
+      "date": "2026-12-02T15:27:51+08:00"
     },
     {
       "title": "光寶科:本公司代子公司LITE-ON CHINA HOLDING CO. LTD.公告董事會決議發放股利 - 鉅亨網",
@@ -1209,15 +1196,10 @@
       "date": "2026-12-02T08:05:23+08:00"
     },
     {
-      "title": "光寶科Q4營收估季增，明年AI營收占比上看五成 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOSHpRdVpMYWpXRzZSNU9tQzZ0aGhMTHY2NHBHUEZCSkUyclBXNzVsSDFfN3JubkF4RUl6QndHYlU5eUZaOW05czZ6dFRGSlJqLTNoZGdyZEdMdl9ocXRvdTVnemlFNHlGakR5MGtLZ2dtLUZ4QmdmNEItb3RTOE4zalBVcXdaNGM0NWhLU2MyN21sQ1RlVFNnRWhvRW1sYmt1RjJHYUwzU2VlckxuZTgtNmtNQUJVNW04UlJiUXNsODlkZkJwMlJ1a1FfMDJldlp3VDdlRE9Xc1N3eFVMTFJDanlBSjhIUEQ1RHJmV0RWMDd1MDNEWnlUajZWNld4VHNIY2ZTbU9YUEY3MVJqVFNGd2ZxU2JnVFRBTmh1RDU3bEhzd2xtWGlSbWZid0FERlVPcHJqSG9CanIxdw?oc=5",
-      "date": "2026-12-01T13:02:33+08:00"
-    },
-    {
-      "title": "台達電、光寶科搶攻800V電源大餅！AI用電量將飆破9500億度 2027年迎出貨新動能 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQUUNwRmwzVEVKZnJ0b25CUmduajJvVjFtSEdPcDZFa2tfdVYyMWxsaE1FdzUwalJWb1hHZFhyUUtwMlIyUzhuZU02UVBxejd3MXhveDBmOUs5VnFHLUpIVXlCVHdaVXowTGhsSm9NZTNHNXlmUkRtR3BCcHVCbU9Jem9mV1MxUHc5cTJpLUQyc2ZvVnlPaDJsaThzVTdTNThHSGsxT18zbDlVVTYzNzc4dkpkVFgtYVFGWkJ0VWdCWTU4MUpuNUJjYUZoak43REtIWDV0THE1TkJlOGdxS2tMSlNVMEp3akNqSUtnSDhkNm5QX3JqdUMwVWZZakJZdm92c0ItbF9PX3BmY1FwdHFfQmlHX2lYRWRQUV9tMW5GT00xeVBPM0tOaWR3ZWhVcDBtX0RuNEY4aVVzRnRZUjVfY3YxZldQcHFIbUdoUFlKNHZEMGk3a3Q2YnpxeVI0MEVONk1zRW1nYVVmQzJLOXhraVduS3REQ3VqN2xBemdIZUN3MkxyZmRjQkkzTUpxNHRVd3JDWl9hbGhZVExxV0E5U3VNNVh6Mk5kcDh1OExpWVAwNlEyTkE?oc=5",
-      "date": "2026-11-30T10:17:18+08:00"
+      "title": "輝達GTC登場！00952早卡位AI工廠商機！鴻海、緯創、光寶科供應鏈全面備戰 - 觀傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1VFVyQWlfczZjX2ptNE93ZmZMSUFRNjNadXlqZmhzdzg1SnJwWWdqZ0VnR2E0TUQxdDY1cmdLbEladFpvdmh2WlB2RHJySmlYYmZOSTZrTQ?oc=5",
+      "date": "2026-12-01T17:38:16+08:00"
     }
   ],
-  "updatedAt": "2026-12-02T18:58:39.462603+08:00"
+  "updatedAt": "2026-12-03T01:03:01.490041+08:00"
 }
