@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-01",
-  "dateTaipei": "2026-12-01T00:00:00+08:00",
-  "close": 2280.0,
-  "change": 0.0,
-  "changePct": 0.0,
-  "volume": 37713437,
+  "date": "2026-12-02",
+  "dateTaipei": "2026-12-02T00:00:00+08:00",
+  "close": 2310.0,
+  "change": 30.0,
+  "changePct": 1.3158,
+  "volume": 28001046,
   "bias": "中性",
-  "performance20": -0.65,
-  "volumeRatio": 0.8,
+  "performance20": 2.21,
+  "volumeRatio": 0.6,
   "recommendation": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2209.75,
+        "price": 2212.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2368.0833,
+        "price": 2366.75,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,12 +40,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8024
+    "volumeRatio": 0.5953
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -0.65%。",
-    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
-    "RSI(14) 為 52.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +2.21%。",
+    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
+    "RSI(14) 為 54.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,34 +1172,43 @@
       "ma5": 2207.0,
       "ma20": 2209.75,
       "ma60": 2368.0833
+    },
+    {
+      "date": "2026-12-02",
+      "close": 2310.0,
+      "volume": 28001046,
+      "rsi": 54.04,
+      "ma5": 2239.0,
+      "ma20": 2212.25,
+      "ma60": 2366.75
     }
   ],
   "news": [
     {
-      "title": "訂單多到接不完！「這大廠」吃到台積電擴廠紅利 明年EPS衝117元 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPc1IwUDE5cmprTVU1RWhuQkViOXg1azFHOE11Qlg2MHF2Y3FaUDhWb3BUYURobVVYMWxyc0dxdkYzbnRQZEEwNktNRGlPQnFURHozNGRZczN2SkZyRS15NDN2NndlTk80VnJEbkVXeVhIM2RSQ1hiMVJZN2hPc3NSZUlYNF9CSU0xUFZKMS1jUDRkcVkzbEtWeks1dUVRVG9MempUYm95cnpreGo5c1huLVRXMm4tQ3ZlaV96Wk5oN0ZsQzRRcFVhWkZyb1E1dEJ0aWRfcXg4NHlpOHFTTGE4bWRoVkVPME9xZDVoNUdEM1lSdFdFRl9EeHlCQ2FhYnRQNlFYWUtTN0p5RWoxOE5YS0dNOHplV2FrbEY4akpkN21WdEd4akR1WTJXRHljNUN5bGk2cTJkSWlVVlE4UWNWQmN2VnBRdWVPLXdGdEU5eVpnMl9RenBaYzNMUlYzc05WbWJsY1UxV2NoQlBvR2x6LU12SQ?oc=5",
-      "date": "2026-12-03T02:05:00+08:00"
+      "title": "美股收盤》AI股賣壓重！費半下挫2.59％ 台積電ADR跌逾2％ - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sVE9zMEtVaWNiM04tUEM3UGRZSHFiNUxIaDVKRkJnVkVUT0s4SmRiejd3dVdVVmFSNlQwNDhrdEJadU1zWWxjUzlDREhZN2d2R1JyQ2cyRXI?oc=5",
+      "date": "2026-12-03T05:41:57+08:00"
     },
     {
-      "title": "OpenAI 自研 Jalapeño 晶片傳部署軟銀資料中心！點名台積電、鴻海、廣達 - 鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YVW9pS1RJWGNNU3FlVVQ4RXBWemFTRGE4NkJJMjJBaF93RkZLZkFrd2p6M2FqYUNHZUtKTDZkRVFMSldFcmdUVFI3YmJwUFROOXk3VWtn?oc=5",
-      "date": "2026-12-03T01:15:02+08:00"
+      "title": "【科技早餐】NVIDIA 攜台積電、鴻海擴大美國 AI 製造！模組化 AI 工廠明年初拚交付 - TechOrange 科技報橘",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjBqaTBVVzdBQ0hVVDdzYTJrVnlVNW0tNDJIWnp0U3B1bWJlUXQ2bGJpZUl6ZXY3NmFsQjdpeGRSdnpsYmlLcGhibl81Mk5YdjN4cE9MSFllcW90bXI3SEVJcjhibkh6SzBTM1NfdW03ekVxOXN5eXlVUUhuNTY3ZHF4UUdyTjg?oc=5",
+      "date": "2026-12-03T05:30:00+08:00"
     },
     {
-      "title": "快訊／賣壓又來了！輝達領跌科技股 台積電ADR跌逾2%、台指期小漲 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNNWhaX2YzLWtoRVZzcXI1ajE3SXVRSVRSY0QwbGVsUjNSbVVNbi1QeERtSUtTWHZaRUM5Mlk0MXZOMnU4dlBuQUpOOF8wTjVvX1luaUxNMzd4d2ppYlhxWXB2RFBjSS1haEM2a2tsYklXNHA2ZjBYcHoxRnRtTjhraVVTME1lOVFTLVJsMk9ldzNlRHFVYXlfY0Zoc1g0X1g3Vi1CRnBVSkZsM1ViQ3BlR1JDVFBPd2hJTHV4eGdxU1lJVF83R0NwcGhXN282dWxSMml2WlppQU9aR1Q2d0hReHlybF9JWW5Id0Nkc2lTd1hLcnVueC1TTUxUVm43T1lZMjZ1Zk1CZ0tjdlcyTjV0MENkUm5tY3VpNEd1aVB5N09JZDBWVGt4UVJFdkVQdVNkTDNwaEhBR3ZlRjIwS09LSEF4eGtBTGF4Tm5jQ0lkZ2hNR2ZoenNpS0VrUGgzTTdVSjhNNEx5am5XX3RHekM3RGRoZGVGYjBCdmRJMlNB?oc=5",
-      "date": "2026-12-03T00:59:00+08:00"
+      "title": "美媒：川普、黃仁勳擬同台 出席台積電動土典禮 - ETtoday新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4ZklEYXFQOTh2dHFYTVdHcV9WWkVFdTZBSEZjNjRPSFpreXg0d185STFYWkQ4UFYtS2ZIelJrM1lVTUkwV2RBLWtBaWZ0YWZrMVEwYVVuLTEzWG5iVVHSAUtBVV95cUxQTXJQZWNPVEY2RjdneEJDRHNOZVdmUzJlcHZlR1VXT1hORUEzOUlVb2ZMV1dKZGw3VUxBWmd1SlRBcG1FVVRqMEFhWEE?oc=5",
+      "date": "2026-12-03T05:22:00+08:00"
     },
     {
-      "title": "台積電ADR跌1%！美股四大指數跌多漲少「費半崩2%」 輝達下探150.31美元重摔3.91% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOZnVfRmpzMTNWby1ENFdoS0RaOEdnOEJoQ2UweDdlcG1qZWxSZmUzTTYxZkllTEJjUDEwY09GTURXWGhheWo5azE3SlpocXJiSWdZMk1OQ0hUN1FENTBCT2JJMjVHTEV0ZVQ2ckxHQmRndUpzT21EWnFrNUxjOGpjb2x5RDBrRXJONUFZRUsxY1U4TjgwZ0xhNmdxeUhCaEItRVV6Tk5uNmY1OG1ESHhUTnRoNk9mOEZHR2tEVnl1SnhsbmhFTWNpMU85ZVVHU0g1Q3gzaWJXTUV2dFFZS1owUi1RckxtNldSYXJ4RnhmU3lpclBoak5OUEVidjBGbDZRNUV0R3Z1YUM0QUEyUHpSUnFYVDNMNDJYQ19MM2VWdU5WZll5ZWsyTmNDQnpuRjcyZEEzczRtNEtHMlpkb3FSaDJlR295N21nZmxSS294REg5dVJIcXBCMTdJMEt3X01zSUlncU9YZ1N4d2RCV2prbXphT1E2ekN4cG4wZk1EWGVwQUhPWlhmaTlYbG44c3lxdU5meWtOYkFCZDg?oc=5",
-      "date": "2026-12-02T23:00:00+08:00"
+      "title": "股神憾事 巴菲特錯過台積電AI浪潮 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rcVJhZ1JpWUo0a0JveVNyVHdJZ0dmdFlfSjMyeWNUV1dyaWN5REUxSnpLbXRuSXplbHVXVDluVTEwT3JYN2dnYUpnX2t1a2M5ZUN0dmw1OElzOW10blVKc09NandGYVJKelVj?oc=5",
+      "date": "2026-12-03T04:10:00+08:00"
     },
     {
-      "title": "2330 台積電 - 現買現套，明天若拉不動無法自救，千萬別跳水，那這筆單容易- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03OW81dExZNnhjeHAxTGxPTUlkYkd1NzJzU1VSaDJDd1JlU2ladFN5R1BPNzdFM1pnUFRkNzNQTS1OY2c3R0tzN3FYSkFLNHZieGZLdm1fck4?oc=5",
-      "date": "2026-12-02T22:37:15+08:00"
+      "title": "台積電動土典禮 美媒：川普與黃仁勳擬同台亮相 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04WXpGNVZMZmlicVZ1TTRVQzllNXRQb2FKaXA3NGEwQzgzRHRqWHhNT0dGNlNSUjl2V0w1UHVybkxqdXdDUnExdVoteDRDNmV1dDMzbWtWMW1iQdIBX0FVX3lxTE0xVkdYTTJWQzFOTkdobVNybDdxSTZYN1EyXzhueTlQR0N1SS1ZNlVETVN1RkdJcjBxYnl6bmpsdnc1a1VYd1E3aUVmR29kdjNicVUzY2cweXF2dTVtMXRV?oc=5",
+      "date": "2026-12-03T03:36:23+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T02:19:12.012583+08:00"
+  "updatedAt": "2026-12-03T05:59:34.326521+08:00"
 }

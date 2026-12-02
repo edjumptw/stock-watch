@@ -4,45 +4,45 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-01",
-  "dateTaipei": "2026-12-02T05:00:00+08:00",
-  "close": 424.4599914550781,
-  "change": 10.73,
-  "changePct": 2.5935,
-  "volume": 34953000,
+  "date": "2026-12-02",
+  "dateTaipei": "2026-12-03T05:00:00+08:00",
+  "close": 424.5899963378906,
+  "change": 0.13,
+  "changePct": 0.0306,
+  "volume": 24930866,
   "bias": "偏強",
-  "performance20": 5.11,
-  "volumeRatio": 0.97,
+  "performance20": 6.55,
+  "volumeRatio": 0.7,
   "recommendation": {
-    "date": "2026-12-01",
-    "action": "分批買進",
-    "summary": "均線向上且量能適中，可考慮小額分批布局。",
+    "date": "2026-12-02",
+    "action": "續抱",
+    "summary": "已有持股可續抱，盯住月線與下方支撐。",
     "reasons": [
-      "短中長均線依序向上排列，收盤仍在月線之上。",
-      "RSI 介於 40 至 65，成交量為前 20 日均量的 0.8 至未滿 1.5 倍，可考慮小額分批買進，跌破支撐再重新評估。"
+      "收盤站在月線之上，月線也未低於季線，趨勢仍有支撐。",
+      "RSI 介於 40 至未滿 75；已有持股可續抱，尚未持股先等更合適的分批買點。"
     ],
     "support": [
       {
-        "price": 383.7105,
+        "price": 385.015,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 377.2537,
+        "price": 378.1942,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
     "resistance": [
       {
-        "price": 424.46,
+        "price": 424.59,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9709
+    "volumeRatio": 0.7004
   },
   "commentary": [
-    "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +5.11%。",
-    "本日成交量為前 20 日均量的 0.97 倍，量能接近平常。",
-    "RSI(14) 為 62.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +6.55%。",
+    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
+    "RSI(14) 為 62.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -105,7 +105,7 @@
       "date": "2026-06-08",
       "close": 408.95,
       "volume": 50328800,
-      "rsi": 48.03,
+      "rsi": 48.02,
       "ma5": 413.168,
       "ma20": 424.902,
       "ma60": 394.1713
@@ -118,7 +118,7 @@
       "date": "2026-06-09",
       "close": 396.68,
       "volume": 59940200,
-      "rsi": 43.88,
+      "rsi": 43.87,
       "ma5": 407.756,
       "ma20": 422.486,
       "ma60": 394.2627
@@ -157,7 +157,7 @@
       "date": "2026-06-12",
       "close": 406.43,
       "volume": 63514500,
-      "rsi": 48.89,
+      "rsi": 48.88,
       "ma5": 398.56,
       "ma20": 415.7435,
       "ma60": 394.2553
@@ -1690,18 +1690,36 @@
       "low": 413.13,
       "date": "2026-12-01",
       "close": 424.46,
-      "volume": 34953000,
+      "volume": 35038900,
       "rsi": 62.63,
       "ma5": 400.602,
       "ma20": 383.7105,
       "ma60": 377.2537
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 419.89,
+      "high": 427.855,
+      "low": 415.48,
+      "date": "2026-12-02",
+      "close": 424.59,
+      "volume": 24930866,
+      "rsi": 62.66,
+      "ma5": 408.584,
+      "ma20": 385.015,
+      "ma60": 378.1942
     }
   ],
   "news": [
     {
-      "title": "The Information：馬斯克推動 SpaceX 與特斯拉合併，Terafab 晶片廠已同地規劃 - 動區動趨",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlVYOHg0LU9OMVJnaHRUVm9Cd0RRTWxGZkxmZWhrcE10V1I3ODNkYnB6U09wSzdjNC1ESlM3amNFblAwODNVX3VPYzVvNmY4T2Y4VmRNWEYyNFBwT3AydkRjU3RlWG5rcl9YWEdKejh6UXRCbjRnY2N1STFwS3h6aDRiUQ?oc=5",
-      "date": "2026-12-03T00:01:31+08:00"
+      "title": "Tesla, Google and Amazon Are Duking It Out With Robotaxis on the Streets of Miami - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXB5VTFhUXNERi03V2Fqc3VIM3BWSGFnRHY0cDZfcmt3MnFiUlAzU0NDMHl0TV9CN2RYaDl3R1N5S091bWFxcmpZWlF2MWlHMTdLUmdvWXlaMlVaanFuRkc5TkJsRWlYd1BvNlJOVE9ZQ0Nza2lPMjZONDUyTUJtVUE0UVFHTjVXdE5fcS1fdEhoQ24wekdGbXNTdW1mVWFDdFVCb2o3S3M?oc=5",
+      "date": "2026-12-03T03:19:00+08:00"
+    },
+    {
+      "title": "Tesla 自動駕駛系統將增強車主選擇停車位的功能 - Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FeU5hME02MnhTRjZLTHVCWHFWcTdQRkF2SGdCWkYxMkR3dkdNUmVRcEJUVHNXbU5sbnJLVkdmRGFWTnJOaHA0ZlRuaVU5c2QxT1BmLU5Oa0Q?oc=5",
+      "date": "2026-12-03T00:27:27+08:00"
     },
     {
       "title": "【即時新聞】Kurv Yield Premium Strategy Tesla TSLA ETF(TSLP)公告最新配息政策，宣布每股發放0.32美元月度股息！ - CMoney",
@@ -1717,12 +1735,7 @@
       "title": "特斯拉無人計程車狂飆上路 「Cybercab 經濟」啟動：機器人車隊能撐起 TSLA 高估值嗎？ - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWtQOFJBTTN1ajV1aDlXSHZGZUZOX2ZyOVBBV29BS0pHUXA0N2MyOHRYdlhqNjJtM2dXamd2X2JIX2RRUmd0WXd4X3V4NzJ1ZFI0ODdKMWtqNzBPVDEwVEdsQnZBQzZUSkVJMmtUYWRUY2dYUkYwRy1zZjFiWW9WM0YwWHh1Z1NYLXZiRWFB?oc=5",
       "date": "2026-12-02T21:00:42+08:00"
-    },
-    {
-      "title": "Kimbal Musk：人工智慧領域將只有「少數贏家」 他認為特斯拉與SpaceX合併可能有所幫助 - Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GN3NkOGUyOGl6TjZUakJkUmVybWtiRlhMLWNYekhuU3hyWjZoemZMVVZ1ckJTcExzN3hHUmNyWmhCN010bXVpaGszS2tDLW5WSFZ3MXVYVQ?oc=5",
-      "date": "2026-12-02T18:05:01+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T01:03:07.337699+08:00"
+  "updatedAt": "2026-12-03T05:59:39.463092+08:00"
 }

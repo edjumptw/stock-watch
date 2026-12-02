@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-01",
-  "dateTaipei": "2026-12-01T00:00:00+08:00",
-  "close": 571.0,
-  "change": 8.0,
-  "changePct": 1.421,
-  "volume": 34848763,
+  "date": "2026-12-02",
+  "dateTaipei": "2026-12-02T00:00:00+08:00",
+  "close": 564.0,
+  "change": -7.0,
+  "changePct": -1.2259,
+  "volume": 20637986,
   "bias": "中性",
-  "performance20": -7.31,
-  "volumeRatio": 1.26,
+  "performance20": -10.05,
+  "volumeRatio": 0.74,
   "recommendation": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 546.55,
+        "price": 543.4,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,20 +32,20 @@
     ],
     "resistance": [
       {
-        "price": 627.0,
+        "price": 617.0,
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 629.0167,
+        "price": 628.6,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.2644
+    "volumeRatio": 0.7379
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -7.31%。",
-    "本日成交量為前 20 日均量的 1.26 倍，交易較熱絡。",
-    "RSI(14) 為 50.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -10.05%。",
+    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
+    "RSI(14) 為 49.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,6 +1172,15 @@
       "ma5": 529.4,
       "ma20": 546.55,
       "ma60": 629.0167
+    },
+    {
+      "date": "2026-12-02",
+      "close": 564.0,
+      "volume": 20637986,
+      "rsi": 49.39,
+      "ma5": 544.6,
+      "ma20": 543.4,
+      "ma60": 628.6
     }
   ],
   "news": [
@@ -1182,8 +1191,8 @@
     },
     {
       "title": "日月光投控：日月光半導體製造6/25~12/2取得供營業用機器設備一批，計約10億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1dqcDJwbFZCNnp1VHFPeWtGdG5xNFVXSUtLQmtjaXctMUpnQUFEb3dYNkdxTVFCckgzVjBfV0dJYVZQOENmNk5SeURRZkRrSGVBUFBUczI5UkE5WG1ueHFuQTlqSGVSc0VfLUJUTHh0dUpyX3FlNDh3MDBGU1k4U0JXUU9uY3k5ZF92X0daQVhVdw?oc=5",
-      "date": "2026-12-02T21:09:06+08:00"
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzhHNVVXQU0zazhLMDNGSUhkQV9zWjVEUkdGaTF4NlFnQWhXNUdHRkFoNVItd2JpMEM4NGI2Y3VFYlVNakpaZ1YxdWhmNkFmcDRnQUdpSHBBeExVQ3BEU2VTVlZvZE91QnoxU05NV1V0VnE4eDhzOWYxeF9hMWkwOW9BVzZOcGU5YW9YeENxT3dPQQ?oc=5",
+      "date": "2026-12-02T21:06:12+08:00"
     },
     {
       "title": "币安合约将上线联发科、鸿海、日月光投控TradFi永续合约 - TradingView",
@@ -1196,10 +1205,10 @@
       "date": "2026-12-02T08:15:00+08:00"
     },
     {
-      "title": "觀點投書：全台日照中心遍地開花，別讓「準時開飯」成為高齡衰弱的起點 | 曾浩愷 | 評論 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aOVkxMVlaem5FZi1nVXNxTDEwaDh6MExQck84NFAyUlVMX0ZNSE5pNDh1OHRNNG1vek5HS3o3b29IOGJqMFNxUUtFVVRXQQ?oc=5",
-      "date": "2026-12-02T05:25:00+08:00"
+      "title": "3711 日月光投控- 高檔震盪別自己嚇自己，明天這幾道防線很關鍵！ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42d3dUUUo5bTYyTkhPbjVGM2lmNW93SzNsZktidFBSd1NKYk44enNXSjY2ek9BLVQyZlhJUXNXVFI1bFloTG5ubmZoZ000aDF6dFBLVTdCQXQ?oc=5",
+      "date": "2026-12-02T04:56:04+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T01:03:02.300357+08:00"
+  "updatedAt": "2026-12-03T05:59:35.453873+08:00"
 }

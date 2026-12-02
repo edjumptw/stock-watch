@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-01",
-  "dateTaipei": "2026-12-01T00:00:00+08:00",
-  "close": 387.0,
-  "change": 14.0,
-  "changePct": 3.7534,
-  "volume": 59735491,
+  "date": "2026-12-02",
+  "dateTaipei": "2026-12-02T00:00:00+08:00",
+  "close": 374.0,
+  "change": -13.0,
+  "changePct": -3.3592,
+  "volume": 43420990,
   "bias": "中性",
-  "performance20": -14.57,
-  "volumeRatio": 1.31,
+  "performance20": -16.7,
+  "volumeRatio": 0.94,
   "recommendation": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 370.325,
+        "price": 366.575,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,20 +32,20 @@
     ],
     "resistance": [
       {
-        "price": 449.0,
+        "price": 424.5,
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 497.1833,
+        "price": 494.9,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.3114
+    "volumeRatio": 0.9357
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -14.57%。",
-    "本日成交量為前 20 日均量的 1.31 倍，交易較熱絡。",
-    "RSI(14) 為 47.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -16.70%。",
+    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
+    "RSI(14) 為 45.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,6 +1172,15 @@
       "ma5": 350.5,
       "ma20": 370.325,
       "ma60": 497.1833
+    },
+    {
+      "date": "2026-12-02",
+      "close": 374.0,
+      "volume": 43420990,
+      "rsi": 44.98,
+      "ma5": 363.5,
+      "ma20": 366.575,
+      "ma60": 494.9
     }
   ],
   "news": [
@@ -1186,8 +1195,8 @@
       "date": "2026-12-02T19:09:59+08:00"
     },
     {
-      "title": "禾伸堂.國巨展望在27年！ 國泰：維持與買進 - 民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42ZHRvampCNm42U2M4QURxdE9FMFhjUjd1SlIwZVBjWDEteVRJamtVem5rU1EteENHMDM4TW41Y1BSeS1tRDhXN0FwQUg2WENKTk13OFBCcGJna0dHaEFhaFdvOU1kdw?oc=5",
+      "title": "禾伸堂.國巨展望在27年！ 國泰：維持與買進 - 民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQR0o2NXRJS1RobGhuSXVnejI4VjJ3bEI3TUxwSTJsYjlpWWxMSDNiWVd0YVhKbF9QUEtQU0xES19BbzQ5Y1Z3TVR0RlVSazJWTnNBajhQdzVtc0dDbXVfYw?oc=5",
       "date": "2026-12-02T18:24:51+08:00"
     },
     {
@@ -1201,5 +1210,5 @@
       "date": "2026-12-02T16:19:03+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T02:19:10.117922+08:00"
+  "updatedAt": "2026-12-03T05:59:32.612423+08:00"
 }

@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-01",
-  "dateTaipei": "2026-12-02T05:00:00+08:00",
-  "close": 156.6699981689453,
-  "change": 4.12,
-  "changePct": 2.7008,
-  "volume": 231589900,
-  "bias": "中性",
-  "performance20": -22.46,
-  "volumeRatio": 0.64,
+  "date": "2026-12-02",
+  "dateTaipei": "2026-12-03T05:00:00+08:00",
+  "close": 151.72000122070312,
+  "change": -4.95,
+  "changePct": -3.1595,
+  "volume": 199780943,
+  "bias": "偏弱",
+  "performance20": -26.6,
+  "volumeRatio": 0.54,
   "recommendation": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 164.445,
+        "price": 161.6965,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 202.7585,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 200.13,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6396
+    "volumeRatio": 0.5432
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -22.46%。",
-    "本日成交量為前 20 日均量的 0.64 倍，量能較平淡。",
-    "RSI(14) 為 41.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -26.60%。",
+    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
+    "RSI(14) 為 39.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1690,39 +1690,52 @@
       "low": 155.57,
       "date": "2026-12-01",
       "close": 156.67,
-      "volume": 231589900,
+      "volume": 233019800,
       "rsi": 41.76,
       "ma5": 152.878,
       "ma20": 164.445,
       "ma60": 202.7585
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 153.07,
+      "high": 153.43,
+      "low": 149.22,
+      "date": "2026-12-02",
+      "close": 151.72,
+      "volume": 199780943,
+      "rsi": 39.7,
+      "ma5": 152.146,
+      "ma20": 161.6965,
+      "ma60": 201.525
     }
   ],
   "news": [
     {
-      "title": "AI狂潮點火資料中心軍備競賽：Amazon宣戰Nvidia、硬體成本壓頂考驗獲利 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWhMOVppVWFwMVBVSFdycXNTYk5DVU55LV9DUzUxUVZXaW1aQXdhSFhVOUo0WkxhT3JTQ0lhem4wY211X3Fja2N4T05wb0F6a2cwTFB4UzBEY2hzWGJQZDFIQlI4VDZIUkU0V1ZZS0xXRG1SakVDVFFBZkZjT3p4OXRDMHhybmdxVlBrTHBn?oc=5",
-      "date": "2026-12-03T02:00:26+08:00"
+      "title": "美國司法部據報向Nvidia發傳票 要求協助晶片走私刑事調查 - 香港電台新聞網",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRVBzUm9reF9wNWNES1k1VDZ3cEJoTGRsbFMydnB3OWtpRGR5T1YySnNlV1REMVpMX0FUb1FQRWtxUzhZc1BVZUpoRmRTb0xXNU9mMUhWZDlFRVRqZ0VjOUNKaU5mUzN3ZGdsMEJ3TXdtZGx3TWJjbWdUTkI4OEkwM19oUDdwOTg?oc=5",
+      "date": "2026-12-03T05:47:00+08:00"
     },
     {
-      "title": "【01:51 即時新聞】Cerebras Systems(CBRS) 大漲逾5%／延續與Nvidia 結盟利多與晶片族群熱度 - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObXFsZ3hVMDZ2WVRnU3ZVcjN5QjhMdWVKV2pPQUFNWnN5aC1UXzljemZQbzVOSjFBVDlqM0stem8zV2dJaGhJX0dzakhIbExqRzRmcjNSNGdqRWp3RkpuRUZDOUNmZkFVUGIxQ252Nk1DYXJHR0VybHh4dXVjRkpTemQ5VmxQalBiMnIxRE80aWNHN1Rf?oc=5",
-      "date": "2026-12-03T01:51:37+08:00"
+      "title": "美國股市：華爾街收盤漲跌不一，Nvidia拖累納指收低 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Zb0ZxNnRjQTRfQ2dwQWRMWEFnaEpsNkpCX0E5OUdHOUJ0RzBqUXpXU09mUTM0Wk5DQUxocFZPaUNpLV91MHQwcUNPTS1TMnFQSm9sQkhkVEplMnVPSXZzVFhzcmdqWUo4RXdyY2VwSElxdi1YVDJr?oc=5",
+      "date": "2026-12-03T05:34:40+08:00"
     },
     {
-      "title": "美國AI晶片管制牽動大馬資料中心 要求掌握NVIDIA買家資訊 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFeFZiSHZzOUlHQU5vX2VYTFg1bzhMeFdjcHNjU0lMVmxtRHFrQXZ6d2RTejNMR2ZPZ0RxZUR6MHR0NGJCOF9VOXZxNFdEbU1nVmhKUFQtbWx0WG95NDRFM0piTFA1bUZaWjNV?oc=5",
-      "date": "2026-12-03T01:14:42+08:00"
+      "title": "【科技早餐】NVIDIA 攜台積電、鴻海擴大美國 AI 製造！模組化 AI 工廠明年初拚交付 - TechOrange 科技報橘",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjBqaTBVVzdBQ0hVVDdzYTJrVnlVNW0tNDJIWnp0U3B1bWJlUXQ2bGJpZUl6ZXY3NmFsQjdpeGRSdnpsYmlLcGhibl81Mk5YdjN4cE9MSFllcW90bXI3SEVJcjhibkh6SzBTM1NfdW03ekVxOXN5eXlVUUhuNTY3ZHF4UUdyTjg?oc=5",
+      "date": "2026-12-03T05:30:00+08:00"
     },
     {
-      "title": "AI軍備競賽變「金流共生鏈」：Amazon硬碰NVIDIA，SpaceX搖身變雲端金主 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0FUVkoyb3d2TWFSOHBDRXdNdjF4VkpHWjZpcXRXN3N0UnYxejNsZUI1aEh6WkRqbGtYLVMya3JIWjZ4cWRMOFFZSTB2UjdJMDJQdVhJd24td0d0b1RzOGxFYy0zTlNBTDZHMDF0WDRqZ1MxUkptRF95SDBfbDRVZjMzcVM3ZFNMRDVEcnVB?oc=5",
-      "date": "2026-12-03T01:00:27+08:00"
+      "title": "Nvidia法務主管赴美國會遭追問 半導體外流問責聲浪升高 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13TnNLSW9uYVZPdFJCaFlGeTVkYkw5QmFxMi1aaEV3WFZfMzVnMzJsSUJ5VHUzeWtId1F4SHZlcmEyWl9teENPTGZFNVQxWDRIQk5RejVfQXl6bk9IVU5DOVc5cEN0ZDZVSE1BMUJVaS1pcmVyZTFxVFdB?oc=5",
+      "date": "2026-12-03T05:25:00+08:00"
     },
     {
-      "title": "NVIDIA、SpaceX押注太空算力 從技術願景到商業落地仍有長路 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03Z0xXWEkzVEtUUk9aQkxSUi1BSkJvLXo4S2VuSTRpdmF4YldYZDZwX3lWUC01RVlZWlk4SUFFOWdSX1pJNVQ2WndQWGExUWdqdnVobjdRc3NOTjNidlZUMHVPWjJ4Y0tCcERn?oc=5",
-      "date": "2026-12-03T00:58:32+08:00"
+      "title": "投資人寧買Uncrustables勝過Nvidia？冷凍三明治熱賣改寫股市估值 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkY2VzM4bHA0WTUwNjcwQk13dFJxOFlSSU9LcHhyQkNhN3FZTDdxY0RnTGxZNFphWm8xTVRCanIzZ2tQb3BkdnZKUE95cnB4UTJKakE3RXJxNFJPUlJxZHZFWmVyNDhLQmhFdnpmdFk4cHRlOXRmd1ZaVXdpbXhwTXIwc0plVThibmxpTUR3?oc=5",
+      "date": "2026-12-03T05:09:36+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T02:19:14.538587+08:00"
+  "updatedAt": "2026-12-03T05:59:36.143779+08:00"
 }
