@@ -9,10 +9,10 @@
   "close": 424.760009765625,
   "change": 0.17,
   "changePct": 0.04,
-  "volume": 23434829,
+  "volume": 24072209,
   "bias": "偏強",
   "performance20": 10.27,
-  "volumeRatio": 0.66,
+  "volumeRatio": 0.68,
   "recommendation": {
     "date": "2026-12-03",
     "action": "續抱",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6589
+    "volumeRatio": 0.6768
   },
   "commentary": [
     "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +10.27%。",
-    "本日成交量為前 20 日均量的 0.66 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.68 倍，量能較平淡。",
     "RSI(14) 為 62.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1698,12 +1698,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 420.0625,
+      "open": 420.065,
       "high": 430.495,
       "low": 418.08,
       "date": "2026-12-03",
       "close": 424.76,
-      "volume": 23434829,
+      "volume": 24072209,
       "rsi": 62.7,
       "ma5": 417.508,
       "ma20": 386.9935,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
+      "title": "特斯拉主席稱尚未與SpaceX達成合併協議 - Singtaousa",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1ZUbklrZ2dpSkpEeU9jWXlrZzM3SWlMRkh4SkE5cXNOMnlSNmVUVHdMSUlVd0V6NFVCZnpLQ3ZmYzVuNVJsdW5NSFNTTWRIWVFCNDhNWENMUkVUVzNtdWNiVTBRQWFSZ0R5aDUxX1dOSHJ4UTJzUzFtVmtfUG91aXRvaWg4cDlwMU9admxQaXlEZEVraDhTX0RHcmhFalhqYmhfMnlDVFZXdk9fOFEzZ2Z1U3Y0dDg?oc=5",
+      "date": "2026-12-04T06:02:36+08:00"
+    },
+    {
+      "title": "Tesla Chair Says No Deal Yet With SpaceX -- WSJ - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQam8yaEM0SWNQY2lBT0J4M3J1eXZ0cDJVWGNRVV9UQUQwYUNxTndXWGNFX0FENlo0ZDlKTmFfLUhKNDY4ZFF4OHZDUEk2Yi1XbDBrM3I1V0M0cHZiSWpNOER2RllBMVA3UzdWNmUtWW93WW9BWDZnUEhLMmhGOW9kOHZPZEZaeTM0TnMtOUptV21xWlpHMlBHRQ?oc=5",
+      "date": "2026-12-04T05:39:38+08:00"
+    },
+    {
       "title": "特斯拉與SpaceX在潛在合併案上「取得進展」但「無法保證」達成協議 - Business Insider Taiwan",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16ZXQ4cmJkZV9ack03by0xNUJvXzJ2bVg2ZUxtdG9rS2htdzdIQVo2RkxhZ1YzXzNOXzJGWlV4WGRtM3JDWGlHREpVVGY3d0VLNkx4cG9oZw?oc=5",
       "date": "2026-12-04T05:28:51+08:00"
     },
     {
-      "title": "Dow Jones Top Company Headlines at 3 PM ET: Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzB1di1aUkdXNmVvWFVVMkpES29NUm1UMGluNmREV2lTUmxSN0hTRWlpT3UyOS1uWDhrTnZkSGxDYUhrWkR6VTZ5NEpzNlZoN1dOYmtqeC1kemhhZnh2bTVqcGZmbGEzSUxWM183MDMwRV9XX1VvTGlXb2IzbnpXTV9sdE9xQlhINVFybDNpWmkwNHVSUGM3X0ZUTWRtdw?oc=5",
-      "date": "2026-12-04T04:00:00+08:00"
+      "title": "特斯拉董事長登霍爾姆：我領導特斯拉(TSLA.O)併購特別委員會。 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUxGbmlSZFhZUm9LMXd1a0ViMkxMQ3ZkdEVZaVBuU0lmS2wxekk4RGVaQjF0SmFubFZKT0IyZldueFY2d1I5cF9rX0E3R3kxeXk2b2szMEt6U3d6MDlXdTluS25oZGRrUS1HYkJKY2lJY3hOWnkwN1ZjNVRuLTBsbW56MlphUy1neDVYMXdRSDVad3ZweTdXM01qZVlnTk0?oc=5",
+      "date": "2026-12-04T05:20:16+08:00"
     },
     {
-      "title": "Tesla Reportedly Accelerates Merger Talks with SpaceX, Aiming to Announce Deal Before Christmas - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGhvbXpmRnl4ZFR1eGtDR2N0MDRyMkJ2R2dyVmtTaXcxVHRUQUQwcFZ6UmxtbUdHeTRVR0FlMi1VeGUxbXo4VWVOTUhnMEN4WHJ3MDZRby1XRndRbEE2d3E3cUQ4Wno3dmZDMktTOTMwSmdLMXBEMXAxYkVDeHRwZTRJZnBsT1FSbmEyU2lkRldUSHZTdkswbmU1STJ1bVJaZU1jNU53UFlBM2FEckNPeURMWGcxdw?oc=5",
-      "date": "2026-12-04T03:39:58+08:00"
-    },
-    {
-      "title": "【TSLA】傳馬斯克叫停新一代汽車AI芯片 須重新部署特斯拉硬件發展計劃 - 香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNaEl4RXBLaVU2cUtWX3ZjcVNTdTgzQlFSc1NOZkJkN19wbnFuTkdpUkFvWFRkQ2M0TFRKbjY5UmoxUmZDLWNoaUJYUnAtME0wZzhjV0pFRDlWamRSeGs4ekQzdDZ3Ql8xQ3hVRkRQMGdaU2NmODFDQXpNWmVfU0VjejJDTjJjdkV2aDhJRF9KVXc1MTVnNEkwbFNzLWRweU42d0JOWkZXcnhLZmZKNG5vejVVOXhwSjlqa0NPZ1luNUJoeFVGeWpmZVZ0VmU2VWVHWWEzaHlxdXpVUjVabVZQN0pxVlZrSVpHUnFpRmUxNEhkaXFhcS1FOGZUaGdsTm1pUzVTOWo5NC11LVlITG4yaTI3bEgyVlpKaUJDVUlDNmZ2cXdTWUNHUERoT0IyRjE5LXdZeFZ0WGYxVGd4X2NiUWhCNnU4aVh0Y3pnUFZVa2JjUkg5dktsTFFOU3hieXhoZWlKVGJtY0J3UVlZZ3hsa1B0aEExZXRUUGJBSFZtRVpQNUI2MC1LcDRIWkRQcGZuTURldFlQUk5rQ3hPNGtsRGxaUVRteEJJa2hzcmRBNGdtNGx1VjlEbzVPcWN5MlhzUXQ1ZElvOEFrQTF0RUE?oc=5",
-      "date": "2026-12-04T03:33:30+08:00"
-    },
-    {
-      "title": "特斯拉遭加州法官認定歧視黑人！恐面臨數百萬美元賠償 | 民視新聞網 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oNzI2LVl2YndiQkVNdUlmTG8wMkhqVldtQlV3bUhOdXZlejhqaXpjYU9wVGdVbGJScExUMi1DRF8wcTVxYkNuTGZobzliSUtMMG9kRjNn?oc=5",
-      "date": "2026-12-04T03:08:49+08:00"
+      "title": "特斯拉與SpaceX據報擬聖誕節前宣布合併 - 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQUlRMbExuTkJROE9hRDVWcWx0M0dRNVM2U0FNUHFldTFoNVVqTFFRMXFtWWRxVkZGVzF2R2w5cUFJVy1rY0NnNzV1M3pJaDZHTldrN3V3VWFCdmkwLXdBd04zaGpDYkNybEZIYzNLNEx4UlhHQm9YUlBWeXF5LXBvdEdDTzd5NlNJbGZtbTF4LTB3T1lzVzVvMElPN3ZjY2pxaUFURWxwWlprZDFWajdmOEdxM2x6d1ZZaFVXa0Zpd3RFUG8yemY4WU9VamxseUZpVXIyMW1TZzNIVFdDOWRWbFFrcUJMVVMyajJGZ2N2c242SU9YWUNGdjVQU080TWtGM0hFV05zUmplQktiSy10Z3F5SjBpNVNMUDlQZlVFdWZDX3ZCdG1aeFVkRnY?oc=5",
+      "date": "2026-12-04T04:16:42+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T05:37:22.083893+08:00"
+  "updatedAt": "2026-12-04T06:11:22.890888+08:00"
 }
