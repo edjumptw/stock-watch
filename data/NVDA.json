@@ -9,10 +9,10 @@
   "close": 151.72000122070312,
   "change": -4.95,
   "changePct": -3.1595,
-  "volume": 199780943,
+  "volume": 204356000,
   "bias": "偏弱",
   "performance20": -26.6,
-  "volumeRatio": 0.54,
+  "volumeRatio": 0.56,
   "recommendation": {
     "date": "2026-12-02",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5432
+    "volumeRatio": 0.5556
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -26.60%。",
-    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
     "RSI(14) 為 39.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1698,12 +1698,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 153.07,
+      "open": 153.1,
       "high": 153.43,
       "low": 149.22,
       "date": "2026-12-02",
       "close": 151.72,
-      "volume": 199780943,
+      "volume": 204356000,
       "rsi": 39.7,
       "ma5": 152.146,
       "ma20": 161.6965,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
-      "title": "美國司法部據報向Nvidia發傳票 要求協助晶片走私刑事調查 - 香港電台新聞網",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRVBzUm9reF9wNWNES1k1VDZ3cEJoTGRsbFMydnB3OWtpRGR5T1YySnNlV1REMVpMX0FUb1FQRWtxUzhZc1BVZUpoRmRTb0xXNU9mMUhWZDlFRVRqZ0VjOUNKaU5mUzN3ZGdsMEJ3TXdtZGx3TWJjbWdUTkI4OEkwM19oUDdwOTg?oc=5",
-      "date": "2026-12-03T05:47:00+08:00"
+      "title": "標題 : 亞洲股市衝六天後遇考驗 Nvidia國會風暴與聯準會升息疑慮冷卻多頭 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1E2cDUxVXhBZ1lrZVdpUnVqN1VqdkR1MjQ1YmltMXFRNk11MThsMGY3aUNDTXlPWURfaG80Y21QR2hHLVBrejJ3UFdqZmJVbU5VMmxwZlRQZ2hqQzhSbXl1SmlNZFljLUx3SFVrQTgydGN6a21FNllvcnVLTVNTQmZBa0lVWmhfb2VnMG9B?oc=5",
+      "date": "2026-12-03T14:52:54+08:00"
     },
     {
-      "title": "美國股市：華爾街收盤漲跌不一，Nvidia拖累納指收低 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Zb0ZxNnRjQTRfQ2dwQWRMWEFnaEpsNkpCX0E5OUdHOUJ0RzBqUXpXU09mUTM0Wk5DQUxocFZPaUNpLV91MHQwcUNPTS1TMnFQSm9sQkhkVEplMnVPSXZzVFhzcmdqWUo4RXdyY2VwSElxdi1YVDJr?oc=5",
-      "date": "2026-12-03T05:34:40+08:00"
+      "title": "Nvidia背書 31億美元AI晶片聯貸案仍卡關？原因曝光 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xT2tlVUZ4Y1lXeGUzRkJPUUQzZm4xVWYtVGtpUTRuQW9Fdko0ZTBPUWdKNldNdloxMWZLU282TzVuOElwUjRHVVA1aElZN0daanRnR2o5WXNPUlZJa1dRSkZn0gFnQVVfeXFMTWdHOW1aZDFuMG9mVkVhTDlnWDdXVU90b2lKOVlidHhJYTlVNXRLRk5IRHJnSzRDVlZTZ3RMcWZ5SnExT3RkU0lSclZUdjRaU016ZC1SNUlkYjFrRE9ROEhNbENTVTN1TQ?oc=5",
+      "date": "2026-12-03T14:52:30+08:00"
     },
     {
-      "title": "【科技早餐】NVIDIA 攜台積電、鴻海擴大美國 AI 製造！模組化 AI 工廠明年初拚交付 - TechOrange 科技報橘",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjBqaTBVVzdBQ0hVVDdzYTJrVnlVNW0tNDJIWnp0U3B1bWJlUXQ2bGJpZUl6ZXY3NmFsQjdpeGRSdnpsYmlLcGhibl81Mk5YdjN4cE9MSFllcW90bXI3SEVJcjhibkh6SzBTM1NfdW03ekVxOXN5eXlVUUhuNTY3ZHF4UUdyTjg?oc=5",
-      "date": "2026-12-03T05:30:00+08:00"
+      "title": "震撼披露：黃仁勳中國行遭前Megaspeed高層求職 Nvidia內部證詞引爆出口管制與治理疑雲 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUlfNnVLMDZTVlhwdUFHV0RWeHNLVXJCWFMwbFJxeTRyQ0tRSERjRHZRVFB0UVdqamlyRy04cndWeHVHTlU0Y0duM25PTGlqeTRfM0g2N19PTUxuZlZHMmlGdW14dktZYk5hVks3MnBzdV9pYjJsMFU1QUd2QW1pSUNCcFNOZjMybDR0VkJn?oc=5",
+      "date": "2026-12-03T14:48:18+08:00"
     },
     {
-      "title": "Nvidia法務主管赴美國會遭追問 半導體外流問責聲浪升高 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13TnNLSW9uYVZPdFJCaFlGeTVkYkw5QmFxMi1aaEV3WFZfMzVnMzJsSUJ5VHUzeWtId1F4SHZlcmEyWl9teENPTGZFNVQxWDRIQk5RejVfQXl6bk9IVU5DOVc5cEN0ZDZVSE1BMUJVaS1pcmVyZTFxVFdB?oc=5",
-      "date": "2026-12-03T05:25:00+08:00"
+      "title": "晶翔機電 AgileMaster 被列入 NVIDIA Isaac Capture 的可支援裝置 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamNuVWF2bThKUEp3bTB5YmdWcldxTHpPUzJLQU51UExXMG1sMEpMTXNOVUpRVVVLT1p2ZGhLUlVzTmgyT0UtektfcVplMzlkazFrNzB0LVMwYm5INHRVS2FQYUNBTTlTMmRnX0ZNWmxvY2tGcWhHTE9QYU45NG1OOFA1VV91WDV5andoVFRVSjgxZlQ5Q3IxNVBBVUxuMVBYTGdVZHY0ak93WGxEN3JINjh3U28?oc=5",
+      "date": "2026-12-03T14:45:04+08:00"
     },
     {
-      "title": "投資人寧買Uncrustables勝過Nvidia？冷凍三明治熱賣改寫股市估值 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkY2VzM4bHA0WTUwNjcwQk13dFJxOFlSSU9LcHhyQkNhN3FZTDdxY0RnTGxZNFphWm8xTVRCanIzZ2tQb3BkdnZKUE95cnB4UTJKakE3RXJxNFJPUlJxZHZFWmVyNDhLQmhFdnpmdFk4cHRlOXRmd1ZaVXdpbXhwTXIwc0plVThibmxpTUR3?oc=5",
-      "date": "2026-12-03T05:09:36+08:00"
+      "title": "微軟 DirectX 12 Shader Model 6.10 正式推出！讓 AMD、Intel、NVIDIA 共用神經渲染 - UNIKO's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53R0RYeVJNM1ZDVWNhZm5paWo5U0VLeEZSYnpwR1NsVUlmcDFMa0o1dWhEVFdNWDA1X0JfUHQyUUVQSk9PaHVfMExFRFRDaFJSdXczRU5BRW43eS1nLUo4bGFmTENsNVUxNWlUZWVxRlNHZ0xSRy1JdnNxaw?oc=5",
+      "date": "2026-12-03T14:35:12+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T05:59:36.143779+08:00"
+  "updatedAt": "2026-12-03T15:01:33.465384+08:00"
 }

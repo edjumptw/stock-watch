@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 1125.0,
-  "change": -40.0,
-  "changePct": -3.4335,
-  "volume": 14976915,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-03T00:00:00+08:00",
+  "close": 1235.0,
+  "change": 110.0,
+  "changePct": 9.7778,
+  "volume": 21076866,
   "bias": "中性",
-  "performance20": -7.79,
-  "volumeRatio": 0.73,
+  "performance20": 9.29,
+  "volumeRatio": 1.06,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1118.0,
+        "price": 1123.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1514.9167,
+        "price": 1505.0833,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7346
+    "volumeRatio": 1.059
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.79%。",
-    "本日成交量為前 20 日均量的 0.73 倍，量能較平淡。",
-    "RSI(14) 為 42.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.29%。",
+    "本日成交量為前 20 日均量的 1.06 倍，量能接近平常。",
+    "RSI(14) 為 50.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1181,43 @@
       "ma5": 1140.0,
       "ma20": 1118.0,
       "ma60": 1514.9167
+    },
+    {
+      "date": "2026-12-03",
+      "close": 1235.0,
+      "volume": 21076866,
+      "rsi": 50.89,
+      "ma5": 1163.0,
+      "ma20": 1123.25,
+      "ma60": 1505.0833
     }
   ],
   "news": [
     {
-      "title": "2308 台達電- 這是舊文還是新聞- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05WTd4WkRWblRiem5tbV9CS3hSdlRvN0V6RGdNR2dFMWFEV2FZcHl4SFJpZ0NRYWd6aVJUR3p3bzQ0UFBGTjRJRVJGSGxMMFJ1eTFuT3JQOWs?oc=5",
-      "date": "2026-12-03T05:32:32+08:00"
+      "title": "鄭安：泰國作為集團第二隻腳 持續擴大泰達電研發布局厚植競爭力 - 放言Fount Media",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4b0JaeWhXUGRHN0ozbGthcHJVWUNhZkNQMjRzTFlvajFCZkUwWVFFOG5FUGc4MWhsUndmNXJHNVEyTi0xd1V3RkFYbnJMYlVzY2c?oc=5",
+      "date": "2026-12-03T14:47:29+08:00"
     },
     {
-      "title": "台達電Q4營收拚季增1成 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3RDFiaUJzVkZUVkRROWU1SmFIeEhmSkp6Yi11REFIeWtUQW50YnhENE9wU1F1c0o0bXUyWC05QzhfNnNkeU1vUzE1OGhVSFdlZWRGenZlalRCX3BHOHFia2I5SUdmQUhLVDNB?oc=5",
-      "date": "2026-12-03T04:10:00+08:00"
+      "title": "台達電領軍漲停！美系外資看好AI伺服器布局 電源族群5檔亮燈 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yODhfaWRrcEh6b19EcjhFbGNsWjNlVXdISTlNMDJZMndCZ3RrZkowX0tEeHBxUV9zYTBNQ3NsS05OOGJCeGFxaXRmdHpyS2U4MWfSAVBBVV95cUxQYVo2VUpKbDhNdXNmWERyWjdHRjZyYlF4Y0ZjeGtyMF9uZ240cF9weFJPbTVZOVRDMTBmTUtOc21uRDlESm9wU2tsVndvd2N0bg?oc=5",
+      "date": "2026-12-03T14:43:00+08:00"
     },
     {
-      "title": "能源高峰論壇／台達電李立仁：AI賦能加速減碳落地| 財經焦點| 產經 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XWnMxb3RDampVbmRSdEVRc1JqS2M1amx4UVljRHpqQWZaYnZKQVlhWVlTU1FlNGJDY3NsSUttSGQxc2YzRjhSV1FPZWJpVWZ3?oc=5",
-      "date": "2026-12-03T03:39:46+08:00"
+      "title": "盤後分析：台股開低走高收漲1.92%，台達電、被動元件與矽光子掀漲停潮 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeGlwcXE2OFdvTGw0SEhndHBCSW94a2pVcFhRal9iMllnYzQtRjBKSDBZam1iMnRZbEZ0cFRjUFhJUUlRUXZEbWx4LUIzU0pvcnpwb3B0UE5JdlI2RWdRT2FzRzg1QzBBcFo3dm5OZ1ZIam9hQm5XTWhOSXlCNDhDeFFaUU9YT2Rs?oc=5",
+      "date": "2026-12-03T14:43:00+08:00"
     },
     {
-      "title": "亞馬遜年會後 ASIC台廠24檔概念股 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TVlh2T0l6a0FqNHM2VjcwWmNsMEpQb2N6NWFEUWt0cHRhSmVyT1ZpVGxoNlBUN2JSOE1HNVNjdkpQaWcyZzhmX9IBTEFVX3lxTE9md3RyNnRZVEdxU3RMemhZZjVrXzVuSDBmNHdNNDlKV0dFTi1zMnhUTHRPcEU1ZWV3d01aaVpnRGdqY3F5M3NxSmdkMUg?oc=5",
-      "date": "2026-12-03T03:00:00+08:00"
+      "title": "台達電漲停原因曝光！AI電源散熱引爆行情，高階玻纖布恐缺貨到2028年，富喬、台玻同步噴出！｜口袋日報｜2026.12.03 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GTHRyeFk0blVFcXNPRnpySHRJUHNuV3NEOTlrNks3Y29qM3lGbGwtMHVhOXRYUjNZdXBPbF96dVNKNEx3NW4zSmVrS0JBUjhjYzNkaWRhM2NDcG5CYjJVdQ?oc=5",
+      "date": "2026-12-03T14:36:20+08:00"
     },
     {
-      "title": "【1202台股盤後】台股上下震盪逾1,700點收黑！投信連續第7天買超，投本比聚焦【中砂】、【昇達科】、【全新】 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxOWEF4ejBuZDI4aVJZNWdFLWVxTVo4LWpRT1ZCRVlkbXVyQXVvOVFUU2JsM1N1VTdXZ1gtOWNxcFRYNGRYZ3pXVHBfMTBvWHMxeDA3YXRtNjFXU1BRQmMyWnRKenZhckVCM1hZc003Z0xLbUxrcGZRQXlrUmdVeGhzMDVQUnBZNmdGc2ZHTktQZjN1OVE1ZXEtRkNRS0c1U0prTkxhSVhGQzlrczl2ZXRlclpDcXRNb09Kbnhra055Q2lNWFZSV1J5TjVuRzdhZmlMRDZMNjFYeGpROFBxZmdpUEJrb3J4MmhEU1dOOXcwd19MaXMwSWJOeHhUUmJrU1FjZ0lHQUY3eUZveGI2ZU1vTmFDbUlES3VOWjJ2T1owaVBadllvMjI1WmUwbmFrY1BzdmdnUXFlaWVpTW15R0diVnp1b0pXLXlYMWtGUTJRckZBTnl5cmduQjFzQ0k2d19nU0x4RHdNM252bzJiYjlkaFFBNkFXMk5YV2F3VTVUQ1pTcWhlTE9OTHh5aWV5LUR6QURPR25qTE1BRkJ0SjYwbk8xQS1WR0tWR2hQNFdQbFYzQ0FOR0VGRXdIdThZRXdTOXZXWllCdF9pbFRuTWZyNGI2TnVWd0s5NFhTdzNwT2h6cU4wWUpFcFNXUWRZZ2xINVhFd3lGb3FzMXplSVhtdHVidUw0WnhVeDk3OElVd1FnYTZndmFNMXc0dDNRY2MtajVFTjZlUzhUZjRGSlFvMVpNSjFoOUk?oc=5",
-      "date": "2026-12-02T22:56:45+08:00"
+      "title": "台股由黑翻紅！終場漲791點收復42K 台達電、台光電雙雙漲停 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQdGc0dEtFbEFDendMS2ZMMnpuSnBQaUNSQXRmSHNvQXVtd2lKQnotSmQxMmcxUnktVl9QQ3NoS1NTU2hhcjJoMVFWTFhJa1ZHaTV4QmhEamMwVE1mS2xSajc0THAtSmZ5Q3lPdG9ReE5DLUpjMl95ZnZ3TFozd2N6blBXSjM4T1dOb2FSZ1lNeXNnaWxMbk9QZldYY1M4OFZUS0JqdFQ3eDktVEhoN0RxRDh5TlpPSHZQQTJEak9qcHpTVjYxUWdvcjdaNWN0TUo5RlhvWGF5enBRZWVhS1VuSXBxNlJPQlh0TTUxT3hxRVpKSFh0Y0R4d0pZSlRFbkQ2X0JwT21ZYm5oaHQwNVpUSUlxYm1ZTFRzSXgtYnpEeHVvZDB1d0Q0eF94MjR1Um04NFN2OFdzSXVoenRFbTBXeXZmNlJhU3ZkM1lPd1VBUjNWQkllT1RtbGFIMkNQY1QzT0s0UU1GRQ?oc=5",
+      "date": "2026-12-03T14:27:27+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T05:59:33.584845+08:00"
+  "updatedAt": "2026-12-03T15:01:21.321393+08:00"
 }

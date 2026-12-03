@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 209.5,
-  "change": -5.5,
-  "changePct": -2.5581,
-  "volume": 17742133,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-03T00:00:00+08:00",
+  "close": 230.0,
+  "change": 20.5,
+  "changePct": 9.7852,
+  "volume": 28341734,
   "bias": "中性",
-  "performance20": -7.3,
-  "volumeRatio": 1.01,
+  "performance20": 8.75,
+  "volumeRatio": 1.6,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 208.175,
+        "price": 209.1,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 252.65,
+        "price": 251.35,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.0097
+    "volumeRatio": 1.6
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -7.30%。",
-    "本日成交量為前 20 日均量的 1.01 倍，量能接近平常。",
-    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +8.75%。",
+    "本日成交量為前 20 日均量的 1.60 倍，交易較熱絡。",
+    "RSI(14) 為 54.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -214,7 +214,7 @@
       "date": "2026-06-29",
       "close": 211.5,
       "volume": 21480315,
-      "rsi": 48.55,
+      "rsi": 48.56,
       "ma5": 213.6,
       "ma20": 220.35,
       "ma60": 197.6833
@@ -1181,34 +1181,43 @@
       "ma5": 205.8,
       "ma20": 208.175,
       "ma60": 252.65
+    },
+    {
+      "date": "2026-12-03",
+      "close": 230.0,
+      "volume": 28341734,
+      "rsi": 54.02,
+      "ma5": 212.1,
+      "ma20": 209.1,
+      "ma60": 251.35
     }
   ],
   "news": [
     {
-      "title": "《投信買超9-2》光寶科(5087)、臻鼎KY(5045)、台灣50(4310) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdlRWX2w5MVotLVJUR0dVQ1A1X2dZSzJXa3NkVS1JbWhtMWRRbE4xWFcwSURmbWtGSGJ0enBralI0cTN4anAycnUzSm90X1ZZSzNDOTJfQWdkeWhQUEx2WGtSbEw2NUtORjUtMXl5YVF1a2U0X3NSaUFCNkctUldLUHdjYWU1VVp6?oc=5",
-      "date": "2026-12-02T15:46:00+08:00"
+      "title": "【12:00 即時新聞】光寶科(2301)亮燈漲停，AI電源與雲端動能成盤中焦點 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHBqNjdRNzZxeloyRWZqVS13VEpIcmdhdk5kTDBYcG81bzZRV3JLS2JKcVhQVVYwd0hwcXdzN2xtUmpPZnN0TVBGSlZMNm1jX3A4dUM4SFVnQnR4SGE0c3NHMlZpMktmd29vS1pTX04za0NBYTJRbFVRSkRfRU1DSGM4bWE4ZDNlT3NMMmlR?oc=5",
+      "date": "2026-12-03T12:00:43+08:00"
     },
     {
-      "title": "光寶科:本公司代子公司LITE-ON CHINA HOLDING CO. LTD.公告現金股利除息基準日 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HM1U2ODQzdlpUUzY1bkpGSkwxd0RmR1BsbEhPcndSejZpM25KTFhvTWtZb285cFRrVUdsUzBpQWc5STZGVDB4MG9hb0F4MEE?oc=5",
-      "date": "2026-12-02T15:27:51+08:00"
+      "title": "焦點股》光寶科：先進AI電源點火 帶量大漲 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SQnJuZ3FrZks3aFRyRmNfYnBfX3Y4bmVfMmM4UEo4d2dTUzM5Qm1xR2JUVXVZNk5XNnU4eGw1bHpYTXFsSVdnVmZRSnlEMXNfM1VBZVRhbkRGTHQ2WjRJ0gFkQVVfeXFMTWsxTS1qY29NYTYxb2ZJSUJ0dnJwbWNyUFBpc2hSVlFDNXVKeC1mM3ZxUmMxZ2ppMFA2U0syRlRLRWxaMHNMckVCWnZTSjU4Q1cxVERGc3lzOFNQSDF3c3dWLVlINw?oc=5",
+      "date": "2026-12-03T11:19:18+08:00"
     },
     {
-      "title": "光寶科推單櫃AI推論方案 不等新機房，首案用德州太陽能據點 - 優分析 UAnalyze",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tZE5Ha0xYZ0I3RkZvTzl1R1hCU0k1bjBEWHFEbzdQb21SdkRlTjBqSzJpZnA1M0VHOWsxa0N5LTY2cnpVQmozTVNfeTBZdEtVYndmZHN3?oc=5",
-      "date": "2026-12-02T08:05:23+08:00"
+      "title": "亞馬遜及Google大單加持？光寶科一度衝230元漲停亮燈 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPdkhsV0lQSHB3ejBOTnRJakhkdGQzVE1BWFZ1WjAwTDA1WEZXY0JpWmY4N1BIZFJfbUtneEgwUFZBNWdxY19GLVpyN1pGdkFtMEI1NmczcldQaTl6aHBveGlpU0tJaTJPR0lZTGdpS1d1bWRwR2Q1RFYyMjN4MlVoR3hWZG1tTnJHWkpWa2VsbVBxaHpOVkxRUUcyZXUwTXpvdUhTekZwMzJmdVY5NDdKd3Z0cFQ1Y1l3ZXpTZTNDanktQU16WmVyY1ZVTWVWMWVNU2NsTGVtV3ZPOHp1WGk2NU80YUJRQm93UmJsWkZZVW5SOUZOVnR3UmhWYzEyUGItZldwTG9IV09EajdrQWt6NTdISGdsQTB2UGFmUmY0ZkR5Z0I4Ym9WdTNra2Q4M2VLYk5fY0FOUHNfcmpaaG1tVTZaTDREVFdRd21rX3R3WG5ReWRBeFVV?oc=5",
+      "date": "2026-12-03T11:14:21+08:00"
     },
     {
-      "title": "輝達GTC登場！00952早卡位AI工廠商機！鴻海、緯創、光寶科供應鏈全面備戰 - 觀傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1VFVyQWlfczZjX2ptNE93ZmZMSUFRNjNadXlqZmhzdzg1SnJwWWdqZ0VnR2E0TUQxdDY1cmdLbEladFpvdmh2WlB2RHJySmlYYmZOSTZrTQ?oc=5",
-      "date": "2026-12-01T17:38:16+08:00"
+      "title": "輝達電源供應器概念股大爆發！台達電、光寶科雙攻漲停 康舒3天狂飆29%後逆勢重摔 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQY0NLN2VXNWxyV012OGpFQmU2VExnYUhoWHF6NzYybWp0NThrbmR1ODNWOXNHN04tVDAxQXo0cEJBb1NkOEJKUGxQSmpieFRlQVBmbTVXWGYzVjE0cU1FMVhPTmotRi1TdEY1RGhPUDZWN3BPd0RqLVMtMjhDa3Q3OVJjVVQ4cHA2WmhSS25lQWgyVDF2dDRWRERsZFZwTktmWGwxZEJ4UWthYXhOTkw3NG5iNlJiS3FfczZlNjY5UWFGZjdvWjBrb2RHdDEwMkZzbFdSM1dZeTAtaldlcndnU1RGVTk2SXlwYWtEMks0ZE1SUktLSGtzM2liMzFtTWtWZTV4dTZHZl82QzI5N21FMzVoWlhWbHVWNHNrQzlRbWJPNVBPTko1bGM4OG1UNTBFYkFza1UxWnF0YXVwaHBmTGd1aEs0Y0xjSVFLMVpNcHlWRU12X3J4YXFGdEZyaHNrYkcxTldFRzZxLUlQbUx2YThydTFGZGtzaGNDQ1lqLVlLSlphbFpvempaZXhpQV9JcjJRRDNWcHFiSmV3UE5RcGJNd0ZEMS1McWNsUWlDY1dUdzYzMzE3NjdYTElyakh0NzBSVE5NVzF1eDl2SXN5UGRwRG12YWg5cnBIbzJiSlo0cHk4V3Q0WFlnYWxQM2hz?oc=5",
+      "date": "2026-12-03T10:53:03+08:00"
     },
     {
-      "title": "低軌衛星重回盤面焦點！SpaceX打造衛星群計畫「2檔供應商」超旺 它被法人喊出540元目標價 - FTNN新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jSTk1aGlxQ3l5R1lpRlZSMEpvb0tEWFBydzJjNWZ4RzUtd0hzLU9LV0s0LTVBNGVUcG1fY21DcnhCUW8xVnF1Uk05dw?oc=5",
-      "date": "2026-12-01T16:32:00+08:00"
+      "title": "【12/03 產業即時新聞】碳權族群盤中強彈 7.40%！權值雙雄台達電、光寶科帶頭衝，綠能軟體多點開花 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTRGMnNmTkpHeFVfREk4MDBWTFgzUl9rT1ZPbTM0WmNzNlNISEhBNmozNGFnbjhyT2FkWk90TjhtQmIwZVhEalpCVlJlNnVVSlA5eTBtdjFZbFctTzN5NW96WkJoT3hjZFhNRlFoSzJ3eWg2eG9WemE1OFk0VnJpVzF5bEJrRTBUbnk3bnpB?oc=5",
+      "date": "2026-12-03T09:30:31+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T05:59:34.924077+08:00"
+  "updatedAt": "2026-12-03T15:01:22.676813+08:00"
 }

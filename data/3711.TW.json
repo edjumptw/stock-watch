@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 564.0,
-  "change": -7.0,
-  "changePct": -1.2259,
-  "volume": 20637986,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-03T00:00:00+08:00",
+  "close": 588.0,
+  "change": 24.0,
+  "changePct": 4.2553,
+  "volume": 15908012,
   "bias": "中性",
-  "performance20": -10.05,
-  "volumeRatio": 0.74,
+  "performance20": 2.8,
+  "volumeRatio": 0.58,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 543.4,
+        "price": 544.2,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -40,12 +40,12 @@
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7379
+    "volumeRatio": 0.5797
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -10.05%。",
-    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
-    "RSI(14) 為 49.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +2.80%。",
+    "本日成交量為前 20 日均量的 0.58 倍，量能較平淡。",
+    "RSI(14) 為 52.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1181,28 @@
       "ma5": 544.6,
       "ma20": 543.4,
       "ma60": 628.6
+    },
+    {
+      "date": "2026-12-03",
+      "close": 588.0,
+      "volume": 15908012,
+      "rsi": 52.68,
+      "ma5": 560.0,
+      "ma20": 544.2,
+      "ma60": 628.6
     }
   ],
   "news": [
+    {
+      "title": "日月光投控 3711 2026Q4 CPO說明會重點：2027年CPO營收逾5億美元！何時放量？ - StockFeel 股感",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkFTcTdrVTVDazNITDFud29jcUt4NnhIOGkyR2E4c0hwN1lVNF9aVGZEOW1NaS1qLWJkSEJnUDlOb0tzUl9hM1dTX1Y5STNNMzJNZTJkenE3QS1YcjMtZVBnY1hfNkVVaEhXeWh5SDRYc1N3UDhLajQ2bDVfbkNzTHNMRkFLX2cxNjVSYkdhYUxLaVUzcFVpQ2xzYzU0dmFqU1o5OGlrbURVendfcUR6ZktZMTZDVG9XMFE?oc=5",
+      "date": "2026-12-03T10:56:26+08:00"
+    },
+    {
+      "title": "日月光投控ADR週三收33.96美元，大跌3.88%，折合台幣每股約560.18元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXZ3bnNPZ0xCN0ZyMUszdExJZXotNkJ6ZnEwU29OWlJHOWhqRDVnYVJ2Rklib1NiaDdFR0x2WlZuY1dUVVhKdjFteHcxQzJ3cXlKN0pyWUNyWEhDbkpvZjZkZl9tclc3Z0RhYTNDNmNNMW04cll1aEg2Ym5pRzJSQUI0akdwM2Nx?oc=5",
+      "date": "2026-12-03T08:15:00+08:00"
+    },
     {
       "title": "幣安 12/3 上線聯發科、鴻海、日月光投控永續合約 - 動區動趨",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZVAxdXVFTUVuZHNmRDIwajYyVDNqN09CTFFWaVBidnJNWjR6ZHBnNWxSZ3p3T19pUkp0Y3FSTlBQNDM0aE05S21fdzZZMFZwM1I1LS1SYXlhTHU1WlF2NzJvVERoOGIzYUxVdzNUVUdhVzhmdHh4UG5mQVR1SzFveG0tVkpWd09SN3Z0WFY1U01aS290NFFTQ1VlbS1odW1XdWQzME1feXQ?oc=5",
@@ -1191,24 +1210,14 @@
     },
     {
       "title": "日月光投控：日月光半導體製造6/25~12/2取得供營業用機器設備一批，計約10億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzhHNVVXQU0zazhLMDNGSUhkQV9zWjVEUkdGaTF4NlFnQWhXNUdHRkFoNVItd2JpMEM4NGI2Y3VFYlVNakpaZ1YxdWhmNkFmcDRnQUdpSHBBeExVQ3BEU2VTVlZvZE91QnoxU05NV1V0VnE4eDhzOWYxeF9hMWkwOW9BVzZOcGU5YW9YeENxT3dPQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbHYzcGZtX2xhVWVRbjFnaEYyaHoyaDRxb0w1M1o0YlFtd0d5M3drR2FhTVNyaGlFV094WVhxUXNzM0ltVXBRUjBwMDAxeTh4UFo3b3VGaUtZaldGMllTWWVPQUtqTDhkT2FRcEdDMVlOdGs4WDlMYTZBdFpSWnFEYi1CWFR2NTlJUkE3LVdYWUk5MHhLLWFnSTBxamQ?oc=5",
       "date": "2026-12-02T21:06:12+08:00"
     },
     {
       "title": "币安合约将上线联发科、鸿海、日月光投控TradFi永续合约 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40cXI4SHZlRzZvalNLQnk1V1A4RlpyakxfTWdrVW1sYmp4WFJVX1dYZUNyUktvM21NYVV1RDQxYjJTZDdWdFFWTWpIWENQQ2pwOWlVSE80M3Z6aVB0N2F2YjlXU0lCUQ?oc=5",
       "date": "2026-12-02T17:35:37+08:00"
-    },
-    {
-      "title": "日月光投控ADR週二收35.33美元，大漲6.19%，折合台幣每股約581.93元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2tjQWNWYWxhMkFuS0dGRVRPU1RENm8tczd2NDBxRkpzQ2I0WkdsMnloRlY3YlZBWUQ1Mlo0NjFlRFEtUmJyZVg4cUNHWUd3dFlZbjhGc2c1UjlTODFiWGNZQjRBcExydzIyNkN1QTBzUkRUOEtpMGktbU1OQVZ4YkRYc3ZENTlD?oc=5",
-      "date": "2026-12-02T08:15:00+08:00"
-    },
-    {
-      "title": "3711 日月光投控- 高檔震盪別自己嚇自己，明天這幾道防線很關鍵！ - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42d3dUUUo5bTYyTkhPbjVGM2lmNW93SzNsZktidFBSd1NKYk44enNXSjY2ek9BLVQyZlhJUXNXVFI1bFloTG5ubmZoZ000aDF6dFBLVTdCQXQ?oc=5",
-      "date": "2026-12-02T04:56:04+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T05:59:35.453873+08:00"
+  "updatedAt": "2026-12-03T15:01:23.384612+08:00"
 }
