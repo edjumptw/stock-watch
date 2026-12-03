@@ -9,7 +9,7 @@
   "close": 151.72000122070312,
   "change": -4.95,
   "changePct": -3.1595,
-  "volume": 204356000,
+  "volume": 206435700,
   "bias": "偏弱",
   "performance20": -26.6,
   "volumeRatio": 0.56,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5556
+    "volumeRatio": 0.5613
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -26.60%。",
@@ -45,19 +45,6 @@
     "RSI(14) 為 39.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "source": "Yahoo Finance",
-      "open": 227.18,
-      "high": 232.28,
-      "low": 221.35,
-      "date": "2026-06-02",
-      "close": 222.82,
-      "volume": 193362900,
-      "rsi": 58.79,
-      "ma5": 217.034,
-      "ma20": 217.9705,
-      "ma60": 197.9502
-    },
     {
       "source": "Yahoo Finance",
       "open": 221.72,
@@ -1703,7 +1690,7 @@
       "low": 149.22,
       "date": "2026-12-02",
       "close": 151.72,
-      "volume": 204356000,
+      "volume": 206435700,
       "rsi": 39.7,
       "ma5": 152.146,
       "ma20": 161.6965,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "末日博士羅比尼：AI 不是泡沫 NVIDIA 醜聞對美 AI 產業利大於弊 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOZlAyQWNPTzEwSmxIXzhlYXFNR2hPaDU4UFZpZHZoTlFZNXc1SGFOWi1zUGFmRE1wX2tId2s5cDhvTlh6NnpfSWZHdTQ?oc=5",
-      "date": "2026-12-03T22:41:08+08:00"
+      "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2dtZlRDTjJjbzlkdzBpV1lSNENBeVU2eVZiVzZiRGV3S01nQTJqM19MRzk1N19wNC01d011OUZQRF9LTmJXZVhLZE1zSnF2ZDQ1c0dVZTVkSExXaHZ2MUoxNE5UQnBrYXNvMHlCMjVJU3lUXzNUM3R2Q2M2Zl9lMWZVYzRudkRGWEJxU2xNNllqb2U2UGVGa0s5dXdTbkxMQ0E?oc=5",
+      "date": "2026-12-04T05:00:29+08:00"
     },
     {
-      "title": "末日博士羅比尼：AI不是泡沫 NVIDIA醜聞對美AI產業利大於弊 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50WmZVcjFOai1vR1ozR3ktREMwNkx0V2JQdG5rYXlEVnhhcnUtUzdaZVA1aGJEWDl0cEpmYnhnOV83Vy1CODc3bGdJM0Y?oc=5",
-      "date": "2026-12-03T22:30:12+08:00"
+      "title": "GPU 泡沫還沒破？從 Nvidia 風暴看 AI 算力金融化與量子安全狂潮 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMTN1Z09DZ2otbXJTU2ZmcGFWbktOc2lKZHVtZTBMWGh2YlRGX1VjSTl0R04yNUJnOTJmR0NFOElHd2l5ek41UWtsZUdQZkRkYlhjSVdXUmN0dFNJc3lheUZCS3dwSWxuc2dScEMxYlYyelVvQ3dYeERQbTQ3NkhjdzNKY3hTbU8wU1BQcGJn?oc=5",
+      "date": "2026-12-04T05:00:26+08:00"
     },
     {
-      "title": "《晶片戰爭》作者米勒：NVIDIA 醜聞重創大陸 AI 產業 落後美國的差距必將擴大 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44SU9rNlAwT0tvUm5FYV9kS20zTGpjWm8yOFdMX1Y3VVVyZzBHNnZOSDF4eEIxRGxQeHVIZmF6YUdlN1d3QVhQSUotTXg?oc=5",
-      "date": "2026-12-03T22:15:13+08:00"
+      "title": "Nvidia法律總顧問作供 指黃樂欲入公司中國團隊 - 20261204 - 國際 - 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQVVU3d25LV19yZkp4N0tScmtYbXhZUVAwUzQ1WFI4dFhudnhOY2NjRjJoRFAwQmlpQmxveU54LWFhVjRyQl9ZZE40eGVVUXA2enJBYTNfdUFZOVhHWmF5SXM0ekFrNHdJQ05XaTN3a3dYLUZUSGZrYzYtYWZaR19YZW5leTZTeGtZZi1wbDRVZ0s2ckFBY3Q1a05lMnFyend2b1B6NG94M081Y1lvZGF4d180RkJhbGF2QmdQbEJKVXlvOTRxNnNKdktVMGdobDJ3dldTUE0xX3h5U2tCRjZkUUVaalpOU093NTVkaUJCd3ZxRlZMaEs2ZlZGazRldzlsUWxqVmxJSzVvby15RmxDemtyUHFSQVd2UF9TNW8zeWNQTXVvZnpKbFRVUUFfOVlna1JHWWJWcXNGYkRqRHpSbk0zVmpWbHQzRlY5cE5sQ3Z6S3V3Rl9RT0c3U210cXNTbkxoODdqTmQyNWFxdGRpUw?oc=5",
+      "date": "2026-12-04T04:30:00+08:00"
     },
     {
-      "title": "《晶片戰爭》作者米勒：NVIDIA 醜聞重創大陸 AI 產業 落後美國的差距必將擴大 | 外媒解析 | 國際 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WUmx1ZW1jUmVPelFfVWdUMElqQmJjWG1udVY3MHJhdzY5anZyck85RWZsR0lwV2ZpOEFKNE1hbHdCOWhBY1JLMXg5ZldqVG1fQ2ZfS19sSGlHYmJ0?oc=5",
-      "date": "2026-12-03T22:00:47+08:00"
+      "title": "洛克威爾與NVIDIA展示工廠自動化離線AI代理技術 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OOXJ0WGVIMXpPQzIyMVFEeloxWHlKMURTbzlCcmN3NHdWMlRURFVXMEx5WVVSRkhjc3FSRVFUWl9JU010MXR1T3VGWkhNSF9MV0l3clZVM3Y4ZEF5NVQtMFlHZWhKQ1BkSERZbFBuc2k?oc=5",
+      "date": "2026-12-04T03:57:43+08:00"
     },
     {
-      "title": "NVIDIA推出Nemotron 4 Super與Nemotron 3.5 Decision開放模型 為企業與各產業推動前沿AI - Zeek玩家誌",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95SzBuTXc2bDJRdkVVU3BVLTQwY09tS1dlcmVlY2xsMEFVMWJvSlFlNHI0ekFxM2NzTHIyWnlKdFFmVDR1dm5iX2I1cVNsX3c3TVE?oc=5",
-      "date": "2026-12-03T21:50:13+08:00"
+      "title": "參議員逼問黃仁勳爆地緣疑雲、加密警報引爆資安股 Nvidia下挫、AMD與Micron大彈升 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3hiT1pkOU84VDlyblBob0ZDMFExdE45TXgwRURtOFVoZUdnaVRuTkp4aVR3bWE3ZmtYWFJvRllfNEk0V0lJLTNNWGVBdzJHaHZQRjFtVHAyb0FNSEw3ZDhhb3ViY0ZtOHRiNG4wM0t4akRMQ2VTVlpma29vODJaYTk2ODNXWUp6Mzc2ME9n?oc=5",
+      "date": "2026-12-04T03:38:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T23:08:05.805831+08:00"
+  "updatedAt": "2026-12-04T05:12:16.281093+08:00"
 }

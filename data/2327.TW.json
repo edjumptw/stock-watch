@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 399.5,
-  "change": 25.5,
-  "changePct": 6.8182,
-  "volume": 41568741,
+  "date": "2026-12-02",
+  "dateTaipei": "2026-12-02T00:00:00+08:00",
+  "close": 374.0,
+  "change": -13.0,
+  "changePct": -3.3592,
+  "volume": 43420990,
   "bias": "中性",
-  "performance20": -1.24,
-  "volumeRatio": 0.9,
+  "performance20": -16.7,
+  "volumeRatio": 0.94,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-02",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 366.325,
+        "price": 366.575,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,27 +36,18 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 492.1917,
+        "price": 494.9,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9006
+    "volumeRatio": 0.9357
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -1.24%。",
-    "本日成交量為前 20 日均量的 0.90 倍，量能接近平常。",
-    "RSI(14) 為 49.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -16.70%。",
+    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
+    "RSI(14) 為 45.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-02",
-      "close": 846.0,
-      "volume": 21640270,
-      "rsi": 89.83,
-      "ma5": 763.4,
-      "ma20": 556.75,
-      "ma60": 375.375
-    },
     {
       "date": "2026-06-03",
       "close": 820.0,
@@ -1181,18 +1172,19 @@
       "ma5": 363.5,
       "ma20": 366.575,
       "ma60": 494.9
-    },
-    {
-      "date": "2026-12-03",
-      "close": 399.5,
-      "volume": 41568741,
-      "rsi": 49.79,
-      "ma5": 375.5,
-      "ma20": 366.325,
-      "ma60": 492.1917
     }
   ],
   "news": [
+    {
+      "title": "熱門股／MLCC有望轉賣方市場！華新科、禾伸堂等漲停 國巨*拚站回400元 - 非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lOG03bTFHajVEeVplNmpUOERUWElrU1luUzF3M0lSQmw5Nnk4bUFRN1FudU5IVl81aWhKVHd1XzgtRGdRaW5FWEV4NGxhVUcxRndGSFpFb3VtVmtfYmFWNHloNmppR3JRM24tOVVnRW4?oc=5",
+      "date": "2026-12-04T00:53:20+08:00"
+    },
+    {
+      "title": "2327 國巨* - 夜盤拉回 被動 美光📈明天噴✅💯💕💕 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCQnhxTEdYM3Y5U2x0anJ5QTloVDlLSU1Zd0VVSXpVeWpOOUVveGVuN2tjemZqWFpVdkFlNHFMNGdDRGJBaGg0MmlNUTFjZlF6b3pld0tVaDc?oc=5",
+      "date": "2026-12-03T22:39:09+08:00"
+    },
     {
       "title": "1802 台玻- 🥰週五台玻敬鵬富喬國巨華通南亞元晶兆赫穩懋燿華聯茂東台京元- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yckdJbktnTUVMb0djUlR4Z0RUOWJPRWNXTG1lNU81cDBTajg2M2prZUd2c0ZnZERqWnQ5SS1JWHNWcE40U1VqNjVHN0dpOUtPTm9uMjR0bFE?oc=5",
@@ -1204,20 +1196,10 @@
       "date": "2026-12-03T18:04:24+08:00"
     },
     {
-      "title": "1802 台玻- 🥰籌碼火熱股；台玻敬鵬富喬國巨華通南亞元晶兆赫穩懋燿華京元- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfT2pIV0Mzc0J5U1RpRWlvbks4M3p2ZWxRM1lhbmNUWUxOTW9IWlpONXFPT280UDJGU3RuOU9YdUVPU0tCcF9GZndJZTA2VjFtQnBzSG1sa24?oc=5",
-      "date": "2026-12-03T13:51:28+08:00"
-    },
-    {
-      "title": "【即時新聞】MLCC預期漲價確立賣方市場，國巨*盤中大漲逾5%逼近400元！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON0t4bWJwOFJvVlYtMV9qSzNyRWw2LVQxUEdYQjdvOXNzRWZqQXpVM21JSEZyMy1FWDVscFNLaFIyeVdnNnhGTmYtNWZvYk81WXBrNndwSDBIZTh5dUZ5SXdSTXhXZmpvczlNRHpKbVdfWjlBR2lWY2F6QjlqQnNuWUJCeF9FaGgxOVBtMnBfaVM?oc=5",
-      "date": "2026-12-03T12:56:25+08:00"
-    },
-    {
-      "title": "熱門股／MLCC有望轉賣方市場！華新科、禾伸堂等漲停 國巨*拚站回400元 - 非凡新聞台",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10NjNEN2NmYTdHZ2E1TnVGdUxiSHd1eDhoYmZYeXV2YzI3cy1UNjFDSkhkMlhSbzNGTmdQS3JuZGtWNEZiUkxFZnV6N1RCR0dOa3hFQ2RqaUNEMXVMLVdsYg?oc=5",
-      "date": "2026-12-03T12:23:47+08:00"
+      "title": "MLCC爆大缺貨！三星拒降價法人看旺台廠…華新科、禾伸堂雙亮燈「龍頭」噴6% 網嗨：好誘人 - FTNN新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13UnVoZ1RISXFKd3pzSmhPUUJHLXl0WlptYm8zcDhlOTRxQkl6SlF2Sy0yTzBlc3VrNFNLWEIzT2JYMkNOODc5Ym1EMA?oc=5",
+      "date": "2026-12-03T17:46:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T20:03:30.194662+08:00"
+  "updatedAt": "2026-12-04T05:12:13.130130+08:00"
 }

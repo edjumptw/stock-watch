@@ -9,7 +9,7 @@
   "close": 424.5899963378906,
   "change": 0.13,
   "changePct": 0.0306,
-  "volume": 25984900,
+  "volume": 26108400,
   "bias": "偏強",
   "performance20": 6.55,
   "volumeRatio": 0.73,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.73
+    "volumeRatio": 0.7335
   },
   "commentary": [
     "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +6.55%。",
@@ -45,19 +45,6 @@
     "RSI(14) 為 62.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "source": "Yahoo Finance",
-      "open": 418.22,
-      "high": 424.42,
-      "low": 413.65,
-      "date": "2026-06-02",
-      "close": 423.74,
-      "volume": 37596000,
-      "rsi": 53.59,
-      "ma5": 431.574,
-      "ma20": 424.209,
-      "ma60": 393.4822
-    },
     {
       "source": "Yahoo Finance",
       "open": 418.7,
@@ -1703,7 +1690,7 @@
       "low": 415.43,
       "date": "2026-12-02",
       "close": 424.59,
-      "volume": 25984900,
+      "volume": 26108400,
       "rsi": 62.66,
       "ma5": 408.584,
       "ma20": 385.015,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "特斯拉11月在德國的註冊量同比增長257% - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdkNObXprSEhzdWdva3V2b2pDZjhHOE9zMjMtNnhBS3lHMXpscUF6TVRrMXB6ODlDdlNOVW1yLW0yNHEwY3hkUEkwVFFfU2ZKdHdtTTRpQ2h0M05sbWoyWWR4NUotckZRVlBJc2R0YVpPOGI4ZlY0MS1zaHYyOEhqWDUtSENyTkdsS3pYa0RvNDFtNWk5LVF1aWhsLUppUGFiLWc?oc=5",
-      "date": "2026-12-03T19:46:36+08:00"
+      "title": "Dow Jones Top Company Headlines at 3 PM ET: Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzB1di1aUkdXNmVvWFVVMkpES29NUm1UMGluNmREV2lTUmxSN0hTRWlpT3UyOS1uWDhrTnZkSGxDYUhrWkR6VTZ5NEpzNlZoN1dOYmtqeC1kemhhZnh2bTVqcGZmbGEzSUxWM183MDMwRV9XX1VvTGlXb2IzbnpXTV9sdE9xQlhINVFybDNpWmkwNHVSUGM3X0ZUTWRtdw?oc=5",
+      "date": "2026-12-04T04:00:00+08:00"
     },
     {
-      "title": "記憶體頻寬持續卡關！特斯拉傳取消車用 AI4.5 晶片，可能以 AI5 / AI6 補位 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHBzYUQ5bmY0T1pZNldMcEI2Zkx0ME9NMElJOU9mWlpXRERncmQyamVNN3NiQkhVVjBpVjAtOHVuUFpSeGROYk1qOVBUM0p3NGd1YmNTcnNpV1RyaTZ2MExJR0pnSWxxTzlOM25tWndpRjNrdXplc0xiTUJ0UVZCNHU2cENTRllOR001cA?oc=5",
-      "date": "2026-12-03T18:05:05+08:00"
+      "title": "Tesla Reportedly Accelerates Merger Talks with SpaceX, Aiming to Announce Deal Before Christmas - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGhvbXpmRnl4ZFR1eGtDR2N0MDRyMkJ2R2dyVmtTaXcxVHRUQUQwcFZ6UmxtbUdHeTRVR0FlMi1VeGUxbXo4VWVOTUhnMEN4WHJ3MDZRby1XRndRbEE2d3E3cUQ4Wno3dmZDMktTOTMwSmdLMXBEMXAxYkVDeHRwZTRJZnBsT1FSbmEyU2lkRldUSHZTdkswbmU1STJ1bVJaZU1jNU53UFlBM2FEckNPeURMWGcxdw?oc=5",
+      "date": "2026-12-04T03:39:58+08:00"
     },
     {
-      "title": "【AI+芯片】Spacex與Tesla合組芯片廠Terafab據報向ASML訂購100部EUV光刻機訂單規模或達400億美元 - 香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNdDMyODA0Sl9SbGF1SlRxdTl5S0JkYjF5VjVWc0NiRnlrWUhrLXJNemVJX1VaWEV5X3dtNUYzUS1SbHYzV0k2Z1g0S0V6NU1McnNrLS05SzFfMmtucFVHUTZ1UFFwQkw3RmlxVTRXcEllOG5hQ1VEWW5TT1FjVEJ2LUdSVl9JLW1LYzFKTGVQNTNNMzhHdVZQek5hdHNCQzhFcVowdWY2R0hySUUzODZpSXlZTFEySmxTWkczTEpHU2NfSjYxVWVzZzZtaUQ4SjQ3M1JFUjZKdDdzcFdaeGYwcDA5a2xsTElIdG1FUWl1OVV2ZXY1MkxMdUdFVTFZdEd0TTJMR2RZS1I0dmRQZHZFRFItVXFQWnM3ekR1WW1pZ3R6b184NHNPelN4a0FELUhEdzQ2SmlqT3ZzQURsVUZOVGU4WFNQZDZrVFN1RDVOWkVXS3ptOGlVNkxPdngzSnY2VVc2SUR2WjdxcVRHVjgydHI2cFZWdm1DMDJYTG5JOGFoNXdxSWV2NF9XTGY5aUtWbzNELWNuU2VLbHhPeTFBSWh5b3FGNVRwQlRiYmUxNENsTzFWcFR4Wi1ZcTRRX3pkV0Z3Z3V6cVJ2Z3N1bEtXTzhxMXJfOWNKaWc?oc=5",
-      "date": "2026-12-03T15:35:30+08:00"
+      "title": "【TSLA】傳馬斯克叫停新一代汽車AI芯片 須重新部署特斯拉硬件發展計劃 - 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNaEl4RXBLaVU2cUtWX3ZjcVNTdTgzQlFSc1NOZkJkN19wbnFuTkdpUkFvWFRkQ2M0TFRKbjY5UmoxUmZDLWNoaUJYUnAtME0wZzhjV0pFRDlWamRSeGs4ekQzdDZ3Ql8xQ3hVRkRQMGdaU2NmODFDQXpNWmVfU0VjejJDTjJjdkV2aDhJRF9KVXc1MTVnNEkwbFNzLWRweU42d0JOWkZXcnhLZmZKNG5vejVVOXhwSjlqa0NPZ1luNUJoeFVGeWpmZVZ0VmU2VWVHWWEzaHlxdXpVUjVabVZQN0pxVlZrSVpHUnFpRmUxNEhkaXFhcS1FOGZUaGdsTm1pUzVTOWo5NC11LVlITG4yaTI3bEgyVlpKaUJDVUlDNmZ2cXdTWUNHUERoT0IyRjE5LXdZeFZ0WGYxVGd4X2NiUWhCNnU4aVh0Y3pnUFZVa2JjUkg5dktsTFFOU3hieXhoZWlKVGJtY0J3UVlZZ3hsa1B0aEExZXRUUGJBSFZtRVpQNUI2MC1LcDRIWkRQcGZuTURldFlQUk5rQ3hPNGtsRGxaUVRteEJJa2hzcmRBNGdtNGx1VjlEbzVPcWN5MlhzUXQ1ZElvOEFrQTF0RUE?oc=5",
+      "date": "2026-12-04T03:33:30+08:00"
     },
     {
-      "title": "長者高度依賴特斯拉自動駕駛日增 安全數據未公開 專家質疑 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CbXI0WV9xUWJHcFhESmZIWDBfX3IzdHNETGo5MDJ4dlhHdXBLSl82Mm85R3hPTGdaSlVWTDVFdGtZcWxGaVRDS1VzckQ5eEJlVzJMX0RwVGVYemxxZjV6NWtB0gFnQVVfeXFMTXRmZVFPVVI1ZkxpQUhMTlRVLXk2bjRuREpoS2RnMjJRRVlOT3ZDUVlkcU03Z2hDTHh4Z3BKRGtzaVA5U185LWhfSjdFT2swTTNHdDgzRTBHb2dCb21fLXdBNkZyeDcxWQ?oc=5",
-      "date": "2026-12-03T14:15:00+08:00"
+      "title": "特斯拉遭加州法官認定歧視黑人！恐面臨數百萬美元賠償 | 民視新聞網 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oNzI2LVl2YndiQkVNdUlmTG8wMkhqVldtQlV3bUhOdXZlejhqaXpjYU9wVGdVbGJScExUMi1DRF8wcTVxYkNuTGZobzliSUtMMG9kRjNn?oc=5",
+      "date": "2026-12-04T03:08:49+08:00"
     },
     {
-      "title": "特斯拉 Robotaxi 自駕里程突破 1,000 萬英里！Cybercab 進軍邁阿密、奧斯汀服務區再擴大 - electrify.tw",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JRnJxeWhLSHRXVUIwelljVTI5Q3B5RFByS0M2aHMzMU12SUpDcUVZZThHb3VPU3ByLVJtSXNvTFVTOXVlbWxVbk5Qa0E2MlZQTzJHVkVrUFdocWQyWS12M19KSWhhTFpxYml2R2Vna3dzZw?oc=5",
-      "date": "2026-12-03T13:24:57+08:00"
+      "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab -- WSJ - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWnFpVDRJRFQxdWRxZkozX3pGZGFMNXpJNjlhOHdFNEp2djFsZ19FY2JsUklfd3ZOTUphWW5Ndm5rdUJ4R1pQTkhqTkNGOEI2NjFwZGQ0dDM5SktISEZ5czdtYmxSd3lBeF9RdjU0dzhuOGlrUVFxX2ppRlc0RVA1aXVpeHMxZ2FySFNiWUVITWZBcUx0TnJLeF9TZTZYQQ?oc=5",
+      "date": "2026-12-04T02:43:08+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T20:03:38.139292+08:00"
+  "updatedAt": "2026-12-04T05:12:20.258970+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 2315.0,
-  "change": 5.0,
-  "changePct": 0.2165,
-  "volume": 24796753,
+  "date": "2026-12-02",
+  "dateTaipei": "2026-12-02T00:00:00+08:00",
+  "close": 2310.0,
+  "change": 30.0,
+  "changePct": 1.3158,
+  "volume": 28001046,
   "bias": "中性",
-  "performance20": 3.35,
-  "volumeRatio": 0.54,
+  "performance20": 2.21,
+  "volumeRatio": 0.6,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-02",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2216.0,
+        "price": 2212.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2365.1667,
+        "price": 2366.75,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,23 +40,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5372
+    "volumeRatio": 0.5953
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +3.35%。",
-    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
-    "RSI(14) 為 54.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +2.21%。",
+    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
+    "RSI(14) 為 54.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-02",
-      "close": 2380.0,
-      "volume": 29610654,
-      "rsi": 66.61,
-      "ma5": 2337.0,
-      "ma20": 2273.75,
-      "ma60": 2067.8333
-    },
     {
       "date": "2026-06-03",
       "close": 2425.0,
@@ -1181,43 +1172,34 @@
       "ma5": 2239.0,
       "ma20": 2212.25,
       "ma60": 2366.75
-    },
-    {
-      "date": "2026-12-03",
-      "close": 2315.0,
-      "volume": 24796753,
-      "rsi": 54.37,
-      "ma5": 2273.0,
-      "ma20": 2216.0,
-      "ma60": 2365.1667
     }
   ],
   "news": [
     {
-      "title": "台積電2,650億美元投資引爆科技經濟鳳凰城房地產迎來成長契機- 上市櫃 - 旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Td0UzdGpwYmlMcHlCNXlqUG95d2FHSmNncHdOajI3eFNyVnBQUmJFNEltVDdMWjBsSmUwbFM1blpVTWxMZ0FZNDYwQTFaN3lJQjExUU13bFhuSXRtRmdLMmc3UVAza21Cb1E?oc=5",
-      "date": "2026-12-03T21:40:36+08:00"
+      "title": "台積電與日月光採用印能科技（7734）設備，對其競爭門檻有何... - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HS2dZMVM0R2hGc1FVNVNPbGkyZzdiWkVwRHRpeXJuZkpBRERsbm9vbFRQbktzR0w5bjNCaFBlbTRoYlRQM20zM1RvOE9hdmt2RHpJRnBZcDk4U3QxUVBkOVlMSGVhYzYySnBhQU5XNEFwUjhfUktKQVlSbw?oc=5",
+      "date": "2026-12-04T05:00:43+08:00"
     },
     {
-      "title": "2330 台積電 - 法人一日賣超金額排行榜- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sTGF5djJFQW5HS3M2RzQ2QUVHWHJkdFhEQjNEbXlVbkZEdW1vQ2ltRDNVM2tBcmcwQXRReUdHM09iWDJ5SWtMQlhEcUNhUld4MEdDUkM1dkU?oc=5",
-      "date": "2026-12-03T21:31:26+08:00"
+      "title": "2330 台積電 - 政院放行！台積衝刺先進製程龍科廠用地有譜- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwZmtENjhBTlNDQndTcGxud3VGaXllU1pDeDNCNkRYTWZLcHB0VHVURFdxSENjSWRxd0ZleVBlNlpjeVlzZnpfQ0wyd0R3U2VEVk9pUzl1SGs?oc=5",
+      "date": "2026-12-04T03:08:41+08:00"
     },
     {
-      "title": "2330 台積電 - 行政院核定龍科三期計畫張善政：可望帶動龍潭、平鎮、楊梅發展- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Qb19hY2s4bEVsbGY4OHRWZDlKODJwTks1WWNVWGRwRUJXTFdpdU5Td0lWRTA1cDJzRFk5LUlvMC1wSU1Ya1QyYl96emVSY19YWHFMOUQwQ2Q?oc=5",
-      "date": "2026-12-03T21:25:17+08:00"
+      "title": "249元搶兩用背袋再抽台積電！萊爾富羊年福袋6項好物超回本，跨店換飲料零食|生活 - WalkerLand 窩客島",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13M3J1eF80ZFVJcUVfbm9oVmZWUTYydjF1TVF4d3c4aE5oblFSUnNMTU50ZTRlZzhrNVN2TTdycWJpTDNpSjIxT1pPazFnbkM1RTdDbnlPN1QtZTJDdUE?oc=5",
+      "date": "2026-12-04T02:18:00+08:00"
     },
     {
-      "title": "2330 台積電 - 台積電最大隱憂浮現？解析「馬斯克＋Intel」的長線衝擊- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90c3hzQm82VGdGRU9OcHVySTdCOXlrVWJsa0FNSklBckIwanV5SGJqOHFCUXRzUm5MMHhIVWZ4R3VNMjE2T2h4T0E3X2hRdWVIVlNhUEJ3T2U?oc=5",
-      "date": "2026-12-03T21:01:10+08:00"
+      "title": "TWA00 加權指數- AI威脅加密技術挫科技股，台積電逆勢漲- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91NEctZWZKTERjZ0JPRzk3S05DWEx2OEtHWjNFc0dMRVdSWGlfU3JGeU8xR2Rka2tTd1p0OVNRSlVLbDk0OXFHRGtsZzQ0Zlg3T0RXYmRZSjQ?oc=5",
+      "date": "2026-12-04T01:33:48+08:00"
     },
     {
-      "title": "台積電先進製程布局再跨一步！龍潭科學園區三期核定，目標 2028 年底取得用地 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wU3V3ejhXVkdETnljcU55T0JBWVI0eU5RcTNUNl92U2J3Tjg2NnhObEZfcm5aS3F5aXIzY2NSbk8xa0M0bjUzVzRkcjhPT19SZm1mU2NuSGE?oc=5",
-      "date": "2026-12-03T20:43:51+08:00"
+      "title": "快訊／市場關注黃仁勳聽證會！資安股、費半勁揚 台積電ADR漲逾2% - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNWTN0YnNOSFlDcVFKZVRxcm03T01tT2dqSkNEYVUzZk05Z0pSU0NaYldnN2VDTEdlZTJKOUVWbUFucVNtVzllU1RvOWRDZGRpQV9FQWFxbk5idmpDMW53QXJkTlhKNVlRSk1yLUtVdGVudl9yeEptbnptLWpGVU8wX2RtVGFOVUR5dl9JV2RseUpNTmIwMzg4MF9LZlhvR3NpT0FYRXZrSjUwMTEzX3B2UldwQ21mS0NuTnJNQzFLY3hBVEZjM3Y1TEN5dHpOcy02eGU3eEZZeFdIZkxnQnhNY3daN1U4WklYN3lBXzNrQ1VSWVgzQXMxenFjZnMwYmxGWkNGSW8xd3hNZk9aTDB2eGgzMTNKcHFudmZ6TVFvdHEzWHRsOU5XdnVTNDA0bTdETWwyWktfTDZtMmtXaEpMMGRmVVV3c3RHOUVzaVl5RjZ3NUZMOW1JY2kyckpGYUt3VGl2REl1U3gyeFFScUxTS1MyY1lyejJjYi1ETVRB?oc=5",
+      "date": "2026-12-04T01:02:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T23:08:03.409421+08:00"
+  "updatedAt": "2026-12-04T05:12:14.545889+08:00"
 }

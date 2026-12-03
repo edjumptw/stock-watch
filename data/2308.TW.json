@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 1235.0,
-  "change": 110.0,
-  "changePct": 9.7778,
-  "volume": 21076866,
+  "date": "2026-12-02",
+  "dateTaipei": "2026-12-02T00:00:00+08:00",
+  "close": 1125.0,
+  "change": -40.0,
+  "changePct": -3.4335,
+  "volume": 14976915,
   "bias": "中性",
-  "performance20": 9.29,
-  "volumeRatio": 1.06,
+  "performance20": -7.79,
+  "volumeRatio": 0.73,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-02",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1123.25,
+        "price": 1118.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,27 +36,18 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1505.0833,
+        "price": 1514.9167,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.059
+    "volumeRatio": 0.7346
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.29%。",
-    "本日成交量為前 20 日均量的 1.06 倍，量能接近平常。",
-    "RSI(14) 為 50.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.79%。",
+    "本日成交量為前 20 日均量的 0.73 倍，量能較平淡。",
+    "RSI(14) 為 42.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-02",
-      "close": 2360.0,
-      "volume": 10988523,
-      "rsi": 60.63,
-      "ma5": 2427.0,
-      "ma20": 2213.75,
-      "ma60": 1849.8333
-    },
     {
       "date": "2026-06-03",
       "close": 2455.0,
@@ -1181,43 +1172,34 @@
       "ma5": 1140.0,
       "ma20": 1118.0,
       "ma60": 1514.9167
-    },
-    {
-      "date": "2026-12-03",
-      "close": 1235.0,
-      "volume": 21076866,
-      "rsi": 50.89,
-      "ma5": 1163.0,
-      "ma20": 1123.25,
-      "ma60": 1505.0833
     }
   ],
   "news": [
     {
-      "title": "台股大漲791點！台達電零股買氣增幅奪冠 第一金搭00878換股題材升溫 | 蕭宥宸 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsOC1pMjdNdTVPNmtuVjdqZkVmQVJfMS1OdTFpWHlMLUYyellUM1lTdkRiaDZZVnpfVjZvYkozMnhhd0Q0SmFLY3l3dERPdw?oc=5",
-      "date": "2026-12-03T22:27:00+08:00"
+      "title": "台達電攻上1,235元漲停 外資喊目標價2,150元看好施耐德合作 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0VDJIYVVYUmVkMm9uQWxfN3EyZ2lIbENEVzlFMEdZSlVxdFViWlhfYm9xY0JjcmQtSzRLYjladlJhaWVkUXhJaV9pMFhEY3phdl9XbUt5czVoazZxa1lnWmluaFBVNUZNLTE4QUFxcUVQZm9lVHIxVFBn?oc=5",
+      "date": "2026-12-04T04:25:00+08:00"
+    },
+    {
+      "title": "台達電漲停原因找到了！小摩「看好這項合作」喊加碼：目標價2150元 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOQjhpTF9oMDZCSU1Ed1VPUDIzQUY0SlZfY3o0ck50NThWV0VRV2xPaFR1SVVVVFZvcHQ0aHN3TjN4dzdYUURGRnRiS0IydFpmY2g0Zk1EYmQxU0pXTGNiUDQ0MmZsejBLdFQ1T0Fnc0dQU1R5dENYaXNGUEVzcXd0OW5NQm50X0xMdXQxV0pJRUdCMzBiN0tncDliV21jMjJpa1lDUm00cGNmVlk3cG9ESl9LUl9JdTVtbGp2bEZCeDd3UWVvRVRpTHYxN082d2JxbmZkWms0WWlST01oQzNuSXdxWU1TaEZKdXZwQ0UtWTlLaGlJU05BdWcyOFR4SktNTTlpdjRiaWd4ZW1nelBrMFBzNE54SzJKVnp5M09meDI1ZURTaWxOeHBhSHl6ckU1b05aalk2TVNXcGVUaHdQTUFvOHozRGxjaGhXQnVsallhQ2V1eDQ1N0tqT05MZkx0bjhJMEZvQnAwamRsRTlacTlkRWdBcnMtRVZyRnQ1aXRvMVMyLXJFemFB?oc=5",
+      "date": "2026-12-04T03:05:00+08:00"
+    },
+    {
+      "title": "HVDC、BBU全線爆發！「這大廠」迎漲價潮 目標價喊1870元 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYT3ZNSkZxOFMyekp2bmQ0TmZZNjNIYkFVZFZzYUZnWVNMTzVWRHN0bXlTYWY2WHM2UTdDUjI5TjlXVjRmRHR3dWRURQ?oc=5",
+      "date": "2026-12-04T02:01:29+08:00"
+    },
+    {
+      "title": "台股大漲791點！台達電零股買氣增幅奪冠 第一金搭00878換股題材升溫 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPaHd5c0x1dTM5eGJXYUtPY1djMmJWNDVRT2hzMGgtenJkSjc1WDhfZllVVGMzNGJRN1E4S1pFdDNzcWgzekFFVnk5V0ctQ3I3bGRKbm1CZTRGdF82eGFSdmpFZWdla3NuUDZWVFBpVnRYMmIxQmtUV1hsSXE3cmZ0UU55T1VwVTBISG5saElGYTJCTVU1dlNUOE9WSFg3SWJheV9WMmhYZFNweFY2Sm1NZDBweDd6dEdKRjJDWDRuQnU0UDR4WFBBWU5yX0Y0SVozVVhWazVmd2laVW9icGstNlA4T3Jtb1V0SDBRLWIzdWEtWXptOWlGeEVyYVo4N25pYkZDQ25xVjB3SGlPOXZtcDQwdXNIMlN4RksyeU80dnVqY2pxTlo4M2J3N2R5dEcxb05vaHlheFhSX2pISTM1eng2MHhtUV9aSllUdlJvYmlTUlBXcHNHRlhCNW8yTHN1alJzVnJPcFdHbHl5bWpNRENiUlY2YkRUdE9FbGVDNkxES1BrTnRacTMwZUVNQQ?oc=5",
+      "date": "2026-12-04T00:27:02+08:00"
     },
     {
       "title": "【即時新聞】台達電3日強勢亮燈漲停收1235元，外資買盤湧入推升股價！ - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2Y4VVhrWkJtX1RBN3JVVmctUUNrM3B5cEV4SWt1eVBTVGRNUnNqQ2ZBQ21GWmpWY2NVVWNSc2t1TXBkVUhPR2Z6R2F0T21TSjhhazBnQjM5Z2paWkF3c2UySHFOVlpkck1HNVZ2bUo0MVpGR2JXLTJkRmpVUllDSU9lLUJUUk1TRkRpMkd0MHY?oc=5",
       "date": "2026-12-03T21:56:21+08:00"
-    },
-    {
-      "title": "東協財經／台灣印度直航台商布局轉型從iPhone代工走向半導體供應鏈| 產經 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3YlNsY2ZfalZud0pETXBWaUk2SzNOMWVnLW43dW52VzF4Qjg4WjY5OHgyMXBnd0NqTGdmeTRWLThQMFRKVmtXREZSeHRWbW80TnNHcmU3MmU5TTRIemc?oc=5",
-      "date": "2026-12-03T21:36:00+08:00"
-    },
-    {
-      "title": "不敗教主-陳重銘. . 台達電亮燈漲停，但是有趣的是，這段時間外資持續賣超3萬多張。 第三季營收達1,970.59億元，法人預估第四季營收有機會季增10%至15%，挑戰2,000億元，有望連續三季改寫歷史紀錄。 很快就到2027年，預估全年營收有機會挑戰兆元大關！ 只是這波從2585元下來，真的是太恐怖了，現在還可以追嗎？ - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiggdBVV95cUxOcVoxSTBudVhpc2VaOHdrLS0wWGF4RTVGZ0FfZ1QwN0UzRWtSQmFNSGF2b3BsYV9LS1NlQy0wZXhxM0JqT3B4aEJWUVExam15SHhRT01CeVhDNFJwa3BMTDR2Rm5zQ0hSWFZpWEt0Y25laUZQQ3V2bElXUDRjLV9Cb3FIYlRDN2hWYXRLSF9nS201V21DUWtaQ0xHRndiOEd3dGpsNWQ5d2FnSEdVcGdTR3gzd2FkT1k0aVl4bFJlc1N1eHZ0V3k1ZXRYdS1fSzNpTlN6cEE1Vm5tc2swR1FNV0lKY3gyR2xVekM1dG9lTmFuWmk1aWl1SWJMYmw5cVAyYnhtYTNTVnBIWjk5YUVvOHJTbDZOcnJkT3IzMUJiNVJjbnM2RTRxVjVHc0o4dTY3M2dobnpicW5LMHY5cEZxeHR6NjN5T1FxNmtHaHVHSUg0Wkt0cm56UGpvcjhhM2RJQlpTX2taMlJkNjhmRnNQRFdGdmZTaGhDQTh6eGFqMDNVR2R1WHlvSzBaNFktWjNabHVBRjdjbW1lUV96ajZQb1FVZW9ZMTN2Uno1bmJsMldzcWVBc1puVVFRSE1HZTZhdDNEYk5zWHNQOEZTLWtHMWtaMFItOFlCWnpnRHpZeHdhTzkzQ3EzbHdnb3BLdDhQVlBUa29lbFJqY2RvcERQLXRiUUhTcGIwcDlBRGR0T0htc3VCbzNaOTMwaG1rUFo2WXpaOXRaOWJNOXY5dFdNblJFczZZeG40bjdZZ2tuQ25DZVhuazg4QmZmekVJY3c2Mkd3S2I1WlpWc3Q0SXFqa3REYVd6NzgwWlFNelBXWmZVYXhPQ2dsY0U2cmdYS2plX1BzaWlHdUVLdWFFN0c0RjBXS2w0Nk14VndiSHZMWHdOb195MU5LcTNlbFc5SE5nbUEtWHNISkNfZVNyNVdCaFotTExFemlKRU9Ga2MzcGdOcUw3QjlWSkUwb3RSaUxCcTcyNURWOTNfNzFVVmVwU1VLcmxsaFpKcVpQWUh2RWFVRUlYQW9QMlZhc19Ial9JOUJuSHVZQnZoZHJrRmszWEI5eV9IM1k0U0xwSXM4ZFRnTjlrdzRxWnU0bkVaclk2T3RRdXFSM2RGemtJS0wtcERaOHpMaDQ2bEJBbjZPQ0xpZWNyYXRTRHQzdmFvLWx2Uzl1VDhIQ3Fqa1hhUjlsMlVR?oc=5",
-      "date": "2026-12-03T20:59:57+08:00"
-    },
-    {
-      "title": "【即時新聞】台達電(2308)強勢攻上漲停1235元，單日貢獻大盤近97點，成推升指數最大功臣！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbldIWVl3WVJPMnV2ekJJUDdwMkRyUDdiX1RULWxVXzhGUXVGMk9SMU5GYWNlRkNRUHJuamRWYkRQMF9zbk9GYkpkbW1KMlAzaE9uOFhZUHdLRTRCTVdJc1Q5bnJxeG9rOWVSZXJvV1g2MlFRdmdGVnFqSkhieGZZN203c0k3Zk9mTU5BRFdyNHk?oc=5",
-      "date": "2026-12-03T19:57:36+08:00"
     }
   ],
-  "updatedAt": "2026-12-03T23:08:02.536884+08:00"
+  "updatedAt": "2026-12-04T05:12:14.013960+08:00"
 }
