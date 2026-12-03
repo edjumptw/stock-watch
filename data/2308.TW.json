@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 1125.0,
-  "change": -40.0,
-  "changePct": -3.4335,
-  "volume": 14976915,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-03T00:00:00+08:00",
+  "close": 1235.0,
+  "change": 110.0,
+  "changePct": 9.7778,
+  "volume": 19851915,
   "bias": "中性",
-  "performance20": -7.79,
-  "volumeRatio": 0.73,
+  "performance20": 9.29,
+  "volumeRatio": 1.0,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1118.0,
+        "price": 1123.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1514.9167,
+        "price": 1505.0833,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7346
+    "volumeRatio": 0.9974
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.79%。",
-    "本日成交量為前 20 日均量的 0.73 倍，量能較平淡。",
-    "RSI(14) 為 42.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.29%。",
+    "本日成交量為前 20 日均量的 1.00 倍，量能接近平常。",
+    "RSI(14) 為 50.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,9 +1172,23 @@
       "ma5": 1140.0,
       "ma20": 1118.0,
       "ma60": 1514.9167
+    },
+    {
+      "date": "2026-12-03",
+      "close": 1235.0,
+      "volume": 19851915,
+      "rsi": 50.89,
+      "ma5": 1163.0,
+      "ma20": 1123.25,
+      "ma60": 1505.0833
     }
   ],
   "news": [
+    {
+      "title": "買盤點火 台達電亮燈漲停 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YaE5NLTFTV25LV0JTOFhNNDZMa0pXOVVrb2RHVWRrZ1d1am50M2JXemFiWjktUFBERUJMVEJYaHlFck9DaHV2OTVGYkpQT0ZtcVhLNWxxUUE?oc=5",
+      "date": "2026-12-04T05:30:23+08:00"
+    },
     {
       "title": "台達電攻上1,235元漲停 外資喊目標價2,150元看好施耐德合作 - BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0VDJIYVVYUmVkMm9uQWxfN3EyZ2lIbENEVzlFMEdZSlVxdFViWlhfYm9xY0JjcmQtSzRLYjladlJhaWVkUXhJaV9pMFhEY3phdl9XbUt5czVoazZxa1lnWmluaFBVNUZNLTE4QUFxcUVQZm9lVHIxVFBn?oc=5",
@@ -1184,11 +1198,6 @@
       "title": "台達電漲停原因找到了！小摩「看好這項合作」喊加碼：目標價2150元 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOQjhpTF9oMDZCSU1Ed1VPUDIzQUY0SlZfY3o0ck50NThWV0VRV2xPaFR1SVVVVFZvcHQ0aHN3TjN4dzdYUURGRnRiS0IydFpmY2g0Zk1EYmQxU0pXTGNiUDQ0MmZsejBLdFQ1T0Fnc0dQU1R5dENYaXNGUEVzcXd0OW5NQm50X0xMdXQxV0pJRUdCMzBiN0tncDliV21jMjJpa1lDUm00cGNmVlk3cG9ESl9LUl9JdTVtbGp2bEZCeDd3UWVvRVRpTHYxN082d2JxbmZkWms0WWlST01oQzNuSXdxWU1TaEZKdXZwQ0UtWTlLaGlJU05BdWcyOFR4SktNTTlpdjRiaWd4ZW1nelBrMFBzNE54SzJKVnp5M09meDI1ZURTaWxOeHBhSHl6ckU1b05aalk2TVNXcGVUaHdQTUFvOHozRGxjaGhXQnVsallhQ2V1eDQ1N0tqT05MZkx0bjhJMEZvQnAwamRsRTlacTlkRWdBcnMtRVZyRnQ1aXRvMVMyLXJFemFB?oc=5",
       "date": "2026-12-04T03:05:00+08:00"
-    },
-    {
-      "title": "HVDC、BBU全線爆發！「這大廠」迎漲價潮 目標價喊1870元 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYT3ZNSkZxOFMyekp2bmQ0TmZZNjNIYkFVZFZzYUZnWVNMTzVWRHN0bXlTYWY2WHM2UTdDUjI5TjlXVjRmRHR3dWRURQ?oc=5",
-      "date": "2026-12-04T02:01:29+08:00"
     },
     {
       "title": "台股大漲791點！台達電零股買氣增幅奪冠 第一金搭00878換股題材升溫 - Yahoo新聞",
@@ -1201,5 +1210,5 @@
       "date": "2026-12-03T21:56:21+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T05:12:14.013960+08:00"
+  "updatedAt": "2026-12-04T05:37:15.746316+08:00"
 }

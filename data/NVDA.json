@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-03T05:00:00+08:00",
-  "close": 151.72000122070312,
-  "change": -4.95,
-  "changePct": -3.1595,
-  "volume": 206435700,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-04T05:00:00+08:00",
+  "close": 150.57000732421875,
+  "change": -1.15,
+  "changePct": -0.758,
+  "volume": 260536421,
   "bias": "偏弱",
-  "performance20": -26.6,
-  "volumeRatio": 0.56,
+  "performance20": -24.76,
+  "volumeRatio": 0.7,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 161.6965,
+        "price": 159.2185,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 200.13,
+        "price": 186.64,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5613
+    "volumeRatio": 0.6975
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -26.60%。",
-    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
-    "RSI(14) 為 39.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -24.76%。",
+    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
+    "RSI(14) 為 39.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1695,9 +1695,32 @@
       "ma5": 152.146,
       "ma20": 161.6965,
       "ma60": 201.525
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 146.12,
+      "high": 152.33,
+      "low": 146.1,
+      "date": "2026-12-03",
+      "close": 150.57,
+      "volume": 260536421,
+      "rsi": 39.21,
+      "ma5": 152.4,
+      "ma20": 159.2185,
+      "ma60": 200.3067
     }
   ],
   "news": [
+    {
+      "title": "黃仁勳國會作證 稱不知川普是Nvidia投資人 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WWFpVdHpRN19RcHZCMmFrZ0JKVWJneE4zMDRBaFlyeWxEOG5DazktY1RvUnhPVnF0OHZteWpCQ3hNR2dKWUh3eXNpeDhiNXZoMmFFMTNhWUU5NnlUa3hIdmRR0gFnQVVfeXFMTXFPcFdXaHRzVmdDNnFEcG9DOHlaMldYYkJQWm03cHViTnhoTmtnaUxkQXpCU0VPUFJYalFrQU9NOWVZNlRzc0VMRTFMQXkwdWFKaU9zSDMxSlVSY2VQV2cxZFZQTGQ1WQ?oc=5",
+      "date": "2026-12-04T05:16:39+08:00"
+    },
+    {
+      "title": "US senators take shots at Nvidia CEO Huang - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUU42ZzJVUk9Sa29iOThNclFjZGZCbl9kLWdQR2NZREpoYlZkbHVTQ3dxUTBHU0tuTlltbDh5ZXUzaDAxMFVIN21oV1NyNDEyNUdsNFpPQ1VuY0pzSDR2TGtzQ1RKTlNHUF9yVjZuNVZ1aVQ0cGI1YUtFWmh2UmUzRUVKazk2cmE4eWxUTDVaaHE?oc=5",
+      "date": "2026-12-04T05:10:38+08:00"
+    },
     {
       "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang - Yahoo",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2dtZlRDTjJjbzlkdzBpV1lSNENBeVU2eVZiVzZiRGV3S01nQTJqM19MRzk1N19wNC01d011OUZQRF9LTmJXZVhLZE1zSnF2ZDQ1c0dVZTVkSExXaHZ2MUoxNE5UQnBrYXNvMHlCMjVJU3lUXzNUM3R2Q2M2Zl9lMWZVYzRudkRGWEJxU2xNNllqb2U2UGVGa0s5dXdTbkxMQ0E?oc=5",
@@ -1712,17 +1735,7 @@
       "title": "Nvidia法律總顧問作供 指黃樂欲入公司中國團隊 - 20261204 - 國際 - 明報新聞網",
       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQVVU3d25LV19yZkp4N0tScmtYbXhZUVAwUzQ1WFI4dFhudnhOY2NjRjJoRFAwQmlpQmxveU54LWFhVjRyQl9ZZE40eGVVUXA2enJBYTNfdUFZOVhHWmF5SXM0ekFrNHdJQ05XaTN3a3dYLUZUSGZrYzYtYWZaR19YZW5leTZTeGtZZi1wbDRVZ0s2ckFBY3Q1a05lMnFyend2b1B6NG94M081Y1lvZGF4d180RkJhbGF2QmdQbEJKVXlvOTRxNnNKdktVMGdobDJ3dldTUE0xX3h5U2tCRjZkUUVaalpOU093NTVkaUJCd3ZxRlZMaEs2ZlZGazRldzlsUWxqVmxJSzVvby15RmxDemtyUHFSQVd2UF9TNW8zeWNQTXVvZnpKbFRVUUFfOVlna1JHWWJWcXNGYkRqRHpSbk0zVmpWbHQzRlY5cE5sQ3Z6S3V3Rl9RT0c3U210cXNTbkxoODdqTmQyNWFxdGRpUw?oc=5",
       "date": "2026-12-04T04:30:00+08:00"
-    },
-    {
-      "title": "洛克威爾與NVIDIA展示工廠自動化離線AI代理技術 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OOXJ0WGVIMXpPQzIyMVFEeloxWHlKMURTbzlCcmN3NHdWMlRURFVXMEx5WVVSRkhjc3FSRVFUWl9JU010MXR1T3VGWkhNSF9MV0l3clZVM3Y4ZEF5NVQtMFlHZWhKQ1BkSERZbFBuc2k?oc=5",
-      "date": "2026-12-04T03:57:43+08:00"
-    },
-    {
-      "title": "參議員逼問黃仁勳爆地緣疑雲、加密警報引爆資安股 Nvidia下挫、AMD與Micron大彈升 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3hiT1pkOU84VDlyblBob0ZDMFExdE45TXgwRURtOFVoZUdnaVRuTkp4aVR3bWE3ZmtYWFJvRllfNEk0V0lJLTNNWGVBdzJHaHZQRjFtVHAyb0FNSEw3ZDhhb3ViY0ZtOHRiNG4wM0t4akRMQ2VTVlpma29vODJaYTk2ODNXWUp6Mzc2ME9n?oc=5",
-      "date": "2026-12-04T03:38:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T05:12:16.281093+08:00"
+  "updatedAt": "2026-12-04T05:37:19.153525+08:00"
 }

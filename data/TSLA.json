@@ -4,17 +4,17 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-03T05:00:00+08:00",
-  "close": 424.5899963378906,
-  "change": 0.13,
-  "changePct": 0.0306,
-  "volume": 26108400,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-04T05:00:00+08:00",
+  "close": 424.760009765625,
+  "change": 0.17,
+  "changePct": 0.04,
+  "volume": 23434829,
   "bias": "偏強",
-  "performance20": 6.55,
-  "volumeRatio": 0.73,
+  "performance20": 10.27,
+  "volumeRatio": 0.66,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "action": "續抱",
     "summary": "已有持股可續抱，盯住月線與下方支撐。",
     "reasons": [
@@ -23,25 +23,25 @@
     ],
     "support": [
       {
-        "price": 385.015,
+        "price": 386.9935,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 378.1942,
+        "price": 379.1433,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
     "resistance": [
       {
-        "price": 424.59,
+        "price": 424.76,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7335
+    "volumeRatio": 0.6589
   },
   "commentary": [
-    "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +6.55%。",
-    "本日成交量為前 20 日均量的 0.73 倍，量能較平淡。",
+    "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +10.27%。",
+    "本日成交量為前 20 日均量的 0.66 倍，量能較平淡。",
     "RSI(14) 為 62.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1695,9 +1695,27 @@
       "ma5": 408.584,
       "ma20": 385.015,
       "ma60": 378.1942
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 420.0625,
+      "high": 430.495,
+      "low": 418.08,
+      "date": "2026-12-03",
+      "close": 424.76,
+      "volume": 23434829,
+      "rsi": 62.7,
+      "ma5": 417.508,
+      "ma20": 386.9935,
+      "ma60": 379.1433
     }
   ],
   "news": [
+    {
+      "title": "特斯拉與SpaceX在潛在合併案上「取得進展」但「無法保證」達成協議 - Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16ZXQ4cmJkZV9ack03by0xNUJvXzJ2bVg2ZUxtdG9rS2htdzdIQVo2RkxhZ1YzXzNOXzJGWlV4WGRtM3JDWGlHREpVVGY3d0VLNkx4cG9oZw?oc=5",
+      "date": "2026-12-04T05:28:51+08:00"
+    },
     {
       "title": "Dow Jones Top Company Headlines at 3 PM ET: Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab - Moomoo",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzB1di1aUkdXNmVvWFVVMkpES29NUm1UMGluNmREV2lTUmxSN0hTRWlpT3UyOS1uWDhrTnZkSGxDYUhrWkR6VTZ5NEpzNlZoN1dOYmtqeC1kemhhZnh2bTVqcGZmbGEzSUxWM183MDMwRV9XX1VvTGlXb2IzbnpXTV9sdE9xQlhINVFybDNpWmkwNHVSUGM3X0ZUTWRtdw?oc=5",
@@ -1717,12 +1735,7 @@
       "title": "特斯拉遭加州法官認定歧視黑人！恐面臨數百萬美元賠償 | 民視新聞網 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oNzI2LVl2YndiQkVNdUlmTG8wMkhqVldtQlV3bUhOdXZlejhqaXpjYU9wVGdVbGJScExUMi1DRF8wcTVxYkNuTGZobzliSUtMMG9kRjNn?oc=5",
       "date": "2026-12-04T03:08:49+08:00"
-    },
-    {
-      "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab -- WSJ - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWnFpVDRJRFQxdWRxZkozX3pGZGFMNXpJNjlhOHdFNEp2djFsZ19FY2JsUklfd3ZOTUphWW5Ndm5rdUJ4R1pQTkhqTkNGOEI2NjFwZGQ0dDM5SktISEZ5czdtYmxSd3lBeF9RdjU0dzhuOGlrUVFxX2ppRlc0RVA1aXVpeHMxZ2FySFNiWUVITWZBcUx0TnJLeF9TZTZYQQ?oc=5",
-      "date": "2026-12-04T02:43:08+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T05:12:20.258970+08:00"
+  "updatedAt": "2026-12-04T05:37:22.083893+08:00"
 }

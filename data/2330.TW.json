@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 2310.0,
-  "change": 30.0,
-  "changePct": 1.3158,
-  "volume": 28001046,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-03T00:00:00+08:00",
+  "close": 2315.0,
+  "change": 5.0,
+  "changePct": 0.2165,
+  "volume": 23715527,
   "bias": "中性",
-  "performance20": 2.21,
-  "volumeRatio": 0.6,
+  "performance20": 3.35,
+  "volumeRatio": 0.51,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2212.25,
+        "price": 2216.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2366.75,
+        "price": 2365.1667,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,12 +40,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5953
+    "volumeRatio": 0.5137
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +2.21%。",
-    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
-    "RSI(14) 為 54.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +3.35%。",
+    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
+    "RSI(14) 為 54.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,13 +1172,32 @@
       "ma5": 2239.0,
       "ma20": 2212.25,
       "ma60": 2366.75
+    },
+    {
+      "date": "2026-12-03",
+      "close": 2315.0,
+      "volume": 23715527,
+      "rsi": 54.37,
+      "ma5": 2273.0,
+      "ma20": 2216.0,
+      "ma60": 2365.1667
     }
   ],
   "news": [
     {
+      "title": "川普將首訪台積電鳳凰城廠 黃仁勳是否同台受矚 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96V2FTRllfVjVKcllQeUhPV2hLUWtyT0tOYnY5QlhXODBkcl9lQldnc2FoUUlQclR1MHlKLS1zX0V1Zlh1R3JvSWNHZFZlbmItLUMtVjhmSnROM2s4Y0Z5dFhodC01UdIBa0FVX3lxTE01SmpzOVRkR2xGU3Q5elZpUHZrcFF6b0lKQ05GS2U2OU9LTHk3LWd4NUtaYlltT3lWMGxpSkFIVEJ5YVIzNXRYZDJ0cjJaNU1JMW5aU0ZtX1c4OWpPY0d4LWF5UUlVYTBVaEtv?oc=5",
+      "date": "2026-12-04T05:30:04+08:00"
+    },
+    {
       "title": "台積電與日月光採用印能科技（7734）設備，對其競爭門檻有何... - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HS2dZMVM0R2hGc1FVNVNPbGkyZzdiWkVwRHRpeXJuZkpBRERsbm9vbFRQbktzR0w5bjNCaFBlbTRoYlRQM20zM1RvOE9hdmt2RHpJRnBZcDk4U3QxUVBkOVlMSGVhYzYySnBhQU5XNEFwUjhfUktKQVlSbw?oc=5",
       "date": "2026-12-04T05:00:43+08:00"
+    },
+    {
+      "title": "台積電擴美廠動土葉俊顯再赴美- 財經要聞- 工商時報 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMekxYWG5iN1luZnBhWE5qXzhDa0hPQWN1Z3p2VUN0XzY2ODRrcFA2TkpvN3RRa2t4LXdjMF9qR29DUU1kM1ktYk5BT0ZyNmpKRzlIWG5MU3R1VjFuQkw1V1V3QU5hZW9wY3Y0?oc=5",
+      "date": "2026-12-04T04:10:00+08:00"
     },
     {
       "title": "2330 台積電 - 政院放行！台積衝刺先進製程龍科廠用地有譜- 股市爆料同學會 - CMoney",
@@ -1189,17 +1208,7 @@
       "title": "249元搶兩用背袋再抽台積電！萊爾富羊年福袋6項好物超回本，跨店換飲料零食|生活 - WalkerLand 窩客島",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13M3J1eF80ZFVJcUVfbm9oVmZWUTYydjF1TVF4d3c4aE5oblFSUnNMTU50ZTRlZzhrNVN2TTdycWJpTDNpSjIxT1pPazFnbkM1RTdDbnlPN1QtZTJDdUE?oc=5",
       "date": "2026-12-04T02:18:00+08:00"
-    },
-    {
-      "title": "TWA00 加權指數- AI威脅加密技術挫科技股，台積電逆勢漲- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91NEctZWZKTERjZ0JPRzk3S05DWEx2OEtHWjNFc0dMRVdSWGlfU3JGeU8xR2Rka2tTd1p0OVNRSlVLbDk0OXFHRGtsZzQ0Zlg3T0RXYmRZSjQ?oc=5",
-      "date": "2026-12-04T01:33:48+08:00"
-    },
-    {
-      "title": "快訊／市場關注黃仁勳聽證會！資安股、費半勁揚 台積電ADR漲逾2% - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNWTN0YnNOSFlDcVFKZVRxcm03T01tT2dqSkNEYVUzZk05Z0pSU0NaYldnN2VDTEdlZTJKOUVWbUFucVNtVzllU1RvOWRDZGRpQV9FQWFxbk5idmpDMW53QXJkTlhKNVlRSk1yLUtVdGVudl9yeEptbnptLWpGVU8wX2RtVGFOVUR5dl9JV2RseUpNTmIwMzg4MF9LZlhvR3NpT0FYRXZrSjUwMTEzX3B2UldwQ21mS0NuTnJNQzFLY3hBVEZjM3Y1TEN5dHpOcy02eGU3eEZZeFdIZkxnQnhNY3daN1U4WklYN3lBXzNrQ1VSWVgzQXMxenFjZnMwYmxGWkNGSW8xd3hNZk9aTDB2eGgzMTNKcHFudmZ6TVFvdHEzWHRsOU5XdnVTNDA0bTdETWwyWktfTDZtMmtXaEpMMGRmVVV3c3RHOUVzaVl5RjZ3NUZMOW1JY2kyckpGYUt3VGl2REl1U3gyeFFScUxTS1MyY1lyejJjYi1ETVRB?oc=5",
-      "date": "2026-12-04T01:02:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T05:12:14.545889+08:00"
+  "updatedAt": "2026-12-04T05:37:16.770028+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-02",
-  "dateTaipei": "2026-12-02T00:00:00+08:00",
-  "close": 209.5,
-  "change": -5.5,
-  "changePct": -2.5581,
-  "volume": 17742133,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-03T00:00:00+08:00",
+  "close": 230.0,
+  "change": 20.5,
+  "changePct": 9.7852,
+  "volume": 28022216,
   "bias": "中性",
-  "performance20": -7.3,
-  "volumeRatio": 1.01,
+  "performance20": 8.75,
+  "volumeRatio": 1.58,
   "recommendation": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 208.175,
+        "price": 209.1,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 252.65,
+        "price": 251.35,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.0097
+    "volumeRatio": 1.5819
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -7.30%。",
-    "本日成交量為前 20 日均量的 1.01 倍，量能接近平常。",
-    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +8.75%。",
+    "本日成交量為前 20 日均量的 1.58 倍，交易較熱絡。",
+    "RSI(14) 為 54.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,6 +1172,15 @@
       "ma5": 205.8,
       "ma20": 208.175,
       "ma60": 252.65
+    },
+    {
+      "date": "2026-12-03",
+      "close": 230.0,
+      "volume": 28022216,
+      "rsi": 54.02,
+      "ma5": 212.1,
+      "ma20": 209.1,
+      "ma60": 251.35
     }
   ],
   "news": [
@@ -1186,6 +1195,11 @@
       "date": "2026-12-03T19:18:52+08:00"
     },
     {
+      "title": "光寶科技抱回2026年TCSA三項大獎肯定 以AI動能推進全球一致永續治理 | ESG | 商情 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnalBLZW54aEVZMTd2NEh1RUdnZEkxaUVneUxQUm1QNFdNemxjNVpEOVRzaGptQ2xvNzg0eXpYdXVTTENCSTN5OWVxZElFS3VJcXpmazNQdjJTdw?oc=5",
+      "date": "2026-12-03T16:01:03+08:00"
+    },
+    {
       "title": "AI缺電成新戰場！台達電、光寶科、高力、宏致齊亮燈 - 聚財網",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82NWc3QmtnZE1yOVlpRXd0blY1c25iV3dFcEkwVGNIZFlNalZIazNPQzk3UEVoYUlHYk1iU0RDQ3BXbFZuN1cxclRhR28?oc=5",
       "date": "2026-12-03T15:18:31+08:00"
@@ -1194,12 +1208,7 @@
       "title": "【12:00 即時新聞】光寶科(2301)亮燈漲停，AI電源與雲端動能成盤中焦點 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVHBqNjdRNzZxeloyRWZqVS13VEpIcmdhdk5kTDBYcG81bzZRV3JLS2JKcVhQVVYwd0hwcXdzN2xtUmpPZnN0TVBGSlZMNm1jX3A4dUM4SFVnQnR4SGE0c3NHMlZpMktmd29vS1pTX04za0NBYTJRbFVRSkRfRU1DSGM4bWE4ZDNlT3NMMmlR?oc=5",
       "date": "2026-12-03T12:00:43+08:00"
-    },
-    {
-      "title": "焦點股》光寶科：先進AI電源點火 帶量大漲 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SQnJuZ3FrZks3aFRyRmNfYnBfX3Y4bmVfMmM4UEo4d2dTUzM5Qm1xR2JUVXVZNk5XNnU4eGw1bHpYTXFsSVdnVmZRSnlEMXNfM1VBZVRhbkRGTHQ2WjRJ0gFkQVVfeXFMTWsxTS1qY29NYTYxb2ZJSUJ0dnJwbWNyUFBpc2hSVlFDNXVKeC1mM3ZxUmMxZ2ppMFA2U0syRlRLRWxaMHNMckVCWnZTSjU4Q1cxVERGc3lzOFNQSDF3c3dWLVlINw?oc=5",
-      "date": "2026-12-03T11:19:18+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T05:12:15.167262+08:00"
+  "updatedAt": "2026-12-04T05:37:17.785687+08:00"
 }
