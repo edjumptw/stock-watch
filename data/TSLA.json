@@ -9,7 +9,7 @@
   "close": 424.760009765625,
   "change": 0.17,
   "changePct": 0.04,
-  "volume": 24901600,
+  "volume": 25044400,
   "bias": "偏強",
   "performance20": 10.27,
   "volumeRatio": 0.7,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7001
+    "volumeRatio": 0.7041
   },
   "commentary": [
     "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +10.27%。",
@@ -1690,7 +1690,7 @@
       "low": 418.08,
       "date": "2026-12-03",
       "close": 424.76,
-      "volume": 24901600,
+      "volume": 25044400,
       "rsi": 62.7,
       "ma5": 417.508,
       "ma20": 386.9935,
@@ -1698,6 +1698,11 @@
     }
   ],
   "news": [
+    {
+      "title": "馬斯克：比特幣的長期前景良好，它的設計非常出色 - 動區動趨",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHk3TWI5cWxOQm9vcENxNEVOU2RCOC1GUUFMY1pCZHhmN2ZvRVhJU3ZROV9HbzMwRGFvT3hQR3dfNkFHSTVMaXdZTE5Qc0phUmp3TDFPemVPQ3RITjFUWl83Q1BTd3N6SkZUdzljYnhXN3FHc25SdUp5cEtIeWRmbXRNVVlKYlJSdF9oUQ?oc=5",
+      "date": "2026-12-05T02:56:58+08:00"
+    },
     {
       "title": "Tesla Inc(TSLA)股票12月4日盤中下跌3.42%：關鍵驅動因素揭曉 - TradingKey",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN0gzS1NtRmxaTVlMaEVoN0VZeEt0VWFmUG1Ec05IU0hla3N4T01KWmV4SzRYVzBka0NFZUswWTRQbGVKWndTTGpiVksweHh1ZktNd0Q3LTBQWjBESTZ2VlJ2QkFnY2tJREJhOFFsSXpOSnJRVDIwMWQ0eGhzbG1jdHpYejFkdXU5Ym5HenhXRlB2T0VMUEE?oc=5",
@@ -1717,12 +1722,7 @@
       "title": "SpaceX和特斯拉合併？「這天」傳有希望 - 鏡週刊Mirror Media",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fZGtacGdPTE1abVl3elc5aGEzRnkwdnJ2MlFmX0xabzktMHJWd2FHbThiSldWeWI1aklMcGdKanFuOHdiaHRpVHEtVnA4aTljNllqak84a2M5OXNVSlE?oc=5",
       "date": "2026-12-04T21:10:00+08:00"
-    },
-    {
-      "title": "Tesla FSD has been officially rolled out in mainland China. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUR3bTFNdURzc05EUmg0SG02clJ6RzludHdnTzg4Tk1razU4MmloeEYwS1ZfckNrTkJSandqV0h0UHJLajFhbGVyemE0VEw4RWxXQ29XVGcxQjdwRFNwQlI5b1ppeGlJT0FtVTUtQjVNSG1JRnAzNE8yOC04OWxPNUhzSXRaemh3Vmo5Z0tFcFNfRVliemg0d3F1UldiRndZQU9FMQ?oc=5",
-      "date": "2026-12-04T20:26:34+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T02:24:07.926920+08:00"
+  "updatedAt": "2026-12-05T03:42:04.868415+08:00"
 }

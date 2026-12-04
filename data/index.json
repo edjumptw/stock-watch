@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:24:11.258575+08:00",
+  "updatedAt": "2026-12-05T03:42:08.185330+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -2384,6 +2384,11 @@
       ],
       "news": [
         {
+          "title": "台灣健康網路平台 銀彈上膛 獲緯創、台達電等助陣 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WWFJUOFpaVXU4eFltN1FjaGRDc2R2RnYzSjFCM1prUkRKUWM2QVpjRXJOaWNyaFNyanpTMTFyTHRuVjFwUzFuaVVneUt0T3NIT0xORzhyeTJzd9IBX0FVX3lxTFBWaERYeF9BOTRzYVFPOEIwVndUU1JlRElkT2VuRjFKTUl3UEpQRTk3SVBhaWdtMHZmbmY2dTRQOTEzV0FreUFFZ1hZN3ZpMUhDWTFhdmZpanhtcWg1M3lv?oc=5",
+          "date": "2026-12-05T02:26:50+08:00"
+        },
+        {
           "title": "台達電、富喬 四檔吸睛 - 經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvOHYwZWR1R2thaHFTNGZQTG9kYzJ6UC0wcE0tejZEYnJscmZwM21TSi1sSkxPeS03REtYY2o1cnpOUkpLM3NGR1hMaEZvUEw2MF9tUVpQVGh5Z9IBX0FVX3lxTE1saGhwVC1SUHpCOG43REJKZ1pPU2lUS21Cd0lVRkNvb0VJOWM4MTBFVTFnYUxZVnhHWlA1SXdZX1hRdmFqUnl5TmVJRllVTlRfV0FmVWppbUNTbXR3ZWkw?oc=5",
           "date": "2026-12-04T23:18:25+08:00"
@@ -2402,14 +2407,9 @@
           "title": "【即時新聞】台達電盤中跌幅近3%！大型權值股賣壓湧現，拖累台股大盤劇烈震盪 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2tuSXA2c0c5Tjh3SU1yLVpQQkpodzkwTkNpNmtXRHdybVhTMUVaZkV5ckl5TTZLV1k1MF8wZ2E0TzJaeXptZjlZWE9Pc3FEVWNFWnpQdGNNbDd1RzFma0FtSzNGWWI4QTlaQl9FaDkyb1Bwd3N5S0JGb3hqRnlBN3NjSHhFMjBHM3NnNzcwbmg?oc=5",
           "date": "2026-12-04T16:56:47+08:00"
-        },
-        {
-          "title": "三大法人買賣超 – 外資買超(2308)台達電、(2603)長榮，投信買超(3443)創意、(3105)穩懋，法人合計賣超411.47億元 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOaDUwM1JUU0UwZlp6YURVTENlZUJJNUlhOFhWMFN3RDRvRXNqRGNQeHA5bmlaQlNtaC1JcDYzTXRIc09sR1pjQ0FwYnhtay1BUGFkbXFrMVYtS1RCR0Y2ajdaak8xZHgzQ24wOXZ2WGhGeUJTdzk4d3ZuR2VZeU9aeVhYM0F5aldVbXg2WVlUazFUNkpEZTl4X1BDX0dfRXI0LWdNVFRMaEY0Znd4SFVIelZNQkdabldMZXpyWGpucEtXMnRyb29nRTNoZ1QwNVdQOWZtaFJxWWtaUmNPXzNwN3hhdm5fSUR0S1lpSEV5REwzQ0ludHgtamwtUHRhdG96cjhWUWJ0U0lXTDYzOXBEU2tQMHdTeGtGSzRnVHJrWTd4SzRTaTRYQWZLNGhodlpKY0Y3LWh0NzhqRWVhWmtlZDRhc04yaGZMM1BqV0hlRXppRkl0OExSWldKSzh5N2x5YlZwWHFIQzFnY3lSTVVlY3NPXzBkTnMzVzVoSG4xWUdyNk9FNmJEX3JfZFl2WE4yMGNSNnpwOUNFMkdqR2hyUm03Z0dyb1lCcHhBamFDTEVZeW1YYXFWdXdsbmJ4b3pub3E2aWE3eHVYZXJ5cWRHUjdiX0NLdU41R3JXbUttV204ZmZaRUhOTGU4aVhYQVpYWnJGQkRDV2pfU0pOMEFLSm1CeW5ydEhzZE9DVlVQZUl5dFV5OG8yZGhyR1ZLUFVKNHh4eW1IdDdBTUpORXEtdDhGRGxqWTJTRldzU2x6dzFiNkhPeXRN?oc=5",
-          "date": "2026-12-04T16:41:56+08:00"
         }
       ],
-      "updatedAt": "2026-12-05T01:05:52.867449+08:00"
+      "updatedAt": "2026-12-05T03:41:57.428157+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3589,32 +3589,32 @@
       ],
       "news": [
         {
+          "title": "台積電鳳凰城P5新廠動土 蘋果、超微、博通大咖齊喊要更多產能 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wN3FZaWMxX2xZeXJPOHd1SXdXd2NFZ1V1Mnp1THNWejFjYVF4cVRUdE5SU0JETmtiZWhzS2Z1Q3NUOHdRaFVUV2cwTndwVXpB?oc=5",
+          "date": "2026-12-05T03:34:20+08:00"
+        },
+        {
+          "title": "台積電鳳凰城 P5 動土典禮 魏哲家：AI 需求帶動、產能供不應求 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yYWJpR00zaVVtQzdBUzdRUjd6aVQ3bVNYSnFqWTVLcXBLalRTcEViYUVJdnBJX0J6ZlRlYmJUZDRKc0pxRmhnV1YtZDAzRmFwbXRacUxWYzBBQdIBX0FVX3lxTE5MNlI5ZjQ1b1JINU53aVkwbHdJdjlLWktsaFdqeThWMDlKZ01XRVcyWTZXSlQ2Unc4M180YVA3OEtpelF1MzF3eDFFRlVqTS13ZmJOcU9mcU5Va0tGNlRj?oc=5",
+          "date": "2026-12-05T03:15:03+08:00"
+        },
+        {
+          "title": "2330 台積電 - 今天大家對AI的恐懼已達到最頂點！ - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UX1o3YVFWVzdJa1V4dXRKQTZtelpscWpMOGE0azJFSGJQcUxoMUJ2ZUtLVUlkNk5uWi1icmJiZThBSEJVX3UwTnIxZFI1SlVxZlJJeTBfZHk?oc=5",
+          "date": "2026-12-05T02:15:34+08:00"
+        },
+        {
           "title": "台積電亞利桑那擴廠動土典禮 美國總統川普出席致詞 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wbE90RUVxMlljaFZ3RzJwUEFBVEhxODYtcmdxTGN1NVVOaE9vRmFLSXhpc1FIMEhwTmN3TmpVdHNxbkRKeXk1M1FuNTdhRnVP0gFWQVVfeXFMTmlWOFZ2WVl2M3JXRzlIeW5VRGtxS1JUSUlMR2Q4Tld2eFB2SU1sSFR6MmVkbTh3VmVvdlNBVkxEZ1FkYnlpcE1wZEQwZFAwQ29JYnVmbkE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UcnJJbWh6RFIzUXZjdzd3bEswcFYzTi1OMW5GMEI4VGlsT0ZneWdRcDM0bHhJck4tajhjdE0xYlgyLWFTN3BwendVY3JpcjF60gFWQVVfeXFMTzBvYWo1RkJpWjJYOGgtRzkwUG5hcGRLV294T2ZaMkp3OGlKcW5IRm02a2ZHQTZibVdTX2RDcGEycXlGaHp5anR6Yk1fWEJpMWFaUlIyN0E?oc=5",
           "date": "2026-12-05T01:57:49+08:00"
         },
         {
           "title": "2330 台積電 - 04-Dec.-2026 當日個股 – 三大法人合計賣超... - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oVXRITE5sMEs1c1FLVWlJcmpfOEZ6S2R0QVZzNTVhODVoZm9PYkc4aXJUR2VTYUhlTTJubnpVQ2tTZ05wa3NXMTFYWmdvRjNZV2pFMEtvLTk?oc=5",
           "date": "2026-12-05T01:47:17+08:00"
-        },
-        {
-          "title": "川普曝台積電可能赴德州設廠！ 再挺黃仁勳：沒看到違法跡象 - ETtoday新聞雲",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rNERUVEd1S0VydUpnZDRfd255Q0x4VmVDdGdPc3lGTGQ5Vm1xZnZVWVQtMFhWM1Z5MkVzZkpfclJXTVA5SHAtd0pjMlRteUZ0RDNEREdwZXo0TkFjNWfSAUtBVV95cUxNd1FuNlYyN1ZEV2I0QkZZTS1GMVgxMUdCWUNqQmVQQVV6b19LUWZiVmFjRkladWpPd2VoUlU0Q096VnBFSzNXcTdSRmM?oc=5",
-          "date": "2026-12-05T01:00:00+08:00"
-        },
-        {
-          "title": "川普將赴台積電亞利桑那廠會魏哲家 稱沒看到黃仁勳違法跡象 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JUDZrSi1yWVRySlZIOGJwclF0ZGxJSW9XbllGYXo2VjdWYUsyZWIySmxmdlZJYUViMWwtQXlWaW5STlFIVl9DRlVQcw?oc=5",
-          "date": "2026-12-05T00:41:40+08:00"
-        },
-        {
-          "title": "美股盤中跳水！輝達暴跌逾8%、費半重挫6.57% 台積電ADR跌4.85% - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQeGtoNVNwMkNkX2EybnV4ZXVxaFhEVEVUV3lIeWM4enFvdF9Oemc1NzEtaFB5cThsMW5JZmhNRDRCRkpMN1FDeS05b0l6VHY1R29WZ2toOUJhYV9KMEY4S3U3RXdLUzI4ejZEekFLaE1LUTB2czJ1cG1sTFE0ZWd6UmZoSjkzNEdrQ0UyeHBCUzVROXJmejJHcjluZlZOMHBQUTBUTHg5WGdsU2lHTEx1NF9SSkNKcVpIWE16WU5QQ1h4aTRIZzJiQ256elhBR3BpcGlsWVFGZjYyZXR6QkZLQ2ptWTNNZmM1dVlKSmZzSGFNNUJRT09zWVZtaE0tM0Y3TG80TkRVX2dCeWNsVE5YYXRYTU1LWXBQVmJBdTdKay1sa3ZRYklDNUp5eE9oQmY3aUFHakpIcUJEZ3FZV1JYWU5VLW1rVFU?oc=5",
-          "date": "2026-12-05T00:33:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-05T02:24:02.596931+08:00"
+      "updatedAt": "2026-12-05T03:41:58.132347+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -6037,7 +6037,7 @@
       "close": 150.57000732421875,
       "change": -1.15,
       "changePct": -0.758,
-      "volume": 264097100,
+      "volume": 265504100,
       "bias": "偏弱",
       "performance20": -24.76,
       "volumeRatio": 0.71,
@@ -6065,7 +6065,7 @@
             "source": "近 20 日最高收盤價"
           }
         ],
-        "volumeRatio": 0.707
+        "volumeRatio": 0.7108
       },
       "commentary": [
         "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -24.76%。",
@@ -7718,7 +7718,7 @@
           "low": 146.1,
           "date": "2026-12-03",
           "close": 150.57,
-          "volume": 264097100,
+          "volume": 265504100,
           "rsi": 39.21,
           "ma5": 152.4,
           "ma20": 159.2185,
@@ -7726,6 +7726,21 @@
         }
       ],
       "news": [
+        {
+          "title": "黃仁勳國會作證未能收場，NVIDIA疑雲擴大：晶片走私、營收分配與安全許可引發長期調查 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSzZKNHhLdWg0a2xfMWpoMGpLQ3NwNlJ1WlgwR21SaElzRHRuVE1uY1BYMHNYNEYzQ3laclVHemQ4VktlRjNSWFU5SW9MdlNjdzhvalQ1bnJmWm9BYUVpaXJHek1CbWJZMWR6MFhGTVFmTzFLNjlfRU5VU09Fb2t4MHUtY0FPZXdUejk2WDZR?oc=5",
+          "date": "2026-12-05T03:38:09+08:00"
+        },
+        {
+          "title": "NVDA 輝達- 黃仁勳參議院聽證場上失色！Nvidia執行長「搖滾巨星」形象遭質疑、股價短線回落- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNU9Ycm1fZ09qMDNnUzZOQXpZc1UtWFl2ajhfVUpzXzhQeHhfMTJCejVkejlJUWxJdFBfZmxOZkkxVExSOVRHZUJHS2RDeHVhbFhYM1hRNVo?oc=5",
+          "date": "2026-12-05T03:08:00+08:00"
+        },
+        {
+          "title": "Nvidia核心合作夥伴VSTECS部分股權由中國持有，並與中國軍方有關聯--報導 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jZFg0TlZhUzlGMTI2Sm50RjhJQkdmNXJtZEs1czhYSlI5UFdCbjJ2YmR5V2c3LXF4bV85OG01RnB2aXBIQ1dtX3pPTlI2V3hXSktpOFlyR1JQQ2RBOWs0dmpROGRoZmVXZWZYaUdKRlB3UVFGTDN3?oc=5",
+          "date": "2026-12-05T02:33:34+08:00"
+        },
         {
           "title": "AI 晶片霸主遭砍估值、記憶體王者逆風高飛：Nvidia 與 Micron 上演「地位大逆轉」 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjRZYjZzdG5ZdVVMcFpLMmFwMk4yNFVyeF96ZzF3Qm5UdGN6M0c3eDJDRksyQlpScXh3bXpJYklTakZibVFHQURlTTJ6UFA0VlVXRlRuLXVmQTV0bk5VN1U0UXUwdzY4YjB5bnF2SEJmWjFNR1ZPQTlnOUdTdUlFLTdmNnVLZ2RPYWR3bGl3?oc=5",
@@ -7735,24 +7750,9 @@
           "title": "Dow's 185-Point Drop Led By Losses For NVIDIA Corp., Microsoft Shares - 富途牛牛",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGpBOWc1MGpKZXJWREx6cGZDR3JlOGpZckkzcy1yLVZFUXV3VmY1bVNJU1BiRUkxV2pHR1IwZ3BHTjVMa3dSb3U4ZlppYW5yTERuSzViaXFENU40ZnJ4ZnVqbzdFZE1wenBENUlSOXJTcjJZUFF2ZDBtNkZzQjIyUVRxTXRESDc5YUlISlFkdnhHUQ?oc=5",
           "date": "2026-12-05T01:37:00+08:00"
-        },
-        {
-          "title": "NVIDIA崩盤警報：AI概念股暴跌，OpenAI營收停滯與監管疑雲重創市場情緒 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0ZWSmJTUS1BcTZPd3FZOVlGdjA3elFmTEladXcwRlpacEJsczFtVTA3Y3VhZ01LYjQ4T0x0NnhURF9zb21ROXF5Ml9tTTkwMHdVQmh5cG5pM2Qyc2lIZW1aMExQMFFJVjJaNWRaUnd2SEZXUldIdWoxN0JVamFZZjBjNW1jQ3lpd01NT053?oc=5",
-          "date": "2026-12-04T23:37:27+08:00"
-        },
-        {
-          "title": "標指及納指初段跌近1%或以上 Nvidia急挫逾7% - 香港電台新聞網",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94Vzc1bDluYnprUG9uX2ViQnRXejhUel81RGZLYi1iVHhRTllqVjlvT013QUh1ZlVQYnhlY0R0ZWViekc3TmlOU3hwNmViX3pSakI2NFlOcFZZdDBKLTVFY1FYWFVJbTNIZ1hHMTVxNA?oc=5",
-          "date": "2026-12-04T22:46:00+08:00"
-        },
-        {
-          "title": "Nvidia急挫逾7% 近抺去黃仁勳復職漲幅 傳公司推遲提交10-Q文件 - 香港01",
-          "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOdmtRTHdWZElpUll3UV93NU1UaU9hNG9LMmFocVFJTEtMS0taQzVLcjlhVEdTSG5aYzAzVVJPQXpndmhGYVRaV0dEaVJMM25YN2dxQS1Lc191WDZZTHJSYjRubmtIQlpNUE5lT0tkQnd1ZXRSMHdieEhxbXZWbGpjdHdhY190MEt3R2I2MjB1d0NQTEZzSVd3T2gxbkRiU3o3U2RGRzhSdXkzQTc4Vmd1VkNrNFU0cWh4dTVnMDdfWU1PT0NJOWpYQzMzdU9uRjhqbFlKN21Gdzl4WmNnNnBucFlhZkN3YU10VzNoM3k0ZGlFbXI1Zk5zZjV2d3hzdjNMbXdUakNFLVJCZ3pNemt4V2JwTWMwWnJvSGRlOHRyWC1ManY4TW1zRFRRa1hzSm1qOHF2MExCM1Z5cTlNR2YyMjIzUy00UlJwSllxQm4xX05JYS0zZEVrcUdhd3RObHdwVjAzNjE3TEZmbXJmOC14WjlpX090Um41bmVLN3A3TU1nOHltazZFS0Z3d0RXeTg?oc=5",
-          "date": "2026-12-04T22:44:45+08:00"
         }
       ],
-      "updatedAt": "2026-12-05T02:24:05.328241+08:00"
+      "updatedAt": "2026-12-05T03:42:00.236757+08:00"
     },
     {
       "symbol": "TSLA",
@@ -7765,7 +7765,7 @@
       "close": 424.760009765625,
       "change": 0.17,
       "changePct": 0.04,
-      "volume": 24901600,
+      "volume": 25044400,
       "bias": "偏強",
       "performance20": 10.27,
       "volumeRatio": 0.7,
@@ -7793,7 +7793,7 @@
             "source": "近 20 日最高收盤價"
           }
         ],
-        "volumeRatio": 0.7001
+        "volumeRatio": 0.7041
       },
       "commentary": [
         "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +10.27%。",
@@ -9446,7 +9446,7 @@
           "low": 418.08,
           "date": "2026-12-03",
           "close": 424.76,
-          "volume": 24901600,
+          "volume": 25044400,
           "rsi": 62.7,
           "ma5": 417.508,
           "ma20": 386.9935,
@@ -9454,6 +9454,11 @@
         }
       ],
       "news": [
+        {
+          "title": "馬斯克：比特幣的長期前景良好，它的設計非常出色 - 動區動趨",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHk3TWI5cWxOQm9vcENxNEVOU2RCOC1GUUFMY1pCZHhmN2ZvRVhJU3ZROV9HbzMwRGFvT3hQR3dfNkFHSTVMaXdZTE5Qc0phUmp3TDFPemVPQ3RITjFUWl83Q1BTd3N6SkZUdzljYnhXN3FHc25SdUp5cEtIeWRmbXRNVVlKYlJSdF9oUQ?oc=5",
+          "date": "2026-12-05T02:56:58+08:00"
+        },
         {
           "title": "Tesla Inc(TSLA)股票12月4日盤中下跌3.42%：關鍵驅動因素揭曉 - TradingKey",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN0gzS1NtRmxaTVlMaEVoN0VZeEt0VWFmUG1Ec05IU0hla3N4T01KWmV4SzRYVzBka0NFZUswWTRQbGVKWndTTGpiVksweHh1ZktNd0Q3LTBQWjBESTZ2VlJ2QkFnY2tJREJhOFFsSXpOSnJRVDIwMWQ0eGhzbG1jdHpYejFkdXU5Ym5HenhXRlB2T0VMUEE?oc=5",
@@ -9473,14 +9478,9 @@
           "title": "SpaceX和特斯拉合併？「這天」傳有希望 - 鏡週刊Mirror Media",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fZGtacGdPTE1abVl3elc5aGEzRnkwdnJ2MlFmX0xabzktMHJWd2FHbThiSldWeWI1aklMcGdKanFuOHdiaHRpVHEtVnA4aTljNllqak84a2M5OXNVSlE?oc=5",
           "date": "2026-12-04T21:10:00+08:00"
-        },
-        {
-          "title": "Tesla FSD has been officially rolled out in mainland China. - 富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUR3bTFNdURzc05EUmg0SG02clJ6RzludHdnTzg4Tk1razU4MmloeEYwS1ZfckNrTkJSandqV0h0UHJLajFhbGVyemE0VEw4RWxXQ29XVGcxQjdwRFNwQlI5b1ppeGlJT0FtVTUtQjVNSG1JRnAzNE8yOC04OWxPNUhzSXRaemh3Vmo5Z0tFcFNfRVliemg0d3F1UldiRndZQU9FMQ?oc=5",
-          "date": "2026-12-04T20:26:34+08:00"
         }
       ],
-      "updatedAt": "2026-12-05T02:24:07.926920+08:00"
+      "updatedAt": "2026-12-05T03:42:04.868415+08:00"
     }
   ]
 }

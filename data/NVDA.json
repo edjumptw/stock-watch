@@ -9,7 +9,7 @@
   "close": 150.57000732421875,
   "change": -1.15,
   "changePct": -0.758,
-  "volume": 264097100,
+  "volume": 265504100,
   "bias": "偏弱",
   "performance20": -24.76,
   "volumeRatio": 0.71,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.707
+    "volumeRatio": 0.7108
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -24.76%。",
@@ -1690,7 +1690,7 @@
       "low": 146.1,
       "date": "2026-12-03",
       "close": 150.57,
-      "volume": 264097100,
+      "volume": 265504100,
       "rsi": 39.21,
       "ma5": 152.4,
       "ma20": 159.2185,
@@ -1698,6 +1698,21 @@
     }
   ],
   "news": [
+    {
+      "title": "黃仁勳國會作證未能收場，NVIDIA疑雲擴大：晶片走私、營收分配與安全許可引發長期調查 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSzZKNHhLdWg0a2xfMWpoMGpLQ3NwNlJ1WlgwR21SaElzRHRuVE1uY1BYMHNYNEYzQ3laclVHemQ4VktlRjNSWFU5SW9MdlNjdzhvalQ1bnJmWm9BYUVpaXJHek1CbWJZMWR6MFhGTVFmTzFLNjlfRU5VU09Fb2t4MHUtY0FPZXdUejk2WDZR?oc=5",
+      "date": "2026-12-05T03:38:09+08:00"
+    },
+    {
+      "title": "NVDA 輝達- 黃仁勳參議院聽證場上失色！Nvidia執行長「搖滾巨星」形象遭質疑、股價短線回落- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNU9Ycm1fZ09qMDNnUzZOQXpZc1UtWFl2ajhfVUpzXzhQeHhfMTJCejVkejlJUWxJdFBfZmxOZkkxVExSOVRHZUJHS2RDeHVhbFhYM1hRNVo?oc=5",
+      "date": "2026-12-05T03:08:00+08:00"
+    },
+    {
+      "title": "Nvidia核心合作夥伴VSTECS部分股權由中國持有，並與中國軍方有關聯--報導 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jZFg0TlZhUzlGMTI2Sm50RjhJQkdmNXJtZEs1czhYSlI5UFdCbjJ2YmR5V2c3LXF4bV85OG01RnB2aXBIQ1dtX3pPTlI2V3hXSktpOFlyR1JQQ2RBOWs0dmpROGRoZmVXZWZYaUdKRlB3UVFGTDN3?oc=5",
+      "date": "2026-12-05T02:33:34+08:00"
+    },
     {
       "title": "AI 晶片霸主遭砍估值、記憶體王者逆風高飛：Nvidia 與 Micron 上演「地位大逆轉」 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjRZYjZzdG5ZdVVMcFpLMmFwMk4yNFVyeF96ZzF3Qm5UdGN6M0c3eDJDRksyQlpScXh3bXpJYklTakZibVFHQURlTTJ6UFA0VlVXRlRuLXVmQTV0bk5VN1U0UXUwdzY4YjB5bnF2SEJmWjFNR1ZPQTlnOUdTdUlFLTdmNnVLZ2RPYWR3bGl3?oc=5",
@@ -1707,22 +1722,7 @@
       "title": "Dow's 185-Point Drop Led By Losses For NVIDIA Corp., Microsoft Shares - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGpBOWc1MGpKZXJWREx6cGZDR3JlOGpZckkzcy1yLVZFUXV3VmY1bVNJU1BiRUkxV2pHR1IwZ3BHTjVMa3dSb3U4ZlppYW5yTERuSzViaXFENU40ZnJ4ZnVqbzdFZE1wenBENUlSOXJTcjJZUFF2ZDBtNkZzQjIyUVRxTXRESDc5YUlISlFkdnhHUQ?oc=5",
       "date": "2026-12-05T01:37:00+08:00"
-    },
-    {
-      "title": "NVIDIA崩盤警報：AI概念股暴跌，OpenAI營收停滯與監管疑雲重創市場情緒 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0ZWSmJTUS1BcTZPd3FZOVlGdjA3elFmTEladXcwRlpacEJsczFtVTA3Y3VhZ01LYjQ4T0x0NnhURF9zb21ROXF5Ml9tTTkwMHdVQmh5cG5pM2Qyc2lIZW1aMExQMFFJVjJaNWRaUnd2SEZXUldIdWoxN0JVamFZZjBjNW1jQ3lpd01NT053?oc=5",
-      "date": "2026-12-04T23:37:27+08:00"
-    },
-    {
-      "title": "標指及納指初段跌近1%或以上 Nvidia急挫逾7% - 香港電台新聞網",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94Vzc1bDluYnprUG9uX2ViQnRXejhUel81RGZLYi1iVHhRTllqVjlvT013QUh1ZlVQYnhlY0R0ZWViekc3TmlOU3hwNmViX3pSakI2NFlOcFZZdDBKLTVFY1FYWFVJbTNIZ1hHMTVxNA?oc=5",
-      "date": "2026-12-04T22:46:00+08:00"
-    },
-    {
-      "title": "Nvidia急挫逾7% 近抺去黃仁勳復職漲幅 傳公司推遲提交10-Q文件 - 香港01",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOdmtRTHdWZElpUll3UV93NU1UaU9hNG9LMmFocVFJTEtMS0taQzVLcjlhVEdTSG5aYzAzVVJPQXpndmhGYVRaV0dEaVJMM25YN2dxQS1Lc191WDZZTHJSYjRubmtIQlpNUE5lT0tkQnd1ZXRSMHdieEhxbXZWbGpjdHdhY190MEt3R2I2MjB1d0NQTEZzSVd3T2gxbkRiU3o3U2RGRzhSdXkzQTc4Vmd1VkNrNFU0cWh4dTVnMDdfWU1PT0NJOWpYQzMzdU9uRjhqbFlKN21Gdzl4WmNnNnBucFlhZkN3YU10VzNoM3k0ZGlFbXI1Zk5zZjV2d3hzdjNMbXdUakNFLVJCZ3pNemt4V2JwTWMwWnJvSGRlOHRyWC1ManY4TW1zRFRRa1hzSm1qOHF2MExCM1Z5cTlNR2YyMjIzUy00UlJwSllxQm4xX05JYS0zZEVrcUdhd3RObHdwVjAzNjE3TEZmbXJmOC14WjlpX090Um41bmVLN3A3TU1nOHltazZFS0Z3d0RXeTg?oc=5",
-      "date": "2026-12-04T22:44:45+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T02:24:05.328241+08:00"
+  "updatedAt": "2026-12-05T03:42:00.236757+08:00"
 }
