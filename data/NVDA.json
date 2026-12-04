@@ -9,10 +9,10 @@
   "close": 150.57000732421875,
   "change": -1.15,
   "changePct": -0.758,
-  "volume": 262985282,
+  "volume": 264097100,
   "bias": "偏弱",
   "performance20": -24.76,
-  "volumeRatio": 0.7,
+  "volumeRatio": 0.71,
   "recommendation": {
     "date": "2026-12-03",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7041
+    "volumeRatio": 0.707
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -24.76%。",
-    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.71 倍，量能較平淡。",
     "RSI(14) 為 39.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1698,12 +1698,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 146.12,
+      "open": 146.17,
       "high": 152.33,
       "low": 146.1,
       "date": "2026-12-03",
       "close": 150.57,
-      "volume": 262985282,
+      "volume": 264097100,
       "rsi": 39.21,
       "ma5": 152.4,
       "ma20": 159.2185,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
-      "title": "參議院圍剿、出口管制加壓：Nvidia成美中科技角力新戰場 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnlaY2FuQl8tVkIzbC13V0xjblRwU2xhUnpkM2taVFZjUFV5ZGFBYUJNMzd3TXdIR0dpekUtYVhSRjBmc05jR2lOVkpPeVI0RzRMRmNIR1pJY09tQmV4NmxEamZCYTFhYWNJWWhGUUdHZFVPWEdnc3ZvUHhBZXM4RGthXy1WMmROZnFCdzhR?oc=5",
-      "date": "2026-12-04T06:00:27+08:00"
+      "title": "Nvidia CEO Huang May Be Referred to Department of Justice Over Criminal Referral, US Senator Elizabeth Warren Says - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQkNtcXZ5MWpReXY1NW1JdTVhcDFuMnB6cG9TWEdjaFY0YnpVV255S09QUkFVaVhmTUdKV193dDVRSDhXblNkYXM2WnRxX3F6bEYtWGxkako4bk94YUxBdGlxSmNSUHpzODA4Y002dVhWRVhoYzZ3ME5TSGQ1bGE4alJZQW9ibW1JS3dBZEtLZG9rbnZpMmFaVGYtdmlLRXZIdXc?oc=5",
+      "date": "2026-12-04T17:53:45+08:00"
     },
     {
-      "title": "美股震盪收官：S&P小漲、道瓊下挫、納指回升，NVIDIA聽證風暴引發波動，位元幣暴跌回兩年前 - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQk1ISzZ4N1NxRjlWY1NPTWgzX3RBZG51UDdvdFV6c2l0dHlnOUZGLXBwcFBlUEVIWnNoby1JXzZDOUYxaUdCaV9ydFI3SUZlX0FsdmpfX19TcHN0TlpsYlI3T0swQ1FpSi14M1cyRDNNSXV0dndBTUdGODl0WTIxUXlnUkF5RjZ6Z2UyQW1ZOE1yOTgw?oc=5",
-      "date": "2026-12-04T05:54:22+08:00"
+      "title": "NVIDIA DLSS 為流亡黯道 2 提供最佳化，全新 Game Ready 驅動同步推出 - UNIKO's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sNWJrQVJzV2x3M3ppTVpRS3FtWklvSDJ3Q0hTYnNjV3VVZzBWZ3BjZ2JESkd5cWRBN2I0Z1dzb09xMU9LZFBGSEZfUUVhSmN2UTFMc2ZKMVJFNWkyT25ZTjBxMGprUXFxRVdZaG9mU2lMTDloNWlRVktB?oc=5",
+      "date": "2026-12-04T17:18:12+08:00"
     },
     {
-      "title": "更新：Nvidia行政總裁作證後股價下跌 道指7連升告終 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oVm5na0ZCSWxCc3JSTnVwdThZajdpV0NBZVBQUXBLWHB0WEtFMWpBQ0liWktfVkZudWQzTXZ3eFVFajlrdnlUSXJSbmpkc1o5UnMwU05mSldXOVcwV2tyNHplVjQ2c0ktZ0tDSlczYTk?oc=5",
-      "date": "2026-12-04T05:38:00+08:00"
+      "title": "黃仁勳風波衝擊士氣？ 傳NVIDIA提前發股權獎勵力守AI人才 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zcmxfSV9mWE9tQVh2WUhTZ1pIdGdkVWVoeUZWWk5jT2JaVDlWbEdfRnlBMXpYQWNFYlVfVFN1bUpSZ1NOc2pkT3pROUlhMkxOeFQ1SUl0NmlEejByMjh3QXhTVEJTQVlrNHc4?oc=5",
+      "date": "2026-12-04T15:48:00+08:00"
     },
     {
-      "title": "美國股市：漲跌不一，網絡安全股勁揚Nvidia因黃仁勛接受問詢下跌 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuTEM4Ykh3TlBlTy1IOWtGZmNOeGFOXzRxLV9WXzF4Y1k2NWdpaTdHalJKN09pTkw5MFpzR0ZTRWN6V3ByemNUdUQzcDlHOWtrTE1yWnV4UTRWWkNHclVzaVloUzBGRG94ZUg0UmJKSWZVZGVvdkFZ?oc=5",
-      "date": "2026-12-04T05:37:30+08:00"
+      "title": "黃仁勳陷爭議股價重挫，傳輝達加碼股票獎勵留住人才 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUFXbU9wOEtXeXFQcFdDU25KYU1JTFFoOHlJemQtR1ZPTnJscGlhN21WQnpBQk5fdnhsVk5nQ2lOdnlIWTAwVTJma1oydU9yTDZCbTdjTlRvTEpGT2Ywbk1nU3NTcEVDMzlZakRyWWoxd09VeWw1a3ZTeTJoajZmUkhXdzc0OHRxbVFQUnpXc2Z0Z2pjZlhkMlZvZloyTzdO?oc=5",
+      "date": "2026-12-04T14:53:18+08:00"
     },
     {
-      "title": "黃仁勳國會作證 稱不知川普是Nvidia投資人 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WWFpVdHpRN19RcHZCMmFrZ0JKVWJneE4zMDRBaFlyeWxEOG5DazktY1RvUnhPVnF0OHZteWpCQ3hNR2dKWUh3eXNpeDhiNXZoMmFFMTNhWUU5NnlUa3hIdmRR0gFnQVVfeXFMTXFPcFdXaHRzVmdDNnFEcG9DOHlaMldYYkJQWm03cHViTnhoTmtnaUxkQXpCU0VPUFJYalFrQU9NOWVZNlRzc0VMRTFMQXkwdWFKaU9zSDMxSlVSY2VQV2cxZFZQTGQ1WQ?oc=5",
-      "date": "2026-12-04T05:16:39+08:00"
+      "title": "黃仁勳聽證被兩黨圍攻：NVIDIA的復職決定有做對嗎？ - 香港01",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNUENMSUNrU250RlZmYkc5VFpVUjhaa1pTeFZydFRQOWp1eDBENkhVVzBackIzd0c1RXlJd0tydzVqejV3ODVyVFhoNzBMdWNOb0F3NGdrY2ZsZkk1emY2QjJPMEhGSV9XUVlfMWtSYmtSX0JpWGt3NUNmd3R3SVVQdzlGbm5zNFJfZllONG1NQmhzRXlVWEctSTBSSVhodDdQNUVwT0t0UHF4Nk1MRWtZdzI5MDFsWjRNYlFDOU1kdTFPYUd1M1J3WXRGdmhZRHhVTmlfMVdqNHNLMHFvcFRuNWZFZ1RVXy1EREpPZGFqdUdXOEdQZEFfdjZkNGtUS0o0elREZldxbHgyNEJkcHdTaW1pbzlBZDN5ZFU5eTlSUUpVNG1DaVlnM195X1dhRFZYY1BhalJpdWJNbXA0SHk1dnBFQ2wwUGV3cUlmYWttTHZQQm1jcDZJVGx3VGtya0hQWGNv?oc=5",
+      "date": "2026-12-04T14:28:36+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T06:11:18.093341+08:00"
+  "updatedAt": "2026-12-04T18:49:49.023816+08:00"
 }

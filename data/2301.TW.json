@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 230.0,
-  "change": 20.5,
-  "changePct": 9.7852,
-  "volume": 28022216,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-04T00:00:00+08:00",
+  "close": 218.0,
+  "change": -12.0,
+  "changePct": -5.2174,
+  "volume": 21283920,
   "bias": "中性",
-  "performance20": 8.75,
-  "volumeRatio": 1.58,
+  "performance20": 10.1,
+  "volumeRatio": 1.17,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 209.1,
+        "price": 210.1,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 251.35,
+        "price": 250.0,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.5819
+    "volumeRatio": 1.1715
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +8.75%。",
-    "本日成交量為前 20 日均量的 1.58 倍，交易較熱絡。",
-    "RSI(14) 為 54.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +10.10%。",
+    "本日成交量為前 20 日均量的 1.17 倍，量能接近平常。",
+    "RSI(14) 為 49.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1181,33 @@
       "ma5": 212.1,
       "ma20": 209.1,
       "ma60": 251.35
+    },
+    {
+      "date": "2026-12-04",
+      "close": 218.0,
+      "volume": 21283920,
+      "rsi": 49.56,
+      "ma5": 216.6,
+      "ma20": 210.1,
+      "ma60": 250.0
     }
   ],
   "news": [
+    {
+      "title": "《投信買超6-2》光寶科(1595)、高力(1525)、興富發(1130) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaFV6MXVKZVg0eFZ3anhvamF3azFNT0V3QUFTckdLWUd1b1NPdkVrZDc2YmN6c0k1eEMzc0JRMXZxUjdZanhmdXhobG9OSGFyN1lVT0VZUFZkNHZXc2hqbGoyZUZYelNYbm5DeUlFQ0tZUU1hcUloZjMzeHE2VGdlb29jVVZfV1dt?oc=5",
+      "date": "2026-12-04T15:53:00+08:00"
+    },
+    {
+      "title": "【即時新聞】光寶科(2301)搭輝達發酵，外資最新狂掃3千張還能追？ - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90VFpaTklZUGJXR1dZYnp0OEljSVJhd1JfU1JFbFpfUTY1bXd6Z2lQU1NmaDJoMTBIajNzTVNMYU9YaEVKbktRSjZ6T1dHbk5IdTlqSG5vVmY?oc=5",
+      "date": "2026-12-04T10:49:30+08:00"
+    },
+    {
+      "title": "台達電、光寶科將迎來獲利爆發期！電源產值暴增近10倍，台達電明年EPS有望年增93% - 商周財富網",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15UktMTVJTQko0SkhZZ0tTUTRoeFJQZGE4U0I1WlRyMzJ6aUthY2Q3RmxxR01XUm00Z0VwTVNfOVVERUdaM0d3b0J2eUpjSGZmcWUtOW5zeHJBWGYwRTlzdmx2LUlWQmR2MGx4N0xkOUE2UDNFSlE?oc=5",
+      "date": "2026-12-04T10:00:29+08:00"
+    },
     {
       "title": "奪亞馬遜與Google電源大單，光寶科(2301)飆上漲停 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEamhNUy1yeDBDb2VwMjFUZHNnWVNhTjcwRmdERzRNR0tmclZ5TVVzTUZsX2xWbl9VaWNISDJqbFRNVFlqM29fTGRGSjBjQWZTalRZVzdXTm0?oc=5",
@@ -1193,22 +1217,7 @@
       "title": "奪亞馬遜與Google電源大單，光寶科(2301)飆上漲停-CMoney研究員發文 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkpzRTBNbVRHb1daUkFXbUxoUUJrampTZWFVMU8xcUx0dVh2LU5Na0ZzNEU3MHQ2TGJPWEUxaDlmc05Ucy1EbmxxUncxcjhPVjlaaW4yMVlmUzNSSEhlaGMxTFlDbm9fMWktb0dZOXNtLVlrcGpqU2tvdENieElzdGFZQzBGUHlVX0E?oc=5",
       "date": "2026-12-04T08:09:25+08:00"
-    },
-    {
-      "title": "【即時新聞】光寶科受惠SpaceX低軌衛星題材，爆量2.8萬張強攻漲停230元！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjFhMkViYmpES0RLWE5hdFJLWlpXS0NwdXJqbWc0Q3U2eGlRcS04MXNLbzBiZ1U4UnZUQzZwQUtGZXZhbDFwaS1vN1FmTU50cG53MW1EeGxRazBUSm9SZDFTTHl3NEZZUElWNGNNXzNBM3hma1RMTWhDYW8tU3dhbGtKSXpPSUdDTWtHWkhTSnU?oc=5",
-      "date": "2026-12-03T21:54:59+08:00"
-    },
-    {
-      "title": "今日最夯股／光寶科有望受惠 SpaceX 題材 股價漲停、三大法人齊買 | 市場焦點 | 證券 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWbWxLRTJTZGgxY19aMmtMZHVMN1VfT3lDSjV6WFBveG04Rk0wcENuVmRIUl9YRk9NdHlTUlQ5X0tBZzNFakttS2N0VFVRNXdMTVJ2dmMxM3BJdw?oc=5",
-      "date": "2026-12-03T19:18:52+08:00"
-    },
-    {
-      "title": "光寶科技抱回2026年TCSA三項大獎肯定 以AI動能推進全球一致永續治理 | ESG | 商情 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnalBLZW54aEVZMTd2NEh1RUdnZEkxaUVneUxQUm1QNFdNemxjNVpEOVRzaGptQ2xvNzg0eXpYdXVTTENCSTN5OWVxZElFS3VJcXpmazNQdjJTdw?oc=5",
-      "date": "2026-12-03T16:01:03+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T09:27:04.501154+08:00"
+  "updatedAt": "2026-12-04T18:49:47.709672+08:00"
 }

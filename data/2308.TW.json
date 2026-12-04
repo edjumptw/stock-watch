@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 1235.0,
-  "change": 110.0,
-  "changePct": 9.7778,
-  "volume": 19851915,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-04T00:00:00+08:00",
+  "close": 1200.0,
+  "change": -35.0,
+  "changePct": -2.834,
+  "volume": 25653202,
   "bias": "中性",
-  "performance20": 9.29,
-  "volumeRatio": 1.0,
+  "performance20": 13.74,
+  "volumeRatio": 1.28,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1123.25,
+        "price": 1130.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1505.0833,
+        "price": 1494.25,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9974
+    "volumeRatio": 1.2847
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.29%。",
-    "本日成交量為前 20 日均量的 1.00 倍，量能接近平常。",
-    "RSI(14) 為 50.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +13.74%。",
+    "本日成交量為前 20 日均量的 1.28 倍，交易較熱絡。",
+    "RSI(14) 為 48.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1181,43 @@
       "ma5": 1163.0,
       "ma20": 1123.25,
       "ma60": 1505.0833
+    },
+    {
+      "date": "2026-12-04",
+      "close": 1200.0,
+      "volume": 25653202,
+      "rsi": 48.57,
+      "ma5": 1178.0,
+      "ma20": 1130.5,
+      "ma60": 1494.25
     }
   ],
   "news": [
     {
-      "title": "台股漲261點！記憶體集體回神 聯發科、台達電噴4% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOWWs3VGxoSmZYOU83X1llaW52d2xkbVIwZklZQjJEZm04cjJVakt1cjlvdE0yQW15QW9QNnhBR25nWFhjdEx4X0xIN1Y3RkRLTjJaMG5FNXRIVFBjaHFpRG9xT1ZETjlOVUFnTmtwQmNyaFV0aFUzdjdhNkdZd0s0ZjhDLWd3YlR0S2pZdnNXd3pwZnVlT0VIeHBCWk1iZWZ1d18tWDVja2VJUlpGMms4ZWc5YkRjRUdUcFpheHZjcE9YMWktaEh4SlhyRG5uWjVheW1pTG1pNGUxWXJuSDVGbTNYeGs5SnBxWWFTZnUxcXh2VGRlT1JzT0NqbDhDTnROSjB0dnM3WDBTeENJcDhmV0RuSkpsbVNBeDJYV3lkZkc0VUpxdzF1VXduZlEzSC1ES2xfeWZxb2dpUFpB?oc=5",
-      "date": "2026-12-04T09:22:45+08:00"
+      "title": "權值股撐不住台股遇千點殺盤摔下4萬1！台達電衝高後翻黑、資安股亮起一排紅燈｜Yahoo財經掃描 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQOHNqbk1paW1HWjV4TTJZejk2enU0Sld3RXRBbUtZZ2RTMnBJN2dULURFWDlvQkprS3NzOUJXcHNfQ0JjRllMQi1KMmpucmpNa042bnNzNjZWdVk5NS00bFNxa1NoU3VaZDZlNmQxeGdwYlFTRnBEZHZQb3RpWjF5Yk5nZG44NWdNeUxjeGtIY25SRjVMS3F1MWVIR1BRZzJuUWFCMk0zVVJPTmpzY1hOZHlGOEk3OEZMT3poVExQTDJwWjN6eFhydTBzMlQzelhha1pzMjB5YjhLMjlibTNHRXRmUzZNODRza3AxdFRpandEUXlsUjBDTm9BVFlOUEdEWGtNSmlyNWQ5aFBrMzVaRWFpY0ZpRVU4YmtHeW9namE3aWVua0xiZnhwYnhGRUZyUjg4WTlFcFhEOEI2OHdqVUlHUThEN2REcnRUdUxGTDdvLWlzMGlEYWtlRDZzeFk0VExBVEZCNXdmeTFpRlU0ZWhBU1pWbWN6QVV3RDRSWEdwWVdZNU1lNkZGYVRuNFo0MEtPbHhEQ2dLRzkwcU4zelBrYTFqSDdYXzZKWUNrcGdTR2xhbXhzVUJYbThSSV9OcWpmM0NzTW1rakZ6akJrUER2dHRhMGJsSTl0OGc0bFFVcTlNSk1OcHY3Ry1Ldk1MOVZJbnJnM3Etam41R2N3U0VIcTA5cTI1c3RLdFg0cnJONUdKQjFmc2hmcXNhZk43WjM4d19WeHRkY2NSUFFwamJYSm83S2VyYVZIa1hhMS1ab3cx?oc=5",
+      "date": "2026-12-04T17:29:54+08:00"
     },
     {
-      "title": "台股開盤漲305點站上4萬2300點 台積電升至2330元 - 壹蘋新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM1pxanlESzk0NDhSbktrSWVtbVFsc0RpajlfaTc0SUQ2U09tNzlRbWx1MHN0QTNNWTR3WVhBWWx1U18wemxfY2tNOFFPdjdHWEVFRG83RVRaeHBPYnN1NXJCYmVRZHdtOHZ1TjN6dUxRVmdRZG5OY3dZTTBsVDByQTR3?oc=5",
-      "date": "2026-12-04T09:05:00+08:00"
+      "title": "2308 台達電- 【金包銀之台達電：跳空衝千三又殺回！千二大關有守？】 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xTDdBaWNhazRvS2hhTXQ0NDNveGphZkVpT3lHT3k3cXpXSWQ2S2hBU1piLVFBaDFvR3JJRnZoVEZzbGdleXVGQjdsb3o1Sk9LMkJyV2NfeFo?oc=5",
+      "date": "2026-12-04T17:03:26+08:00"
     },
     {
-      "title": "費半狂飆！台股延續反攻漲逾400點 台達電再噴5％ - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ERkVUU2pYYjVaRFJzaDRBblRfeWZXYnJRM2xiX2ZzalJwV3NZTUlXdFVfc3ZTMTNJVGM2MWdkQ2hCMWxYQWdCX2FuWVJ1MGVuazU4blhCakJIQXFFdHB4NkhMRXpsU255WDJKSFVn?oc=5",
-      "date": "2026-12-04T09:01:47+08:00"
+      "title": "【即時新聞】台達電盤中跌幅近3%！大型權值股賣壓湧現，拖累台股大盤劇烈震盪 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2tuSXA2c0c5Tjh3SU1yLVpQQkpodzkwTkNpNmtXRHdybVhTMUVaZkV5ckl5TTZLV1k1MF8wZ2E0TzJaeXptZjlZWE9Pc3FEVWNFWnpQdGNNbDd1RzFma0FtSzNGWWI4QTlaQl9FaDkyb1Bwd3N5S0JGb3hqRnlBN3NjSHhFMjBHM3NnNzcwbmg?oc=5",
+      "date": "2026-12-04T16:56:47+08:00"
     },
     {
-      "title": "2308 台達電- 帶你看懂800V高壓直流：電源塞爆AI機櫃 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMaEt5cTVOUDZJUFZ5Z2EyU25CREZ0Y3ZtVUltMXE1M29fdkE1ZEdhRlY3b0RvVlVEZ25YSVVGdk9LTGkzS1FTRzg5SUtwTVVzbGliWHVFbTU?oc=5",
-      "date": "2026-12-04T07:30:44+08:00"
+      "title": "三大法人買賣超 – 外資買超(2308)台達電、(2603)長榮，投信買超(3443)創意、(3105)穩懋，法人合計賣超411.47億元 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOaDUwM1JUU0UwZlp6YURVTENlZUJJNUlhOFhWMFN3RDRvRXNqRGNQeHA5bmlaQlNtaC1JcDYzTXRIc09sR1pjQ0FwYnhtay1BUGFkbXFrMVYtS1RCR0Y2ajdaak8xZHgzQ24wOXZ2WGhGeUJTdzk4d3ZuR2VZeU9aeVhYM0F5aldVbXg2WVlUazFUNkpEZTl4X1BDX0dfRXI0LWdNVFRMaEY0Znd4SFVIelZNQkdabldMZXpyWGpucEtXMnRyb29nRTNoZ1QwNVdQOWZtaFJxWWtaUmNPXzNwN3hhdm5fSUR0S1lpSEV5REwzQ0ludHgtamwtUHRhdG96cjhWUWJ0U0lXTDYzOXBEU2tQMHdTeGtGSzRnVHJrWTd4SzRTaTRYQWZLNGhodlpKY0Y3LWh0NzhqRWVhWmtlZDRhc04yaGZMM1BqV0hlRXppRkl0OExSWldKSzh5N2x5YlZwWHFIQzFnY3lSTVVlY3NPXzBkTnMzVzVoSG4xWUdyNk9FNmJEX3JfZFl2WE4yMGNSNnpwOUNFMkdqR2hyUm03Z0dyb1lCcHhBamFDTEVZeW1YYXFWdXdsbmJ4b3pub3E2aWE3eHVYZXJ5cWRHUjdiX0NLdU41R3JXbUttV204ZmZaRUhOTGU4aVhYQVpYWnJGQkRDV2pfU0pOMEFLSm1CeW5ydEhzZE9DVlVQZUl5dFV5OG8yZGhyR1ZLUFVKNHh4eW1IdDdBTUpORXEtdDhGRGxqWTJTRldzU2x6dzFiNkhPeXRN?oc=5",
+      "date": "2026-12-04T16:41:56+08:00"
     },
     {
-      "title": "買盤點火 台達電亮燈漲停 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YNzZvUDYzT1BPZVpCal9FMXFwVmVmVk0tV0V1M3lUdnR2Z1JuLU1VWFA0dnluOUJhUVV2Unc5Z01QY3djVE9mVzBJd1V0NXRIWmZ4UlhR0gFbQVVfeXFMT3RLUVBNZjdhRUV4NEpMOG41NVc2OVZBa25MazU1Rk42V29RLXgtMng1VFlobk93Z0dHYlg5eDMyN1h6U01OUXZKTjQ1MEozcFVITG1HWkFTTWN5cw?oc=5",
-      "date": "2026-12-04T05:30:00+08:00"
+      "title": "台達電反彈逾4成又遭潑冷水！法人砍目標價近1成明年AI營收預估縮水近400億 - 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sOEp0VUdiZEhZZXh1dk8yMlN1U0lESEFCTkMyREhYMC1aUGljZTV4cl9GZXZRNF9Id193bHFtZ0Npa0hpUzFNV0pabHRLa2R2SzBFdjY1eENxZElIZU5PN21XUW5vWXZRZWc?oc=5",
+      "date": "2026-12-04T15:56:25+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T09:27:03.175541+08:00"
+  "updatedAt": "2026-12-04T18:49:46.262499+08:00"
 }

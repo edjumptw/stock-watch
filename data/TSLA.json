@@ -9,10 +9,10 @@
   "close": 424.760009765625,
   "change": 0.17,
   "changePct": 0.04,
-  "volume": 24072209,
+  "volume": 24901600,
   "bias": "偏強",
   "performance20": 10.27,
-  "volumeRatio": 0.68,
+  "volumeRatio": 0.7,
   "recommendation": {
     "date": "2026-12-03",
     "action": "續抱",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6768
+    "volumeRatio": 0.7001
   },
   "commentary": [
     "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +10.27%。",
-    "本日成交量為前 20 日均量的 0.68 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
     "RSI(14) 為 62.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1698,12 +1698,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 420.065,
-      "high": 430.495,
+      "open": 420.07,
+      "high": 430.5,
       "low": 418.08,
       "date": "2026-12-03",
       "close": 424.76,
-      "volume": 24072209,
+      "volume": 24901600,
       "rsi": 62.7,
       "ma5": 417.508,
       "ma20": 386.9935,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
-      "title": "特斯拉主席稱尚未與SpaceX達成合併協議 - Singtaousa",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1ZUbklrZ2dpSkpEeU9jWXlrZzM3SWlMRkh4SkE5cXNOMnlSNmVUVHdMSUlVd0V6NFVCZnpLQ3ZmYzVuNVJsdW5NSFNTTWRIWVFCNDhNWENMUkVUVzNtdWNiVTBRQWFSZ0R5aDUxX1dOSHJ4UTJzUzFtVmtfUG91aXRvaWg4cDlwMU9admxQaXlEZEVraDhTX0RHcmhFalhqYmhfMnlDVFZXdk9fOFEzZ2Z1U3Y0dDg?oc=5",
-      "date": "2026-12-04T06:02:36+08:00"
+      "title": "特斯拉更新中國官網駕駛員輔助選項，暗示FSD即將推出 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTUh0cTBRZUtKZTRIREoxQlVQWnZZelJERThTWk84ak50OWRQZDRHbWNvTXBjNFAxdVR5XzVuSFE0NDFuSEpEby1xRHB1SEdHSWNRc185RUFlU3JJdnlrT1pVM1FYUTBLNGEwVVhXb3RuR1RKNlpXVmZod0VGTmZwM1gwc1NoTURCM0Z4M2R6N1hseWhfS0FwN3Rxd1JXS285YjlSOWpIUG01ZWpqTFBGQTlkb2k2VXNmZ3R6SGRHalZ4QQ?oc=5",
+      "date": "2026-12-04T18:19:19+08:00"
     },
     {
-      "title": "Tesla Chair Says No Deal Yet With SpaceX -- WSJ - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQam8yaEM0SWNQY2lBT0J4M3J1eXZ0cDJVWGNRVV9UQUQwYUNxTndXWGNFX0FENlo0ZDlKTmFfLUhKNDY4ZFF4OHZDUEk2Yi1XbDBrM3I1V0M0cHZiSWpNOER2RllBMVA3UzdWNmUtWW93WW9BWDZnUEhLMmhGOW9kOHZPZEZaeTM0TnMtOUptV21xWlpHMlBHRQ?oc=5",
-      "date": "2026-12-04T05:39:38+08:00"
+      "title": "馬斯克表示 MKBHD 應該保住飯碗 特斯拉準備銷售「少量」Cybercabs - Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNTnBNYS1NbmNkY0ptTmR3d0xjWTBsakRuMzdhdl9zT1d4dHo4dWZfaWVnRGdfRTh3bE1FZVpyLWx1T3QySDlLd2lZUy1YeEFldkRISnJENA?oc=5",
+      "date": "2026-12-04T18:11:01+08:00"
     },
     {
-      "title": "特斯拉與SpaceX在潛在合併案上「取得進展」但「無法保證」達成協議 - Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16ZXQ4cmJkZV9ack03by0xNUJvXzJ2bVg2ZUxtdG9rS2htdzdIQVo2RkxhZ1YzXzNOXzJGWlV4WGRtM3JDWGlHREpVVGY3d0VLNkx4cG9oZw?oc=5",
-      "date": "2026-12-04T05:28:51+08:00"
+      "title": "Tesla與SpaceX尚未就潛在合併達成協議 - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQXczcTF3SVB5YmxPV2RIT0FmZjdfNG83YlE4VGNyb1NmeTNpX09SMDNLWFh2T1VtU01ZekJVMjZSVjVLajBtbFpTWDBlQ0JBbUVad1ktcGRMbi0tdWd4VTJwWmZxXzVQUFJ1MFlYckxqMkdQbmxhV2Z4MmJoQTBPX3RRNE5uX0NvMEZGSk5hVzdFeElwQVdiR3RxazVyY2phdHc?oc=5",
+      "date": "2026-12-04T18:10:00+08:00"
     },
     {
-      "title": "特斯拉董事長登霍爾姆：我領導特斯拉(TSLA.O)併購特別委員會。 - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUxGbmlSZFhZUm9LMXd1a0ViMkxMQ3ZkdEVZaVBuU0lmS2wxekk4RGVaQjF0SmFubFZKT0IyZldueFY2d1I5cF9rX0E3R3kxeXk2b2szMEt6U3d6MDlXdTluS25oZGRrUS1HYkJKY2lJY3hOWnkwN1ZjNVRuLTBsbW56MlphUy1neDVYMXdRSDVad3ZweTdXM01qZVlnTk0?oc=5",
-      "date": "2026-12-04T05:20:16+08:00"
+      "title": "特斯拉 2026 股東大會：無人 FSD 瞄準 2027、Optimus 估占營收 8 成 - electrify.tw",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tUkNHNnRQN0xGMzg4M0JkbkxnbmdaRGNvcXYzVlpaMkRrY2Vjc0pPbk9PUTA4aE9qdFJYcDNOOTdtTm0zaE5IYTZtZ1gwZmRLT21BQWFVYjFHLXRFemZ1Q0FB?oc=5",
+      "date": "2026-12-04T17:15:05+08:00"
     },
     {
-      "title": "特斯拉與SpaceX據報擬聖誕節前宣布合併 - 信報網站",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQUlRMbExuTkJROE9hRDVWcWx0M0dRNVM2U0FNUHFldTFoNVVqTFFRMXFtWWRxVkZGVzF2R2w5cUFJVy1rY0NnNzV1M3pJaDZHTldrN3V3VWFCdmkwLXdBd04zaGpDYkNybEZIYzNLNEx4UlhHQm9YUlBWeXF5LXBvdEdDTzd5NlNJbGZtbTF4LTB3T1lzVzVvMElPN3ZjY2pxaUFURWxwWlprZDFWajdmOEdxM2x6d1ZZaFVXa0Zpd3RFUG8yemY4WU9VamxseUZpVXIyMW1TZzNIVFdDOWRWbFFrcUJMVVMyajJGZ2N2c242SU9YWUNGdjVQU080TWtGM0hFV05zUmplQktiSy10Z3F5SjBpNVNMUDlQZlVFdWZDX3ZCdG1aeFVkRnY?oc=5",
-      "date": "2026-12-04T04:16:42+08:00"
+      "title": "Cybercab台灣首展登場：解析Tesla無人駕駛計程車策略與FSD體驗抽獎亮點 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tMHd3cTlxYUZ0NV95UFVBdFAyaU50UjR5VVFnMEoxandLeHRmd3VIb0QwQ0hmd1plVUZoZUl6OFZCS295dXRqT2pBZFVKbUlxamJYaVdhVDg4RnlvbjFkWHRlNVlXSzgz?oc=5",
+      "date": "2026-12-04T16:25:48+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T06:11:22.890888+08:00"
+  "updatedAt": "2026-12-04T18:50:53.668344+08:00"
 }

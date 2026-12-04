@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 2315.0,
-  "change": 5.0,
-  "changePct": 0.2165,
-  "volume": 23715527,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-04T00:00:00+08:00",
+  "close": 2260.0,
+  "change": -55.0,
+  "changePct": -2.3758,
+  "volume": 28030849,
   "bias": "中性",
-  "performance20": 3.35,
-  "volumeRatio": 0.51,
+  "performance20": 5.85,
+  "volumeRatio": 0.62,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2216.0,
+        "price": 2222.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2365.1667,
+        "price": 2361.8333,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,12 +40,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5137
+    "volumeRatio": 0.616
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +3.35%。",
-    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
-    "RSI(14) 為 54.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +5.85%。",
+    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
+    "RSI(14) 為 50.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1181,43 @@
       "ma5": 2273.0,
       "ma20": 2216.0,
       "ma60": 2365.1667
+    },
+    {
+      "date": "2026-12-04",
+      "close": 2260.0,
+      "volume": 28030849,
+      "rsi": 50.06,
+      "ma5": 2289.0,
+      "ma20": 2222.25,
+      "ma60": 2361.8333
     }
   ],
   "news": [
     {
-      "title": "黃仁勳聽證會挨轟...台積電一度照漲20元衝2335元！分析師看多 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOSTdFYmJEVGszMDhGcG5KVHNPU0JOdkZ5TWFTcUNYUEpFR1dWWFMyTjVvdWY3QUc1ODd5cS1vLVRNUEFOU3l6cHRqWUg2d0d1S0luZEpWUVI5OEZDNlppQWE0Rmw0U0ZXODdnVy1DMjNzeFdzVFhYc1JqV3EzSXpsY1h6Y05RRkc0amNoR25DS291S2ZwMWtnak42YWJZZEpfLWIydVpobU1mckdpc2hSVnlVRW5GOUlYOThCTHNRMzRVTmVTazRlcmJPOUQ1WEhNZ0lYSEE5TE44MGNYU2poZ3lMMDFQbFcwaFJuelAwVFVRWE5zNzlmaXlwM0NpdE5WQVRmTUQ3ejctYklkZUY2VTJmVnRUN0l1Ym1sRHZIWmxKTFpJZTd3RVFXZVpzZDN0aUNUbWRIR3VXWlc3S2ZQcnkxVHc2Um02eGI4X0pESWRxdVd4OEJ5WGU2YkxjdFlMUUFRWGFla29MNzg?oc=5",
-      "date": "2026-12-04T09:25:58+08:00"
+      "title": "台積電領跌重挫1080點失守4萬1！聚焦FOMC決議與AI變數，營收創高模範生鎖定 騰輝電子-KY 鴻海 事欣科 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxQTVktY084ZGxxNWItaXZPVFlHR19yMnBkVmtlYjV6RDR4T2ZYb3V1Vmc0d2psTl8wZnU0eTVrNXRSVklDLXFneGtWdlZTN241RS1XSWExazVCbzFManc1b2E5ZVlFNUcyYlFSVHR1V0FlOF8xU1VHM2VGbkZKZ290QUprS3FTSkF1SXVKdkM3c0xPcm1uaVc3alMtOTV4TG54Vzc3dkZxMEVqM0liYVBHdkFIM1BGV3d6MW1jNm80QWo1eWZGT0E3OE93N2RqSHhBTjdzT2dlS1NPUTlVUjY5eE4xUGFPY0JTQUc5bHV1RVNEbnNJUi1lMnFGNHFkdjZYLVg4LURnV3U3TS14S05LNnpqWWpGN1g2dmw4c2NiOUo3cjV4ZWJMWkl1VEl0QTAwZmFzaXNqRVpTOEh4N29FdE1WVlFmaFdwVkhubW5OSmdaM2x1ZW0zR2JEZzBzZ3ByQ2VXandub25GcTFoVE1SbUpIUzM4RjZnUEl0M2xKZHFGUEJyblIxQ2RHYXVuTzg0alBDeEk1WFlOeTk3aTluWDlDa0ZoWk9JRFhRRUNOaWVvX1FIMFpiWUx0bUZjZ2JrTzRhTHJ1M2Y2MUJrVHJoeUtfOVRQdFEwT1k2dkF6ZUNBOGlLaXBTWnZ0ZXZTcHZETnFQUThaLUtIYjFEZkdTbXpRbzBzYklHeE1hekRHX3hjOE5MYkw3NHRaYm51ZkFNTTNEaTJvak5JeGY2TXFSTmYyOGstbG9DMm1jRkVaLW1sNElxUUNOUDh2c0wzb0Y2UGpaZnAyQnRCZw?oc=5",
+      "date": "2026-12-04T18:34:32+08:00"
     },
     {
-      "title": "台股開盤漲逾300點！站回42K 台積電漲15元 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZHRtM0p2U1doVXZTSHU0TkxXSmdUcHF6cHBaMHdJdEgtTGxFeWhhU3hGcXM1SElONGNUc3JIUG9mMDh5RjMySV9wNVJhdXhZR0I0LWFhaUh5T0VQT2FRbEpyMW56NUxsVEdidFpHa2RydjdKd01vNzgwQVpfZzJhUVp6bVRwUmVqZzJwVFRXcFliRl85WnNiNU9abjl5bERTQzBkYV95ZWNBZWE5WDZpUVZaVmxtT05WdEhsZDQ0SFBtcG9LM1N2MGVKWkNjTHBTcUxkXzhnSmM2XzJaMjJ0M2RTWWZIcTRnY194bTJ4ZG9DbGIyMDZsWTBEMngtNFZQWjB1aTV3ZXY?oc=5",
-      "date": "2026-12-04T09:17:46+08:00"
+      "title": "鏡直擊台積電擴建典禮現場 川普出席維安全戒備 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1peDhjYmVNTExCN3JyTHBVSDljMmkxZVVUUTZzcGJlMmVib18tY2NJeVFnd0RlWUZZZTllV3A2UW9xUHB6UVVWOGhoOXB1dndYcjBuTFhqUWvSAV5BVV95cUxOQmFaOW4xUW5sV3lfaTFWM1RST3hubWFZNV93cjA3SlEzTWtLQVJoYWlVZ3pjU0R1UU10MHFqMWV3MXRzNUx2OGVicW9aQ2dnZTV3dUJhOGhUYkoyeTV3?oc=5",
+      "date": "2026-12-04T18:34:00+08:00"
     },
     {
-      "title": "台股開高一度飆逾400點！台積電、聯發科領軍電子股走強 金控股成路障 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wN3BzZWFMRmRVMnh5eU5NWE1xWXZpVnAxZkRVS19kamgwLUxOTlNXbGFmbm41OEJiZGRZZDA4OWw3NnVoWG1RQ2dLcTd4SjlM0gFWQVVfeXFMTk9adjhfOUdsQXZHM1dyaEZjd0xnVUF1ZXZReHhIMWtPOU5WdWJpU2VvQXkxX0pEZ3RFOExTM2FNc2UtdlhkMzREWC1FSUFYRzlPWThuM1E?oc=5",
-      "date": "2026-12-04T09:17:25+08:00"
+      "title": "川普首訪鳳凰城台積電！是否同台黃仁勳受矚目｜對台軍售延宕傷美軍防線！參院促全面檢視｜2026/12/04 中央社晚間新聞 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15WW8zcnNHbFNZN2djWWFrSWNfdzZkMTl2VkJlZTAySGNSNTFvRlRmZWNkTThpblhfV25uSWlQN2NLQmRvVWVYZEpUclF4M1V3Mm01amdFWERuT0U?oc=5",
+      "date": "2026-12-04T18:19:56+08:00"
     },
     {
-      "title": "台股開高一度飆逾400點又翻黑！台積電震盪 金控反壓沉重 | 市場焦點 | 證券 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxZDRjNGt0eHB0QlhjOWVPRmRabUpad3YwM1k0QUpFTTdkSl9TUHJuVGtBQU5QY01ubkZ6MDU5OXY1OU9mME5kUExVWjE5U1JSOGRkWjRjRnpXcFlzaVVIeUM1eFM1R1pKd1czeHBENExlaDN4ZlE?oc=5",
-      "date": "2026-12-04T09:17:25+08:00"
+      "title": "台股失守41K大關！台積電、聯發科摔黑 資安股逆勢強漲 - 民報",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzN1U4Zi1wUzRvbEs2Wm11c29tcmo2akdURUUyWHdmWGVwbmIxRkVxamFEY2IxbUJ2RlVXS2VROTUyQS0xcTJ3M1dKcWZVRzZOSFU0d2x2TXJUSFJLb0dJNHNXSGptNEx4YkpDNXE5SDcxMFE?oc=5",
+      "date": "2026-12-04T18:15:12+08:00"
     },
     {
-      "title": "台股開盤／台積電漲15元！台股漲近200點 資服、記憶體股強勢搶攻 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jaXE2ang0N1FROXdVaThHUm9GMmJNMThSdF9JUlFCOWRMcy1BcnRuLWxZd2lmXzgwRmk1N2Fwc0owVTV1ZDlxR3BEQQ?oc=5",
-      "date": "2026-12-04T09:12:28+08:00"
+      "title": "台積電跌出甜甜價？ 外媒看好AI需求：明年有望翻倍 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOTkM4NEpNLU5iVnROTDlqcU8weXZJLXN3cV84djNqM1NXMU5xWU5XdWZQeE5yZG1rdU9Ba3RWVVhEa1J3Q1BqSWNWWXFsWVZFMzduV2xZUTRMVWF1c2drYTlNUm16VmNfVE1xWE5Nd05YUDN6YVZMZ1ZkcHAxM09uam85aEQxWWpHNk1Ob3QyS0NtYjFhYkx4eTFqejZOOE13VzlRT09JdmtfUERMRkFRRk5ZU0J4eTBKX3I3MUlPOElMTjdPQVlKVmd2eHdBWW5vOEdkbE1fQnd4UVR5OVZnaDY0eS10LXJkV3Zfc2FYcUJUR1ZjZHRnTFFqMi0yUUsweFNWZFNKMjN0LVNEVVdjdHAxS0RqdjVTbUNWVnRlS094d0k2elpkcWYybU9SU0JIOGFPblBDdFF1UW8zX01yMTRoa3ZtbEVYeDV1UkRfYkQ?oc=5",
+      "date": "2026-12-04T18:14:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T09:27:03.817967+08:00"
+  "updatedAt": "2026-12-04T18:49:46.970855+08:00"
 }

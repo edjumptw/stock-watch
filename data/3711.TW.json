@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 588.0,
-  "change": 24.0,
-  "changePct": 4.2553,
-  "volume": 15472127,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-04T00:00:00+08:00",
+  "close": 579.0,
+  "change": -9.0,
+  "changePct": -1.5306,
+  "volume": 25170661,
   "bias": "中性",
-  "performance20": 2.8,
-  "volumeRatio": 0.56,
+  "performance20": 9.87,
+  "volumeRatio": 0.94,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 544.2,
+        "price": 546.8,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 628.6,
+        "price": 627.9,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5638
+    "volumeRatio": 0.9409
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +2.80%。",
-    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
-    "RSI(14) 為 52.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.87%。",
+    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
+    "RSI(14) 為 51.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1181,43 @@
       "ma5": 560.0,
       "ma20": 544.2,
       "ma60": 628.6
+    },
+    {
+      "date": "2026-12-04",
+      "close": 579.0,
+      "volume": 25170661,
+      "rsi": 51.33,
+      "ma5": 573.0,
+      "ma20": 546.8,
+      "ma60": 627.9
     }
   ],
   "news": [
     {
-      "title": "日月光投控ADR週四收35.69美元，大漲5.09%，折合台幣每股約587.92元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ2ZFb2NQTWt5bm1UNHoyWkhhUVRXV0QyOUtscXpoSHpmZHAyX3N2OHhLZi0tOFhZQTNWYjlVY1hYZVNGeWEyQ0lPX2x6aW5waWpwbzdkTzROT1RCcXRQbkIwelRzZWxGcmNlU1BIdEFaU1Jtam94Wi1uTDhqbVp3elNKcEZra3hS?oc=5",
-      "date": "2026-12-04T08:15:00+08:00"
+      "title": "日月光投控：矽品精密工業11/23~12/4自聖暉*取得廠務工程，計約6.26億元 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWdGLThqM0JVTWNRdXlfUHk0NVVfZXozOXhtTjFFOTN0Z1NyOHp0RDRYQy0tUG1aR0g3clc2TmtaSkwwaVl1VW93TXRtWEVTMndpV1daaENvX2pOZFB6ZVhPZVFsLUFRWG82VFczUGViYXhENXF3dC05Wm52QWRDSS1wSFVXb2hvZUk4VVY2SUNvQQ?oc=5",
+      "date": "2026-12-04T18:16:23+08:00"
     },
     {
-      "title": "《半導體》AI帶旺 日月光、京元電權證俏 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV0cyWjU1UUpITTlicm1obV9TQmpsY05jTFpEbFd4eEoxVHplQzItYU5nTUJmWGwxQ0xPS1A4Y1p0TDBoSDZIWXhYaGtkRGhhaEh5dVYxX0h1M21Pck1KU2JPRjFCZ2NkSHJOMm1ib2p0QU9MR1F0ME5WN3ZtV1hwbE52eEVCOEln?oc=5",
-      "date": "2026-12-04T08:00:00+08:00"
+      "title": "0050換股了！增台塑、刪京元電 0056五進五出、12/18生效 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3RkpPN3lWdW1JT1A5RGJHMlNzLUF1M0tpUkg4Y2hnZV9RUFhJbUNJc1MxY0tqa3c2dXVlVTh1eldrOU9paWI3b3doRmJJYjg?oc=5",
+      "date": "2026-12-04T17:35:00+08:00"
     },
     {
-      "title": "日月光CPO營收將突破5億美元- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rcy11M1F6aXViMC00VFZYSEYxVGQ3cV9JajRWQkk5QnIyMVYzMXE0Y19vZUdCczZ3ZHpfTXdTb3A2NlY1TlB3MElCZVRNQTR3aXU3TFNZMG4wYW55MGVz?oc=5",
-      "date": "2026-12-04T03:00:00+08:00"
+      "title": "日月光投控：ASE Singapore 8/24~12/4取得供營業用之機器設備一批，計約3405萬美元 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTY3SHZTSW1tbFdaRGZucHZKTXJ4S29IVmI2TTh1MTE2MDRJRW0wLS1iVGU0bUNYNXl3REJIb3ZrRU9PVlFraDZsZFUzVXpaSDZpZndsdjlsLW01X3ItaUV2UzNlaUZLS0VMaFJVNkxVODQ3a0Qyc0F3X0xkOHI1cFFiS3dBWGdCVC11ZFBrWmtBQQ?oc=5",
+      "date": "2026-12-04T15:47:25+08:00"
     },
     {
-      "title": "日月光投控:代子公司日月光半導體製造(股)公司公告向宏瑞制程工業股份有限公司取得供營業用之廠務工程 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90M19NVXJjWHd4WHdIeUJrNDRhaDFfQkRwTks5WGhVeW1FUHNMVDNRYkttX2IwaWx5al9GLUo3VUNVb3A5Mzhib1hGanAtTjg?oc=5",
-      "date": "2026-12-03T17:18:49+08:00"
+      "title": "不只靠輝達！日月光 CPO 估明年營收破 5 億美元，雲端大廠也上門 - 鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jV1RCTFJpNkN4RGJPQzNUYjZOelg3dlcxdjFlLU1Ja20wZmV6WUEwbjk3bGs0NklyeUFUckJhVTRySldlVi1LUE5n?oc=5",
+      "date": "2026-12-04T12:02:12+08:00"
     },
     {
-      "title": "日月光投控 3711 2026Q4 CPO說明會重點：2027年CPO營收逾5億美元！何時放量？ - StockFeel 股感",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkFTcTdrVTVDazNITDFud29jcUt4NnhIOGkyR2E4c0hwN1lVNF9aVGZEOW1NaS1qLWJkSEJnUDlOb0tzUl9hM1dTX1Y5STNNMzJNZTJkenE3QS1YcjMtZVBnY1hfNkVVaEhXeWh5SDRYc1N3UDhLajQ2bDVfbkNzTHNMRkFLX2cxNjVSYkdhYUxLaVUzcFVpQ2xzYzU0dmFqU1o5OGlrbURVendfcUR6ZktZMTZDVG9XMFE?oc=5",
-      "date": "2026-12-03T10:56:26+08:00"
+      "title": "日月光投控早盤強彈逾5%後回落！外資終止連25賣、三大法人轉買 - NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2b2xCT2VZNGcwcmFNUGVnelBoM2FXOTFqTmZtOVJmZGpWbVFwZjUxZWtJcTFBQUlBaGVoek05WlExdVVoRC1sYnlWYjLSAVJBVV95cUxPN3BEbmxDUHpXZmtfd193ZEFOVjVuamc3aEhhTHBtd083elVqMkMxQTNoMTZwQTBzMlhBbzduZnZlSzgyeTFVNE1OclRtU3FKY3ZR?oc=5",
+      "date": "2026-12-04T11:59:55+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T09:27:05.128981+08:00"
+  "updatedAt": "2026-12-04T18:49:48.415342+08:00"
 }
