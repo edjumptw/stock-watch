@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:06:06.052966+08:00",
+  "updatedAt": "2026-12-05T02:24:11.258575+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3589,32 +3589,32 @@
       ],
       "news": [
         {
+          "title": "台積電亞利桑那擴廠動土典禮 美國總統川普出席致詞 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wbE90RUVxMlljaFZ3RzJwUEFBVEhxODYtcmdxTGN1NVVOaE9vRmFLSXhpc1FIMEhwTmN3TmpVdHNxbkRKeXk1M1FuNTdhRnVP0gFWQVVfeXFMTmlWOFZ2WVl2M3JXRzlIeW5VRGtxS1JUSUlMR2Q4Tld2eFB2SU1sSFR6MmVkbTh3VmVvdlNBVkxEZ1FkYnlpcE1wZEQwZFAwQ29JYnVmbkE?oc=5",
+          "date": "2026-12-05T01:57:49+08:00"
+        },
+        {
+          "title": "2330 台積電 - 04-Dec.-2026 當日個股 – 三大法人合計賣超... - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oVXRITE5sMEs1c1FLVWlJcmpfOEZ6S2R0QVZzNTVhODVoZm9PYkc4aXJUR2VTYUhlTTJubnpVQ2tTZ05wa3NXMTFYWmdvRjNZV2pFMEtvLTk?oc=5",
+          "date": "2026-12-05T01:47:17+08:00"
+        },
+        {
+          "title": "川普曝台積電可能赴德州設廠！ 再挺黃仁勳：沒看到違法跡象 - ETtoday新聞雲",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rNERUVEd1S0VydUpnZDRfd255Q0x4VmVDdGdPc3lGTGQ5Vm1xZnZVWVQtMFhWM1Z5MkVzZkpfclJXTVA5SHAtd0pjMlRteUZ0RDNEREdwZXo0TkFjNWfSAUtBVV95cUxNd1FuNlYyN1ZEV2I0QkZZTS1GMVgxMUdCWUNqQmVQQVV6b19LUWZiVmFjRkladWpPd2VoUlU0Q096VnBFSzNXcTdSRmM?oc=5",
+          "date": "2026-12-05T01:00:00+08:00"
+        },
+        {
           "title": "川普將赴台積電亞利桑那廠會魏哲家 稱沒看到黃仁勳違法跡象 - 三立新聞",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JUDZrSi1yWVRySlZIOGJwclF0ZGxJSW9XbllGYXo2VjdWYUsyZWIySmxmdlZJYUViMWwtQXlWaW5STlFIVl9DRlVQcw?oc=5",
           "date": "2026-12-05T00:41:40+08:00"
         },
         {
-          "title": "川普盛讚魏哲家「大人物」 台積電2650億美元布局曝最新進度 - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPOEk5b1JBN2lDSF9yOEFhdDhrOUgwbktBbjVCbTJNcFIzSHZ3b2ZnY3hHV2tuSG5xWGUzcGg4NnZaSjg1Y0doWmdBbmUteVFHUTZaTUZqWmQxUnZiY21qM0pwa1JYOFZZSko5SV9td0JacDkyZ0M1VTRXdWlCRTlCREFHUVRMX1o1eFlTbFYwendTM1RFRzFVOW5OZ0gxX1ZrcjZveVp5TlJiR0JlMmdvSWNQZnNNNGFoRER6R18yWUxQY1dIVVdBTld2Nkx2QTBlcHY4bURGTEFDOFdNRUpkeWtyajUtak1oeG5rNjc3alk5c2pTQWwyOFE3ZmQxckg2MW8xVkVzdTRvMjNkUHdNRllZSFNZLWpjMkd5WUIzTU5BbUpaNXdoSGFvM3RLeUppdTVvd2RUa1dYVElnemlIT3VnN0pYVFdjLXR6Ry1lUUh4QnRRUVZBamd5dTV1dnJMMjdRYjNnX1BEYmxGVkxvSTdSdENYZXc?oc=5",
-          "date": "2026-12-05T00:19:31+08:00"
-        },
-        {
-          "title": "AI類股全倒！輝達延後提交財報文件早盤重摔9％ 台積電ADR跌5％ - 自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pMURrdkpIVTlVeE9aampGenQtdmt5T1U1NldfVlVkd25uMHZGLXpGNkQ5cFd4Vk5rLTM1TUl5NjdDaWJNWUllMW05VlVHVUdhZEtZdTd5bDltV3VIV0R30gFkQVVfeXFMTURCa3VkLUZvTTl2ZVdEbW5tMExPX0NULTFMY0NZLThmc09YVTNVbzAyODFCcU1KdnFhcmVKZGpRaTBxeHlxYVBmVU5kWm51VGJTeDY5QmZRdll1bEEzQk9UYmxfUg?oc=5",
-          "date": "2026-12-05T00:12:49+08:00"
-        },
-        {
-          "title": "棄台積電高薪！返鄉「花1千元」參選 成功當選里長 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNWU9JTFJmSDRWRGpEWEwxSXhNYmFPMUZNTFBsZHFnOGV5SE1iRXBMZ1NBM1hXYXR1U24xMkRZQ3lDSlNfVTlmUXc0NEU3cFZucGVaYTNUZlpMYS1NelE0TG1aZlZUbl93X2M0aW5UR2tRdTBRbVRmSDFpeGdhckVZSUduQmRORzZ1NW1IQlJlVlBsczQ5anRTdUFaamhVVmpUQ2R5ZHBhNTJCWXNiMW9PRzdLdkV1ZmVNdzlhRW1VQjRxUzhXdUZEZm9zYmhmZExBdi01TXBOMHRsUWgxTHFSOGlWclJ2dHVnTEJKUVdKSFBSemM1bktzUmx3T0Y4NnZha2hQd1R3QS13clFoZUFzdkw4YkRQbUtMdGNXek5WUS1TYXZZUUJXc0lKMUVRZS1ZMmJCa3Z5aEUzeG83TVE?oc=5",
-          "date": "2026-12-05T00:03:00+08:00"
-        },
-        {
-          "title": "盤中速報 - 台積電ADR(TSM-US)大跌5.02%，報357.18美元 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wVGMyMXExT3o2V2ZoLXEwWC1DZEtJYXI2TFhXajlGWGNTdVd4V1EtLWs2U1p4bVJ0MjN4TVNEZWNzV1M5a3RQX25pdHV5ZWVLOFZTUHd0QUx2dmNqYTFObmM2clA?oc=5",
-          "date": "2026-12-04T23:44:18+08:00"
+          "title": "美股盤中跳水！輝達暴跌逾8%、費半重挫6.57% 台積電ADR跌4.85% - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQeGtoNVNwMkNkX2EybnV4ZXVxaFhEVEVUV3lIeWM4enFvdF9Oemc1NzEtaFB5cThsMW5JZmhNRDRCRkpMN1FDeS05b0l6VHY1R29WZ2toOUJhYV9KMEY4S3U3RXdLUzI4ejZEekFLaE1LUTB2czJ1cG1sTFE0ZWd6UmZoSjkzNEdrQ0UyeHBCUzVROXJmejJHcjluZlZOMHBQUTBUTHg5WGdsU2lHTEx1NF9SSkNKcVpIWE16WU5QQ1h4aTRIZzJiQ256elhBR3BpcGlsWVFGZjYyZXR6QkZLQ2ptWTNNZmM1dVlKSmZzSGFNNUJRT09zWVZtaE0tM0Y3TG80TkRVX2dCeWNsVE5YYXRYTU1LWXBQVmJBdTdKay1sa3ZRYklDNUp5eE9oQmY3aUFHakpIcUJEZ3FZV1JYWU5VLW1rVFU?oc=5",
+          "date": "2026-12-05T00:33:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-05T01:05:53.963849+08:00"
+      "updatedAt": "2026-12-05T02:24:02.596931+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7727,32 +7727,32 @@
       ],
       "news": [
         {
+          "title": "AI 晶片霸主遭砍估值、記憶體王者逆風高飛：Nvidia 與 Micron 上演「地位大逆轉」 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjRZYjZzdG5ZdVVMcFpLMmFwMk4yNFVyeF96ZzF3Qm5UdGN6M0c3eDJDRksyQlpScXh3bXpJYklTakZibVFHQURlTTJ6UFA0VlVXRlRuLXVmQTV0bk5VN1U0UXUwdzY4YjB5bnF2SEJmWjFNR1ZPQTlnOUdTdUlFLTdmNnVLZ2RPYWR3bGl3?oc=5",
+          "date": "2026-12-05T02:00:24+08:00"
+        },
+        {
+          "title": "Dow's 185-Point Drop Led By Losses For NVIDIA Corp., Microsoft Shares - 富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGpBOWc1MGpKZXJWREx6cGZDR3JlOGpZckkzcy1yLVZFUXV3VmY1bVNJU1BiRUkxV2pHR1IwZ3BHTjVMa3dSb3U4ZlppYW5yTERuSzViaXFENU40ZnJ4ZnVqbzdFZE1wenBENUlSOXJTcjJZUFF2ZDBtNkZzQjIyUVRxTXRESDc5YUlISlFkdnhHUQ?oc=5",
+          "date": "2026-12-05T01:37:00+08:00"
+        },
+        {
           "title": "NVIDIA崩盤警報：AI概念股暴跌，OpenAI營收停滯與監管疑雲重創市場情緒 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV0ZWSmJTUS1BcTZPd3FZOVlGdjA3elFmTEladXcwRlpacEJsczFtVTA3Y3VhZ01LYjQ4T0x0NnhURF9zb21ROXF5Ml9tTTkwMHdVQmh5cG5pM2Qyc2lIZW1aMExQMFFJVjJaNWRaUnd2SEZXUldIdWoxN0JVamFZZjBjNW1jQ3lpd01NT053?oc=5",
           "date": "2026-12-04T23:37:27+08:00"
         },
         {
-          "title": "輝達季報 10-Q 截止日傳延後提交，股價跌逾 8% - 鏈新聞 ABMedia",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KdnBlU3pDWnREclBtVTRxUF9iZVlhdnpwTjNCWmNDNDFNRGx3UG1JeXRQNndFUzVnMG53UHdQR3dleko2alRmeXVhd3duZ0pnUkdhcW8tT1R5SmFEQ0VBbw?oc=5",
-          "date": "2026-12-04T23:12:19+08:00"
+          "title": "標指及納指初段跌近1%或以上 Nvidia急挫逾7% - 香港電台新聞網",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94Vzc1bDluYnprUG9uX2ViQnRXejhUel81RGZLYi1iVHhRTllqVjlvT013QUh1ZlVQYnhlY0R0ZWViekc3TmlOU3hwNmViX3pSakI2NFlOcFZZdDBKLTVFY1FYWFVJbTNIZ1hHMTVxNA?oc=5",
+          "date": "2026-12-04T22:46:00+08:00"
         },
         {
-          "title": "美股開市｜Nvidia傳延遲交季度財報 股價大跌 納指跌幅擴大 - 星島頭條",
-          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSmdGbzFCQ0d1V2dRM0hMTnN0czdrOU01LW83eFdmRDdQNm1LZW5oTkFkNGpLbkVUOFpOWUFkaFpVcGwzNVIweG9GRno3dktVeWdXR19KNlM3NkgzVWhKVEh3TjFmT0U4dFBBNDc3Wk80MUNISXVJNFk5ZlUyTDVmeDNQUE5OSVFPZzNjRHQxNVFwSXcxZDFyUjFNNWxzc1BPYmZtcl9qTk14MDB2aFBCaW9MaUdIckRTVTFqR1VzZ1YyR2VtMy1Ta1hNSXMxVmZxTVVVWUNEX0cwOXAtVndpVWp4WmpJU083NnkxbmdVNVpoeFFMRUY2X3pZOUxvTGR3YzhmZXhoS3JZVlZvcU8tT0xiN2JDbnZYZ0pwODJpbnNLOWhwbU04aFdzX29ZNEhuX3UzajV4WURiNDlwOGQ5aTBLTGJQWEUwdmwxNi12ODFJWFVMWDVTYnpvb2F1eDU5SWRmazJERjlLYWxGa2JV?oc=5",
-          "date": "2026-12-04T22:39:35+08:00"
-        },
-        {
-          "title": "美股開市｜就業數據爆冷跌 Nvidia傳延遲交表 股價大跌 - 星島頭條",
-          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQRW1PelFqU295U2llZkZHUnY5Q2FBejZLd2t6ZTR3M3lwZWFEcmFpVHZLanlacDJiTHV2aWNXX2o4X2ZWTlF4dWVEdXZpWGJBMGZpbUdGcG9uTm5lbnc2Nl9lSlpkMU4yZHNEZlFhN2FYT1JjeF82U0xMSWhFZ254ZUZpVjl6WUcyOFJJeUREcDB3TXFfeWNSWEN4bnpJT3MycUdER1hRRTZyeG0wNFRvc2lyRjVMZks1VThWMEE1clpmZzBmTy01bm9fWFZleTYwSjlvVWxJSThzS1Z5Qk9VMkxZTjRDMTNiNE1QMG1sRmRPNElRM25jTlVjSFk4c3NiZ2Q5bHFoTUhXNEJSUVB6T1JtUm5oTkFLZ0dDNEVZaU9nNW9YcmFkaVNodXJ6eUs2YWFJNTk0ZFhWRjZUbGY5U1ZNRFJ5RFo2eUhxTnEzdW01STlkRU80?oc=5",
-          "date": "2026-12-04T22:39:35+08:00"
-        },
-        {
-          "title": "NVIDIA（NVDA）股票盘中跌幅达7.22%，现报139.64美元 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16Y2o4ZUd6OGlKZmM3MVZtS3Z5eHV5U3ByNGU2NXVCemctb0otLVoxOGdtQVVBLTMtNmx3WkVPYVNuOGhiZXpWRHd6cWFGbjhhZ0xTUHhfRl9XMkxBYV92TmpLUk5JUQ?oc=5",
-          "date": "2026-12-04T22:30:20+08:00"
+          "title": "Nvidia急挫逾7% 近抺去黃仁勳復職漲幅 傳公司推遲提交10-Q文件 - 香港01",
+          "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOdmtRTHdWZElpUll3UV93NU1UaU9hNG9LMmFocVFJTEtMS0taQzVLcjlhVEdTSG5aYzAzVVJPQXpndmhGYVRaV0dEaVJMM25YN2dxQS1Lc191WDZZTHJSYjRubmtIQlpNUE5lT0tkQnd1ZXRSMHdieEhxbXZWbGpjdHdhY190MEt3R2I2MjB1d0NQTEZzSVd3T2gxbkRiU3o3U2RGRzhSdXkzQTc4Vmd1VkNrNFU0cWh4dTVnMDdfWU1PT0NJOWpYQzMzdU9uRjhqbFlKN21Gdzl4WmNnNnBucFlhZkN3YU10VzNoM3k0ZGlFbXI1Zk5zZjV2d3hzdjNMbXdUakNFLVJCZ3pNemt4V2JwTWMwWnJvSGRlOHRyWC1ManY4TW1zRFRRa1hzSm1qOHF2MExCM1Z5cTlNR2YyMjIzUy00UlJwSllxQm4xX05JYS0zZEVrcUdhd3RObHdwVjAzNjE3TEZmbXJmOC14WjlpX090Um41bmVLN3A3TU1nOHltazZFS0Z3d0RXeTg?oc=5",
+          "date": "2026-12-04T22:44:45+08:00"
         }
       ],
-      "updatedAt": "2026-12-05T01:05:56.434739+08:00"
+      "updatedAt": "2026-12-05T02:24:05.328241+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9461,7 +9461,7 @@
         },
         {
           "title": "Tesla Cybercab巡迴台北之際 邁阿密即將投入服務 - DIGITIMES",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sTzZZdTh1SUVzcWFzU1Q2a2ltUkR1Mmh6UTFGb2VlbXJxdVR3ZFE0a0ZtTTdyMEZNSVpXQzAxWWhoTTdueHZiSEpKUVpSQkVmYjVnbzV6cEljRXZJckI0NklwN1l2alNuczRj?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEQ2Yng5dDBVUy1TQU1Ud1RuemNhMGVnMDZid0VTOUxpWFBIZlN5OHNPZzhXNXo2TEVvakt1Ym1kMGZTQ2M4eTl0ZFV1bHhpb1E4TWhFV1lzWWZRTU9weFhyT19VQ0FESHhoVVVrZnp5dllzZ29RaXRMZ3h6VTRJdU9xNjJCYUIyS2luZmpn?oc=5",
           "date": "2026-12-04T23:00:00+08:00"
         },
         {
@@ -9470,17 +9470,17 @@
           "date": "2026-12-04T22:17:15+08:00"
         },
         {
-          "title": "聖荷西轎車逆線對撞特斯拉 10多歲女司機偕女乘客雙亡 - Singtaousa",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wLW1OQzBnS0p1Wk5uX3ZiUmJxZHQwZi1QNTAzRHBjcHdTTVdJRHhiNjd2OExiUUk0WGhWZ1JhcTgzR1RNeHRaYUp0NldOa2loTnFBeFM4RnE4MDBwSnBPaUFZTi1fa0otbDlkMXFxQVI1d1oxcHU0U3ROOEU?oc=5",
-          "date": "2026-12-04T22:00:48+08:00"
-        },
-        {
           "title": "SpaceX和特斯拉合併？「這天」傳有希望 - 鏡週刊Mirror Media",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fZGtacGdPTE1abVl3elc5aGEzRnkwdnJ2MlFmX0xabzktMHJWd2FHbThiSldWeWI1aklMcGdKanFuOHdiaHRpVHEtVnA4aTljNllqak84a2M5OXNVSlE?oc=5",
           "date": "2026-12-04T21:10:00+08:00"
+        },
+        {
+          "title": "Tesla FSD has been officially rolled out in mainland China. - 富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUR3bTFNdURzc05EUmg0SG02clJ6RzludHdnTzg4Tk1razU4MmloeEYwS1ZfckNrTkJSandqV0h0UHJLajFhbGVyemE0VEw4RWxXQ29XVGcxQjdwRFNwQlI5b1ppeGlJT0FtVTUtQjVNSG1JRnAzNE8yOC04OWxPNUhzSXRaemh3Vmo5Z0tFcFNfRVliemg0d3F1UldiRndZQU9FMQ?oc=5",
+          "date": "2026-12-04T20:26:34+08:00"
         }
       ],
-      "updatedAt": "2026-12-05T01:06:01.249237+08:00"
+      "updatedAt": "2026-12-05T02:24:07.926920+08:00"
     }
   ]
 }
