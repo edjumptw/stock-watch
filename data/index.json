@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:06:43.012109+08:00",
+  "updatedAt": "2026-12-04T19:35:29.249252+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3643,6 +3643,16 @@
       ],
       "news": [
         {
+          "title": "川普親赴動土！台積電2650億美元美國布局再推進 下一站瞄準德州 - 鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13bEI3YWUwTXVSNEVLUG5TMlhkSHlVWkJtQzhhcUpiWDRqQWlVRFF2MjBieXlwem1EOTRWdnF5eE5UTUw3NFQ0Wk5fcy1HQVU?oc=5",
+          "date": "2026-12-04T19:13:12+08:00"
+        },
+        {
+          "title": "英特爾嗆超大封裝業界唯一 EMIB挑戰台積電CoWoS - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNcVE0NlZJUW9maDFIQTBnLUhHaVFCLVlZQkJLTl9LcmVrbFh6QmczQUxITFdvTHE2STdmWWw0NFZ6akZGU3BtMWc2M0tRdTlzMC1BLUFERWFkVERCdWZLbzVWSlIweTRpdC1OaUxwY2FXUzZWQTV0eFdOZEN0UFJuZmN0SE5KZmJnTjVCSTFRNmd5TWZUcTkxWXBncHZTOVNlZWFHZHBzeS1jdDYwdGliVHAxa2N2d1hla1dreHVvU3ljSGVpOVpLVzEwczJoRXlwZDhKNlM4dUQtZUpuRHdyQk5fSHdNNzRaV1VtSm5ZS0RGSno5THNtcjhpc0NwY2pveDdYaDVZVjZycTR4emRTelc0a0VxTlgyZElMS1Z6U1U?oc=5",
+          "date": "2026-12-04T19:03:45+08:00"
+        },
+        {
           "title": "特朗普將為台積電亞利桑那州擴建項目舉行奠基儀式，該項目是美國推動芯片製造的核心舉措 - TradingView",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92YVdJd0NkdWhma25XRVNYdlNLdTM2ZzA1OHU4Uk1HZ2FObVhRYnI0b0FBNExrSzdkOE1BZWQtTkl6MzJ4NDkyX1BJNDVUQXpNbVY4YkhiNlNqNFUzMllWeExxaXJaYl9QaEZXTW52b0JjLWg0TWxB?oc=5",
           "date": "2026-12-04T19:01:00+08:00"
@@ -3656,19 +3666,9 @@
           "title": "鏡直擊台積電擴建典禮現場 川普出席維安全戒備 - 鏡新聞",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1peDhjYmVNTExCN3JyTHBVSDljMmkxZVVUUTZzcGJlMmVib18tY2NJeVFnd0RlWUZZZTllV3A2UW9xUHB6UVVWOGhoOXB1dndYcjBuTFhqUWvSAV5BVV95cUxOQmFaOW4xUW5sV3lfaTFWM1RST3hubWFZNV93cjA3SlEzTWtLQVJoYWlVZ3pjU0R1UU10MHFqMWV3MXRzNUx2OGVicW9aQ2dnZTV3dUJhOGhUYkoyeTV3?oc=5",
           "date": "2026-12-04T18:34:00+08:00"
-        },
-        {
-          "title": "川普首訪鳳凰城台積電！是否同台黃仁勳受矚目｜對台軍售延宕傷美軍防線！參院促全面檢視｜2026/12/04 中央社晚間新聞 - 中央社 CNA",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15WW8zcnNHbFNZN2djWWFrSWNfdzZkMTl2VkJlZTAySGNSNTFvRlRmZWNkTThpblhfV25uSWlQN2NLQmRvVWVYZEpUclF4M1V3Mm01amdFWERuT0U?oc=5",
-          "date": "2026-12-04T18:19:56+08:00"
-        },
-        {
-          "title": "台股失守41K大關！台積電、聯發科摔黑 資安股逆勢強漲 - 民報",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzN1U4Zi1wUzRvbEs2Wm11c29tcmo2akdURUUyWHdmWGVwbmIxRkVxamFEY2IxbUJ2RlVXS2VROTUyQS0xcTJ3M1dKcWZVRzZOSFU0d2x2TXJUSFJLb0dJNHNXSGptNEx4YkpDNXE5SDcxMFE?oc=5",
-          "date": "2026-12-04T18:15:12+08:00"
         }
       ],
-      "updatedAt": "2026-12-04T19:06:27.165805+08:00"
+      "updatedAt": "2026-12-04T19:35:21.010127+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -6089,9 +6089,14 @@
       ],
       "news": [
         {
-          "title": "日月光投控：矽品精密工業11/23~12/4自聖暉*取得廠務工程，計約6.26億元 - 台視全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWdGLThqM0JVTWNRdXlfUHk0NVVfZXozOXhtTjFFOTN0Z1NyOHp0RDRYQy0tUG1aR0g3clc2TmtaSkwwaVl1VW93TXRtWEVTMndpV1daaENvX2pOZFB6ZVhPZVFsLUFRWG82VFczUGViYXhENXF3dC05Wm52QWRDSS1wSFVXb2hvZUk4VVY2SUNvQQ?oc=5",
-          "date": "2026-12-04T18:16:23+08:00"
+          "title": "日月光投控：日月光半導體製造11/3~12/4向巨漢取得廠務設備及工程，計約3.36億 - 台視全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWTNBWU44UjQyMGE0aVhfc2RDbktzeDBPV1J3NGFQeU1FMHBPLVkwUkNTODVOTklDNnVsclZ1cFBnNUpyOUFVbzY5M3dSalltWEJHTzJ4X0NBckxVVEFLb2Y3d2NBNGZEdGx1RHhsU1FYc0Rjc2FpeFF0U1JJUTRYTWV1WjBzdFZOa3ZWNnRoOS1MQQ?oc=5",
+          "date": "2026-12-04T19:16:40+08:00"
+        },
+        {
+          "title": "0050換股增台塑、刪京元電 0056大舉增持AI股 12/18盤後生效 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuTHh2S2pLenQ4OEpYenhJUHRZbHlveWptbGptVmZIcmo4cUs0U2ZOeG5LdU5GWV9ud0xzdXhzc3kydkpIOWx6cGl4SUhwU1E2MnJ2WkF1TEpsM2QydG96WDFrQXI?oc=5",
+          "date": "2026-12-04T18:19:29+08:00"
         },
         {
           "title": "0050換股了！增台塑、刪京元電 0056五進五出、12/18生效 - TVBS新聞",
@@ -6099,22 +6104,17 @@
           "date": "2026-12-04T17:35:00+08:00"
         },
         {
+          "title": "個股：日月光投控子公司矽品11/23-12/4向聖暉取得廠務工程，總額約6.26億元 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFMyZWdheXNIOVZVY1Y0YzVER3M1cF9mNUpGVmZxUU5wcmlaRTNSWm9VV1NUOE9zVEZjRFNIZkh5dXRReGpteHdTREV2dkozTkhNQlM4T092aGtBbFhsaWZlTDV2dmZDNFJmWG5JOF92cGM0dHRGS09xdVg2cGtXYVk1SzBfZkxp?oc=5",
+          "date": "2026-12-04T16:02:00+08:00"
+        },
+        {
           "title": "日月光投控：ASE Singapore 8/24~12/4取得供營業用之機器設備一批，計約3405萬美元 - 台視全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTY3SHZTSW1tbFdaRGZucHZKTXJ4S29IVmI2TTh1MTE2MDRJRW0wLS1iVGU0bUNYNXl3REJIb3ZrRU9PVlFraDZsZFUzVXpaSDZpZndsdjlsLW01X3ItaUV2UzNlaUZLS0VMaFJVNkxVODQ3a0Qyc0F3X0xkOHI1cFFiS3dBWGdCVC11ZFBrWmtBQQ?oc=5",
-          "date": "2026-12-04T15:47:25+08:00"
-        },
-        {
-          "title": "不只靠輝達！日月光 CPO 估明年營收破 5 億美元，雲端大廠也上門 - 鏈新聞 ABMedia",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jV1RCTFJpNkN4RGJPQzNUYjZOelg3dlcxdjFlLU1Ja20wZmV6WUEwbjk3bGs0NklyeUFUckJhVTRySldlVi1LUE5n?oc=5",
-          "date": "2026-12-04T12:02:12+08:00"
-        },
-        {
-          "title": "日月光投控早盤強彈逾5%後回落！外資終止連25賣、三大法人轉買 - NOWnews今日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2b2xCT2VZNGcwcmFNUGVnelBoM2FXOTFqTmZtOVJmZGpWbVFwZjUxZWtJcTFBQUlBaGVoek05WlExdVVoRC1sYnlWYjLSAVJBVV95cUxPN3BEbmxDUHpXZmtfd193ZEFOVjVuamc3aEhhTHBtd083elVqMkMxQTNoMTZwQTBzMlhBbzduZnZlSzgyeTFVNE1OclRtU3FKY3ZR?oc=5",
-          "date": "2026-12-04T11:59:55+08:00"
+          "date": "2026-12-04T15:47:45+08:00"
         }
       ],
-      "updatedAt": "2026-12-04T18:49:48.415342+08:00"
+      "updatedAt": "2026-12-04T19:35:22.348609+08:00"
     },
     {
       "symbol": "NVDA",
@@ -7830,9 +7830,9 @@
       ],
       "news": [
         {
-          "title": "Nvidia CEO Huang May Be Referred to Department of Justice Over Criminal Referral, US Senator Elizabeth Warren Says - 富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQkNtcXZ5MWpReXY1NW1JdTVhcDFuMnB6cG9TWEdjaFY0YnpVV255S09QUkFVaVhmTUdKV193dDVRSDhXblNkYXM2WnRxX3F6bEYtWGxkako4bk94YUxBdGlxSmNSUHpzODA4Y002dVhWRVhoYzZ3ME5TSGQ1bGE4alJZQW9ibW1JS3dBZEtLZG9rbnZpMmFaVGYtdmlLRXZIdXc?oc=5",
-          "date": "2026-12-04T17:53:45+08:00"
+          "title": "特朗普為黃仁勳辯護 稱不反對國會調查 Nvidia - 流動日報",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HS0hZaURFSjhtb2p5WjRpemVMal9mZE9VcV9OWGxnVGVjWEFIc3VGRnROS2N3LU55dmVtR2RHSWd2Z2RlT1pQdVR0Slc5N3I0V19Sak5OSlM4dHdtTTFEY1JCX0R1aFJxVEpua0stNS1iUW5aa3ktX1N0OFMxTTA?oc=5",
+          "date": "2026-12-04T19:03:07+08:00"
         },
         {
           "title": "NVIDIA DLSS 為流亡黯道 2 提供最佳化，全新 Game Ready 驅動同步推出 - UNIKO's Hardware",
@@ -7850,12 +7850,12 @@
           "date": "2026-12-04T14:53:18+08:00"
         },
         {
-          "title": "議員：Nvidia法務長稱未聽過中國國安部 「無知得令人憂心」 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IOFdrSGJaUXMyelBFczFBam1XUS1OX0gwOGs2cUNMRUlhMG1aNWlGY2NwbXZvVGZxeEZpRWpEZVQyMGZaODNPeFlyZ1JBRzRa?oc=5",
-          "date": "2026-12-04T14:21:00+08:00"
+          "title": "黃仁勳聽證被兩黨圍攻：NVIDIA的復職決定有做對嗎？ - 香港01",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNUENMSUNrU250RlZmYkc5VFpVUjhaa1pTeFZydFRQOWp1eDBENkhVVzBackIzd0c1RXlJd0tydzVqejV3ODVyVFhoNzBMdWNOb0F3NGdrY2ZsZkk1emY2QjJPMEhGSV9XUVlfMWtSYmtSX0JpWGt3NUNmd3R3SVVQdzlGbm5zNFJfZllONG1NQmhzRXlVWEctSTBSSVhodDdQNUVwT0t0UHF4Nk1MRWtZdzI5MDFsWjRNYlFDOU1kdTFPYUd1M1J3WXRGdmhZRHhVTmlfMVdqNHNLMHFvcFRuNWZFZ1RVXy1EREpPZGFqdUdXOEdQZEFfdjZkNGtUS0o0elREZldxbHgyNEJkcHdTaW1pbzlBZDN5ZFU5eTlSUUpVNG1DaVlnM195X1dhRFZYY1BhalJpdWJNbXA0SHk1dnBFQ2wwUGV3cUlmYWttTHZQQm1jcDZJVGx3VGtya0hQWGNv?oc=5",
+          "date": "2026-12-04T14:28:36+08:00"
         }
       ],
-      "updatedAt": "2026-12-04T19:06:34.550797+08:00"
+      "updatedAt": "2026-12-04T19:35:23.072690+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9571,6 +9571,11 @@
       ],
       "news": [
         {
+          "title": "特斯拉在中國推輔助駕駛升級 部分車款最快兩週可啟用 - 優分析 UAnalyze",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NSTNxbnhzMGRNTFpkczhjTVUwclhkZS1zWjdUQ29RM1NuQnd5aTNBb056N1BINVVsQlVRVGhpbG12OFdzMzFMcDRJNlg2REdYUzlCNkln?oc=5",
+          "date": "2026-12-04T19:08:09+08:00"
+        },
+        {
           "title": "特斯拉更新中國官網駕駛員輔助選項，暗示FSD即將推出 - Moomoo",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTUh0cTBRZUtKZTRIREoxQlVQWnZZelJERThTWk84ak50OWRQZDRHbWNvTXBjNFAxdVR5XzVuSFE0NDFuSEpEby1xRHB1SEdHSWNRc185RUFlU3JJdnlrT1pVM1FYUTBLNGEwVVhXb3RuR1RKNlpXVmZod0VGTmZwM1gwc1NoTURCM0Z4M2R6N1hseWhfS0FwN3Rxd1JXS285YjlSOWpIUG01ZWpqTFBGQTlkb2k2VXNmZ3R6SGRHalZ4QQ?oc=5",
           "date": "2026-12-04T18:19:19+08:00"
@@ -9589,14 +9594,9 @@
           "title": "特斯拉 2026 股東大會：無人 FSD 瞄準 2027、Optimus 估占營收 8 成 - electrify.tw",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tUkNHNnRQN0xGMzg4M0JkbkxnbmdaRGNvcXYzVlpaMkRrY2Vjc0pPbk9PUTA4aE9qdFJYcDNOOTdtTm0zaE5IYTZtZ1gwZmRLT21BQWFVYjFHLXRFemZ1Q0FB?oc=5",
           "date": "2026-12-04T17:15:05+08:00"
-        },
-        {
-          "title": "新車速報｜方向盤真的消失了！Tesla 無人計程車 Cybercab 登台亮相，暫無營運計畫 - Yahoo - 汽機車",
-          "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxQdzdHLWQzYTc1Q1NJNFA2c2EyMVFScllVcl90ZlFCdXo3aHl5a1FWYk9BclM5NHN6enZwRmpMUVBTQjNZRXZvOVdBRzVpamhjcFBwdWtONDYwM25hajlXbHpRSFZUT2N4WkxySXFXUkloM3p0NndJUGRhODlySXA4azhrZ3plSlpPTFo2NURyR0xHZ3NUcE1wS3E3Rmt4N0U1Q1pyOFB5Sng3cHNoMk1NMWpqblAxWHlsRGhLS1duTHUxRUs4WWtoc2gxbVBXYkdZbFFMWkpVYkJtT0dIeVRGNU1xYzhzX3luT0g2VlVRS2tIc2tySnQ3QnBLV19tLWtKMEJEUDV6d1NncnhVSm5Iem03MDlrUnRzVTVxRXltaXV6YlVwVjR0RjhpRmhtWTdySkdaWmVhaVJmMXVjcW4wRmIwcGJSTmZfQlhXdjFjZUpsWGE3RTdEeE5tX195M08tNWJ2SktHamVjeTV5V2ZfRENheWJNcjZkQ1VCOFphbWtqZUFTSm1maTJBSTBYNlptNmtjRm51V1BTUTdpQjByYW9wNFlUQ2RjYnJocnZQODcydjFRR0NLNm5uYTBUMTZOSXA1OEZlUFBwNUg2ZUw2dkRGemVKRnhP?oc=5",
-          "date": "2026-12-04T16:59:39+08:00"
         }
       ],
-      "updatedAt": "2026-12-04T19:06:38.896847+08:00"
+      "updatedAt": "2026-12-04T19:35:26.773612+08:00"
     }
   ]
 }
