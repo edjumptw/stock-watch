@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-04",
-  "dateTaipei": "2026-12-04T00:00:00+08:00",
-  "close": 2260.0,
-  "change": -55.0,
-  "changePct": -2.3758,
-  "volume": 28030849,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-03T00:00:00+08:00",
+  "close": 2315.0,
+  "change": 5.0,
+  "changePct": 0.2165,
+  "volume": 23715527,
   "bias": "中性",
-  "performance20": 5.85,
-  "volumeRatio": 0.62,
+  "performance20": 3.35,
+  "volumeRatio": 0.51,
   "recommendation": {
-    "date": "2026-12-04",
+    "date": "2026-12-03",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2222.25,
+        "price": 2216.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2361.8333,
+        "price": 2365.1667,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,23 +40,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.616
+    "volumeRatio": 0.5137
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +5.85%。",
-    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
-    "RSI(14) 為 50.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +3.35%。",
+    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
+    "RSI(14) 為 54.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-03",
-      "close": 2425.0,
-      "volume": 22536554,
-      "rsi": 69.75,
-      "ma5": 2362.0,
-      "ma20": 2282.5,
-      "ma60": 2076.75
-    },
     {
       "date": "2026-06-04",
       "close": 2385.0,
@@ -1181,43 +1172,34 @@
       "ma5": 2273.0,
       "ma20": 2216.0,
       "ma60": 2365.1667
-    },
-    {
-      "date": "2026-12-04",
-      "close": 2260.0,
-      "volume": 28030849,
-      "rsi": 50.06,
-      "ma5": 2289.0,
-      "ma20": 2222.25,
-      "ma60": 2361.8333
     }
   ],
   "news": [
     {
-      "title": "川普赴台積電亞利桑那廠動土「證實見魏哲家」 白宮：黃仁勳不同行 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZTBNTlAwVWNwSm1rUWFqUU9mOTFDMTUtZGdHVzR6V2NNanUzbHkwMHlDbFNvcDY5OThhOGJDSnVhbEg3OFQ4ZzJ4ZDJKXzYzRjdYdG5IbzhyTEE?oc=5",
-      "date": "2026-12-04T23:10:00+08:00"
+      "title": "川普將赴台積電亞利桑那廠會魏哲家 稱沒看到黃仁勳違法跡象 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JUDZrSi1yWVRySlZIOGJwclF0ZGxJSW9XbllGYXo2VjdWYUsyZWIySmxmdlZJYUViMWwtQXlWaW5STlFIVl9DRlVQcw?oc=5",
+      "date": "2026-12-05T00:41:40+08:00"
     },
     {
-      "title": "2330 台積電 - 〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報AI股賣壓延燒- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZM09ETW5Ccm9ObU1nU1dVbGQ2SUZCRHBQZndTRmZwQkU5ODlTcFo4QXlWcERvSThlNF90VWl3N1BOTUR2SmpnaFcydWpiTnBGOEgzOEpVVjU?oc=5",
-      "date": "2026-12-04T23:03:23+08:00"
+      "title": "川普盛讚魏哲家「大人物」 台積電2650億美元布局曝最新進度 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPOEk5b1JBN2lDSF9yOEFhdDhrOUgwbktBbjVCbTJNcFIzSHZ3b2ZnY3hHV2tuSG5xWGUzcGg4NnZaSjg1Y0doWmdBbmUteVFHUTZaTUZqWmQxUnZiY21qM0pwa1JYOFZZSko5SV9td0JacDkyZ0M1VTRXdWlCRTlCREFHUVRMX1o1eFlTbFYwendTM1RFRzFVOW5OZ0gxX1ZrcjZveVp5TlJiR0JlMmdvSWNQZnNNNGFoRER6R18yWUxQY1dIVVdBTld2Nkx2QTBlcHY4bURGTEFDOFdNRUpkeWtyajUtak1oeG5rNjc3alk5c2pTQWwyOFE3ZmQxckg2MW8xVkVzdTRvMjNkUHdNRllZSFNZLWpjMkd5WUIzTU5BbUpaNXdoSGFvM3RLeUppdTVvd2RUa1dYVElnemlIT3VnN0pYVFdjLXR6Ry1lUUh4QnRRUVZBamd5dTV1dnJMMjdRYjNnX1BEYmxGVkxvSTdSdENYZXc?oc=5",
+      "date": "2026-12-05T00:19:31+08:00"
     },
     {
-      "title": "美股開盤輝達重挫逾7% 台積電ADR下跌3.43% - 壹蘋新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTR5X2VHOVRyZjlVcHJtcmhWaEtKdHJUWWc3WVFFbFBJYU5EY0NQamZJSjdxUTVUS1lhTmtDUFBaTHBCS0czYTd1MHF6UFUyRGZsaDFpeEVTNzU4cnZ1VWNiVTFZdmphNEhwcS1INTZGaUxWRDFOekZoVmFFMXVlTHp3?oc=5",
-      "date": "2026-12-04T23:03:00+08:00"
+      "title": "AI類股全倒！輝達延後提交財報文件早盤重摔9％ 台積電ADR跌5％ - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pMURrdkpIVTlVeE9aampGenQtdmt5T1U1NldfVlVkd25uMHZGLXpGNkQ5cFd4Vk5rLTM1TUl5NjdDaWJNWUllMW05VlVHVUdhZEtZdTd5bDltV3VIV0R30gFkQVVfeXFMTURCa3VkLUZvTTl2ZVdEbW5tMExPX0NULTFMY0NZLThmc09YVTNVbzAyODFCcU1KdnFhcmVKZGpRaTBxeHlxYVBmVU5kWm51VGJTeDY5QmZRdll1bEEzQk9UYmxfUg?oc=5",
+      "date": "2026-12-05T00:12:49+08:00"
     },
     {
-      "title": "美股四大指數早盤1紅3黑「費半崩5.9%」！輝達重挫逾7%、META逆勢上漲 台積電ADR跌4% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNVExISTduYWI0cUE1M0RxajBWT3RRODRkd1Q2YWxlV0hNdENkUlQ5WHFhYml1N3pIbW5vNW9senZvaU96T1R5bHpQXzFEbUtPR2hFN3lZbVVNdlUtZERTY3hjR1ZGVXlycEJMUUZQcW80bl9JckdUVG1rQzZfWjgxZDZndDktU3YwcEFOd29aOF9DQzU2M3NIZWthNkRmSFZPNllKd01paWhLV0JtNm9WbUVjdkRxY2hCLTd3UlBRdUdTdXEtc3BaTUt1TXM2VmpqbHFrdmYzM0Z1RkJkOVN0UTRNUHhoRWcxQXBRekVfRDNFcFZrUWttR2xLcV9IMGhrakxUZHFHeHRaVDhhbjFDZ2tNeTJxeWtET29iZl9McVgtWTRNVlBqMnNPTnJMSFFOcERXc2JhVWN5Zk5CTzhuclc2UU9TRUg1TDdJTE1LR2pWMWJZQ0xfSmV3cTUtc01ZQTVTYjEzdUFZYlRWY3NNbm1UMmE?oc=5",
-      "date": "2026-12-04T22:50:00+08:00"
+      "title": "棄台積電高薪！返鄉「花1千元」參選 成功當選里長 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNWU9JTFJmSDRWRGpEWEwxSXhNYmFPMUZNTFBsZHFnOGV5SE1iRXBMZ1NBM1hXYXR1U24xMkRZQ3lDSlNfVTlmUXc0NEU3cFZucGVaYTNUZlpMYS1NelE0TG1aZlZUbl93X2M0aW5UR2tRdTBRbVRmSDFpeGdhckVZSUduQmRORzZ1NW1IQlJlVlBsczQ5anRTdUFaamhVVmpUQ2R5ZHBhNTJCWXNiMW9PRzdLdkV1ZmVNdzlhRW1VQjRxUzhXdUZEZm9zYmhmZExBdi01TXBOMHRsUWgxTHFSOGlWclJ2dHVnTEJKUVdKSFBSemM1bktzUmx3T0Y4NnZha2hQd1R3QS13clFoZUFzdkw4YkRQbUtMdGNXek5WUS1TYXZZUUJXc0lKMUVRZS1ZMmJCa3Z5aEUzeG83TVE?oc=5",
+      "date": "2026-12-05T00:03:00+08:00"
     },
     {
-      "title": "台積電赴日合資、沃旭加碼離岸風電 投審會核准逾千億元投資案 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPZTllNzkxRWZ1am5yVW9CZnlrZXV3MElhNmZ6SDcxRXRDY1k5d3J6dmNKb21QNGYyaWdoV3ByNVFhMUIxNVNnRldrODhqR29LU3pjS3ZWQVJqX1owTFdwalVNdHJTUHZKcUM3bHlGaTZsMEpTUy1xbkN5N2RtNE8xYXR6MVoza25oaTcxUi1yYkZtU0V2OUhGdTh2R21tbGdDZnI0Vl9KdUNadDZQR01VMlFTUFBlYVdFYnRfNEZlMUVqRUlYdnFJUWEyNkY5SmhCWHJhUWhSbW5iLTMxUWgtRk03RlhHeWM5c2VoZDNsSGhIdERITGNxZjRtNDZiSjZ5RWNCX2Z4eUNpZjRoSzZQS0tRZ3ZaRnVpRVk0VGtqRWY3aUh0T2RkT1ZxemZTMG9UTXlBajU2T2ZSOC1VSmY4eWY0WDcySWIwUTBxczNXTEFGS3Y3RC04azMwQmZUTWxybUhzcnBKRFVPVVloRVZKVUNDYmw0UTV4WjhEZDRERnh0cVBjRGNMSnpnOUdMejc3ekwwY0VGWDM1UQ?oc=5",
-      "date": "2026-12-04T22:31:11+08:00"
+      "title": "盤中速報 - 台積電ADR(TSM-US)大跌5.02%，報357.18美元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wVGMyMXExT3o2V2ZoLXEwWC1DZEtJYXI2TFhXajlGWGNTdVd4V1EtLWs2U1p4bVJ0MjN4TVNEZWNzV1M5a3RQX25pdHV5ZWVLOFZTUHd0QUx2dmNqYTFObmM2clA?oc=5",
+      "date": "2026-12-04T23:44:18+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T23:58:33.364677+08:00"
+  "updatedAt": "2026-12-05T01:05:53.963849+08:00"
 }

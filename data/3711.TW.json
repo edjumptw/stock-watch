@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-04",
-  "dateTaipei": "2026-12-04T00:00:00+08:00",
-  "close": 579.0,
-  "change": -9.0,
-  "changePct": -1.5306,
-  "volume": 25170661,
+  "date": "2026-12-03",
+  "dateTaipei": "2026-12-03T00:00:00+08:00",
+  "close": 588.0,
+  "change": 24.0,
+  "changePct": 4.2553,
+  "volume": 15472127,
   "bias": "中性",
-  "performance20": 9.87,
-  "volumeRatio": 0.94,
+  "performance20": 2.8,
+  "volumeRatio": 0.56,
   "recommendation": {
-    "date": "2026-12-04",
+    "date": "2026-12-03",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 546.8,
+        "price": 544.2,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,27 +36,18 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 627.9,
+        "price": 628.6,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9409
+    "volumeRatio": 0.5638
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.87%。",
-    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
-    "RSI(14) 為 51.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +2.80%。",
+    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
+    "RSI(14) 為 52.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-03",
-      "close": 618.0,
-      "volume": 27435924,
-      "rsi": 64.13,
-      "ma5": 609.4,
-      "ma20": 561.85,
-      "ma60": 455.9833
-    },
     {
       "date": "2026-06-04",
       "close": 593.0,
@@ -1181,15 +1172,6 @@
       "ma5": 560.0,
       "ma20": 544.2,
       "ma60": 628.6
-    },
-    {
-      "date": "2026-12-04",
-      "close": 579.0,
-      "volume": 25170661,
-      "rsi": 51.33,
-      "ma5": 573.0,
-      "ma20": 546.8,
-      "ma60": 627.9
     }
   ],
   "news": [
@@ -1209,15 +1191,15 @@
       "date": "2026-12-04T18:17:14+08:00"
     },
     {
+      "title": "0050換股了！增台塑、刪京元電 0056五進五出、12/18生效 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3RkpPN3lWdW1JT1A5RGJHMlNzLUF1M0tpUkg4Y2hnZV9RUFhJbUNJc1MxY0tqa3c2dXVlVTh1eldrOU9paWI3b3doRmJJYjg?oc=5",
+      "date": "2026-12-04T17:35:00+08:00"
+    },
+    {
       "title": "3711 日月光投控- 當沖完整教學（上篇）｜想做好當沖，這10個核心觀念一定要學會- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JMXlxRGo0N0hNMjBkcTljZjhCek5CLWluNDg5ZnpzRlNQcGQzMEkwUXprYXViRGpmZ0pqYXRGbUkzSVlUbGxiOTFlZVlkQl9xV3Z0ZWN3M0g?oc=5",
       "date": "2026-12-04T16:55:57+08:00"
-    },
-    {
-      "title": "個股：日月光投控子公司矽品11/23-12/4向聖暉取得廠務工程，總額約6.26億元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFMyZWdheXNIOVZVY1Y0YzVER3M1cF9mNUpGVmZxUU5wcmlaRTNSWm9VV1NUOE9zVEZjRFNIZkh5dXRReGpteHdTREV2dkozTkhNQlM4T092aGtBbFhsaWZlTDV2dmZDNFJmWG5JOF92cGM0dHRGS09xdVg2cGtXYVk1SzBfZkxp?oc=5",
-      "date": "2026-12-04T16:02:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T23:58:35.934984+08:00"
+  "updatedAt": "2026-12-05T01:05:55.637286+08:00"
 }

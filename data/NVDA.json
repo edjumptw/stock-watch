@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 221.72,
-      "high": 222.82,
-      "low": 214.51,
-      "date": "2026-06-03",
-      "close": 214.75,
-      "volume": 160907000,
-      "rsi": 51.14,
-      "ma5": 217.464,
-      "ma20": 218.883,
-      "ma60": 198.4852
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 213.91,
       "high": 221.6,
       "low": 210.97,
@@ -1722,13 +1709,13 @@
       "date": "2026-12-04T23:12:19+08:00"
     },
     {
-      "title": "美股開市｜就業數據爆冷跌 Nvidia傳延遲交表 股價大跌 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQRW1PelFqU295U2llZkZHUnY5Q2FBejZLd2t6ZTR3M3lwZWFEcmFpVHZLanlacDJiTHV2aWNXX2o4X2ZWTlF4dWVEdXZpWGJBMGZpbUdGcG9uTm5lbnc2Nl9lSlpkMU4yZHNEZlFhN2FYT1JjeF82U0xMSWhFZ254ZUZpVjl6WUcyOFJJeUREcDB3TXFfeWNSWEN4bnpJT3MycUdER1hRRTZyeG0wNFRvc2lyRjVMZks1VThWMEE1clpmZzBmTy01bm9fWFZleTYwSjlvVWxJSThzS1Z5Qk9VMkxZTjRDMTNiNE1QMG1sRmRPNElRM25jTlVjSFk4c3NiZ2Q5bHFoTUhXNEJSUVB6T1JtUm5oTkFLZ0dDNEVZaU9nNW9YcmFkaVNodXJ6eUs2YWFJNTk0ZFhWRjZUbGY5U1ZNRFJ5RFo2eUhxTnEzdW01STlkRU80?oc=5",
+      "title": "美股開市｜Nvidia傳延遲交季度財報 股價大跌 納指跌幅擴大 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSmdGbzFCQ0d1V2dRM0hMTnN0czdrOU01LW83eFdmRDdQNm1LZW5oTkFkNGpLbkVUOFpOWUFkaFpVcGwzNVIweG9GRno3dktVeWdXR19KNlM3NkgzVWhKVEh3TjFmT0U4dFBBNDc3Wk80MUNISXVJNFk5ZlUyTDVmeDNQUE5OSVFPZzNjRHQxNVFwSXcxZDFyUjFNNWxzc1BPYmZtcl9qTk14MDB2aFBCaW9MaUdIckRTVTFqR1VzZ1YyR2VtMy1Ta1hNSXMxVmZxTVVVWUNEX0cwOXAtVndpVWp4WmpJU083NnkxbmdVNVpoeFFMRUY2X3pZOUxvTGR3YzhmZXhoS3JZVlZvcU8tT0xiN2JDbnZYZ0pwODJpbnNLOWhwbU04aFdzX29ZNEhuX3UzajV4WURiNDlwOGQ5aTBLTGJQWEUwdmwxNi12ODFJWFVMWDVTYnpvb2F1eDU5SWRmazJERjlLYWxGa2JV?oc=5",
       "date": "2026-12-04T22:39:35+08:00"
     },
     {
-      "title": "美股開市｜Nvidia傳延遲交季度財報 股價大跌 納指跌幅擴大 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSmdGbzFCQ0d1V2dRM0hMTnN0czdrOU01LW83eFdmRDdQNm1LZW5oTkFkNGpLbkVUOFpOWUFkaFpVcGwzNVIweG9GRno3dktVeWdXR19KNlM3NkgzVWhKVEh3TjFmT0U4dFBBNDc3Wk80MUNISXVJNFk5ZlUyTDVmeDNQUE5OSVFPZzNjRHQxNVFwSXcxZDFyUjFNNWxzc1BPYmZtcl9qTk14MDB2aFBCaW9MaUdIckRTVTFqR1VzZ1YyR2VtMy1Ta1hNSXMxVmZxTVVVWUNEX0cwOXAtVndpVWp4WmpJU083NnkxbmdVNVpoeFFMRUY2X3pZOUxvTGR3YzhmZXhoS3JZVlZvcU8tT0xiN2JDbnZYZ0pwODJpbnNLOWhwbU04aFdzX29ZNEhuX3UzajV4WURiNDlwOGQ5aTBLTGJQWEUwdmwxNi12ODFJWFVMWDVTYnpvb2F1eDU5SWRmazJERjlLYWxGa2JV?oc=5",
+      "title": "美股開市｜就業數據爆冷跌 Nvidia傳延遲交表 股價大跌 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQRW1PelFqU295U2llZkZHUnY5Q2FBejZLd2t6ZTR3M3lwZWFEcmFpVHZLanlacDJiTHV2aWNXX2o4X2ZWTlF4dWVEdXZpWGJBMGZpbUdGcG9uTm5lbnc2Nl9lSlpkMU4yZHNEZlFhN2FYT1JjeF82U0xMSWhFZ254ZUZpVjl6WUcyOFJJeUREcDB3TXFfeWNSWEN4bnpJT3MycUdER1hRRTZyeG0wNFRvc2lyRjVMZks1VThWMEE1clpmZzBmTy01bm9fWFZleTYwSjlvVWxJSThzS1Z5Qk9VMkxZTjRDMTNiNE1QMG1sRmRPNElRM25jTlVjSFk4c3NiZ2Q5bHFoTUhXNEJSUVB6T1JtUm5oTkFLZ0dDNEVZaU9nNW9YcmFkaVNodXJ6eUs2YWFJNTk0ZFhWRjZUbGY5U1ZNRFJ5RFo2eUhxTnEzdW01STlkRU80?oc=5",
       "date": "2026-12-04T22:39:35+08:00"
     },
     {
@@ -1737,5 +1724,5 @@
       "date": "2026-12-04T22:30:20+08:00"
     }
   ],
-  "updatedAt": "2026-12-04T23:58:36.824539+08:00"
+  "updatedAt": "2026-12-05T01:05:56.434739+08:00"
 }
