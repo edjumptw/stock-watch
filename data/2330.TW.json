@@ -49,15 +49,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-04",
-      "close": 2385.0,
-      "volume": 25054494,
-      "rsi": 63.99,
-      "ma5": 2380.0,
-      "ma20": 2286.25,
-      "ma60": 2086.3333
-    },
-    {
       "date": "2026-06-05",
       "close": 2365.0,
       "volume": 32795780,
@@ -1185,30 +1176,30 @@
   ],
   "news": [
     {
-      "title": "台積電亞利桑那P5廠動土｜新聞事件整理與重點摘要 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xcThGRW9PMEl5U212LS1EVC1lZHB6QW5Ub2NmRWs5VWFWTE1HYjZ3bzZ5bUJYREJOVWVUekFVbEZyREdzV3czWlM1dFFaaU5lekdLRnhCbmRpc3EyUzc5bHo1OFBPUFk4N3VGdDR5MmJHNVBUMDBVN3NPVUdXdw?oc=5",
-      "date": "2026-12-05T16:11:20+08:00"
+      "title": "鳳凰城市長出席台積新廠動土 承諾給足資源全力支持 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPYmM4S3gxTk5QWURScjJHOG1ydzctSDItQ0Zfd1dCbVU2T21xTEY5alFiTXdHQ2ZwckhBVnJmZUltb2ljTUVRNHlqNVE0WW940gFWQVVfeXFMT1o4RUs2Zmo3YjhJV2htMENGOEROZjJ5YmdVenZ4WFJWM3FNSTdWMG5tb0Z0MkZDMFhuRzhZZVZmZ0tWa252Ul9pV21oempsdUtaaDZ4LVE?oc=5",
+      "date": "2026-12-06T02:39:56+08:00"
     },
     {
-      "title": "【即時新聞】台積電受OpenAI營收未達標利空干擾，股價走疲壓盤，大盤失守5日線 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVhGYlFiMmNxUFVwdjczejJ4WUQ1NFVlTkp0RDYwQ2dBTTV0MFp2SGcyOVRlcHFCLWxDdGRpcWFrcmRQaF9XTi1faXZiT1d3WmY0Y3NyRENaU2RkTGY2ZmhkY3lncXRXNFMwZkl5ZEdmRWU1ZFJZTU85RHNjeWFrZkVJaDhtbFhOQ3dnSnVHejA?oc=5",
-      "date": "2026-12-05T15:54:00+08:00"
+      "title": "台積電亞利桑那州廠工土在美茁壯五大挑戰| 科技產業| 產經 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kRUhJelVSd01nTGgtS3FYZ18taHpwYnBVSXk2YW44bkZrVlJKTkFzVDFCOUxYZ3BINTJGV2hrN2JQUUx2c2VqOGJrYnRtNWp6?oc=5",
+      "date": "2026-12-06T02:23:43+08:00"
     },
     {
-      "title": "一邊華府拷問黃仁勳、一邊川普挺台積電！鳳凰城2,650 億美元擴建大典登場，五大看點一次掌握 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLXRJUHhUVi1yaW9qRm96U1otZXZVTjRHQzYyNHFSYmR5RFlUZWxtZGhjS0VGR2V2M3RVZlFHN2ltNEVFZ0N6VHhKSWVmalFLNngzWWVfeEVvS3BielJIQzVaSk5BUGdOdXNQSEk4dHF4WWhjYjhFU0tWMkhuWTZoTFRKZ3pjTjc5R2x4UUNkLVVHbzA?oc=5",
-      "date": "2026-12-05T15:52:09+08:00"
+      "title": "台積電董座魏哲家：沒有多餘晶圓了 幽默點名 ASML 、應材等給足設備 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvaVQ3cU93dF91UUdBZWdrUXlWTTVUQk5ESGRfRnAzRmNEUVhWc3FQNnZ3TWxLaVZreUJyb1g0Zk9RQTdSTk9pdXp3NGhvbzhYMUZoS19ETk1SZ9IBX0FVX3lxTE9vYlVJeUZCOGZHUk5udUV2X2RYRUM5LXh0Z1lNdjg5bEJ6dFJVaE4zTG9JUzZMdnFtamRiQ25uSW1OajhaNkNhYzd2M2JnV2J1X1c4aWlTTmhPb1plQkVv?oc=5",
+      "date": "2026-12-06T00:58:38+08:00"
     },
     {
-      "title": "台積電赴日投資過關！砸近580億攜手Sony設廠 鎖定新世代影像感測器、估2029量產 - FTNN新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zbkQ3dUVpV0kwdUZnLV93ek12a3p3Z2prOElUQ093Nm5hUV9NOGw0NC1uQk1HNF9IMFZETjZfRTh1b3cxZFZpdmhzbw?oc=5",
-      "date": "2026-12-05T15:48:00+08:00"
+      "title": "紐時：Nvidia、蘋果仰賴台製晶片 台積電美廠難改變現況 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1eFBfMjhfUWFpSlEwQW5zaVA2bnZaRnFyb2U0YlFVc0lpLTBiQ2x0WkRqRjI5TG9GYUd1TGQ5N3FrUDB6bE02akNTQ0RwNHdCNUYybzVJa1ljTXF3N3BMTXdR0gFnQVVfeXFMTTdUWTFPcHFyaVNWUmJfU0prNWZqc2ZLNVFVY0g3cjRQd3BQZ3ZrZUhKMlUzUk5EM0xwN1JCTy1yUTR3ZDhlbWxzaXlvS096NzhVTlZ2Y1dXY0dqNXBIN3lVd0JRTlJFNA?oc=5",
+      "date": "2026-12-06T00:28:21+08:00"
     },
     {
-      "title": "中央社新聞粉絲團- 美國總統川普與台積電董事長暨總裁魏哲家等人，4日出席台積電擴廠動土典禮。... - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91dkZuUzhXaHRlbEFMdjYzRF9qMjZhbmFzSmg0dEFYWHotY2d6UUNULUFfMGxtRkFIV0UwcmVBc0RfeXFMZE5WaUwxblFVcTJlVVRUOVZ0QVIycDlVS3FRZFgya3ZmRWlGSlFBeklBcXI?oc=5",
-      "date": "2026-12-05T15:46:56+08:00"
+      "title": "台積電12月10日除息秀 外界關注能否第24度當日達陣 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkRHNCWng4eERXeUh0R3Jpb1d0M0dHVjlOS0Y0dWVwOEU5bzhmZVloMVlUSVRqdzQ3UmNIWTNxaHBVRmRBeGFibUJjcjRCQ2dvRnJmSzlmY05LQdIBX0FVX3lxTE1LT0o5VVhURk9KLThuR05GeXJvcm5GNHZyYjBkV0F6ZTlPWnU0Unh2eUhYTnF5T0VDOHc5OFlfbG1sblEwbWQtMnlIQjlINDdUUS1NZkRmd2hBWHUzdFNZ?oc=5",
+      "date": "2026-12-06T00:14:16+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T16:23:05.070223+08:00"
+  "updatedAt": "2026-12-06T04:40:04.974019+08:00"
 }

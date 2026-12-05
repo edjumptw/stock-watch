@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 213.91,
-      "high": 221.6,
-      "low": 210.97,
-      "date": "2026-06-04",
-      "close": 218.66,
-      "volume": 169022200,
-      "rsi": 54.25,
-      "ma5": 218.346,
-      "ma20": 219.4245,
-      "ma60": 199.05
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 214.53,
       "high": 214.87,
       "low": 204.33,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "Nvidia醜聞成轉捩點 媒體：國會兩黨聯手 川普對中寬鬆路線告終 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wUjNOMDZOem5tZWVIX0VRVmpkTjF6U1ZlcS1XNDlvOVFabUpXMU9VaUV5MXBRTW9oQzJvSnRjUy1TajFFWkkxaFQtUV8zQzJUbFpvMm1Xd25kaTg1UGotZm1R0gFnQVVfeXFMT0NlOHJ1ejZ4UjRnNzJ2WFdWUnFvVHR1N3dtczc2blVYOFpLdm5sNFZwY1VPWEZaOVEzRzVzNVQyRHJ4TkZsTF9yZlhqN2JiU0hQajNWNjdmU1h2bDRfU080ZTZHdVgyNA?oc=5",
-      "date": "2026-12-05T16:00:41+08:00"
+      "title": "因監管缺失 Nvidia推遲提交季度財報 定最遲周三向SEC補交 另一高層同涉隱瞞與客戶職員關係 - 20261206 - 國際 - 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxOM0FBZXEwS2VNT0ZkeFhKS1JXVzM0czF4V1dXQzN0ODFDa2xEQWFBWXlsQm1QVmdOUVVNSEIwbnlBbHd4WlhOTE1YLXNVM2J3MDE0TjM5RV83YTRERnN3ajVwY2VUYkJPTDFpR2VESDVDclJsQ1BDNlF1WUxBQmFscEIwOGNPSGtBbFRnQTYyWHRxd25rM2ZLRjJpT3ZGV21uLWVLSGVJMnpHcy13d0tYN0RWcTZVakxHSXdTNG5kNk5mVC1sMHk1dWJzcU1WYTJ5V1QyaUIzS0c5b21jbllwY0ZJdXVTeUZXV3FHTmluckFlRjJMNFMyTjF1YTNfSGVFeDhtV0VvaWx6T1B4Z2kxc2tQdm1VX3RHM3Y1amRsUTNGY0lxWFRNUDIyMHVhbzhyVEs0alFEeUpHbDZuTXYtSUZrcnpHcU1sVm1EaFVwOHc2bFpVZkJ6c0U2VGlqa3E0SHhmckJodWRqandTbW9LaGcxZWxzamxBb25HMXUyMzJkdlVzemdnRjhtbnhrWk1OaklQaGdpVy12d18wNnlkVEFmN2oxbHRTRTE4QS1YcjQ2Nkc2ekx6XzBEanBXZklOWFNhSWdmMkRtdDdxZ0NJbkdhYkxCZDUxUkg0S21ULWRrUkpSQ3g3WnlHa0VVT3RjS2l2UFU3SFJDMzNuYTAwM3ZZWE9sVENWMUphaDlSaEJuc0QyREhBSFBkN1RtaU9fQVZUWElOVjZmVzBwRzZ6anQwbmhGdFJCUFJ1M1Z6ZzRBU0t6b2xMZFgzLVRZMDg?oc=5",
+      "date": "2026-12-06T04:26:15+08:00"
     },
     {
-      "title": "NVIDIA Corporation 12個月目標價調降至238.32美元，隱含72%上漲空間 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QeWpZaVZDdGZsMW55ZkRLNDJrbXI5eUZGSkdwSkRXVXdLR2UxRUlHM3dOV1RkN2ZYcXhSQWRNZjgyeU9LYUVMeVR5enhZUmZfQ25SVHJsd3Zrc2xSR0NTOXJaa3E5eE9IRVRhSQ?oc=5",
-      "date": "2026-12-05T15:23:01+08:00"
+      "title": "CBS：Nvidia核心夥伴偉仕佳杰有中國官股 與解放軍有關 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JajBNdDdxZ1VxRUZCMkJDUGhSclo0YjdLcmpmNEI3Z3FCUU4wb0pVYWpnMGFSWmJBUHR1YzBSajNhdUxlMzVjTl9PUS1DdS05OW5nMlAxU3pxWU5uR2FfbTln0gFnQVVfeXFMT0ZzTnNTWnhXcHFlLVM5ekNyVktoQWxLTVVEeF80Q1lTa2ZUc2tfcEFoWVR6cmxKbUc3WTBLVG9EXzV5Y2FEemZ1LXRrZURkVVNFbFRfTk9BbkxFZ1VlY19VTXg5T1RxMA?oc=5",
+      "date": "2026-12-06T03:21:50+08:00"
     },
     {
-      "title": "NVDA 輝達- AI 熱潮熄火？從 Nvidia 到「新雲端」礦工：資金大逃殺下的AI 基礎設施斷電危機- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuVTVCNURlcXc1WnhvWkZXNGxHZk9xUnY1c3RYTmVBaXRJdVp3amp5SUxRdzBPOGZWV3BsT3NHNDJmZVZZUjhYMWRqdnVpM0VzYm1qNzluMVA?oc=5",
-      "date": "2026-12-05T15:00:40+08:00"
+      "title": "輝達內控出現重大缺失季報延後、也要查台灣出貨| 黃仁勳回歸輝達| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zN1VRRFZEOWEtcnVQQlpHMjBaWktrdzhNdG5oV1VtNW9ZbDdaRnZMaHJOcEVKWDNrZ2lreXJQSXRxOTYyUFNpSUItQURWWHNPdnZJ?oc=5",
+      "date": "2026-12-06T02:34:02+08:00"
     },
     {
-      "title": "AI 熱潮熄火？從 Nvidia 到「新雲端」礦工：資金大逃殺下的 AI 基礎設施斷電危機 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObFQwM3RyVXVtVThjY25wREkzd21JbGlpNk9wUUZNVWdvM0djSmxXVlRiamo1X09iZUtDejdZTjI0cmI1b3p4QVltUmRWWXFvbEpBMTVuVGV2R21SSVE1ck9HWlNXSjg4TTEwcmxtQlJEZHdSMFY2SzRWNG9fQ0tRbXdsMU9HZldaYmtZWFVn?oc=5",
-      "date": "2026-12-05T15:00:30+08:00"
+      "title": "CNN獨家：黑名單中企智譜 疑用Nvidia晶片練AI - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LaEE0VnBqUXRaSnZ2VVhhd2s5Z0R5M2Z3RkktbWtSaUdEN1ppcmRkVks5MHVqTUYtcTBCandwTkhiQXBrcTY3NktfZ3M5SHdiR2d0VWJwYTlDMy1tWnVzOVFR0gFnQVVfeXFMT3JfazZXR0c0d2lXMDU5ODBydmp2bjNvWjZIOFJtVzVqXzUzWG1nd1NDdkEybzFoZlFRRWN6eGY0Y0FycnZRMlF6SWdLUWFBazlheHItOGQ5WDgwM2RfWWc2S3VFN2VxTQ?oc=5",
+      "date": "2026-12-06T01:11:10+08:00"
     },
     {
-      "title": "NVIDIA 621.47 驅動再爆問題 RTX 5080、5090 用戶齊投訴 - GameApps.hk",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREJoR0hKdWwwZTRUSF9lN2FGZTNsT3RheTl0VWJHUnlncElkbDU1bGVodnI4SDBkYVVBZklWNHM2cjUtX04tUFZURFRHQVJIYnFRTGFyWENPbVEzVUVEbUpTUFlUaVNicHktck9VRmdlVnN1VmJ6NGpmTVdITVk3bw?oc=5",
-      "date": "2026-12-05T14:35:53+08:00"
+      "title": "川普想豪砸3,000億買進「AI 核心股」？美國政府入股 Nvidia 爆風險大辯論 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFhRV3BnSXpzN2ZwUnlKbVhlSmhkc1ZFZ1ZwbkpkZFlxcGV1SzlPeGxvZkJJSVR5UTVlS1N0blQ1MzE1TDZ4Q3RLYVppMExZT1hqTk1oU1NoSWEyTS1ibW9kbEVLT1pwX2dhNGloUDB3anpaVjdJNGNXQkhJSDJ4ZjV0WHhRM1pHQlNUOUd3?oc=5",
+      "date": "2026-12-06T01:00:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T16:23:06.870292+08:00"
+  "updatedAt": "2026-12-06T04:40:07.719324+08:00"
 }

@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 419.84,
-      "high": 426.35,
-      "low": 417.16,
-      "date": "2026-06-04",
-      "close": 418.45,
-      "volume": 35323300,
-      "rsi": 51.05,
-      "ma5": 423.512,
-      "ma20": 426.9115,
-      "ma60": 394.2193
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 420.5,
       "high": 424.68,
       "low": 388.59,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
+      "title": "Tesla Cybercab 台灣巡展首發 巡迴全台 6 城市 再抽韓國首爾 FSD 體驗之旅 - Yahoo - 汽機車",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVEF5eHM4SktaSENrXzhKamZjY3lidHFXSldOTlJIdjJhQVhjQU9YRUV5OGphekRtUG5Vd2I4LVRKY0pVVmxBRUM1RHhETVRJS09QOUJGNThUdWJhVnZ5Ykp6bk5FeHFwR2VnUVZnWG9rVXI3RHhGT3g1dEpTcjJudjJUbGs0dTlBa09acnZPS29iLVFGUUJ3Q1laLXJPYnJMZEdDa21QWXFxMkRaYlMtMFp5bnQzaVJrYXl0bEJxME9peVZ2N2lyYk5qaGNKZHhaZjd5NE5JT0VyNUFwNE50UnJkQWs?oc=5",
+      "date": "2026-12-05T22:12:52+08:00"
+    },
+    {
       "title": "沒有方向盤也沒有踏板！未來計程車長這樣？Tesla Cybercab - CARTURE 車勢文化",
       "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPRDdPakM4U2JxbklaRHhSUGZqUTlkSDlyMFpLTEE2dVJiZTVnN0ZXTFlPTEgxOFFHWlhHY0pSZDRzUFV6dFVEaWtsSHk2ZG1yTFAtZWdyRy03aktIeC1ZTmhZLTlDZ0EzcGJSNEpYbXVXWUJZbkxqLXlhUjlESUlTSHkxUnNJVWRJY2l0X2F5UHY4SDQ5by1EeUZFY0FQMTFJZ0FuR2lPeW5Fb3VPYUw2Nl9PV0dqYlFkbUdOU212LUVPUmt6UVBqOTRoTWJGaXg4UHNiekE0N0ZhUm81VElxaXJYVXZRNTUwaTRGWVVZZEJXOExSdTI3R1FkZFNDbWJhdEN3TUwtcGl6SUV1UEpDbmJnUktsMkRldTdhWDJhSnBNaHRqZmZ2MndDLU9jX0hDdnNzd0Ywel9QNDFGRTlaVDd6LXM0Z0pXMF90M3FFV0JtSzJySHFXNEFmMHhISkU?oc=5",
       "date": "2026-12-05T16:17:35+08:00"
     },
     {
-      "title": "Tesla Cybercab巡迴台北之際 邁阿密即將投入服務 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEQ2Yng5dDBVUy1TQU1Ud1RuemNhMGVnMDZid0VTOUxpWFBIZlN5OHNPZzhXNXo2TEVvakt1Ym1kMGZTQ2M4eTl0ZFV1bHhpb1E4TWhFV1lzWWZRTU9weFhyT19VQ0FESHhoVVVrZnp5dllzZ29RaXRMZ3h6VTRJdU9xNjJCYUIyS2luZmpn?oc=5",
-      "date": "2026-12-05T15:14:53+08:00"
-    },
-    {
-      "title": "馬斯克揭 Cybercab 營運難題 乘客做「令人難以啟齒的事」弄污座椅 - unwire",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeXczWU8wa2FJZVRKZXlFZ3VBMFFVSDVXendOQ1VtY01pMWI2VEM5S2tRTnpkRXZ0a0RqU0pYM1ZkWHFfXzY0bjUwd0FFZjFIa25TZzVLbTBXWGZOejZNSVdBMENncE1vUlA1YWtlNF9lbV80Z21JY05kMWtqdXVwOVQ1YkprQVpNdVFETGp0Vk9wbTNPaG9B?oc=5",
-      "date": "2026-12-05T15:06:31+08:00"
-    },
-    {
-      "title": "汽車業2027大洗牌？摩根士丹利點名福特受益能源業務、特斯拉與Rivian料成選擇性贏家 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERZQTgzcHFWZklQR25rbS11QkEtaDNGZm45RE5ZR3hBYVlUN1JtRTdKenNVNmtCXzVyNXh4YTVQR29ia2hQUDQ2YVpEcUE0bHNuUWlrNHVQdXFBeVg4RXFFYnlyNmVmZjhXNXV3c2lLZG43b2NhTXFkdnJSaXBhQ3lGcEhlcjJCSVdiQm9R?oc=5",
-      "date": "2026-12-05T14:02:45+08:00"
-    },
-    {
       "title": "Elon Musk 巨無霸科技帝國即將誕生？Tesla、SpaceX 傳最快今年底合併過3 大難關後一統電動車、火箭、衛星及AI 業務 - ezone.hk",
       "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPc0tURk9jLVhjME1nVEw2dllDMEF2RFdTS2xTNGVqLTUzQ1BadThxQ0FkdDVadGZOSnhMNm40a3Z5WEFWTHNucXZJV3NaVTl0d195dUhmSHlwQ2xBMHdNY1Vwc0RJM053VmJHMnhRTmFReTZadjFCRng2VnMycGVmYVZBVC1YcG9pdkRHYzFpbFppYkxsZm9fbERaYko5YUtBOXJsdFNJVDJqT0VWMnVHdHFhWDIxMDhveDgwVjA3RGx1OFRNSnFMWEFwbkQ1a2JCeXpZVEt6RlNUQk5CdV9fWnU4Zmt1bl9MTG9OTkZQV2pKV3hTdHJVU0lpM3BWeGVBMWFTWERsbFkwWDdIellmMXdfYzNKX2haNWlwNW1RekRhdkJ5VjNWSVpvVEVnWERscUpvT0Q1OERYV0U1Q3NjYU8xNGJsNzcyUHhnTzRaUjRrNjEzQzdXWW1mSmpoRHZtRHVfYUZScjRhd2ZQdHJ2Qm9RajZJd0pXWVp4R09MQlp2RW1LR0NQckR2Qk40Q2dpOFpUM2JSbk9HLXZzWGozc241TS1BQkNtaHFqSnVXeTA1Yy1kb3FsSVdIbGNBMEo5UGY3V3liS0RwUDZsRE5laEI0Qk1yYlg3Nk1NVWdLczZsMW5PRkhXNElkYUxkOEVvNkpGNXJKcTh2Q0dGa3h3TnpSbWYyWVBjdHZkTDI3RjlnaWxjRTZpYWxhWC1YMzR1QVg1TA?oc=5",
       "date": "2026-12-05T13:28:00+08:00"
+    },
+    {
+      "title": "Tesla Model Y Performance 香港接受訂購 升級主動懸掛及運動座椅 - unwire",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPXzRRU25GOW10Z2JLbS1KUHcyMTZzdXRQU3FIMGNlSTA0YXJwZ0xfN3dpVVJsRTBkTzhMaG9MRldTY3NJaGVMVEFKbi1mZXNEaGFxb29YWktrS0RKQkU3UDhkZlBlUHRuUzVwMEpkWTR6bWxkWHc2T2FXT1VUVDNXdGoyUnBQTHdDWFhlc1JWUjk?oc=5",
+      "date": "2026-12-05T13:23:50+08:00"
+    },
+    {
+      "title": "Cybercab台灣首展登場：解析Tesla無人駕駛計程車策略與FSD體驗抽獎亮點 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tMHd3cTlxYUZ0NV95UFVBdFAyaU50UjR5VVFnMEoxandLeHRmd3VIb0QwQ0hmd1plVUZoZUl6OFZCS295dXRqT2pBZFVKbUlxamJYaVdhVDg4RnlvbjFkWHRlNVlXSzgz?oc=5",
+      "date": "2026-12-05T04:29:03+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T16:23:11.161617+08:00"
+  "updatedAt": "2026-12-06T04:40:10.357619+08:00"
 }

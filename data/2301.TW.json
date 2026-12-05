@@ -49,15 +49,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-04",
-      "close": 248.5,
-      "volume": 57341836,
-      "rsi": 67.55,
-      "ma5": 239.0,
-      "ma20": 222.675,
-      "ma60": 182.3167
-    },
-    {
       "date": "2026-06-05",
       "close": 230.0,
       "volume": 44831599,
@@ -1185,9 +1176,14 @@
   ],
   "news": [
     {
-      "title": "《投信買超6-2》光寶科(1595)、高力(1525)、興富發(1130) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEw5RlRncHFZZGlKeU9VeXpMdTBxUFE4NENGWXNVVXB5cmdORWhybmhGc0NsVjFvXzRoTkJ3Vl9LemR3bHRDWWxNY2xrU1hBbnFrRFJ4N0Fkd2RCOGtXMjk3eUlaa3RpakpJTDF1V1RXRk9iTlBLNHM0X0FkX3lTZUI2UVZ4Vnot?oc=5",
-      "date": "2026-12-05T09:25:00+08:00"
+      "title": "光寶科 深化輝達合作 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UM05KQ3ZFZms2QUR2c21uUU5WMVprbjB4Vjk3Z2VZeTJLeUJqMXZ4ZlhrYWxQc0ZzYzJpNTFZMGUxaWgwOTJKWm1YSTliOWJqVDl1X1E4VE44eVBCRVpZdFB5T2FXX3FVS3lJ?oc=5",
+      "date": "2026-12-06T04:10:00+08:00"
+    },
+    {
+      "title": "光寶科統一63購04 利多 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LSzBzOE9jeEZEWUxUYmFERjBYVllPWGFRdnNuTVVMZlhvcUplckxodWxpRmQ0SnJ4X0IwUm0yWFF5MnZoX1g1ZmlHdV90MUdad2dFclZtNUI?oc=5",
+      "date": "2026-12-05T23:10:28+08:00"
     },
     {
       "title": "【即時新聞】光寶科(2301)搭輝達發酵，外資最新狂掃3千張還能追？ - CMoney",
@@ -1203,12 +1199,7 @@
       "title": "奪亞馬遜與Google電源大單，光寶科(2301)飆上漲停 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEamhNUy1yeDBDb2VwMjFUZHNnWVNhTjcwRmdERzRNR0tmclZ5TVVzTUZsX2xWbl9VaWNISDJqbFRNVFlqM29fTGRGSjBjQWZTalRZVzdXTm0?oc=5",
       "date": "2026-12-04T08:09:28+08:00"
-    },
-    {
-      "title": "奪亞馬遜與Google電源大單，光寶科(2301)飆上漲停-CMoney研究員發文 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkpzRTBNbVRHb1daUkFXbUxoUUJrampTZWFVMU8xcUx0dVh2LU5Na0ZzNEU3MHQ2TGJPWEUxaDlmc05Ucy1EbmxxUncxcjhPVjlaaW4yMVlmUzNSSEhlaGMxTFlDbm9fMWktb0dZOXNtLVlrcGpqU2tvdENieElzdGFZQzBGUHlVX0E?oc=5",
-      "date": "2026-12-04T08:09:25+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T11:06:57.609426+08:00"
+  "updatedAt": "2026-12-06T04:40:05.794205+08:00"
 }
