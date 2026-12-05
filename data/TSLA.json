@@ -4,30 +4,30 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-04T05:00:00+08:00",
-  "close": 424.760009765625,
-  "change": 0.17,
-  "changePct": 0.04,
-  "volume": 25044400,
-  "bias": "偏強",
-  "performance20": 10.27,
-  "volumeRatio": 0.7,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-05T05:00:00+08:00",
+  "close": 410.6499938964844,
+  "change": -14.11,
+  "changePct": -3.3219,
+  "volume": 31163200,
+  "bias": "中性",
+  "performance20": 19.48,
+  "volumeRatio": 0.91,
   "recommendation": {
-    "date": "2026-12-03",
-    "action": "續抱",
-    "summary": "已有持股可續抱，盯住月線與下方支撐。",
+    "date": "2026-12-04",
+    "action": "分批買進",
+    "summary": "均線向上且量能適中，可考慮小額分批布局。",
     "reasons": [
-      "收盤站在月線之上，月線也未低於季線，趨勢仍有支撐。",
-      "RSI 介於 40 至未滿 75；已有持股可續抱，尚未持股先等更合適的分批買點。"
+      "短中長均線依序向上排列，收盤仍在月線之上。",
+      "RSI 介於 40 至 65，成交量為前 20 日均量的 0.8 至未滿 1.5 倍，可考慮小額分批買進，跌破支撐再重新評估。"
     ],
     "support": [
       {
-        "price": 386.9935,
+        "price": 390.3415,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 379.1433,
+        "price": 379.9282,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7041
+    "volumeRatio": 0.9051
   },
   "commentary": [
-    "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +10.27%。",
-    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
-    "RSI(14) 為 62.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 +19.48%。",
+    "本日成交量為前 20 日均量的 0.91 倍，量能接近平常。",
+    "RSI(14) 為 56.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1695,18 +1695,31 @@
       "ma5": 417.508,
       "ma20": 386.9935,
       "ma60": 379.1433
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 420.31,
+      "high": 424.57,
+      "low": 408.35,
+      "date": "2026-12-04",
+      "close": 410.65,
+      "volume": 31163200,
+      "rsi": 56.62,
+      "ma5": 419.638,
+      "ma20": 390.3415,
+      "ma60": 379.9282
     }
   ],
   "news": [
     {
+      "title": "特斯拉FSD正式登陸中國！馬斯克言出法隨 蔚小理準備好了嗎？ - Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOaE5UODY2U1pBYzJRbkJKbEpYX3JvMmZiNTRyNkpidkNCU0hyZC1EbV83V3A3UDludl9uZmR6R25wa0ZuSlZTWm5keDNvNUYyVC0zeW84eWZqcnp5QTdlYWl2cFpyNzJYaDl4M0xpczA4eGJvZEZUMi1oUmpTS0ZJQkJxczBTR1ZrMVpFOW9za210OG92RlF3aDFWNllaRlNTT2k2eGZlOElzcFNPSGQxMWlIU21DWm9ocklCbk03bFgxT2FmeWlTTERNNFJocjlud2VubXVhM0ZYQjRGTTVFdXZUZ05nWW43anNMS0tSbFI1S1B0OG9TcGllbnh5N0xPaDRwMl9UZ25FaEoxQnVVS1BSaWdaVGVQX0NVQ3NaOVFRTVhlSnd5cHpRTHg1R2Z0Q295X1piU0RxQmpsOUVSTS0tOVBPcUhrc0xQUGVmSzV0cmNJbjBSZjFZMVhBMEFqUjlkWmR2SWxUeTQxS1VXSDZ4M2x2THQyVm1HZ1RnLWZpSjB4?oc=5",
+      "date": "2026-12-05T05:51:18+08:00"
+    },
+    {
       "title": "Cybercab台灣首展登場：解析Tesla無人駕駛計程車策略與FSD體驗抽獎亮點 - mashdigi.com",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tMHd3cTlxYUZ0NV95UFVBdFAyaU50UjR5VVFnMEoxandLeHRmd3VIb0QwQ0hmd1plVUZoZUl6OFZCS295dXRqT2pBZFVKbUlxamJYaVdhVDg4RnlvbjFkWHRlNVlXSzgz?oc=5",
       "date": "2026-12-05T04:29:03+08:00"
-    },
-    {
-      "title": "特斯拉無人計程車來了- 時尚消費- 中國時報 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NbFA5LTRSV1BWRzF3UkI4Z1A2TDZkSzBkWXFfb0Jqd2RWd2ZfRGJFZHY2c3ZoX1ZkY3JObUxuSFJJaTloRXN5TnNOYi1ieDJZRTd2MDN5WDRHS3BTM1k5LTdzTzZoQV9neU53?oc=5",
-      "date": "2026-12-05T04:10:00+08:00"
     },
     {
       "title": "Tesla Inc(TSLA)股票12月4日盤中下跌3.42%：關鍵驅動因素揭曉 - TradingKey",
@@ -1719,10 +1732,10 @@
       "date": "2026-12-04T23:00:00+08:00"
     },
     {
-      "title": "Morgan Stanley維持Tesla「中立」評等，目標價從410美元調升至440美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNzVNQkV0RzRSaEZxakRVUzJXTV9iZkExcW05Z2sxZDRsYmJLSUZSaVRhdzdEUllxS1E0RW9sOFVzQTFtS2g1Qkl4UTF1dWs1NjVJQk9fSVNHNmYzRzBxX1FZNkVIdGpOZWM1TQ?oc=5",
-      "date": "2026-12-04T22:17:15+08:00"
+      "title": "Tesla 輔助駕駛在中國獲得部分批准 仍需駕駛員手掌控制 - Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TWXctRVBOUHRBTlk3N1BPam9mUGZiaTlZZV9XMFZKa3ZEemVqbWFkMjFlUjJiUHliNmFIdHFXdU04a1g3bDhOMVFPWEl4b1BGZ0w1S3dvUkU?oc=5",
+      "date": "2026-12-04T22:25:41+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T04:58:24.608350+08:00"
+  "updatedAt": "2026-12-05T11:07:01.256692+08:00"
 }

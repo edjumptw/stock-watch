@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 2315.0,
-  "change": 5.0,
-  "changePct": 0.2165,
-  "volume": 23715527,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-04T00:00:00+08:00",
+  "close": 2260.0,
+  "change": -55.0,
+  "changePct": -2.3758,
+  "volume": 26863958,
   "bias": "中性",
-  "performance20": 3.35,
-  "volumeRatio": 0.51,
+  "performance20": 5.85,
+  "volumeRatio": 0.59,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2216.0,
+        "price": 2222.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2365.1667,
+        "price": 2361.8333,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,12 +40,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5137
+    "volumeRatio": 0.5903
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +3.35%。",
-    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
-    "RSI(14) 為 54.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +5.85%。",
+    "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
+    "RSI(14) 為 50.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,34 +1172,43 @@
       "ma5": 2273.0,
       "ma20": 2216.0,
       "ma60": 2365.1667
+    },
+    {
+      "date": "2026-12-04",
+      "close": 2260.0,
+      "volume": 26863958,
+      "rsi": 50.06,
+      "ma5": 2289.0,
+      "ma20": 2222.25,
+      "ma60": 2361.8333
     }
   ],
   "news": [
     {
-      "title": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至2650億美元 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vbWF2OC1HRHhEYXR1WUc2UGx2eGx5QnNmSG1ualRVYkd2cXJlR25BYWRTWFJSYnBpUFRCejNCQTVuWmNaU21TS0NVY0htVGs?oc=5",
-      "date": "2026-12-05T04:37:31+08:00"
+      "title": "台積電亞利桑那州擴廠典禮 魏哲家向客戶們幽默喊話：我沒有更多晶圓可以分給你們了 - 財訊",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84SE01Q1ZQYzhLTjRQd2NyUlJiSTAtdjJDYkU1dkpLbkFlalpwYVE5cEs2VWlRRGRzdU5tOS1ieGlXX1YydFVqV09sa0lMdzlBdzdyRy03clRGZHJlM1I5TEtvTnpfRHMxUEtkZFBjMWNJRjQ3cUM3Q05ZNA?oc=5",
+      "date": "2026-12-05T10:46:02+08:00"
     },
     {
-      "title": "台積電亞利桑那擴廠動土 魏哲家笑喊「沒晶圓可分了」 蘇姿丰一上台就要貨 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wOW9ndkljZTNJTHpjMGlTblJqYVZyclBvUWVIQkVFZTNTSDJXRERuaFdDc0QtcjhqbDlvUUNrSFp1RWNUSGJkRFJvQk11YnM?oc=5",
-      "date": "2026-12-05T04:25:04+08:00"
+      "title": "速食業轉戰半導體台積電美廠員工買下人生第一間房！大批退伍軍人也加入| 財經焦點 - 太報 TaiSounds",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PRlIwZVRRZlZhVDk4NjUtQkx1dlJpZEUxZy1CMXoyN0J6X2pvcWFpS3R6WGQwbFVsaWpLYWVNLWxraFVXLUJ3RUJqU0NUSGRneGJ2Q1owTndzWFZo?oc=5",
+      "date": "2026-12-05T10:39:07+08:00"
     },
     {
-      "title": "川普出席台積電亞利桑那州擴廠動土 美晶片製造回流關鍵計畫 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SNk41aGcxMVBHVDZEMWRVZC1wYkVCaGxxcTVJaDN6Y0drWHlMX2txQ2Jjc2ZicGJUellkSGJ6LVVuVjA5TmRHS1gtR0pxNVZjU3QtaER0MHAyX3dYMUFn0gFkQVVfeXFMTzZDN0tJYmdpSDYtTDFsdDdfSlctaGZzSWxPWkZTV3M0aGlhVDMtblZQX21QT1dkNk9KWXV0cFB0dU1leTZEMTlnclFrdmM3QlRJX21FZXJlYmdoZGJCUlhoVTlpTw?oc=5",
-      "date": "2026-12-05T04:12:04+08:00"
+      "title": "影／台積電美國亞利桑納州新廠目前規模有多大？最新官方空拍來了| 科技產業| 產經 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKSU1PcjNMN1RDc3dneVJvS0NNTTc5b21wVVo0RFQ5eHhFT2ZFY3dhUTAzOVZBODdxZHItTXgxYVlyamxiOFNzZm5ha01KQkhr?oc=5",
+      "date": "2026-12-05T10:34:59+08:00"
     },
     {
-      "title": "黃仁勳缺席台積電美廠動土！魏哲家：他派輝達團隊來了 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2SHNLS044VWVkSTFVUFRSYnoxXzE3QUQwYlJhRnNOX0lrTHV5b0FfWGJIWTM0QTNYaVMyTFZuS3hvTmJBa0Z4Mzc1eXlHdFk?oc=5",
-      "date": "2026-12-05T04:11:50+08:00"
+      "title": "川普盛讚台積電擴張計畫 聚焦AI熱潮帶來就業提振經濟 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yNmJ3bndtMVRzWlJjelVRaWozUm5WYkhwVFhkbGYtcVBqYkF0SGtmbEpENjBLYUVwczNyM2QwZUJUZm9HYjJBY0FjckJsRXczdE82UUxFczM?oc=5",
+      "date": "2026-12-05T10:34:05+08:00"
     },
     {
-      "title": "台積電將在美國追加投資1000億美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TbzJmWjVXbmdvMkN6U0o4SldWdTBvbjkxZ1BrUHlzWHhfeVdvVWZDT2tmUXpnX3hnYVh2R2d0MVZjbVJxYkVEZ3dOVVlnTVA1dG9oWDdfcWliMXB3dE9OVjVyb0FUT1J6X2QydnBfM1UyVXZBYmxJ?oc=5",
-      "date": "2026-12-05T04:04:20+08:00"
+      "title": "川普首訪台積電美國廠 讚美國史上規模最大工業投資案 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DeFBJU0pHTGUteHQ2YTBLbmhUTUQzaHBlR293Z3F0WnZGRXUxNEczUlJsaVFDcVZERmMwSm9FLUhTNV9CLXFEQlFsTE5LMEcyUTltMWNvdXh6d9IBX0FVX3lxTE85X2xkUi12NTlwdW5hN1R6b3AtRmNpbU1UT080ZlRTS1NWWko1QWdIOU11Y3d5SmtpVjJleFdsM3phMTFXbnBEemJtZlhEUjNNbkR2WThZZW5aTWRTdFhr?oc=5",
+      "date": "2026-12-05T10:22:07+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T04:58:19.185802+08:00"
+  "updatedAt": "2026-12-05T11:06:56.902968+08:00"
 }

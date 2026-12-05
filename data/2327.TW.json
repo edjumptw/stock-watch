@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 399.5,
-  "change": 25.5,
-  "changePct": 6.8182,
-  "volume": 40826694,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-04T00:00:00+08:00",
+  "close": 384.0,
+  "change": -15.5,
+  "changePct": -3.8798,
+  "volume": 38211220,
   "bias": "中性",
-  "performance20": -1.24,
-  "volumeRatio": 0.88,
+  "performance20": 2.67,
+  "volumeRatio": 0.84,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 366.325,
+        "price": 366.825,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 492.1917,
+        "price": 488.775,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.8845
+    "volumeRatio": 0.8373
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -1.24%。",
-    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
-    "RSI(14) 為 49.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +2.67%。",
+    "本日成交量為前 20 日均量的 0.84 倍，量能接近平常。",
+    "RSI(14) 為 47.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,9 +1172,23 @@
       "ma5": 375.5,
       "ma20": 366.325,
       "ma60": 492.1917
+    },
+    {
+      "date": "2026-12-04",
+      "close": 384.0,
+      "volume": 38211220,
+      "rsi": 47.09,
+      "ma5": 383.5,
+      "ma20": 366.825,
+      "ma60": 488.775
     }
   ],
   "news": [
+    {
+      "title": "買欣興1090元→626元慘套！杜金龍靠「打地鼠策略」自救：大賠變小賠國巨、華新科也適用- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iN042R1h0bTBkNVEzc2ZrNThUT1BQNFpFZjJDVDZhOHp0d3JfWkgwUE52X3FEbzJhYzFHYmFKeGVTMlhMQ0RIX1BrWElxUmxENGp5SG8wcDJMQ3psaERmR3F3SXFhVHFqT0E?oc=5",
+      "date": "2026-12-05T07:51:51+08:00"
+    },
     {
       "title": "MLCC 需求火熱 被動元件廠訂單滿手 國巨、華邦電 認購夯 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42S1N3R3ZjbFJEczA4dmpBTWFXcDdXbGNVd3R3WWV2QlJjbHRqLVYtQllLTm83X0NTSFhlSk81X0xvV3lYVFZnZmdsemVZY29KRHdMU0Q0WjE?oc=5",
@@ -1191,15 +1205,10 @@
       "date": "2026-12-04T21:10:00+08:00"
     },
     {
-      "title": "《自營商賣超42-9》彩 晶(364)、國巨*(362)、第一金(361) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHdYZXJBS2hhRTlxZWFkZk01cmhuaWlQaXBfaHdqZDBta0EzajByYXNTdFVVbVRGMHlSNFZTVjNkZ2oxUjRnNnhKMGY2STVHd3U3S1VfbDNFdVhjMHFzVklweng1OXVBT3h0dXRTendCaXZWdDhxSFB3dWpSNS1xMV9NN29fUWVr?oc=5",
-      "date": "2026-12-04T16:37:00+08:00"
-    },
-    {
-      "title": "三星電機帶頭漲價！被動元件概念股有哪些？國巨、華新科4大台股供應鏈一表看 - 數位時代",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmZBbFRvaEpQS0QxMjU0dm5pX0R6MVl2cHoxd21aaldtYzlmWDZ2Q0ZkdW1oNE9ncl9uMzctZDdLd2tUbkNleFdrTmxMX3dfUk0yTGRvX3JsXzlMQmg3Ny11UmJSYzNiYmdQTFpXcXdLSUZyRnNDUlh0M3RIYnlHd1ozWi1EZVZTdVhIRUozT0NFc0JVMHRIQnJzR2RhUQ?oc=5",
-      "date": "2026-12-04T13:52:00+08:00"
+      "title": "被動元件賣方市場態勢確立 華新科、禾伸堂、信昌電漲停 國巨戰400元 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CNlJYc21uUnBnUUVFNFMzYmc0VDNReDA2dVFpTmVTOW1kNnVST0ZZWEt2dnVIeUxGQ08zbDVIZTV6azVDTDFCbHdSS1JhLXZ0dXZEVFNRcGlBUdIBX0FVX3lxTE8xSGlHdHlVemFzZzJ6WnFvbldOT1VXS0VYQ0pHa05tbnQzLUIzNEhJaVpNdm9zNFpMUjE0N19DcDVqVDFlcHBtZzVfTnNLSVZENmh4c052TUtDN3JiN3lV?oc=5",
+      "date": "2026-12-04T18:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T04:58:17.224348+08:00"
+  "updatedAt": "2026-12-05T11:06:55.129590+08:00"
 }

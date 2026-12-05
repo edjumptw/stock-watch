@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 230.0,
-  "change": 20.5,
-  "changePct": 9.7852,
-  "volume": 28022216,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-04T00:00:00+08:00",
+  "close": 218.0,
+  "change": -12.0,
+  "changePct": -5.2174,
+  "volume": 21084774,
   "bias": "中性",
-  "performance20": 8.75,
-  "volumeRatio": 1.58,
+  "performance20": 10.1,
+  "volumeRatio": 1.16,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 209.1,
+        "price": 210.1,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 251.35,
+        "price": 250.0,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.5819
+    "volumeRatio": 1.1606
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +8.75%。",
-    "本日成交量為前 20 日均量的 1.58 倍，交易較熱絡。",
-    "RSI(14) 為 54.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +10.10%。",
+    "本日成交量為前 20 日均量的 1.16 倍，量能接近平常。",
+    "RSI(14) 為 49.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,13 +1172,22 @@
       "ma5": 212.1,
       "ma20": 209.1,
       "ma60": 251.35
+    },
+    {
+      "date": "2026-12-04",
+      "close": 218.0,
+      "volume": 21084774,
+      "rsi": 49.56,
+      "ma5": 216.6,
+      "ma20": 210.1,
+      "ma60": 250.0
     }
   ],
   "news": [
     {
       "title": "《投信買超6-2》光寶科(1595)、高力(1525)、興富發(1130) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzd5cFI5RjBld1dBNWg5TVdEdHdNTlVTdWxyMnVNbGlSVDU2OVVtTVNZb3QxQmIzNW1hekQ0WmlrMm43SnZmbGNKUkthMmt4U3JRbzNnOGVadmRlVW5KTnlSenl1ODdndUM3UDFYMTJ1UnprMnJJQVZndkZ4djBGSFZTcjVHeEoy?oc=5",
-      "date": "2026-12-04T15:53:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEw5RlRncHFZZGlKeU9VeXpMdTBxUFE4NENGWXNVVXB5cmdORWhybmhGc0NsVjFvXzRoTkJ3Vl9LemR3bHRDWWxNY2xrU1hBbnFrRFJ4N0Fkd2RCOGtXMjk3eUlaa3RpakpJTDF1V1RXRk9iTlBLNHM0X0FkX3lTZUI2UVZ4Vnot?oc=5",
+      "date": "2026-12-05T09:25:00+08:00"
     },
     {
       "title": "【即時新聞】光寶科(2301)搭輝達發酵，外資最新狂掃3千張還能追？ - CMoney",
@@ -1201,5 +1210,5 @@
       "date": "2026-12-04T08:09:25+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T01:05:54.772530+08:00"
+  "updatedAt": "2026-12-05T11:06:57.609426+08:00"
 }

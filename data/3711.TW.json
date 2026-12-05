@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 588.0,
-  "change": 24.0,
-  "changePct": 4.2553,
-  "volume": 15472127,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-04T00:00:00+08:00",
+  "close": 579.0,
+  "change": -9.0,
+  "changePct": -1.5306,
+  "volume": 24490132,
   "bias": "中性",
-  "performance20": 2.8,
-  "volumeRatio": 0.56,
+  "performance20": 9.87,
+  "volumeRatio": 0.92,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 544.2,
+        "price": 546.8,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 628.6,
+        "price": 627.9,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5638
+    "volumeRatio": 0.9155
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +2.80%。",
-    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
-    "RSI(14) 為 52.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.87%。",
+    "本日成交量為前 20 日均量的 0.92 倍，量能接近平常。",
+    "RSI(14) 為 51.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,13 +1172,22 @@
       "ma5": 560.0,
       "ma20": 544.2,
       "ma60": 628.6
+    },
+    {
+      "date": "2026-12-04",
+      "close": 579.0,
+      "volume": 24490132,
+      "rsi": 51.33,
+      "ma5": 573.0,
+      "ma20": 546.8,
+      "ma60": 627.9
     }
   ],
   "news": [
     {
-      "title": "日月光投控：日月光半導體製造11/3~12/4向巨漢取得廠務設備及工程，計約3.36億 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1FVdUIwTmJVRHo4aTdENFQ5ci1YMFJRd2NGYTdQdDhDUnhlSnNFdW9BWGZNNzR3bXpfVHlkbnBoTW1ubUFiMGM0dENUbWJ2ZDdvdnBQZC1uVnUxeDNLTFI0LUhsNnU1aHM5SlptNjZNbUYwVDN0aVZWOHhtdzNyN01QX2hjYWFkZXh1T1JYS3BMQQ?oc=5",
-      "date": "2026-12-04T19:16:40+08:00"
+      "title": "日月光投控：日月光半導體製造8/31~12/4取得供營業用之廠務工程，計約3.06億 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3lKRkh0UkN5R2FoYWtwVjlwS2M1MXpiNW1XYzdIYnBkbDU3X2FYUU9rSGdiWlpSQXM4NDQzcGpVOUNlMm9aR0tiUExpQ0laU25KZnpnanJoZHh6NU5fUUM4ZjVTemZlWlo3RjRIN2NlRWVMSlVVcDdiekZFdlhUQUVHbmRoOEVQTVByMjVsQU0xQQ?oc=5",
+      "date": "2026-12-04T19:19:02+08:00"
     },
     {
       "title": "0050換股增台塑、刪京元電 0056大舉增持AI股 12/18盤後生效 - TradingView",
@@ -1201,5 +1210,5 @@
       "date": "2026-12-04T16:55:57+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T01:05:55.637286+08:00"
+  "updatedAt": "2026-12-05T11:06:58.460838+08:00"
 }

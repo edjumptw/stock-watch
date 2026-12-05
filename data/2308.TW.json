@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-03",
-  "dateTaipei": "2026-12-03T00:00:00+08:00",
-  "close": 1235.0,
-  "change": 110.0,
-  "changePct": 9.7778,
-  "volume": 19851915,
+  "date": "2026-12-04",
+  "dateTaipei": "2026-12-04T00:00:00+08:00",
+  "close": 1200.0,
+  "change": -35.0,
+  "changePct": -2.834,
+  "volume": 24917139,
   "bias": "中性",
-  "performance20": 9.29,
-  "volumeRatio": 1.0,
+  "performance20": 13.74,
+  "volumeRatio": 1.25,
   "recommendation": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1123.25,
+        "price": 1130.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1505.0833,
+        "price": 1494.25,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9974
+    "volumeRatio": 1.2478
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.29%。",
-    "本日成交量為前 20 日均量的 1.00 倍，量能接近平常。",
-    "RSI(14) 為 50.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +13.74%。",
+    "本日成交量為前 20 日均量的 1.25 倍，交易較熱絡。",
+    "RSI(14) 為 48.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,9 +1172,23 @@
       "ma5": 1163.0,
       "ma20": 1123.25,
       "ma60": 1505.0833
+    },
+    {
+      "date": "2026-12-04",
+      "close": 1200.0,
+      "volume": 24917139,
+      "rsi": 48.57,
+      "ma5": 1178.0,
+      "ma20": 1130.5,
+      "ma60": 1494.25
     }
   ],
   "news": [
+    {
+      "title": "2308 台達電- 《台達電》12/4 誰在倒貨？【摩根大通】賣超1,992 張居冠 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oNHozc1VfUmw0amRNZWo1TmdjaXdsTWNDakFpUGVxeEZTdXJoS0VKZWJUc2JiNXVVNUVtZTNmeHJUcVp4ejVtWUV1RkxOUmtOMkU5QnNmYUY?oc=5",
+      "date": "2026-12-05T05:15:13+08:00"
+    },
     {
       "title": "台灣健康網路平台 銀彈上膛 獲緯創、台達電等助陣 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WWFJUOFpaVXU4eFltN1FjaGRDc2R2RnYzSjFCM1prUkRKUWM2QVpjRXJOaWNyaFNyanpTMTFyTHRuVjFwUzFuaVVneUt0T3NIT0xORzhyeTJzd9IBX0FVX3lxTFBWaERYeF9BOTRzYVFPOEIwVndUU1JlRElkT2VuRjFKTUl3UEpQRTk3SVBhaWdtMHZmbmY2dTRQOTEzV0FreUFFZ1hZN3ZpMUhDWTFhdmZpanhtcWg1M3lv?oc=5",
@@ -1191,15 +1205,10 @@
       "date": "2026-12-04T17:29:54+08:00"
     },
     {
-      "title": "2308 台達電- 【金包銀之台達電：跳空衝千三又殺回！千二大關有守？】 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xTDdBaWNhazRvS2hhTXQ0NDNveGphZkVpT3lHT3k3cXpXSWQ2S2hBU1piLVFBaDFvR3JJRnZoVEZzbGdleXVGQjdsb3o1Sk9LMkJyV2NfeFo?oc=5",
-      "date": "2026-12-04T17:03:26+08:00"
-    },
-    {
-      "title": "【即時新聞】台達電盤中跌幅近3%！大型權值股賣壓湧現，拖累台股大盤劇烈震盪 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2tuSXA2c0c5Tjh3SU1yLVpQQkpodzkwTkNpNmtXRHdybVhTMUVaZkV5ckl5TTZLV1k1MF8wZ2E0TzJaeXptZjlZWE9Pc3FEVWNFWnpQdGNNbDd1RzFma0FtSzNGWWI4QTlaQl9FaDkyb1Bwd3N5S0JGb3hqRnlBN3NjSHhFMjBHM3NnNzcwbmg?oc=5",
-      "date": "2026-12-04T16:56:47+08:00"
+      "title": "2308 台達電- 台達電法人估明年EPS 73.43 元、將近翻- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lY3hkYllVNTNkOVlhanFXRGZFdy0yR3hWdG9HbDJrcEhPM3JBS0thQVFvYVA2NHlpTkdITFBDZ3UyLV9scktWaTUwSmtVMGtRUjg5eGFxR08?oc=5",
+      "date": "2026-12-04T17:24:20+08:00"
     }
   ],
-  "updatedAt": "2026-12-05T03:41:57.428157+08:00"
+  "updatedAt": "2026-12-05T11:06:56.178782+08:00"
 }
