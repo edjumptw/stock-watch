@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 420.5,
-      "high": 424.68,
-      "low": 388.59,
-      "date": "2026-06-05",
-      "close": 391.0,
-      "volume": 63420200,
-      "rsi": 40.36,
-      "ma5": 414.554,
-      "ma20": 425.872,
-      "ma60": 393.939
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 396.33,
       "high": 412.94,
       "low": 394.72,
@@ -1699,30 +1686,30 @@
   ],
   "news": [
     {
-      "title": "Tesla Cybercab 台灣巡展首發 巡迴全台 6 城市 再抽韓國首爾 FSD 體驗之旅 - Yahoo - 汽機車",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVEF5eHM4SktaSENrXzhKamZjY3lidHFXSldOTlJIdjJhQVhjQU9YRUV5OGphekRtUG5Vd2I4LVRKY0pVVmxBRUM1RHhETVRJS09QOUJGNThUdWJhVnZ5Ykp6bk5FeHFwR2VnUVZnWG9rVXI3RHhGT3g1dEpTcjJudjJUbGs0dTlBa09acnZPS29iLVFGUUJ3Q1laLXJPYnJMZEdDa21QWXFxMkRaYlMtMFp5bnQzaVJrYXl0bEJxME9peVZ2N2lyYk5qaGNKZHhaZjd5NE5JT0VyNUFwNE50UnJkQWs?oc=5",
-      "date": "2026-12-05T22:12:52+08:00"
+      "title": "Tesla Cybercab來了 Robotaxi十年內才有望在台路測？ - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ic1B5bEJCUU1SOW5ZeHROSEVCQmdja3FCeUtSdmxteTNMMjNDY1FUb2JoZFBKdHQ2R0VWMl9TSnk2ajBwaW1BbUFZVVYycUlZUy1pRGpTRDRoLXFORGNPaG1TQ3ppUm5Demlr?oc=5",
+      "date": "2026-12-07T02:06:00+08:00"
     },
     {
-      "title": "沒有方向盤也沒有踏板！未來計程車長這樣？Tesla Cybercab - CARTURE 車勢文化",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPRDdPakM4U2JxbklaRHhSUGZqUTlkSDlyMFpLTEE2dVJiZTVnN0ZXTFlPTEgxOFFHWlhHY0pSZDRzUFV6dFVEaWtsSHk2ZG1yTFAtZWdyRy03aktIeC1ZTmhZLTlDZ0EzcGJSNEpYbXVXWUJZbkxqLXlhUjlESUlTSHkxUnNJVWRJY2l0X2F5UHY4SDQ5by1EeUZFY0FQMTFJZ0FuR2lPeW5Fb3VPYUw2Nl9PV0dqYlFkbUdOU212LUVPUmt6UVBqOTRoTWJGaXg4UHNiekE0N0ZhUm81VElxaXJYVXZRNTUwaTRGWVVZZEJXOExSdTI3R1FkZFNDbWJhdEN3TUwtcGl6SUV1UEpDbmJnUktsMkRldTdhWDJhSnBNaHRqZmZ2MndDLU9jX0hDdnNzd0Ywel9QNDFGRTlaVDd6LXM0Z0pXMF90M3FFV0JtSzJySHFXNEFmMHhISkU?oc=5",
-      "date": "2026-12-05T16:17:35+08:00"
+      "title": "特斯拉輔助駕駛登陸 首批四大車系十款車型適配 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FSDBNNWFUODVBTEJxMXpjZ0FkdXhkU1JhUldDWXhHWlZNMEp5bnhuUXVIcExkYUg2T0I0c185bF9ra0pqQmdXX2dPY09oWVZXVUlJWWYwclZLUdIBX0FVX3lxTE1zclBDNmptNFpmcjlpRW9lRjlMd1IyYmhWVmxiLVZLVWRSREdfRThSQWxzZVVKNEdoa19Zd0hQbXktaU9FTFZjUFUwenJSUk1oRWxjZFhlYWhRbDdLejlV?oc=5",
+      "date": "2026-12-07T01:53:32+08:00"
     },
     {
-      "title": "Elon Musk 巨無霸科技帝國即將誕生？Tesla、SpaceX 傳最快今年底合併過3 大難關後一統電動車、火箭、衛星及AI 業務 - ezone.hk",
-      "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPc0tURk9jLVhjME1nVEw2dllDMEF2RFdTS2xTNGVqLTUzQ1BadThxQ0FkdDVadGZOSnhMNm40a3Z5WEFWTHNucXZJV3NaVTl0d195dUhmSHlwQ2xBMHdNY1Vwc0RJM053VmJHMnhRTmFReTZadjFCRng2VnMycGVmYVZBVC1YcG9pdkRHYzFpbFppYkxsZm9fbERaYko5YUtBOXJsdFNJVDJqT0VWMnVHdHFhWDIxMDhveDgwVjA3RGx1OFRNSnFMWEFwbkQ1a2JCeXpZVEt6RlNUQk5CdV9fWnU4Zmt1bl9MTG9OTkZQV2pKV3hTdHJVU0lpM3BWeGVBMWFTWERsbFkwWDdIellmMXdfYzNKX2haNWlwNW1RekRhdkJ5VjNWSVpvVEVnWERscUpvT0Q1OERYV0U1Q3NjYU8xNGJsNzcyUHhnTzRaUjRrNjEzQzdXWW1mSmpoRHZtRHVfYUZScjRhd2ZQdHJ2Qm9RajZJd0pXWVp4R09MQlp2RW1LR0NQckR2Qk40Q2dpOFpUM2JSbk9HLXZzWGozc241TS1BQkNtaHFqSnVXeTA1Yy1kb3FsSVdIbGNBMEo5UGY3V3liS0RwUDZsRE5laEI0Qk1yYlg3Nk1NVWdLczZsMW5PRkhXNElkYUxkOEVvNkpGNXJKcTh2Q0dGa3h3TnpSbWYyWVBjdHZkTDI3RjlnaWxjRTZpYWxhWC1YMzR1QVg1TA?oc=5",
-      "date": "2026-12-05T13:28:00+08:00"
+      "title": "250kW超充線全遭殃！特斯拉新充電站尚未啟用先報廢，歐洲「偷銅潮」 恐拖慢快充佈局 - T客邦",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGZTbHo1Y0JUVnREYUdCTG8tNWRycFlDNnU3Qm5weUNRQTFzX290Nnh0QWtsT3I2YWxIdFNTRHFPQUFVZDlkOEtTS2JSdVhxaklsSWtHOUtYTGZZa1ZmSUNzZXBvSGw1U1kyb0FMNE4tcGJYcC1fUjBIcHpDZzlXSGVB?oc=5",
+      "date": "2026-12-06T16:30:00+08:00"
     },
     {
-      "title": "Tesla Model Y Performance 香港接受訂購 升級主動懸掛及運動座椅 - unwire",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPXzRRU25GOW10Z2JLbS1KUHcyMTZzdXRQU3FIMGNlSTA0YXJwZ0xfN3dpVVJsRTBkTzhMaG9MRldTY3NJaGVMVEFKbi1mZXNEaGFxb29YWktrS0RKQkU3UDhkZlBlUHRuUzVwMEpkWTR6bWxkWHc2T2FXT1VUVDNXdGoyUnBQTHdDWFhlc1JWUjk?oc=5",
-      "date": "2026-12-05T13:23:50+08:00"
+      "title": "特斯拉中國分批推送 TAD 輔助駕駛！取消 EAP、買斷售價人民幣 6.4 萬元 - electrify.tw",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZVFlibUthYW94MXJJeHZUWmhvdGxpdzVGWEYyaU9MR2ZOUE52d3BoMVhLWDdRVmlWWVZGeGhFNlE5WUNEUnM1Ym9aUE5zR0c5VlZ6UGZZc2k0TDN0am1v?oc=5",
+      "date": "2026-12-06T11:37:26+08:00"
     },
     {
-      "title": "Cybercab台灣首展登場：解析Tesla無人駕駛計程車策略與FSD體驗抽獎亮點 - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tMHd3cTlxYUZ0NV95UFVBdFAyaU50UjR5VVFnMEoxandLeHRmd3VIb0QwQ0hmd1plVUZoZUl6OFZCS295dXRqT2pBZFVKbUlxamJYaVdhVDg4RnlvbjFkWHRlNVlXSzgz?oc=5",
-      "date": "2026-12-05T04:29:03+08:00"
+      "title": "特斯拉無人計程車來了 - 中國時報- 翻爆",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORERkVVd1T1dBYkktdFNaUzJsVGhNQUx4TWhoSGtYNnh2TXRJWTA4TmMzbWRpOC1la28wMV8wM0s0N1NoZWJfc252ZWhJbkExNEhKSk51czRGZjN5SU9ZS0I3eE5rLW9jOGhlajlxMlVtUjZ5Y1NyWl9TWVNGbFNZQ1QzVkZ6UQ?oc=5",
+      "date": "2026-12-06T06:56:49+08:00"
     }
   ],
-  "updatedAt": "2026-12-06T04:40:10.357619+08:00"
+  "updatedAt": "2026-12-07T04:41:29.804161+08:00"
 }

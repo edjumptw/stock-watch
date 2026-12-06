@@ -49,15 +49,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-05",
-      "close": 2365.0,
-      "volume": 32795780,
-      "rsi": 61.27,
-      "ma5": 2382.0,
-      "ma20": 2290.0,
-      "ma60": 2094.9167
-    },
-    {
       "date": "2026-06-08",
       "close": 2295.0,
       "volume": 44721632,
@@ -1176,30 +1167,30 @@
   ],
   "news": [
     {
-      "title": "鳳凰城市長出席台積新廠動土 承諾給足資源全力支持 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPYmM4S3gxTk5QWURScjJHOG1ydzctSDItQ0Zfd1dCbVU2T21xTEY5alFiTXdHQ2ZwckhBVnJmZUltb2ljTUVRNHlqNVE0WW940gFWQVVfeXFMT1o4RUs2Zmo3YjhJV2htMENGOEROZjJ5YmdVenZ4WFJWM3FNSTdWMG5tb0Z0MkZDMFhuRzhZZVZmZ0tWa252Ul9pV21oempsdUtaaDZ4LVE?oc=5",
-      "date": "2026-12-06T02:39:56+08:00"
+      "title": "野村：台積電代工費2027年有望二度調漲- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FY2tBejJmbWNSZ3hGeXNvSzRRMk02NFdrRG9PYTJidEt4MGtVZkJSeWdvNXN0QUhITzhuaDVHc2JpTzRib2tEOWxybFRyUF9obmF0TnJlVjRzc2laV1pZ?oc=5",
+      "date": "2026-12-07T03:00:00+08:00"
     },
     {
-      "title": "台積電亞利桑那州廠工土在美茁壯五大挑戰| 科技產業| 產經 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kRUhJelVSd01nTGgtS3FYZ18taHpwYnBVSXk2YW44bkZrVlJKTkFzVDFCOUxYZ3BINTJGV2hrN2JQUUx2c2VqOGJrYnRtNWp6?oc=5",
-      "date": "2026-12-06T02:23:43+08:00"
+      "title": "台股週報》急跌急彈間速變 聚焦美利率台積電 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQeHMxSXdtd2pTT2czRzBKLWJMQlF0ZWtsWFk1SlpTWXQ4eGp2WWxSemwtX0t1N0ZLVHB1aEtiYTZRQWlZZ2NyYXVZQ2tvMW9sbXM5RzRFVlVPZ1dIOXkyeUhDRDhYd2lCWWZpSkw5ZVEtMk5UTncyTjVVT3h1OW9QaFlhSXZDNUFXS3JnWEFzdE56QmMybkxrbUFIbDZiaHpsRE45NkQ1VkhhWmtLOHJ2a3QyeUhpT29IZnozbkVUZjdTbHhNZnRrbENkOFlDbkdpc3VKUU5vYlBNUzJqX0UtbFpxeks4aGtBb0FFYUFsNFB2cloxLUR2TlZTSkZVMUFaYkZqdm1IRk9tTW92T3NHeVdRWmd1Qnh0T3VNR3phaTlBVl9VcFU4M1VzYUdvVHJ5Y1NEMW5WZkRjZw?oc=5",
+      "date": "2026-12-07T02:22:33+08:00"
     },
     {
-      "title": "台積電董座魏哲家：沒有多餘晶圓了 幽默點名 ASML 、應材等給足設備 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvaVQ3cU93dF91UUdBZWdrUXlWTTVUQk5ESGRfRnAzRmNEUVhWc3FQNnZ3TWxLaVZreUJyb1g0Zk9RQTdSTk9pdXp3NGhvbzhYMUZoS19ETk1SZ9IBX0FVX3lxTE9vYlVJeUZCOGZHUk5udUV2X2RYRUM5LXh0Z1lNdjg5bEJ6dFJVaE4zTG9JUzZMdnFtamRiQ25uSW1OajhaNkNhYzd2M2JnV2J1X1c4aWlTTmhPb1plQkVv?oc=5",
-      "date": "2026-12-06T00:58:38+08:00"
+      "title": "從亞利桑那沙漠到半導體重鎮！台積電赴美6年 2650億美元投資一次看 - 壹蘋新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGRFNkdmRmdKeHpSeHUyTmRDWF9tRml4SUx4Y3lFQXBMMEFNcm5MYlZKQVRNd3hYMXFzUnpHaHV5SlF6VzFvbndQeUhVWmlzc0VzbC1yblhZcE03Z2JSVlFOUzRfSkJhUHJvM0ZUelFBRklzX2o2dXNQUlBSTV9xWkZn?oc=5",
+      "date": "2026-12-07T01:00:00+08:00"
     },
     {
-      "title": "紐時：Nvidia、蘋果仰賴台製晶片 台積電美廠難改變現況 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1eFBfMjhfUWFpSlEwQW5zaVA2bnZaRnFyb2U0YlFVc0lpLTBiQ2x0WkRqRjI5TG9GYUd1TGQ5N3FrUDB6bE02akNTQ0RwNHdCNUYybzVJa1ljTXF3N3BMTXdR0gFnQVVfeXFMTTdUWTFPcHFyaVNWUmJfU0prNWZqc2ZLNVFVY0g3cjRQd3BQZ3ZrZUhKMlUzUk5EM0xwN1JCTy1yUTR3ZDhlbWxzaXlvS096NzhVTlZ2Y1dXY0dqNXBIN3lVd0JRTlJFNA?oc=5",
-      "date": "2026-12-06T00:28:21+08:00"
+      "title": "【即時新聞】大摩評估BIS新規對台積電影響有限，多數專案持續進行，維持優於大盤評等 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNclB0NHpQSXVzSWJWY1ctWG5LQ3FzQy1tWVA1aV9KWEN0QmNjVHdmdGtGOW5seFZQdW1sVEtTTy0yWWVOb0hKTzBaR1plRERRRUtubXBmN0luSWNxcFBkTUpSdjFmcnBpRDhXWGhoV19YV3JaVW5haGhrS1E2YlN1RGNzREdTVm9FYWt2Wm4xcEQ?oc=5",
+      "date": "2026-12-06T23:53:49+08:00"
     },
     {
-      "title": "台積電12月10日除息秀 外界關注能否第24度當日達陣 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkRHNCWng4eERXeUh0R3Jpb1d0M0dHVjlOS0Y0dWVwOEU5bzhmZVloMVlUSVRqdzQ3UmNIWTNxaHBVRmRBeGFibUJjcjRCQ2dvRnJmSzlmY05LQdIBX0FVX3lxTE1LT0o5VVhURk9KLThuR05GeXJvcm5GNHZyYjBkV0F6ZTlPWnU0Unh2eUhYTnF5T0VDOHc5OFlfbG1sblEwbWQtMnlIQjlINDdUUS1NZkRmd2hBWHUzdFNZ?oc=5",
-      "date": "2026-12-06T00:14:16+08:00"
+      "title": "外資11月狂殺台積電22.3萬張！南亞、力積電全淪提款機 出貨名單一次看 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOVG1xYkpFcC1SWXotSllQMTg3RHVRRmdvU3ptbUN3Y2VHNkFkQW1VdkhYeUp0dkxpVjg1aGk2cDg1MzdJcTBPR0w4QktPa2xJbWVaamtLOENQVXh5N2s1TmRUNWNSaHFrYm54X2NpODZqcTc2QThCZXRrMGxpRkN2dVFHYkRoQU1md29rX1dOclpGclpFQU1aZUhqc0swS0NPc3JpMDhneXlsN1dTbFYxZVNYaTVHWEJfZksySTV6MEQyQ3NpMEw3NW5NemlnYURrZmRmSC1RbXgxWHVGSUVKaG1uMHJXNGhTOHJHY0lKeERQMzhvUlFDbWVRNkJLVTY0cHI3SXlVLV9hNmZISlhmYkVmdjYwR1JtX0g0M3Y1U0x0cGt1N3I0eDJGOVJfX005b3RiUk16MmFtZkVVdEtub0tBUm5rTEJsbjd4bFE0YWFkMzNBQUpWakdaUnl6QU5fZGp6S3RJQmdvSWlFYlBXU3J5VjU3aDJWUmhxTkR3RC1CY1dZRmlj?oc=5",
+      "date": "2026-12-06T22:30:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-06T04:40:04.974019+08:00"
+  "updatedAt": "2026-12-07T04:41:15.896960+08:00"
 }

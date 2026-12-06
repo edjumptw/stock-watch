@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 214.53,
-      "high": 214.87,
-      "low": 204.33,
-      "date": "2026-06-05",
-      "close": 205.1,
-      "volume": 219655500,
-      "rsi": 43.84,
-      "ma5": 217.138,
-      "ma20": 219.1045,
-      "ma60": 199.3678
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 210.18,
       "high": 210.47,
       "low": 206.0,
@@ -1699,30 +1686,30 @@
   ],
   "news": [
     {
-      "title": "因監管缺失 Nvidia推遲提交季度財報 定最遲周三向SEC補交 另一高層同涉隱瞞與客戶職員關係 - 20261206 - 國際 - 明報新聞網",
-      "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxOM0FBZXEwS2VNT0ZkeFhKS1JXVzM0czF4V1dXQzN0ODFDa2xEQWFBWXlsQm1QVmdOUVVNSEIwbnlBbHd4WlhOTE1YLXNVM2J3MDE0TjM5RV83YTRERnN3ajVwY2VUYkJPTDFpR2VESDVDclJsQ1BDNlF1WUxBQmFscEIwOGNPSGtBbFRnQTYyWHRxd25rM2ZLRjJpT3ZGV21uLWVLSGVJMnpHcy13d0tYN0RWcTZVakxHSXdTNG5kNk5mVC1sMHk1dWJzcU1WYTJ5V1QyaUIzS0c5b21jbllwY0ZJdXVTeUZXV3FHTmluckFlRjJMNFMyTjF1YTNfSGVFeDhtV0VvaWx6T1B4Z2kxc2tQdm1VX3RHM3Y1amRsUTNGY0lxWFRNUDIyMHVhbzhyVEs0alFEeUpHbDZuTXYtSUZrcnpHcU1sVm1EaFVwOHc2bFpVZkJ6c0U2VGlqa3E0SHhmckJodWRqandTbW9LaGcxZWxzamxBb25HMXUyMzJkdlVzemdnRjhtbnhrWk1OaklQaGdpVy12d18wNnlkVEFmN2oxbHRTRTE4QS1YcjQ2Nkc2ekx6XzBEanBXZklOWFNhSWdmMkRtdDdxZ0NJbkdhYkxCZDUxUkg0S21ULWRrUkpSQ3g3WnlHa0VVT3RjS2l2UFU3SFJDMzNuYTAwM3ZZWE9sVENWMUphaDlSaEJuc0QyREhBSFBkN1RtaU9fQVZUWElOVjZmVzBwRzZ6anQwbmhGdFJCUFJ1M1Z6ZzRBU0t6b2xMZFgzLVRZMDg?oc=5",
-      "date": "2026-12-06T04:26:15+08:00"
+      "title": "三星鎖定NVIDIA Vera Rubin商機 4MW級CDU目標2027年量產 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWpiVVhDTXhqTTMwZkRqQldMYmNrZzIxb3hTS1FLeWJTNHZhQ3psbGpzeTZydGxBdHQyaFpqMEhGMlBCVm1oMUl3VVlRSnA0TDZKUmNjUnVVVnZ5NFRLVjRQNUNWYmxNM2Z0UTR0N1NSS0cwRXJxNmF5UkY3cS14MzNWRkFvRW1DUFN6T1Rn?oc=5",
+      "date": "2026-12-07T02:44:00+08:00"
     },
     {
-      "title": "CBS：Nvidia核心夥伴偉仕佳杰有中國官股 與解放軍有關 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JajBNdDdxZ1VxRUZCMkJDUGhSclo0YjdLcmpmNEI3Z3FCUU4wb0pVYWpnMGFSWmJBUHR1YzBSajNhdUxlMzVjTl9PUS1DdS05OW5nMlAxU3pxWU5uR2FfbTln0gFnQVVfeXFMT0ZzTnNTWnhXcHFlLVM5ekNyVktoQWxLTVVEeF80Q1lTa2ZUc2tfcEFoWVR6cmxKbUc3WTBLVG9EXzV5Y2FEemZ1LXRrZURkVVNFbFRfTk9BbkxFZ1VlY19VTXg5T1RxMA?oc=5",
-      "date": "2026-12-06T03:21:50+08:00"
+      "title": "Nvidia內部調查人選曝光 韓裔前檢察官恐左右黃仁勳命運 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HSDRDYUV3Y2dpYWh0QS1Gd0lub2xMSk5QUDhEcHJoSmNndEIzV0xkb20wUElsTDlmUGw4Vlcwckc4ZVRuSEFXTUV6MU9mQS01MTVwSmlXTUZIWDFRTGhoV2VB0gFnQVVfeXFMT0VTMHBEZW8wd1NJVV9hVnZHdnhGSnN0QXFiUm8wbEZ1SzU2WHBkV3gzMkhreDJndnF0NkdmV2c5VXhPQjR0RW4wcnozRThnQ01XVUVSQU9YeklCRktoTmQ4alFudmlORQ?oc=5",
+      "date": "2026-12-07T02:28:21+08:00"
     },
     {
-      "title": "輝達內控出現重大缺失季報延後、也要查台灣出貨| 黃仁勳回歸輝達| 全球 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zN1VRRFZEOWEtcnVQQlpHMjBaWktrdzhNdG5oV1VtNW9ZbDdaRnZMaHJOcEVKWDNrZ2lreXJQSXRxOTYyUFNpSUItQURWWHNPdnZJ?oc=5",
-      "date": "2026-12-06T02:34:02+08:00"
+      "title": "美議員Thomas Massie 在國會山莊被 TMZ 記者堵到，當場辯起 NVIDIA 醜聞：「你不能禁止數學」 - 電腦王阿達",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oaTh6QzJWYTNLcWZoYkstTnZ2bUw4UXkzSFZzSXg3NXVsMGFCc1JzQXU0Vm95c3Y0OGpaS3dLeFF6aEs1VHItWTZ4SHBrcEVwS2c?oc=5",
+      "date": "2026-12-07T02:25:23+08:00"
     },
     {
-      "title": "CNN獨家：黑名單中企智譜 疑用Nvidia晶片練AI - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LaEE0VnBqUXRaSnZ2VVhhd2s5Z0R5M2Z3RkktbWtSaUdEN1ppcmRkVks5MHVqTUYtcTBCandwTkhiQXBrcTY3NktfZ3M5SHdiR2d0VWJwYTlDMy1tWnVzOVFR0gFnQVVfeXFMT3JfazZXR0c0d2lXMDU5ODBydmp2bjNvWjZIOFJtVzVqXzUzWG1nd1NDdkEybzFoZlFRRWN6eGY0Y0FycnZRMlF6SWdLUWFBazlheHItOGQ5WDgwM2RfWWc2S3VFN2VxTQ?oc=5",
-      "date": "2026-12-06T01:11:10+08:00"
+      "title": "輝達Rubin助攻！「這大廠」目標價衝破2750元 明年EPS上看138元 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBveE1XLXNRLXZ5YlZwS2VLZTF0RU8yYV82YVlKZGtRRTlxRFFkQ0NvZ1pqREF2V2JTeHJSOXFZWU5wZ3phM2xCU3pIYw?oc=5",
+      "date": "2026-12-07T02:25:14+08:00"
     },
     {
-      "title": "川普想豪砸3,000億買進「AI 核心股」？美國政府入股 Nvidia 爆風險大辯論 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFhRV3BnSXpzN2ZwUnlKbVhlSmhkc1ZFZ1ZwbkpkZFlxcGV1SzlPeGxvZkJJSVR5UTVlS1N0blQ1MzE1TDZ4Q3RLYVppMExZT1hqTk1oU1NoSWEyTS1ibW9kbEVLT1pwX2dhNGloUDB3anpaVjdJNGNXQkhJSDJ4ZjV0WHhRM1pHQlNUOUd3?oc=5",
-      "date": "2026-12-06T01:00:29+08:00"
+      "title": "美司法部長：無證據顯示Nvidia或黃仁勳涉及犯罪 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YQ3Ztc3VSZmc3ZjVFc1EtZkgtLXIzRll1QnQtVm92eldSTmtRaERoTHFXNlFXWXVPa1kxMXNWVXh5ejFMXy1RekJ6c041TExWaWplTzVhZ2JOdFR5WEhXWndB0gFnQVVfeXFMUG1OczFjcU93c1FjM2FoYjNmY2ZBWVFpSWxQVXZKTDFkUmJlUGlRNFI4M3NIWU43SFRvNVVOcTd6Ulg3Z0VJdGlCenNSejVrRkd1Sk5yakZoZEJmOXA5QzYydmVVTm9ERQ?oc=5",
+      "date": "2026-12-06T23:31:13+08:00"
     }
   ],
-  "updatedAt": "2026-12-06T04:40:07.719324+08:00"
+  "updatedAt": "2026-12-07T04:41:25.455618+08:00"
 }

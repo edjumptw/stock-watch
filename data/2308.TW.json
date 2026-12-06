@@ -49,15 +49,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-05",
-      "close": 2300.0,
-      "volume": 10553680,
-      "rsi": 54.78,
-      "ma5": 2392.0,
-      "ma20": 2238.25,
-      "ma60": 1905.6667
-    },
-    {
       "date": "2026-06-08",
       "close": 2255.0,
       "volume": 13577277,
@@ -1176,30 +1167,30 @@
   ],
   "news": [
     {
-      "title": "2308 台達電- *輝達確定遲交季報。 *輝達晶片助伊朗衛星鎖定美軍！黃仁勳承... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80VkZqcVZxeWRSOVIzTTE3WEcwajMzQTFsZkpfQjR2dGxWWkpWR3h2U1VvZnJVTnNvODYwdHNISTBlR0tEVWg5ZDhnXzJzeml6Z0tMLVk2ZS0?oc=5",
-      "date": "2026-12-05T18:38:06+08:00"
+      "title": "輝達又出包、台股周一變天？分析師揭12月作帳行情密碼 台達電、國巨如何操作 巴菲特護城河股3強出列 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RM3VuOTlpUWtKdEJORlU0ZUFFNE9NU0E2OV9kX2oyZzBwdGQ3UkVGMlBac0xscjhCbnc1QjhIVzdvTlFYWmNBYjNSbTVuTHhNdDYwNU80SWIyQ2VBaWNz?oc=5",
+      "date": "2026-12-06T10:49:00+08:00"
+    },
+    {
+      "title": "千顆GPU缺電淪擺設！輝達GTC祭AI省電絕招「可抵100座核電廠」 台達電等3台廠搶攻電源、液冷商機 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOVXlBT29RcGhrX0Q5V0ZKZldDcE1NN21xRFhoNUpRMWY1Q3RHSnR5QUxlUUNfMEpYQXVEbTRRUndLUTZUak1EUU9KNjVhT1RSM2wwZTRQVGFrSEJUSFlVSXY5em1laGFZdEdKNUN2NWFYYTNSYzl0UHdZT21BQkNlMVJFa29XSHdQMUNHc1hDcFBSMkVxbVkxc3JYN3BxODZUMFp3TEJvYWRtMWtfNmxUeXFkMF9jQ2FzMnRfbnUxdGdTV3lYb0JZVVhVM3lRejJ1QVlfTDJCZWF4QTlpMnEwYUVjeno1MmFsNm5taVhrWHliSS04T2p0YjZTNndRbTJreDltd2xsbzVueGFWckRvTmpzRUpONnpOMmFfREtkX0o5U3Y2TnI4MVFuV29Cc2xjM1c1V0NGcFNjQy1vZ2d0cXA2WFdoNUg0M1dHTUVWMjBXN0o5bVBVZ0hLZ3hWZE5McmRQZ1hFckE2V2k3TWJwdmxjdTFybmhUak5ZamlDZXl0dDh2VEs5Q0dMNlE1VFZwWHVkUGtDcG50YkVyaDUzZ2RhVndDdVpiM1BmUVFiY21zcmVBdmNpekhPOVFqS1FWWlp5R01TTzY4ZHd4X0RNamFWN3FaU0hNTTEwWnY2QQ?oc=5",
+      "date": "2026-12-06T10:27:27+08:00"
+    },
+    {
+      "title": "黃仁勳GTC揭供應鏈新方向 ！實體AI、機器人成關鍵 鴻海、台達電等6檔台股早布局 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPRjBVbm1mUHFMaDl6U25qTW9lTzVHTnpLeGU0d0Y2eXpUQkh4T3htcWlNVHNWMlh4TDJNQUpOUkFGb3JudDBTblhnNFJVZnRQbEtLMHFGMTF1MnhZMmwxTDlVSUc1V0xRUEZwTTdvSVR3eUUybDU1clpXeVRpSGV3U3pVVUdid19nTF9TSGxmdGRuVnpYRzZJdlE5VmhPN0xuam03bkJDdDZfZVRYX3BHYzV0bmYxYXVyT2ZZU3VMTWJZbHlSSjBoZUlfUHIySVNBcG1LQWRNSnpJclliNmlaVFdyNGU3cFE2aTNrVlBPQTVVTllvSU1xYjBfcUxOZ0pBZ3BIUFJaSmoxZkl2Rmpzc2F2Q0JoQXlsMVhwT1p4Q0Y5WHhMU1JUODdDWDhJdjVNa0dlSWViempzWjNuYkpvZW1ncENJeG14Sm54V253VW5jam9yLVpRMW9CYmsxdzNvWkR3bmt0VXYtdG5aelU5dEptaWhkSktsX29KdHI2a3JJT2tKSXdkcFVNOUc3LTc2R3M4b050ak0yaUpfT1hyMnVvSWFqTzRDS1l6QXM5OW9HUnk1S3kyMm9lMlhoS0QzN2Qya0xJeG56RGlFU2VpMw?oc=5",
+      "date": "2026-12-06T09:54:40+08:00"
+    },
+    {
+      "title": "2308 台達電- AI 巨頭聯手改規格，台廠賺什麼？ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jQUhtOUtvbEgtcko5SENILU9wNmlsY0Q1X3doOTY2M0RZZFVuME1OUkZJVFZrc19Tb0trdkpOMjBTM3dIa0FYa2hKYlV3RHFPa2VZZWlfeHU?oc=5",
+      "date": "2026-12-05T18:26:16+08:00"
     },
     {
       "title": "「大家都問台達電怎麼辦」杜金龍卻悄悄進場！買入價位全說了 住2000元套房也有策略 - FTNN新聞",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xamd0QW1Gdkw4cjZBUEtvX09NZThzWlA0NWZqbk42U2U1UnFsVWFlMmp0MGI4V2g2X2FWci10aUpmNjVzVUlHT05JYw?oc=5",
       "date": "2026-12-05T17:55:00+08:00"
-    },
-    {
-      "title": "台達電、富喬 四檔吸睛 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvOHYwZWR1R2thaHFTNGZQTG9kYzJ6UC0wcE0tejZEYnJscmZwM21TSi1sSkxPeS03REtYY2o1cnpOUkpLM3NGR1hMaEZvUEw2MF9tUVpQVGh5Z9IBX0FVX3lxTE1saGhwVC1SUHpCOG43REJKZ1pPU2lUS21Cd0lVRkNvb0VJOWM4MTBFVTFnYUxZVnhHWlA1SXdZX1hRdmFqUnl5TmVJRllVTlRfV0FmVWppbUNTbXR3ZWkw?oc=5",
-      "date": "2026-12-04T23:18:25+08:00"
-    },
-    {
-      "title": "權值股撐不住台股遇千點殺盤摔下4萬1！台達電衝高後翻黑、資安股亮起一排紅燈｜Yahoo財經掃描 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQOHNqbk1paW1HWjV4TTJZejk2enU0Sld3RXRBbUtZZ2RTMnBJN2dULURFWDlvQkprS3NzOUJXcHNfQ0JjRllMQi1KMmpucmpNa042bnNzNjZWdVk5NS00bFNxa1NoU3VaZDZlNmQxeGdwYlFTRnBEZHZQb3RpWjF5Yk5nZG44NWdNeUxjeGtIY25SRjVMS3F1MWVIR1BRZzJuUWFCMk0zVVJPTmpzY1hOZHlGOEk3OEZMT3poVExQTDJwWjN6eFhydTBzMlQzelhha1pzMjB5YjhLMjlibTNHRXRmUzZNODRza3AxdFRpandEUXlsUjBDTm9BVFlOUEdEWGtNSmlyNWQ5aFBrMzVaRWFpY0ZpRVU4YmtHeW9namE3aWVua0xiZnhwYnhGRUZyUjg4WTlFcFhEOEI2OHdqVUlHUThEN2REcnRUdUxGTDdvLWlzMGlEYWtlRDZzeFk0VExBVEZCNXdmeTFpRlU0ZWhBU1pWbWN6QVV3RDRSWEdwWVdZNU1lNkZGYVRuNFo0MEtPbHhEQ2dLRzkwcU4zelBrYTFqSDdYXzZKWUNrcGdTR2xhbXhzVUJYbThSSV9OcWpmM0NzTW1rakZ6akJrUER2dHRhMGJsSTl0OGc0bFFVcTlNSk1OcHY3Ry1Ldk1MOVZJbnJnM3Etam41R2N3U0VIcTA5cTI1c3RLdFg0cnJONUdKQjFmc2hmcXNhZk43WjM4d19WeHRkY2NSUFFwamJYSm83S2VyYVZIa1hhMS1ab3cx?oc=5",
-      "date": "2026-12-04T17:29:54+08:00"
-    },
-    {
-      "title": "【即時新聞】台達電盤中跌幅近3%！大型權值股賣壓湧現，拖累台股大盤劇烈震盪 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2tuSXA2c0c5Tjh3SU1yLVpQQkpodzkwTkNpNmtXRHdybVhTMUVaZkV5ckl5TTZLV1k1MF8wZ2E0TzJaeXptZjlZWE9Pc3FEVWNFWnpQdGNNbDd1RzFma0FtSzNGWWI4QTlaQl9FaDkyb1Bwd3N5S0JGb3hqRnlBN3NjSHhFMjBHM3NnNzcwbmg?oc=5",
-      "date": "2026-12-04T16:56:47+08:00"
     }
   ],
-  "updatedAt": "2026-12-06T04:40:04.173255+08:00"
+  "updatedAt": "2026-12-07T04:41:15.295843+08:00"
 }
