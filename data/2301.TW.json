@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-04",
-  "dateTaipei": "2026-12-04T00:00:00+08:00",
-  "close": 218.0,
+  "date": "2026-12-07",
+  "dateTaipei": "2026-12-07T00:00:00+08:00",
+  "close": 206.0,
   "change": -12.0,
-  "changePct": -5.2174,
-  "volume": 21084774,
+  "changePct": -5.5046,
+  "volume": 12938406,
   "bias": "中性",
-  "performance20": 10.1,
-  "volumeRatio": 1.16,
+  "performance20": -5.29,
+  "volumeRatio": 0.71,
   "recommendation": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 210.1,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 175.5,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 239.0,
-        "source": "近 20 日最高收盤價"
+        "price": 209.525,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 250.0,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 239.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.1606
+    "volumeRatio": 0.7144
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +10.10%。",
-    "本日成交量為前 20 日均量的 1.16 倍，量能接近平常。",
-    "RSI(14) 為 49.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -5.29%。",
+    "本日成交量為前 20 日均量的 0.71 倍，量能較平淡。",
+    "RSI(14) 為 45.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1163,9 +1159,23 @@
       "ma5": 216.6,
       "ma20": 210.1,
       "ma60": 250.0
+    },
+    {
+      "date": "2026-12-07",
+      "close": 206.0,
+      "volume": 12938406,
+      "rsi": 45.52,
+      "ma5": 215.7,
+      "ma20": 209.525,
+      "ma60": 248.5833
     }
   ],
   "news": [
+    {
+      "title": "助高科大育才 光寶創辦人捐股票 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SOFhTV3laUUhnUVJLTUpxMVJDeldvRDExR0dFQ0Z6YzhmbF84RThxT1B6NFM2d2xHbzI0dGNLeHlhbGVncS1jZEhyVEgtcXZHWUM2azNPNFpSTzTSAWBBVV95cUxOM1l3NU1xbU1nLVNqaWhralk3NlNXX21uWUdaRE52TEJ1Yzllc3RyT19ldWs1bFNzOXNRMS13VlU0YWkteHdpSDJzbWttNGJCNFpvc3lQRDdyZnNCUTdnUEg?oc=5",
+      "date": "2026-12-08T05:30:00+08:00"
+    },
     {
       "title": "2301 光寶科 - 【光寶科(2301)盤後解析】量縮重挫投信力挺 受到大盤重挫... - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93VTZoa3dwTUVkbnFiOUdSR3ZDN3YyaG1CZ2JjRTVFSklUR2hUTUpjeHZNTndXb0FTb0tndXZ0cGREcndmd2ltR2NhSzBKWFU4ODlKRkxGWGQ?oc=5",
@@ -1175,11 +1185,6 @@
       "title": "光寶創辦人宋恭源捐100萬股股票 助高科大等五校共育技職菁英 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQTlQ2ZF9SVlVqc250WGJ3STRxcWR2VTJYcUpGbTBHLUJ2RkUtbjF3Y2EtMjVhaW91WUNLQVh2NGduNXotbHNwc3J0cHRzREMtTVZMaXBTYzNWWmNPU3g1eTc5cl8tM2JsMkZiVnZlczVNQlFjQ2tNTllmZGRPZDc4emZBWHhuTUdUNXpQREFLX1MyaWVtOHptLXc4enJsNWE2LUd0RlRaOFAzMnRmbjhabXhZR3VPdUxVUHhlci1vYU5BQnNPQXRLS0RMbmNTTnZKcWVqaWhENXM0cnA0Z1pBNHBvOWhSZE5YWmhGd1ZLbWRLdHZ2ekpTWGg2cUJIUnczYUZhU2tBVkxBMTNjLXhkLW93Rmx4LVo3SG9DelJTX1k2NlVYWkZ2eFg4RElhdEJUMXlOaDNkT1FjYVhRRWxyQWlNX1Y0LTZOaVZjSVBSa3RtUEVxQjdpeDQwMzdGS3ZPcmFhal9NQUpBTEszU0dzWVZDN3JybTNkRGZnUmxQUHFrZWoyZS1zRjVCZmRMdjRZ?oc=5",
       "date": "2026-12-07T19:47:03+08:00"
-    },
-    {
-      "title": "搶攻新一代高壓直流供電商機！「電源大廠」前10月營收年增26.8% 投信大買逾1千張、連買11日 - FTNN",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fdWVYeUg1bk1CMmtpNHRsMGZmZHdPT3ZJWkc4b19weExnX3dGbDJBVWRQd2Zidm15TjgzaWFNNFFWR1FoVk56OVNvdw?oc=5",
-      "date": "2026-12-07T19:30:00+08:00"
     },
     {
       "title": "光寶創辦人宋恭源捐贈100萬股股票予高科大 打造南臺灣技職人才培育新平台 - 知新聞",
@@ -1192,5 +1197,5 @@
       "date": "2026-12-07T18:35:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T04:47:53.790069+08:00"
+  "updatedAt": "2026-12-08T05:57:36.939250+08:00"
 }

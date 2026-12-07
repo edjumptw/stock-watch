@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-04",
-  "dateTaipei": "2026-12-04T00:00:00+08:00",
-  "close": 1200.0,
-  "change": -35.0,
-  "changePct": -2.834,
-  "volume": 24917139,
+  "date": "2026-12-07",
+  "dateTaipei": "2026-12-07T00:00:00+08:00",
+  "close": 1080.0,
+  "change": -120.0,
+  "changePct": -10.0,
+  "volume": 15488201,
   "bias": "中性",
-  "performance20": 13.74,
-  "volumeRatio": 1.25,
+  "performance20": -6.9,
+  "volumeRatio": 0.79,
   "recommendation": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 1130.5,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 900.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 1295.0,
-        "source": "近 20 日最高收盤價"
+        "price": 1126.5,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 1494.25,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 1295.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.2478
+    "volumeRatio": 0.7884
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +13.74%。",
-    "本日成交量為前 20 日均量的 1.25 倍，交易較熱絡。",
-    "RSI(14) 為 48.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.90%。",
+    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
+    "RSI(14) 為 41.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1163,9 +1159,23 @@
       "ma5": 1178.0,
       "ma20": 1130.5,
       "ma60": 1494.25
+    },
+    {
+      "date": "2026-12-07",
+      "close": 1080.0,
+      "volume": 15488201,
+      "rsi": 41.58,
+      "ma5": 1161.0,
+      "ma20": 1126.5,
+      "ma60": 1482.1667
     }
   ],
   "news": [
+    {
+      "title": "2308 台達電- 《跌勢美股特報》BDC,OLED,VICR等3檔 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RLVNnZmlXVW5FVUNBWTVrN2NQRFktc1R4dEwtQTVMSHptTG9lOTVJX2xibzB6cE5Jb19YMldfZDdLQVFPUjhnXy1Ic3MtTmJ1RS1yUXNzWEQ?oc=5",
+      "date": "2026-12-08T04:45:32+08:00"
+    },
     {
       "title": "融資單日蒸發104億！台股血洗2077點、16千金股全躺平 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnbmFlRVg1TUpRSE0yaUFQRUZxZmJSS2ZtQ3d3cHZ2eE9Yem16c1FmRmkyaHZheTUwUDQ2NWFWQzJWVUpzUkJRSGxwTQ?oc=5",
@@ -1185,12 +1195,7 @@
       "title": "2308 台達電 - 今天散戶全砍在阿呆谷，恭喜! - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55R3FtVmRwT1RjbHY3Ym82U1pGWUFGaUpTTFR4MWpWMTZJM2huSzZzLWJid1RDLW85Unl0eUE3RWVVTkliR2YtMDJZcVFhWE9qWXVINnpWcTM?oc=5",
       "date": "2026-12-07T18:45:24+08:00"
-    },
-    {
-      "title": "2308 台達電- 外資竟然是買- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9laEZBUTVwUDFGMDByWlUxV05uYmRXZEdTNWNxRkpDU0hDbjRmbFdsZVpxRkhFZU9Wb2FQeEVqNWllaTlWclRfZENuMzNJTUljSzhVWVhNbFI?oc=5",
-      "date": "2026-12-07T17:42:03+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T03:04:45.275698+08:00"
+  "updatedAt": "2026-12-08T05:57:35.567296+08:00"
 }

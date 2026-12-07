@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-04",
-  "dateTaipei": "2026-12-05T05:00:00+08:00",
-  "close": 138.80999755859375,
-  "change": -11.76,
-  "changePct": -7.8103,
-  "volume": 341870600,
+  "date": "2026-12-07",
+  "dateTaipei": "2026-12-08T05:00:00+08:00",
+  "close": 130.8699951171875,
+  "change": -7.94,
+  "changePct": -5.7201,
+  "volume": 325778657,
   "bias": "偏弱",
-  "performance20": -23.56,
-  "volumeRatio": 0.9,
+  "performance20": -29.88,
+  "volumeRatio": 0.85,
   "recommendation": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 157.079,
+        "price": 154.2905,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 186.64,
+        "price": 178.67,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9012
+    "volumeRatio": 0.8548
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -23.56%。",
-    "本日成交量為前 20 日均量的 0.90 倍，量能接近平常。",
-    "RSI(14) 為 34.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -29.88%。",
+    "本日成交量為前 20 日均量的 0.85 倍，量能接近平常。",
+    "RSI(14) 為 31.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1682,34 +1682,47 @@
       "ma5": 150.064,
       "ma20": 157.079,
       "ma60": 198.9808
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 129.6,
+      "high": 132.46,
+      "low": 126.54,
+      "date": "2026-12-07",
+      "close": 130.87,
+      "volume": 325778657,
+      "rsi": 31.81,
+      "ma5": 145.728,
+      "ma20": 154.2905,
+      "ma60": 197.5238
     }
   ],
   "news": [
     {
+      "title": "美股日誌｜3大指數齊跌 Nvidia兩日累跌13% Tesla與SpaceX婚事告吹 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOTGZ0eGlkUWhzZ1lUXzNxVzhRSndPU3hlSDNrM3Q0YjlWSFN1YldLejRyTjE4bjUxZDhfQmVxWFduR2p5RW50Q25CYy1KWXFpcFItMFloVTdIZEg2aU94QnBwVExvYlhMVTVXaFRLMThWSHRDckNKS3AxRG9qTHJYWkFVbXd0S3B6RmZwZkxhSUJ4U2F2VnB2N2V0R2hib2lCd0RIOTVieTVjaW9FOHpIaVRrczlraFBhMU95N1pkYm9KcFBQTklya2pfSkdMQ1h3YmRUdDBXOVE1WDRoeW5BM01mLTBCVUZNeGE0SVhidG5QOTRQQkItZXNyTnltN3YwV1UyMW5PWUlDYVZqUFJhalUxaFZkU3o4UmJ5amoxazBYS0tNMjFJUVNOcF90MEVtLVo0MnZ3V3NVakIweXg0VXpveWQ2SFdITWtZMWxPc0o2Zw?oc=5",
+      "date": "2026-12-08T05:39:01+08:00"
+    },
+    {
+      "title": "US Equity Markets End Lower Amid Nvidia Concerns, Tesla-SpaceX Merger Talks End - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTmR6YUpYWFVPb0hsMVlXYUJoSVRKQjB2dmhFdWhkcDNXYWVFWTlya1RHeFpuTFR2SmlwZ3lXMWJIb01rZTI0M2JhLTRJTERLRUVUclVzSnBJMjh0V3VDeFZJMFFKTEJ4R19jYW9aMC1BRTlTN1dBNG1YSHhGOTB5bXZIZDVRa0ZWdmhoendYNTIyVXotZTB0RkRTUW9Ga2JBcFdNa1hQMA?oc=5",
+      "date": "2026-12-08T05:37:22+08:00"
+    },
+    {
+      "title": "NVIDIA、高通相繼卡位 日本押注實體AI翻轉產業劣勢 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9keG1WWG94SnUzWFpQSTRDdmdXQzZORVRtd1BKTEt5UndiUy1CbmdPR2FmUkIwSEE4WXp0Q0lQaW5IV1lWWFFxX1dXaXQ?oc=5",
+      "date": "2026-12-08T04:59:22+08:00"
+    },
+    {
+      "title": "評析：NVIDIA風波後 AI供應鏈看後市「三大變化」 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JeE9lZEFqQ2dFb3NjZVlRUkJqQ0VHRXhla2E5UUp2STVkWVFxVF9jdXh5UEdIT3dNeENCeGlWYkMwRW1yNzFmazBfU0M?oc=5",
+      "date": "2026-12-08T04:23:05+08:00"
+    },
+    {
       "title": "鴻海、廣達未獲指示！ NVIDIA出貨傳按暫停、然供應鏈坦言「非全面凍結」 - 聚財網",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01bXZkNmpHTmJ6Vi1JQXJBZ3czVkI0YTJ1cGFCU2FJejV6NmptTnlTeVBvWE44MkRVa2Fvem4zNFVTMnFpWGg5QlZGMnU?oc=5",
       "date": "2026-12-08T04:23:01+08:00"
-    },
-    {
-      "title": "Tesla, Nvidia, Other Tech Stocks Drag on Major U.S. Indexes -- WSJ - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlhoNW9fdUpvSGt4SlJBbkxDNjVDak5zQURQc2dvSUdfRFctcG1FckhZbDlza1ptZzhGUEFFaVZSb25GckstUzdJM3MwYWhtcjBlU0xGSGg1VmV3UW1GZnlCajhXTWJQVnJIamxfbXBHRjFnYU12VWlQR2JoRjNvZnZvQm82TUcxLW92dHk2QkFYTy15VU5XLTJNWTl2VGc?oc=5",
-      "date": "2026-12-08T03:38:36+08:00"
-    },
-    {
-      "title": "瑞銀維持NVIDIA「買進」評等，目標價從220美元調降至170美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BNkNUaGJiaW1pTG9ROUNacllXcVFGZjlOU0JnWTM0cjFiNGdzdlJhMm1yQmRDTGdVSkxFYjItTFQyd0dyQ052bGNGTjRxeVRKR01kSmlZSjNoZXg5ZmhrcWdPQ1hlRndLanhmeA?oc=5",
-      "date": "2026-12-08T03:16:10+08:00"
-    },
-    {
-      "title": "Nvidia爆出與北京2020年「秘密協議」 疑助中國企業繞過美國出口管制 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3QwZ0FyNFIyTzk5SVAzN1B6dnZjbllPemZmeUlld1AyZmk4Z0JsYzI5WVpJY1ZoWERtMmNSVEpLUjMzb0pTUXgzMGozaERxRV93WGxfRU42aG5qOUdwa3daTUFNU2pYekxuRGJNbHh2eTFhRXZuUzdoc2Y4cVRlSFVyNlF3VGlkUlZqN2Jn?oc=5",
-      "date": "2026-12-08T03:03:16+08:00"
-    },
-    {
-      "title": "Nvidia Is Maintained at Buy by Citigroup - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb09xQlRwWWJldExsWV9OaFF0dzl6YkU5VTM4TWJtb183SWdCQmhsR1FWSEZFcEgteFRuS0FVNDFMeklTWEJVcXNycTgzc0NrZk9ObE14RGR1TEV1T25OamhaYl9GS3ZRSzl1VzE0b0M5UkNhSUc4X2lMVEk3S1RxN24xNDhfVG5VM0g0?oc=5",
-      "date": "2026-12-08T03:02:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T04:47:55.314107+08:00"
+  "updatedAt": "2026-12-08T05:57:38.470265+08:00"
 }

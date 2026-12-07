@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-04",
-  "dateTaipei": "2026-12-04T00:00:00+08:00",
-  "close": 579.0,
-  "change": -9.0,
-  "changePct": -1.5306,
-  "volume": 24490132,
+  "date": "2026-12-07",
+  "dateTaipei": "2026-12-07T00:00:00+08:00",
+  "close": 542.0,
+  "change": -37.0,
+  "changePct": -6.3903,
+  "volume": 13579707,
   "bias": "中性",
-  "performance20": 9.87,
-  "volumeRatio": 0.92,
+  "performance20": -3.39,
+  "volumeRatio": 0.52,
   "recommendation": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 546.8,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 457.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 617.0,
-        "source": "近 20 日最高收盤價"
+        "price": 545.85,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 627.9,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 617.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9155
+    "volumeRatio": 0.5241
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.87%。",
-    "本日成交量為前 20 日均量的 0.92 倍，量能接近平常。",
-    "RSI(14) 為 51.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -3.39%。",
+    "本日成交量為前 20 日均量的 0.52 倍，量能較平淡。",
+    "RSI(14) 為 46.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1163,6 +1159,15 @@
       "ma5": 573.0,
       "ma20": 546.8,
       "ma60": 627.9
+    },
+    {
+      "date": "2026-12-07",
+      "close": 542.0,
+      "volume": 13579707,
+      "rsi": 46.11,
+      "ma5": 568.8,
+      "ma20": 545.85,
+      "ma60": 626.6333
     }
   ],
   "news": [
@@ -1172,8 +1177,8 @@
       "date": "2026-12-07T23:03:29+08:00"
     },
     {
-      "title": "日月光、穎崴進駐高雄仁武 投資規模逾3700億元 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RM21saEVXWElxeUNjSXhMdXFzNXFmd3lJT0JuNjZUTEpJd3h0bDRJTTdwUFd2bUhKQjFPRjhCRno0WmNkRFI2bHJNVGF0czNhQ2ZQNmM5WGFfRXE4N2tJ0gFkQVVfeXFMUDVVdVI4VEk0QjlwYkdlRnIzSG1HWlloeHl4clNKUWJ3MVItZE0xZU9GcE4tdk1MZVYxWEE0S19kclc3SWUxc1g0V0ZKSUk3Y0ZlaFJERDRzaVVZeUtMNy1EbVZ0eQ?oc=5",
+      "title": "日月光、穎崴進駐高雄仁武 投資規模逾3700億元 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRkRyQWhEdUNMRk9rMnh0czRONkhkOElVcVhKZ2ExMUVPSEJONnNWMXN2UE9WdTFVUXYxdXQzT0FqQUVjSFZmNkg5cUtROUNzWHRMLUZwX08?oc=5",
       "date": "2026-12-07T19:58:30+08:00"
     },
     {
@@ -1192,5 +1197,5 @@
       "date": "2026-12-07T14:37:32+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T03:04:47.423750+08:00"
+  "updatedAt": "2026-12-08T05:57:37.827640+08:00"
 }
