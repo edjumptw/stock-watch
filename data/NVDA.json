@@ -9,10 +9,10 @@
   "close": 130.8699951171875,
   "change": -7.94,
   "changePct": -5.7201,
-  "volume": 325778657,
+  "volume": 327375715,
   "bias": "偏弱",
   "performance20": -29.88,
-  "volumeRatio": 0.85,
+  "volumeRatio": 0.86,
   "recommendation": {
     "date": "2026-12-07",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8548
+    "volumeRatio": 0.8589
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -29.88%。",
-    "本日成交量為前 20 日均量的 0.85 倍，量能接近平常。",
+    "本日成交量為前 20 日均量的 0.86 倍，量能接近平常。",
     "RSI(14) 為 31.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1690,7 +1690,7 @@
       "low": 126.54,
       "date": "2026-12-07",
       "close": 130.87,
-      "volume": 325778657,
+      "volume": 327375715,
       "rsi": 31.81,
       "ma5": 145.728,
       "ma20": 154.2905,
@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "美股日誌｜3大指數齊跌 Nvidia兩日累跌13% Tesla與SpaceX婚事告吹 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOTGZ0eGlkUWhzZ1lUXzNxVzhRSndPU3hlSDNrM3Q0YjlWSFN1YldLejRyTjE4bjUxZDhfQmVxWFduR2p5RW50Q25CYy1KWXFpcFItMFloVTdIZEg2aU94QnBwVExvYlhMVTVXaFRLMThWSHRDckNKS3AxRG9qTHJYWkFVbXd0S3B6RmZwZkxhSUJ4U2F2VnB2N2V0R2hib2lCd0RIOTVieTVjaW9FOHpIaVRrczlraFBhMU95N1pkYm9KcFBQTklya2pfSkdMQ1h3YmRUdDBXOVE1WDRoeW5BM01mLTBCVUZNeGE0SVhidG5QOTRQQkItZXNyTnltN3YwV1UyMW5PWUlDYVZqUFJhalUxaFZkU3o4UmJ5amoxazBYS0tNMjFJUVNOcF90MEVtLVo0MnZ3V3NVakIweXg0VXpveWQ2SFdITWtZMWxPc0o2Zw?oc=5",
-      "date": "2026-12-08T05:39:01+08:00"
+      "title": "NVIDIA 台灣員工涉走私 74 台 B300 AI 伺服器至中國 8 人被起訴 - GameApps.hk",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2NPVkpQYWZSQmNUdFNKREtCcjZkYzVYLWhKOU9UVFpVVE4zY3NOcVNpVHlPbG03WktTUUN1Y1JFNTBCdHJBVmNTZEp0QzFhQTVlYnNScHREWE1SM0FZMEpydmRJcTFRbUd5Vjl4VDY5RFljSW45ZWVtODhBdHhqMlV1WEQyS1U?oc=5",
+      "date": "2026-12-08T07:02:41+08:00"
     },
     {
-      "title": "US Equity Markets End Lower Amid Nvidia Concerns, Tesla-SpaceX Merger Talks End - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTmR6YUpYWFVPb0hsMVlXYUJoSVRKQjB2dmhFdWhkcDNXYWVFWTlya1RHeFpuTFR2SmlwZ3lXMWJIb01rZTI0M2JhLTRJTERLRUVUclVzSnBJMjh0V3VDeFZJMFFKTEJ4R19jYW9aMC1BRTlTN1dBNG1YSHhGOTB5bXZIZDVRa0ZWdmhoendYNTIyVXotZTB0RkRTUW9Ga2JBcFdNa1hQMA?oc=5",
-      "date": "2026-12-08T05:37:22+08:00"
+      "title": "NVIDIA, Microsoft, and OpenAI form alliance to enable mutual recognition among AI agents and facilitate cross-agent data exchange. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2cwOXVJSzJiOXJncEtCWXFONHFibF96X1lmRld6aGszUWZYR29SYllpSlBCTHlQbXlGZ2ZuTWdXdjZrYWl3MkVFeF9nVWdsZmx1dVpJLWRlYVZveVhyLXZ1RWJNRlNrYXlYZEF6M1lMb1BvMHJvdEVlUTJvQTd3Z2VFSkdUZXNpWGptVGoyME9NbUE2Tk11aDZHdmtoY0NTUGszb1NUN3hNV2R1VFl3Rkc2MA?oc=5",
+      "date": "2026-12-08T06:54:10+08:00"
     },
     {
-      "title": "NVIDIA、高通相繼卡位 日本押注實體AI翻轉產業劣勢 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9keG1WWG94SnUzWFpQSTRDdmdXQzZORVRtd1BKTEt5UndiUy1CbmdPR2FmUkIwSEE4WXp0Q0lQaW5IV1lWWFFxX1dXaXQ?oc=5",
-      "date": "2026-12-08T04:59:22+08:00"
+      "title": "#IXIC NASDAQ指數 - Trading Day: AI, Nvidia jitters set gloomy tone - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NT2dFUmFBdDBQZXZmNUFxUEtKcGV6ZnVNck9FOVdKZERQeVBRNXo0NEp4Vl9lN0Q3QThjNXpQYmtjWTJ0VXljUVhZQlZEV1paaWZzb0lzdXY?oc=5",
+      "date": "2026-12-08T06:38:57+08:00"
     },
     {
-      "title": "評析：NVIDIA風波後 AI供應鏈看後市「三大變化」 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JeE9lZEFqQ2dFb3NjZVlRUkJqQ0VHRXhla2E5UUp2STVkWVFxVF9jdXh5UEdIT3dNeENCeGlWYkMwRW1yNzFmazBfU0M?oc=5",
-      "date": "2026-12-08T04:23:05+08:00"
+      "title": "AI 交易退燒引爆科技股殺盤！那指、標普回檔半導體領跌、VIX卻意外平穩— 聯準會、CPI、Nvidia 10?Q 成關鍵催化劑 - 美股放大鏡",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNU1zT2ZWRUFmZ2owTm1XX0NEQW04cVJkNVJaamhYRDhwVVRhMmpxSFRqdzE1SnpGR21kaWR2eVg1Qm8xUjIzZWhoX2dPc1pZdTRJN0V2Y3ZRODRfUnZMV29Kem5SYzJTUzFNc200U0RwWDU0bjlUQ3lNdUltVmJJT3dZeUdTZmJnMFdIRndTVzhBWUxu?oc=5",
+      "date": "2026-12-08T06:11:55+08:00"
     },
     {
-      "title": "鴻海、廣達未獲指示！ NVIDIA出貨傳按暫停、然供應鏈坦言「非全面凍結」 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01bXZkNmpHTmJ6Vi1JQXJBZ3czVkI0YTJ1cGFCU2FJejV6NmptTnlTeVBvWE44MkRVa2Fvem4zNFVTMnFpWGg5QlZGMnU?oc=5",
-      "date": "2026-12-08T04:23:01+08:00"
+      "title": "AI 交易退燒引爆科技股殺盤！那指、標普回檔 半導體領跌、VIX卻意外平穩 — 聯準會、CPI、Nvidia 10?Q 成關鍵催化劑 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWo3QUdPekZpWU9FWkxvcHlRN2ZEbUFSZkxqNFAyOWV6QXZCdlZhV3N6cjNLNTRXb0pzY29DVGdYbG44eDdGaE5Lck84MTVfTDA4WmU2aUlTVWFodXRQQXFxSEptazRxTEFsVEdKNDJfd1VVcFRfWWV3cUFXRXprb1hmUWJ4RWZLbTRkTDJR?oc=5",
+      "date": "2026-12-08T06:11:55+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T05:57:38.470265+08:00"
+  "updatedAt": "2026-12-08T07:19:14.486333+08:00"
 }

@@ -9,10 +9,10 @@
   "close": 368.1199951171875,
   "change": -42.53,
   "changePct": -10.3568,
-  "volume": 72570044,
+  "volume": 73140997,
   "bias": "中性",
   "performance20": 2.76,
-  "volumeRatio": 2.27,
+  "volumeRatio": 2.29,
   "recommendation": {
     "date": "2026-12-07",
     "action": "減碼",
@@ -37,11 +37,11 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 2.2676
+    "volumeRatio": 2.2854
   },
   "commentary": [
     "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 +2.76%。",
-    "本日成交量為前 20 日均量的 2.27 倍，交易較熱絡。",
+    "本日成交量為前 20 日均量的 2.29 倍，交易較熱絡。",
     "RSI(14) 為 43.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1690,7 +1690,7 @@
       "low": 357.695,
       "date": "2026-12-07",
       "close": 368.12,
-      "volume": 72570044,
+      "volume": 73140997,
       "rsi": 43.07,
       "ma5": 410.516,
       "ma20": 390.8365,
@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "美股低收近1%或以上 Tesla與SpaceX終止合併談判 - 香港電台新聞網",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ua2Z4RFVyaHRjQ0FsNFJKb2VNZGt2R0hfZlJWMWZsOWExSE9xUlhpbk5rS0VKcWpCYjVQcmlsQnBpQVpnV2tkZ01iSmVOeFd0ZGtWXzdtTWRwZ2Y5aWNlMk93UDkwWGhWYnJnT1NSUQ?oc=5",
-      "date": "2026-12-08T05:50:00+08:00"
+      "title": "國際早班車丨Tesla與SpaceX終止合併談判 因估值未達成共識 - 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOb21nSlh5czJJd3ByQUxRNi10RlByLThwODAwREdidEZWV1NvdS00RnJBSWk5U0p5NFRjQWNmSV9lQ3Y1ZHhBdnBOSEdBSUNnOHN6TFpMWjdPY3c5MDQwQ1FmamVtcXRLWVpIOXBMY1hlZ0hMdkVDS1lyaVJtMzgtZkJFVFozX0dibDlRNVZRRG1QdEJhZHhZOG54T01oLTBhcXJHX19VZ2lIVDJlMzI0R1cxMkFVWk9UbkN3Y3B0Rml1VXhCMjNKM0xBdjFXNFpZeWF2MnltOS1GckRVdzl6blhaLUxtX3ZMcmtLV3pLdWY2YWduRnJxLVUzOE9leUhWVTVsN1M3cmpNekFZWXdjMDZUSXFXM0R3SmNpcmxXTFdRUWRmdTdHNUc2TnVQSEFONk5XYXZaZVhEeEtNZFRROTdXUlExb2RuRXVLQzlvMnFhS0NfQkJYLWN0REt3eUM4SnhUMGN3TXZ6eUItTHJJRzVFZXdDbHdIbkpqaQ?oc=5",
+      "date": "2026-12-08T07:14:39+08:00"
     },
     {
-      "title": "美股日誌｜3大指數齊跌 Nvidia兩日累跌13% Tesla與SpaceX婚事告吹 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOTGZ0eGlkUWhzZ1lUXzNxVzhRSndPU3hlSDNrM3Q0YjlWSFN1YldLejRyTjE4bjUxZDhfQmVxWFduR2p5RW50Q25CYy1KWXFpcFItMFloVTdIZEg2aU94QnBwVExvYlhMVTVXaFRLMThWSHRDckNKS3AxRG9qTHJYWkFVbXd0S3B6RmZwZkxhSUJ4U2F2VnB2N2V0R2hib2lCd0RIOTVieTVjaW9FOHpIaVRrczlraFBhMU95N1pkYm9KcFBQTklya2pfSkdMQ1h3YmRUdDBXOVE1WDRoeW5BM01mLTBCVUZNeGE0SVhidG5QOTRQQkItZXNyTnltN3YwV1UyMW5PWUlDYVZqUFJhalUxaFZkU3o4UmJ5amoxazBYS0tNMjFJUVNOcF90MEVtLVo0MnZ3V3NVakIweXg0VXpveWQ2SFdITWtZMWxPc0o2Zw?oc=5",
-      "date": "2026-12-08T05:39:01+08:00"
+      "title": "Tesla 與 SpaceX 正式終止合併談判 估值分歧成關鍵 - GameApps.hk",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdEtzVW5qRjNoSm5YV1haZDN2R2hSU1ZvSXV3d3FZRHNRNFNMc0NvU2xSbTJfcFNKN1g5SkJSRlRQVGxWX0ZjMS1zLWo3VUl0RzBnVlg2VnpOQ3JGd1FmY1hlRVJNWmVPYlZJVy1Sd2hGTElhNGYzRkNfMGk4ZUVrMzBEUEt0SlVhT2Rhek01bW5Edw?oc=5",
+      "date": "2026-12-08T07:12:21+08:00"
     },
     {
-      "title": "US Equity Markets End Lower Amid Nvidia Concerns, Tesla-SpaceX Merger Talks End - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTmR6YUpYWFVPb0hsMVlXYUJoSVRKQjB2dmhFdWhkcDNXYWVFWTlya1RHeFpuTFR2SmlwZ3lXMWJIb01rZTI0M2JhLTRJTERLRUVUclVzSnBJMjh0V3VDeFZJMFFKTEJ4R19jYW9aMC1BRTlTN1dBNG1YSHhGOTB5bXZIZDVRa0ZWdmhoendYNTIyVXotZTB0RkRTUW9Ga2JBcFdNa1hQMA?oc=5",
-      "date": "2026-12-08T05:37:22+08:00"
+      "title": "情侶恩愛新場所，Tesla Cybercab成愛情計程車 - PChome Online",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sVEZ5WUc5NF8yX202cXNlRUs2alYyTzJjQWpXSktvVjAyYnYxUFdqMjhDQzY2bHpITHFsd3cyaEg5eEY5UmUwREZFSUU2dm00RE5QS21seDhnSko1RGhIRXBXcFo?oc=5",
+      "date": "2026-12-08T06:34:41+08:00"
     },
     {
-      "title": "美股｜道指收市跌340點 納指挫1.49% Tesla瀉一成 - 香港01",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOLTlVMHFzRlZuaGhuVG5UTFB6bk9WbkNNUFVnaUt1VkJqUDBSTlNvLUxSenBVV2MxQmExTlhCbmFhVi1ZR1N6aUF6OWNxdWhyUElMZmI0c0pBRXV2cUhtcTlFanQwcXkya2FzQ0xGTTBMS3h5aFg1cVVIaU0wVFV1eHl4QVhpcFBYbHU1RkRIQ09aeUhFdnNHeFNuQzVRaXo5bHhIVHR4bFY5aU1FWS0wR1BDWEthTUNPeEdjaEZEaXFkd0tTTW02ZUZwMEo1YmZ0SzJKU2Y1b2N1aklua016MXF4TEJoWEFLM2dVSEtyclNVV08wM0Jqei1BeEVxTlNGdjJjOTZYNG1UVUUzTVN2Sk1STEl6VndfT05jX25USXF0UTEyMFQzOG5FZHc5MC12Vmc?oc=5",
-      "date": "2026-12-08T05:23:27+08:00"
+      "title": "AI龍頭與太空霸主雙雙失速：Nvidia、Tesla重創美股科技崛起神話 - 美股放大鏡",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGd3cGZURWtSc0NlbGtmRXRVaGxLTXU1dTlaMVItcWtfelhKNkJweTJTS1c0QlZyRFFwT3FiVnFVY3pZbk51dTVSNFVhYmF4blBJTWlRZWdZeXZUaTFzcFBDdEdUeDg0Z3EzTl8tR09DQzFXMlhPUWUtSVpiR081RjZUWVFwbXhyNG0xeFZZVVNVV1ly?oc=5",
+      "date": "2026-12-08T06:00:25+08:00"
     },
     {
-      "title": "法國轉向支持Tesla FSD，歐盟表決受矚目；韓國18萬輛中國製Tesla仍遭卡關 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rN2F5RjFmOW9EUXc2V0g1TmZsV0dGZnkzUWlqNGtnS3diazNBTi1ScWlObDdXaWpoZzZIOWVlV3AxbHJLTUZWYUhHNDNyM3hVcW9jWVNOWXdDOEN6LUZvUHAzeUZRZWdHUnN2QURtSXM3TWlZMlR2eFR3?oc=5",
-      "date": "2026-12-08T05:05:00+08:00"
+      "title": "AI股與Tesla急挫 華爾街三大指數全線下跌 - metrohk.com.hk",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOWEVUS0R5ZTRQN2FUcjNydGYzbGZ1bjN6OHFyWEo4WUVxTjlEbkZocGxHX0lQNm9oanpJTTZsRjF2b2p3UzhDUWM1WVBKRzhqWnVEendqOFNpdE43b1R5bW04N3p3XzVpVFJDN2VQU3lPZ0JRc3dDSWMzdEo3dkV5SjFLMW5jeHFEeGQwbTFCWmotSVpuUmxBUGRYbzh0Ny1xT1JCM1JiSGw0U0oxRXVpdHRqXzJUZTZqeEVjUVhlbTUxVVhGaldyam9iZW1nMWFVb3hjSGxFaC1iZkJVcmhpdFdSZFhRMExKS09lRFdoSmNFMXhZcXJpVlE3Z0lEQUgzM0xZaUJZY3c5Vm8xWU1sYmc0UG54TjZrWHJLTA?oc=5",
+      "date": "2026-12-08T05:57:05+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T05:57:42.046483+08:00"
+  "updatedAt": "2026-12-08T07:19:18.022041+08:00"
 }
