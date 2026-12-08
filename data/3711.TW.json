@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-07",
-  "dateTaipei": "2026-12-07T00:00:00+08:00",
-  "close": 542.0,
-  "change": -37.0,
-  "changePct": -6.3903,
-  "volume": 13579707,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-08T00:00:00+08:00",
+  "close": 538.0,
+  "change": -4.0,
+  "changePct": -0.738,
+  "volume": 16637719,
   "bias": "中性",
-  "performance20": -3.39,
-  "volumeRatio": 0.52,
+  "performance20": -11.07,
+  "volumeRatio": 0.66,
   "recommendation": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 545.85,
+        "price": 542.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5241
+    "volumeRatio": 0.6618
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -3.39%。",
-    "本日成交量為前 20 日均量的 0.52 倍，量能較平淡。",
-    "RSI(14) 為 46.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -11.07%。",
+    "本日成交量為前 20 日均量的 0.66 倍，量能較平淡。",
+    "RSI(14) 為 45.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,9 +1168,23 @@
       "ma5": 568.8,
       "ma20": 545.85,
       "ma60": 626.6333
+    },
+    {
+      "date": "2026-12-08",
+      "close": 538.0,
+      "volume": 16637719,
+      "rsi": 45.57,
+      "ma5": 562.2,
+      "ma20": 542.5,
+      "ma60": 624.9333
     }
   ],
   "news": [
+    {
+      "title": "3711 日月光投控- 月線拚一下站回去- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fdjA3cDVBZjBsNFhGa1R1T2kySndLclFlcFdpTkpHVEQwSFlYU0M5WWZnZGdvSHlHazU5TE1CYWJudE1Ielp6THRTc2VFTmt6Q1BUY2FkWjA?oc=5",
+      "date": "2026-12-08T13:22:38+08:00"
+    },
     {
       "title": "台達電、日月光齊跌4%！台積電挫35元至2105元 台股開低跌642點跌破38300點 - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRWmdVLUFkQ09DYkZxYlE0WkM0RzAxbGlNM1ZhQXpmR3pyNnZVaUdHR284UVZvdG05eUEyM2FvaU1iZVZYRHNlLVlFSQ?oc=5",
@@ -1190,12 +1204,7 @@
       "title": "日月光、穎崴進駐高雄仁武 投資規模逾3700億元 - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRkRyQWhEdUNMRk9rMnh0czRONkhkOElVcVhKZ2ExMUVPSEJONnNWMXN2UE9WdTFVUXYxdXQzT0FqQUVjSFZmNkg5cUtROUNzWHRMLUZwX08?oc=5",
       "date": "2026-12-07T19:58:30+08:00"
-    },
-    {
-      "title": "經部助攻AI布局點火 日月光領軍半導體業進駐仁武投產逾3700億 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMelNQcW5HeF9YZ0VERnBTMFUxNmtTMVZsTlhPalBTREh1SzFYMVE5S2EzcWk3aTRyVjM0eGpIemxxSkpINjhDMGh1OXo5Mldjd1VMb1RZYTQzWVNoWUswN1pPLVY?oc=5",
-      "date": "2026-12-07T17:05:27+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T10:16:12.600809+08:00"
+  "updatedAt": "2026-12-08T15:18:17.989206+08:00"
 }

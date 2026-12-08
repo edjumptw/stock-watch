@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-07",
-  "dateTaipei": "2026-12-07T00:00:00+08:00",
-  "close": 2140.0,
-  "change": -120.0,
-  "changePct": -5.3097,
-  "volume": 31219153,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-08T00:00:00+08:00",
+  "close": 2130.0,
+  "change": -10.0,
+  "changePct": -0.4673,
+  "volume": 38474708,
   "bias": "中性",
-  "performance20": -4.25,
-  "volumeRatio": 0.74,
+  "performance20": -6.78,
+  "volumeRatio": 0.93,
   "recommendation": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2217.5,
+        "price": 2209.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2356.3333,
+        "price": 2350.75,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7435
+    "volumeRatio": 0.9277
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -4.25%。",
-    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
-    "RSI(14) 為 42.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.78%。",
+    "本日成交量為前 20 日均量的 0.93 倍，量能接近平常。",
+    "RSI(14) 為 41.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1168,43 @@
       "ma5": 2261.0,
       "ma20": 2217.5,
       "ma60": 2356.3333
+    },
+    {
+      "date": "2026-12-08",
+      "close": 2130.0,
+      "volume": 38474708,
+      "rsi": 41.62,
+      "ma5": 2231.0,
+      "ma20": 2209.75,
+      "ma60": 2350.75
     }
   ],
   "news": [
     {
-      "title": "萊爾富「福袋、羊年發財卡」12/9開賣， 抽台積電股票1張、台積電股票10股、3C福袋同步開賣！ - Cosmopolitan",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHF4a1YzTjRZQ1ZLQi1MWHdyN096eGZkRVk4R0NEV2pkN2p2aUgtTFU0R0V2cXBiQU8xWUkzUVJ4cllBN3FIQ3I5cWY2UTBseWduLTR6d0VkNFVUaHk0c1BwLUFvd3ZYU1ZhR1lxVGh3ZV9jQ1Z3alBJMm50YUdmWQ?oc=5",
-      "date": "2026-12-08T09:57:59+08:00"
+      "title": "問台積電1事劉書彬脫口「數學還會算」 卓榮泰笑打臉：這不是數學 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQVDd5N1djWWt6U3F4MnRGVWI0VkxSc3JjR3gtd2xMQmp5RnJvVEF4QWZ1VkQ2dVNEdUJ3bkNzMWFpNXJXV3JSUzJ5OEZNNHYyTllyUTdhSDdnWGJqRDAwMjloU1NrUWRjRTVwV3M0N21QeHNmVnlmQk1CaFVpOUpkejA3RmhtX1ZfcGRNU3E1MHhhcEZjSmJtcWJZVlY5VGpSQm5YM2hVdVg2V1FOT1NjdkdmVzBUMWQwZU5STnhFdmxla3ZlRHpGNldsTVlyeXB6LWVIYzhCSGtDNy16WURDVnhGWVg5NG1Sc0NQTEtXSnQ1Y280dzBQRWZQNXRzS3Q0WG1pVUtkbUtGU0p0Nm9FcFRSZGtEU0s5eXp5TUY2VThjeTRjYW1kVGRyYzdsTXl4UThlYzZHLUlOeE4zNlNHNjA3VGJvRTJYams4VXdwUC1rdHpUaGQ2RlluTThNNjRFLTcyUUpKdWVJN0YycEZKM2NjY0wybVZ2cTVzYkMyeHFfN0x3T05OUS1jZjhOZWRa?oc=5",
+      "date": "2026-12-08T14:58:51+08:00"
     },
     {
-      "title": "快訊／台股開盤跌逾500點又拉回 台積電跌30元 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZThwbV9hYTJTeU1ieURFZS0yenFsQWc4ZU1lTVloSWVBNGdTeXR1RHpRYkM4eVVSaXJEQVRrc0lXQTBnMFNURlZ2VUZGQ1NzMmVKTmdIMTZlS29YUy0xQWlqZDA3LUZ1LVB0ZkNKc3ZoOXJ3ZXJ0TGRVSjg0UHRsZkRZZHRrZERUSkNYdVIwZkhBaDBsbUJkX1BqVWt6UGxzNEp6SFdOSThsczNxN0FZd1A0RHQzM2x5aG5yOTNfUzlkU1p5cmdZR0QtQWNfeDFjZEd1emhJajR3S1BMblBZTEl6Y0JfeG9HRjdDV0tHU1JMZGd0Nm5CWUVMLWwzQXJiczY1cVdLTGxqNUdrcmtSay1ENFJCUW5UNGY0MW9sQjY5RDR2dk4xeA?oc=5",
-      "date": "2026-12-08T09:56:53+08:00"
+      "title": "2026年最新【台積電(2330)→2026/12/10除息！現金股利7元，發放日一次看】 - 鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xTldLNFI5RnZwUVJaZ1pnTi1Uak16TmJyYmY4YzQwby10aE53aFBkZ1RXXzJ0ajIyNXdzbE9SRHVIOUFQU2w3dg?oc=5",
+      "date": "2026-12-08T14:40:23+08:00"
     },
     {
-      "title": "韓國NH-Amundi推出韓國首檔ETF，台積電、三星、英特爾三檔合計佔六成 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oc1VORmpNZXo1bGdranVBdjJSWlhWblh4c0dLbkVrX01FWFdCN1pvakRDekRjNks4OEIxVEFWaWVrUGtnOG9QVHRqdVdKLXp3WUFzU0V1TVhSMEF3ZW93VGJ3cEhodjdGSFhnSklxb1FZdlZYMUgtdXdR?oc=5",
-      "date": "2026-12-08T09:55:00+08:00"
+      "title": "台積電暫停為中國客戶製造16nm晶片，除非設計企業獲得美國出口許可，否則只能用28nm工藝製造晶片| 科技 - 鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YbDdLLWVMRlVUYk9zNTlZZkJfVDFEMnVPYmVNQzRENG9SeWRsTVhIN1JxYkU0dWdKZEltbXhBUUl5N1lBRzN5RQ?oc=5",
+      "date": "2026-12-08T14:40:22+08:00"
     },
     {
-      "title": "2330 台積電 - 非凡財經~分析師真的厲害- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2STd5VXJFSzRZc0Q5REpURGFmRmVBbHlrVmF1SnNveEhiS2s5UW04UWdLbjNyOHBsRW52ZElObjhNeUZsSThxczhVUzRMSHNheFM2Wkd4SjI?oc=5",
-      "date": "2026-12-08T09:52:35+08:00"
+      "title": "日媒看台積電聚落票向改變：新遷入居民投票「重視育兒」，鄭朝方在竹北拉開差距當選新竹縣長 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPNFZIcHBlRm1ZekNSeHNva21zN3E0MWhKelNGbW1zVXVzempMUW9Ma3ppRWxuWm1ZTDd4R0JnajRnc0xXZnI1ZGZzUnFBYjZDYWxDZzlzZEZHZDhHVW1tc29iU29fNHZNYzd3OUM4U19hblk0WWlZb3h6cEdENHZuSUo0OHM0SWlIR0lLbmtPZ05XOEoxdW1uOTFHMkt4SEJ6R2lmTUZNN0YtSXUtcHFaS3ZpVVZNcldvbHBNYWRkTmlJOEEzSzZ5SEU1Q3dJMHpHeVhVWGM3OTVrZmlUbmJ1SmVERW1PbUtkVTRWS3lIMWJIcEtmS3VoVVhSbDlQanJadE82bm5SYzFQbmR0VTVsYVRvV1Z2RU1qUkxxU2Yyd05KSTQwQ0RWMHJIeGpQSVlsdTFFU2xoM1BFeXRLYk1pSkdQYlJ4WEZzdDVZcV91Ml9nc0R0MnpZRk5zMGQ2SXI5VW1XNDJSbkpvRkc5T1BZUW5RcVJqTU94c0xGR1JyLWYzSEZWOXFnTk90eUFWUG0tSlRPYkY4TmRTUUVJNU5LM3VSeDBjYkJBcEh4Tkpjajg3bkdUem54cl9iV2VsNHl4c0pURGU2bjhtLVFJbU1tTUctX2I5Y3oxbDBuQUZjeEducW1HTHdmeHFHZHFLLXFfOFBjYy1BXzlneTcwWENVQmJ1ODVRR3Z5c00zdlhkNnFKbGYwM0Z6MW10UnZ5UElQWGtMUjZ4aVBCQWc?oc=5",
+      "date": "2026-12-08T14:30:03+08:00"
     },
     {
-      "title": "10月獲利年增361%！穩懋強鎖漲停 半小時急炸170億元成交量僅次台積電 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQUGN6c00zT0UwYjNjRFhTWHptSFJtZk1nc1hFM0ptSUtiNERtQmFmV1NHNDgwY3N3TlNFNmtjSE82anpBU1hwVER1QzhEQkNxQXRTeF9TWHlhcGh3ck5rNU9sX19VTUxSN2Z5WDBCYzRfRDl1cS11TjNjS0ZVdHZjQk1oa2g5ZldpSzdlcXpsaGNYVVlSSGoxdEZfc3QxcUFrR3dCaENOWDIxNjYzZElrSmVVNEx1Y25Uc3lBRExFY0ZDOWpuaTVBVmdidXVRbUdHazdsNXZzZE50ZUVIQkttRFkwX09CdTNXdVdEOHZvSHU2WXV1SFZZbGFjdlNYV3NENGpaT2J0eFRpTXBQdkxOSVZKSmV6enZ6bzc2cjV6YVpTLUhiVWhyQm5mUG9FbE5fNGs2SjZBREpjVm03eVdCc0ctUzFaT0FDY2xzX1ppN2kzWFFjdHNWSGtNWlpESThSSnp6TFpHa3hGbHF3V2RnOGFoYXJhX0xuZVRLbHFsekJOcDZDeWpJNGVYRDdnWnkxTUNvZzZBb3FCcDNtLVlVdHI4bDYwODNmQWY0?oc=5",
-      "date": "2026-12-08T09:51:37+08:00"
+      "title": "新聞評論／台積電的雙城記：鳳凰城與桃園的截然際遇 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03Y2tTd0JPRVdzTWFlYkFmOGFmSGQ0R0RfSUttR2dsNUdKTzZrcXMyU01YWmhEOHJvbnVndzdyRlhVRmNxb2pWNkRCY0JtSlJkbXNFbXhEZUw3MGdZWGtJZnRB0gFnQVVfeXFMTnFxa1JheHJQN25JX1FCRzZzcm1sX1NVVHg1RnR1Qlc4anRIcVQza2hQOEZ3Z2VKUmRUN0VKcXk2T1ByUVV6NWxDWWRpekhXYUxudWgxdEVBUnpnTVlLRDdoSU5pRVJJSQ?oc=5",
+      "date": "2026-12-08T14:27:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T10:16:05.329102+08:00"
+  "updatedAt": "2026-12-08T15:18:16.263281+08:00"
 }

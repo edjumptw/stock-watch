@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-07",
-  "dateTaipei": "2026-12-07T00:00:00+08:00",
-  "close": 360.5,
-  "change": -23.5,
-  "changePct": -6.1198,
-  "volume": 35960501,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-08T00:00:00+08:00",
+  "close": 358.0,
+  "change": -2.5,
+  "changePct": -0.6935,
+  "volume": 39006712,
   "bias": "中性",
-  "performance20": -12.29,
-  "volumeRatio": 0.8,
+  "performance20": -14.05,
+  "volumeRatio": 0.85,
   "recommendation": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 364.3,
+        "price": 361.375,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.802
+    "volumeRatio": 0.8516
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -12.29%。",
-    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
-    "RSI(14) 為 43.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -14.05%。",
+    "本日成交量為前 20 日均量的 0.85 倍，量能接近平常。",
+    "RSI(14) 為 42.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1168,43 @@
       "ma5": 381.0,
       "ma20": 364.3,
       "ma60": 485.3333
+    },
+    {
+      "date": "2026-12-08",
+      "close": 358.0,
+      "volume": 39006712,
+      "rsi": 42.87,
+      "ma5": 375.2,
+      "ma20": 361.375,
+      "ma60": 481.8833
     }
   ],
   "news": [
     {
-      "title": "雙雄領軍衝鋒 被動元件族群突圍！唯獨「它」腳軟重挫逾3% - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lVDJsMzVVcjkzbzEzVlR6WHNXUnk4OVpNSWk1b0doZ1MzdV9lUmpUOWdzaUtuVjBYNTdONlZZMWlab3BJY2pRc3VMbw?oc=5",
-      "date": "2026-12-08T10:04:10+08:00"
+      "title": "淡季不淡！國巨11月營收連九月刷新紀錄- 產業 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DN2dQYVN6N0RXN3JJazRfMVN2ajB6eW0tRDlRZy1IYzFrVmw5d2VPWFhzVXhaZWhOWHpSOWZlUVZRaDN4eklibHAtT2V1ZXFrS19FSUViSzR1VENxaElz?oc=5",
+      "date": "2026-12-08T15:12:00+08:00"
     },
     {
-      "title": "被動元件族群突圍 唯獨它腳軟重挫逾3% - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtQlM1UkFrenBLaklVcWMtY1ZVWTRwVU82My1JZm84czFmNnE3dWpOZUVlQjBoOEltZFZsMDRQeHBxeXJCMU9NN25MODc4aE9Yc015Qzg2VjdnMWxD?oc=5",
-      "date": "2026-12-08T10:00:00+08:00"
+      "title": "2327 國巨* - 【即時新聞】國巨*盤中表現穩健，台股劇烈震盪反彈逾800點帶動買盤進場！ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mb1VRM01SMjBYaHNMN19BbWx4NU1SalR0dUNSVnVobzluN3pmQkRrZF9GWmJqdWtoUXJmazA2Q2xlVmc3NVZFQVMtTzR3WEpOM1ZDWUcwTTU?oc=5",
+      "date": "2026-12-08T14:56:59+08:00"
     },
     {
-      "title": "2327 國巨* - 朋友在買現在一路繃到頂點- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43TEpRR1U3R0QzQktKWHV6WEdYR29ydXJPS05idnNqLXJsRDZEcDdadTJqZW5WbGZPNUp3M0hxWjNiVDZlMDdZbXRqNEpIVGRQMkdIY0NzVjY?oc=5",
-      "date": "2026-12-08T07:30:19+08:00"
+      "title": "【即時新聞】國巨*盤中表現穩健，台股劇烈震盪反彈逾800點帶動買盤進場！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOME1mOE8wX3dwa3VJVVVUN1NvVTZMQnpZUjVkZWd5UDlCcDBOU2pFbzVlcXBRVWJRcGFIWjF0dzJTOG5uTDBVUHBkSG1JcGxKN2cxcGlNM0pJdU4yTVZKYThuV3lua0hwdXJkLWFOWUZFczk3TG9uZGFNd3Y5akRnYnB6VzFveXladUtUNjNYSms?oc=5",
+      "date": "2026-12-08T14:56:57+08:00"
     },
     {
-      "title": "AI吞掉日韓產能！「這被動元件大廠」迎轉單潮 目標價喊上835元 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjcFZhNEVnOUhDWEVINGItdzFZMXZHQkRDaXZuYnppZmZyMHVmbWdtQVk0OGxBRXJNd3Z5RDhiWEthZUQyYnNQZkF0OA?oc=5",
-      "date": "2026-12-08T01:03:41+08:00"
+      "title": "2327 國巨* - 【即時新聞】國巨*受惠MLCC漲價潮擴大，部分產品漲幅達93%引領營運增溫- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uN2pPcGhtVEVVcUZVMjBuS25pYjRyVThPQW1kQi1VRUdCcUxfd0ZmZXJJX3ZtR1JJQVJFVl9BSjlNQUtLVERmU3NTclBJcjFEUUpOLVVDWDY?oc=5",
+      "date": "2026-12-08T13:56:30+08:00"
     },
     {
-      "title": "這被動元件大廠迎轉單潮 目標價至835元 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GTW5KWDhNT0FjZlM0ZnV5b3o5UDMxYmZrZElWMm53YmtFTXp1Z3dGYjZqMWNBSHJFekRMWE5uN1B5XzZaaFpKT3NxMl9ZRFR4MTZ5VFRnWWI4THhu?oc=5",
-      "date": "2026-12-08T01:00:00+08:00"
+      "title": "【即時新聞】國巨*受惠MLCC漲價潮擴大，部分產品漲幅達93%引領營運增溫 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVU1Ldk9HU0FycTZ4bzk2X0h6MkZnZE45cXdzdU1UTW91aGhsN25DNVJPMDF5Q3ZJYkNFY0xndHZUQzFtSWVpRDNic3hIM2JoeWlMbXQ4dW5Va3ZkSVFyNDZ3ZnY2S2VxUlVZemFtckdzLWZMWkY0MkZtZVFqSkFiWHh3SnJjZGVBbDgyOElhNDI?oc=5",
+      "date": "2026-12-08T13:56:28+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T10:16:03.308707+08:00"
+  "updatedAt": "2026-12-08T15:18:14.380433+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-07",
-  "dateTaipei": "2026-12-07T00:00:00+08:00",
-  "close": 206.0,
-  "change": -12.0,
-  "changePct": -5.5046,
-  "volume": 12938406,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-08T00:00:00+08:00",
+  "close": 210.0,
+  "change": 4.0,
+  "changePct": 1.9417,
+  "volume": 10987641,
   "bias": "中性",
-  "performance20": -5.29,
-  "volumeRatio": 0.71,
+  "performance20": -10.06,
+  "volumeRatio": 0.6,
   "recommendation": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 208.35,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 175.5,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 209.525,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 239.0,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 247.2083,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7144
+    "volumeRatio": 0.5983
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -5.29%。",
-    "本日成交量為前 20 日均量的 0.71 倍，量能較平淡。",
-    "RSI(14) 為 45.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -10.06%。",
+    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
+    "RSI(14) 為 47.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,9 +1172,23 @@
       "ma5": 215.7,
       "ma20": 209.525,
       "ma60": 248.5833
+    },
+    {
+      "date": "2026-12-08",
+      "close": 210.0,
+      "volume": 10987641,
+      "rsi": 47.07,
+      "ma5": 214.7,
+      "ma20": 208.35,
+      "ma60": 247.2083
     }
   ],
   "news": [
+    {
+      "title": "宋恭源捐千張光寶科股票，市值2億！高雄囡仔聽媽媽的話「把書念好改變命運」：要當能解決問題的人 - 今周刊",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkhyQnhLZmM0WGNOV29OTi1GT2ZJU2tqbmpkMEN5QzE0TDl3WTdCUUNlQThydV8wM0hHeDhTVVFuZmw1R1lWbW4wNlNNTC1KQU9BWk93WkZaUWU5Rkg5dHo5NldoS3FDVVRIYjM5SUp0MXpWSm1zR1VsRXJ5ZENjVA?oc=5",
+      "date": "2026-12-08T13:06:09+08:00"
+    },
     {
       "title": "助高科大育才 光寶創辦人捐股票 - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SOFhTV3laUUhnUVJLTUpxMVJDeldvRDExR0dFQ0Z6YzhmbF84RThxT1B6NFM2d2xHbzI0dGNLeHlhbGVncS1jZEhyVEgtcXZHWUM2azNPNFpSTzTSAWBBVV95cUxOM1l3NU1xbU1nLVNqaWhralk3NlNXX21uWUdaRE52TEJ1Yzllc3RyT19ldWs1bFNzOXNRMS13VlU0YWkteHdpSDJzbWttNGJCNFpvc3lQRDdyZnNCUTdnUEg?oc=5",
@@ -1182,20 +1200,15 @@
       "date": "2026-12-07T20:17:07+08:00"
     },
     {
-      "title": "光寶創辦人宋恭源捐100萬股股票 助高科大等五校共育技職菁英 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQTlQ2ZF9SVlVqc250WGJ3STRxcWR2VTJYcUpGbTBHLUJ2RkUtbjF3Y2EtMjVhaW91WUNLQVh2NGduNXotbHNwc3J0cHRzREMtTVZMaXBTYzNWWmNPU3g1eTc5cl8tM2JsMkZiVnZlczVNQlFjQ2tNTllmZGRPZDc4emZBWHhuTUdUNXpQREFLX1MyaWVtOHptLXc4enJsNWE2LUd0RlRaOFAzMnRmbjhabXhZR3VPdUxVUHhlci1vYU5BQnNPQXRLS0RMbmNTTnZKcWVqaWhENXM0cnA0Z1pBNHBvOWhSZE5YWmhGd1ZLbWRLdHZ2ekpTWGg2cUJIUnczYUZhU2tBVkxBMTNjLXhkLW93Rmx4LVo3SG9DelJTX1k2NlVYWkZ2eFg4RElhdEJUMXlOaDNkT1FjYVhRRWxyQWlNX1Y0LTZOaVZjSVBSa3RtUEVxQjdpeDQwMzdGS3ZPcmFhal9NQUpBTEszU0dzWVZDN3JybTNkRGZnUmxQUHFrZWoyZS1zRjVCZmRMdjRZ?oc=5",
-      "date": "2026-12-07T19:47:03+08:00"
-    },
-    {
-      "title": "光寶創辦人宋恭源捐贈100萬股股票予高科大 打造南臺灣技職人才培育新平台 - 知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jM0pTUmpKNDR1VFg1bzZtc3pRb0gycXlZcmhaZmxiUXpPeEVtUVBESlhaREhMblZxbFJqTHViUDBtNUlQbl9DLWVFOEFPZFB1bU84MjFSc01YTkc5RHNIS09RNUxubHZHT3YzRi1DTQ?oc=5",
-      "date": "2026-12-07T19:02:00+08:00"
-    },
-    {
       "title": "光寶宋恭源捐贈高科大100萬股股票！南臺灣五校結盟打造科技產業人才培育鏈| 徐炳文 | 地方新聞 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44by1pT1EtSHc4SmQzd1J1WnBqVWRadHFjWUdfSEFVd0dsWVJ0bjFzT3g2T1NUZ2k4MXlHS3hPMFRqU3ZPeWZrSXBtVXFtdw?oc=5",
       "date": "2026-12-07T18:35:00+08:00"
+    },
+    {
+      "title": "宋恭源捐贈高科大百萬股光寶科股票、市值逾2億元 南臺灣五校結盟培育科技菁英 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQTUw0dUpXOUFzODlqNWRpR3BQWDZrcVFPSF93anNtcXRqNTNFYTgzcGN2ZlNoVHkyRlQ2b2hXN1pKVkZZelJIcVBOdDRVQmpyM2hIV29vWEtfNFhVRVhMLWZCMnFhTnBxMXppa0FYQ0M3blR6eElyVkpSamRTRnhVbEFDd0ZYWXd1QzU2U1BCTGxNOVV3WGR4c1YtZXA5OU91a3NRWFRVdDFMQ2JDNzhCeE1wS0V6Z1ZDOWVzOTJBdlZkeFFGUXYyVDBVSmlDdVJsOEN6Ukx6VFdqbmVONWNNOHZlMTN2UGZMNmRnellGeVBVM3VURlE2cXJOeWJlVDhnMWdRNmNJY0J4aFZydDlwUTRmX0xjbnZqSmdsUTRQdXBmTlJ0d1ZLeGlpOXFrcTZxWmd3Y05CMDRtVkFacEJYVm5TMkFiY1ZvZ0FBMGFCSi1lREhxS0NnSjFPMG9zNWoyRFJHUmpXZnVTMEdMRHo2WEg2SVFNUFhneVUyNEsyV0FTM2hOOFBjaGp2dHVpVEI5ODN4cE80aURkR25Ta3dMNVVkN2t6cTZTMmxubHVJWFRuRno4OWxuNG1kS1l2RnNHNUUwUzZ3NkxfTE5ocTZhLWgwX19qRnVERmZBWm1rV044cjF5WERXVm5zZ0RjTHM?oc=5",
+      "date": "2026-12-07T18:30:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T05:57:36.939250+08:00"
+  "updatedAt": "2026-12-08T15:18:17.015869+08:00"
 }

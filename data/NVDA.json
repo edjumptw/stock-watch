@@ -9,7 +9,7 @@
   "close": 130.8699951171875,
   "change": -7.94,
   "changePct": -5.7201,
-  "volume": 327375715,
+  "volume": 328936700,
   "bias": "偏弱",
   "performance20": -29.88,
   "volumeRatio": 0.86,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8589
+    "volumeRatio": 0.8626
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -29.88%。",
@@ -1677,7 +1677,7 @@
       "low": 136.51,
       "date": "2026-12-04",
       "close": 138.81,
-      "volume": 341870600,
+      "volume": 345830900,
       "rsi": 34.56,
       "ma5": 150.064,
       "ma20": 157.079,
@@ -1685,12 +1685,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 129.6,
+      "open": 129.68,
       "high": 132.46,
       "low": 126.54,
       "date": "2026-12-07",
       "close": 130.87,
-      "volume": 327375715,
+      "volume": 328936700,
       "rsi": 31.81,
       "ma5": 145.728,
       "ma20": 154.2905,
@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "輝達微軟 OpenAI 結盟，推動 AI 代理資料互通 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdGpOOVdXcVZMSEl4OTlFY2JqdzROck9UTTFDcHpDMVBGb1A3M29MS1AwbzFnVGYwZU9CS2tSR0JTOXdxbjQta2JyUWU5Smg4YTJVZm5oeC1KaFB6YjA4UXhyeFRLRlJlQ21wek9GMlJvX29PSFdEUDhJS0dqMzNGVVF4X2c1M0hnVlVDNmtON080Zw?oc=5",
-      "date": "2026-12-08T08:23:57+08:00"
+      "title": "據報Nvidia(NVDA.US)AI晶片改道運往歐洲再轉運至中國 - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTJzWDkwYmZfa1p3Y0J6SXNNU3ZxQlh0ckhkYWdvNU56djVmaDZtOGxYaE16VnVLdmdPYldUWV9oRkFvc01NTGd0alVJWnZYUFFjdXZEeHBod1MycEQxTEdPZUM2cHJFWnFjQ3p1R3NHS3RmMl9TandOWks0dHhSbDU5bWR6VkVHeXNoRzRNVnJXcTZvaHh2T3F1U3FlZDJoY3c?oc=5",
+      "date": "2026-12-08T14:47:00+08:00"
     },
     {
-      "title": "DIGITIMES：評析稱NVIDIA風波後，AI供應鏈看後市「三大變化」 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaHpfQ1RuLXZlWG1VR2J2STF3QlZsR2xTbWY1QWNkc3R2T244Z2tJUUJ2dmYwRFc3STdDQUsxdE1hYTJlV1pzMDlOQmxhZXpXREc0dzd5clFEZmdvRDNlZzNGR282NjFHZEFUMzExclpzSG8wZVNJRW44bm1GZG1RSC1yNndJSVk1?oc=5",
-      "date": "2026-12-08T08:00:00+08:00"
+      "title": "Nvidia晶片銷中爭議燒到AMD？ 分析師：風險不能混為一談| 全球財經| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kQkRLNkF3SkktSkx5Q1FZd3dzdzJWZGhpai0zcDdGT2NEOTE0NFNwdjJCN2Z0djk3LWlxM3JudkJiWF82N1dzVjBoQlJHUXJjbUxKUE9HeVJ1RWEwTFpMcHB1Rl9MYTExSkhnRVpxdVN0ZGxX?oc=5",
+      "date": "2026-12-08T14:29:00+08:00"
     },
     {
-      "title": "DIGITIMES：鴻海、廣達未獲指示！NVIDIA出貨傳按暫停、然供應鏈稱非全面凍結 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQkozblNzd3g0M0VKYmpwalQ2Q1BfUHBhenlISnpsVHZEeDNVV21uUzB5NERlMUdvQ21sSGEzWXd0NXV1SXg0Wk5HM1Q0OENvczNCU1p3OUl4WDlrTVN0TEV0bDFzWUozbGd4NmN5WW1KU2pDXzFUX29yaEMzWkRYaHV4eFFSanlv?oc=5",
-      "date": "2026-12-08T08:00:00+08:00"
+      "title": "約談逐字稿公布 Nvidia法務長：從新聞得知黃仁勳婚外情 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PVUFQTGo1UnBTX3hkSC1aVmQxVWFEYXBHN2trZFB4TUhlbjlrSjVBZHpTOFhudXJoX2lNaFNoZFVCOFhlT1AtYjh3czFWRUFRRU5v?oc=5",
+      "date": "2026-12-08T14:27:00+08:00"
     },
     {
-      "title": "黃仁勳復職｜NVIDIA股東起訴董事會 控告外部調查未完即讓黃回朝 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxOcHRKdkVCZXZrdmpHZmpGRVMxSjBzZEV4cWZnVU9qeEpEbmtqT3B3dkFPUG8yOWJYQ0lqblkxV0tDa2pBVkljWFQyQVp3NjFYNk13MXBRODNOTFozWDBSbzFMV2Zrb2FQNVdkMms4ZUxfZ3llS1lpZlVsV0xqdm9XYUY1Ymp2cFBTbjVpaWZOZm5wQnNRN3pwemxzY3Npalhld0VRTFg0RGtBNFRsbHQ4TXB3SzVVZHRDVjVlTUlvRm5UcEdrOHpva3RTQWVva3FhLXljRmpYS2c5cm1oUElvRGVWMGVrSS14dmNGYzBySTVLbEpWME9fbS1PUncxeVBHaUdlZ0VyUDNPbG9kVTU1ZWlEYXM0eDNpWlhudWNqd3F5dXdaQ3NicklTU0UtZHFoRExWVS1rTFQwaU5LVlhzMEwzTUZzdDIyenNnU1NQZTRXblJyU1hkckZUcXAtNmJRc2xvSVBhMTVFTnZGbll4VFpabWRmQllnVnlGTXZYQjhwN3lkbG5PT29jdmJzME9uWWJ1Ug?oc=5",
-      "date": "2026-12-08T07:55:47+08:00"
+      "title": "Nvidia本周要闖兩關：交財務文件、黃仁勳再赴國會 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wSExIbnhySlZDbHdDalJHcG1QRS1jaW9CLVJjWkRTVzB5Y2RPLURPYWZlamt4UV9teEFTaXVGQ04wY3RSVWpjMWRLbkZ0MDNHeXdzMDFta1c3b3VXZ2JqTXB30gFnQVVfeXFMTURjMzBfbVhKV0JtSHphTlEzWjRpdUZJRGxSTVliU0lfbGNxMFowbDVfYk5TdENjYm1XUTZtd2tNekhyZEt1ZTJRY1hKMVptUEY4UGNnVWRhN043TEJ4aVpaTGdyX2dGYw?oc=5",
+      "date": "2026-12-08T14:19:00+08:00"
     },
     {
-      "title": "2026 年 12 月 7 日，彭博新聞揭露輝達（NVIDIA）、微軟（Microsoft）、OpenAI 與生產力軟體Notion 正式組成聯盟 - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IVFVraUdpWG0xd01QVU9MdDFFMHdadlpwX0tRNVEtXy1oeW1ZWWo0RWJPQjIzcFBGYnJXSkplR1BwdjI0U0NFLTdDc2NFV1p5QWc?oc=5",
-      "date": "2026-12-08T07:52:35+08:00"
+      "title": "Nvidia、Microsoft、OpenAI、Notion 組工作組 推動 AI 情境互通 - unwire",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2tDLWtYaHdSOXBqRjBEbDZUY19zM3dtczNfTk9SM3QtbGFBTGg0b2Jjc2dkd3F2RXZuWlJ2b1JMUkdmSlk2UUVKS3ZCMXJZa1NKc1FxTWhRNnh5TElDRzhEdEJLd0owZDNvTEotc0NJUzRrV1dITGtDTGY1Ulp6Y19PN2JPNVBqSi1KZkxn?oc=5",
+      "date": "2026-12-08T14:18:07+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T08:29:11.322845+08:00"
+  "updatedAt": "2026-12-08T15:18:18.753222+08:00"
 }

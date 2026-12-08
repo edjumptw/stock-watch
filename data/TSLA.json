@@ -9,7 +9,7 @@
   "close": 368.1199951171875,
   "change": -42.53,
   "changePct": -10.3568,
-  "volume": 73140997,
+  "volume": 73427200,
   "bias": "中性",
   "performance20": 2.76,
   "volumeRatio": 2.29,
@@ -37,7 +37,7 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 2.2854
+    "volumeRatio": 2.2936
   },
   "commentary": [
     "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 +2.76%。",
@@ -1677,7 +1677,7 @@
       "low": 408.35,
       "date": "2026-12-04",
       "close": 410.65,
-      "volume": 31163200,
+      "volume": 31365800,
       "rsi": 56.62,
       "ma5": 419.638,
       "ma20": 390.3415,
@@ -1685,12 +1685,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 370.61,
+      "open": 370.81,
       "high": 371.6,
-      "low": 357.695,
+      "low": 357.7,
       "date": "2026-12-07",
       "close": 368.12,
-      "volume": 73140997,
+      "volume": 73427200,
       "rsi": 43.07,
       "ma5": 410.516,
       "ma20": 390.8365,
@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "估值等條件談不攏，特斯拉、SpaceX 合併談判告吹 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTN1QW9Uam85SFN0UDlxTVpZTWdBTWsxLXpPa1ZuUk1FSmJlLTRVaVpFMjRfNlI1NXdxUjB5T1N0M2xaODVqVlZwZ3BiNFBIdC0wTUFLQWphNThjQTQwbC00a09MRXhQdm8zLW1RdkJCb0g0a0VOQTJNN1BmMWVjdVh6MA?oc=5",
-      "date": "2026-12-08T08:05:43+08:00"
+      "title": "特斯拉與SpaceX 合併夢碎！輝達再挫近6%、華爾街 AI 股掀拋售潮，Fed 升息前比特幣恐再承壓？ - 區塊客",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWIybld5bjVsNlQwV0hyQmEzdzY2Yi1NRE45VFljZjlfOFNZYVZoMkhCVFB5S3VZNlhvVklVc0RtMVBfMXgwcFpsZXZtbm5KRWVGR0drRE4tdTZNZm1lMUNEYWxhMloyb1otc21EeC1JMWp0QjlKdXhYUVpLa005SVF5RHJ6dkExZHhiVkRoUnFJVWMzTVE?oc=5",
+      "date": "2026-12-08T14:46:56+08:00"
     },
     {
-      "title": "國際早班車丨Tesla與SpaceX終止合併談判 因估值未達成共識 - 信報網站",
-      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNV2VLNEZRVHBUdXY3WE1oQVdmMmZtZHl6ajR5NGN1YmpKaFFYZUdsMmtfLUJycGRBeFFCRHU0WnpCSnhhQnMwQ0ltdkRLQnJBM29xSkxwdGl0b3EySlJPZV9MQUxPaEVKWGpXQk1JTXpuOU9FQ1pXZFJDZ2RrV0VUOEVSTEJ4bUxiWWwyTG45QU40QndOdFVrMTJwQnpxNVUycWJlckpBQ2w0YkFTTEIwX0kyTkJLYkx6SWFnNDZXUHpGRTBzQkFzZzE0VlAxbzBwTHFpZldETkhBSUt5WXZSSTdtS2RmZVdELUY3NDQ4NVIyM0Fvdm9XaHZWalczdm5uenJ2SU9kVUM3YTdjZVNEcmhPeFB5MXY2TGpGY2pGYjBmcE9JX203cjgtcmxoN0M1MlY2WUlxam5FZG96QmRURFFRQWZrY1JxUDVQdy1mZ0dicWZmUE9QckpsLWJJSTB0QXRLSlpZY21SWjFNa0FMaGRn?oc=5",
-      "date": "2026-12-08T07:16:50+08:00"
+      "title": "SpaceX、Tesla合併破局股價皆跌馬斯克野心受挫| 全球財經| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LRWh4UzN3bFhnTXV5aWZ4aGtJV2ZELS1IX3pIUU5iRjJSUS0zaG1JanN0QnE2RjZaV2JqUm1iVUFNOGg5RzU0Ty1VUFBkblFw?oc=5",
+      "date": "2026-12-08T14:30:00+08:00"
     },
     {
-      "title": "Tesla 與 SpaceX 正式終止合併談判 估值分歧成關鍵 - GameApps.hk",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdEtzVW5qRjNoSm5YV1haZDN2R2hSU1ZvSXV3d3FZRHNRNFNMc0NvU2xSbTJfcFNKN1g5SkJSRlRQVGxWX0ZjMS1zLWo3VUl0RzBnVlg2VnpOQ3JGd1FmY1hlRVJNWmVPYlZJVy1Sd2hGTElhNGYzRkNfMGk4ZUVrMzBEUEt0SlVhT2Rhek01bW5Edw?oc=5",
-      "date": "2026-12-08T07:12:21+08:00"
+      "title": "魚缸博客 | Tesla同SpaceX合併失敗，究竟係好事定壞事？ - etnet 經濟通",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSi1weE92TFhzYlpvODBiT3VzNmFMd2ViN2JNTUpFY1FZZW9vNnRtVGVCb0l1b0h1N1NfS1pseHdJNnBwZnJfcklXWlA3SFZJS1BkSnJYVHFCdldXY2Jlb1ByZFpMSjZRay1xWWJXbzMyS2VmTGNCTEdnUWNLZmlGQThKN0tROFFXSXJ1SkxsV3hRekVqY2VmV3Vtc1hoRGdhOXlXR0U3dnU?oc=5",
+      "date": "2026-12-08T14:06:00+08:00"
     },
     {
-      "title": "#IXIC NASDAQ指數 - Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XLXRTWkQ2MlJ5OG5ZVHB3TS1RV2ExMUh4MDZUSXZOVEpxbHFEU3ZzQTVpdzQzUkJfUHItQ2NUbjJRU0xSNVpMN1BtenJRYmV6bFN6NXV5eHo?oc=5",
-      "date": "2026-12-08T07:08:39+08:00"
+      "title": "估值談不攏！特斯拉與 SpaceX 合併談判破局，Hyperliquid 合約一度呈現分歧走勢 - 桑幣區識 Zombit",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aVXdVYW5ZVUI3RFRYOHlEazF3bUpoSHFOakRSVVFLblpFZVZGTThIeTVuX2hDUzZtSks2N0p2OVoxTzM2X293bGtJbVdkV0IxdE1sMXp0NXE3YVpMOHRqVFpiN1pXbTRa?oc=5",
+      "date": "2026-12-08T13:22:19+08:00"
     },
     {
-      "title": "情侶恩愛新場所，Tesla Cybercab成愛情計程車 - PChome Online",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yeWFtTTNtRTFKZzFUSUlxZVBtcVlpS3NmMjV6QWZOTGx6SGJ6eTVGQlVPeldSc1k3RDRUSzVzSGUtREVab3c2LV9mdE5xS3FYRlVuTzBXM0JvNzg?oc=5",
-      "date": "2026-12-08T06:34:41+08:00"
+      "title": "Tesla 合併談判告終，民主黨審視 SpaceX 的 AI 運算業務，聚焦資料中心保密協議 - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeU50VkNVOU01WXJvQ1hhc3VpaDEtZm5RMk9ieHZEeFlIY1Z1YVFiZFU0dU5ZOTF1SHB1LWpOVlF5V2pxNzh3ZVl4by02am02MXdVYmtyaDVUUE1RMTFCem1BUXBkUktTbUtkSGg0aDRSenZVTnJETFl1c3Jmbl8wbGlISQ?oc=5",
+      "date": "2026-12-08T13:14:56+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T08:29:14.119273+08:00"
+  "updatedAt": "2026-12-08T15:18:22.421311+08:00"
 }
