@@ -4,22 +4,22 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-07",
-  "dateTaipei": "2026-12-08T05:00:00+08:00",
-  "close": 368.1199951171875,
-  "change": -42.53,
-  "changePct": -10.3568,
-  "volume": 73601300,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-09T05:00:00+08:00",
+  "close": 364.70001220703125,
+  "change": -3.42,
+  "changePct": -0.929,
+  "volume": 40063397,
   "bias": "中性",
-  "performance20": 2.76,
-  "volumeRatio": 2.3,
+  "performance20": -3.53,
+  "volumeRatio": 1.18,
   "recommendation": {
-    "date": "2026-12-07",
-    "action": "減碼",
-    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
+    "date": "2026-12-08",
+    "action": "觀望",
+    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
-      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
-      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
+      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
+      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
     ],
     "support": [
       {
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 379.9728,
+        "price": 380.0683,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 390.8365,
+        "price": 390.169,
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 2.299
+    "volumeRatio": 1.1833
   },
   "commentary": [
-    "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 +2.76%。",
-    "本日成交量為前 20 日均量的 2.30 倍，交易較熱絡。",
-    "RSI(14) 為 43.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 -3.53%。",
+    "本日成交量為前 20 日均量的 1.18 倍，量能接近平常。",
+    "RSI(14) 為 42.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1695,6 +1695,19 @@
       "ma5": 410.516,
       "ma20": 390.8365,
       "ma60": 379.9728
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 360.03,
+      "high": 366.511,
+      "low": 351.9435,
+      "date": "2026-12-08",
+      "close": 364.7,
+      "volume": 40063397,
+      "rsi": 42.19,
+      "ma5": 398.564,
+      "ma20": 390.169,
+      "ma60": 380.0683
     }
   ],
   "news": [
@@ -1709,6 +1722,11 @@
       "date": "2026-12-09T03:59:45+08:00"
     },
     {
+      "title": "Tesla保中國市場、SpaceX守國防定位 Terafab決定下一步走向 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1NxcFRPQVJ3YVJCWE1pVUc4bkhoTjdOUGRyVlVGeW9mUEVjMUNTQ0Exa29FbDdFa0pnMnIzeTUxVF96RzEwaDFDQ090Y1VvRzBqNGJ3UHBpcW5sdHJvbWxrQWR3dXYwZ0FXZENsT1REenFyV1FocDdndDJDU1N3R1RjOTBlVkZkTVRDdnJ3?oc=5",
+      "date": "2026-12-09T02:34:00+08:00"
+    },
+    {
       "title": "用QQQM長線收集Tesla及SpaceX - 信報網站",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTWxkMlU1cHB4OHlVOUFBTWU0bnJjcVp4bDZIQ0x5MlJiV3FnTHg4YUtjeVBHV3NUWm15R0s4M3NWeXVjNUVkMHZVNUxmSEk5SGpoa1RudXdLVDExbjdSVmdkX0xRWlE1eTZEbG1aQ0FyMVdQLU5MVFhjSlJHM0pET0d6OHgwMGNHX0Q4YWdtT1c4UU5EUVhlM2RGSTlFWXhqbENkV2pRVDVRa2NpVUhJRnRvZXhSNFVWS1M3U0VvbGVubzQ?oc=5",
       "date": "2026-12-09T02:12:32+08:00"
@@ -1717,12 +1735,7 @@
       "title": "Tesla合併告吹 太空霸權賠率重寫 - 信報網站",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNejlvNzNRcXhWQ3UzQlNsZWEycnRta09yVHd4SURZVTVMUG5ndzViQkNrbzU0dTBpdnZYcEpEck5KdnpYLTE4SFF4c1I0amp6Q0RLUEhrRE5UcnY4M2VPNVJxdTlaYjNCSjh2QVlwX0JSX0xIZUdmanFqQjVTQ1lVTE4tSEVWNF9vWHhPX0ZhU21lVG5vcmhwamthTjlPU0NqSGdpTEZyaWh6RUpTTTFZemVqUUxxYlNlRkxSVDNJVXhXOUdJdXVqYUhGbml3dlpWZXlYdlhFSloxOGdwUjRmQUxmblIwWm4xXzVNaUZXWmxQdkpTanc3ajdYcF9IZ1pXVXc?oc=5",
       "date": "2026-12-09T02:12:13+08:00"
-    },
-    {
-      "title": "法國巴黎銀行將Tesla評等從「中立」調降至「劣於大盤」，目標價從420美元調降至268美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KLXNqUUhfWHJoejJSMHVTWlpSb0JrQzN6emhUVXZvRVVYMUx0ZXE1SVZHOXlyUzhXaG5CUi1oQktabVpsaEFjNHpuMzNPWGJkcW9QRlFYVmNTT2ZwUS1WaGVaTk9YSDZnNmk3MA?oc=5",
-      "date": "2026-12-09T02:01:52+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T04:34:39.486632+08:00"
+  "updatedAt": "2026-12-09T05:35:34.571041+08:00"
 }
