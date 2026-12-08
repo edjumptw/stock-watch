@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-07",
-  "dateTaipei": "2026-12-07T00:00:00+08:00",
-  "close": 2140.0,
-  "change": -120.0,
-  "changePct": -5.3097,
-  "volume": 31219153,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-08T00:00:00+08:00",
+  "close": 2130.0,
+  "change": -10.0,
+  "changePct": -0.4673,
+  "volume": 36599794,
   "bias": "中性",
-  "performance20": -4.25,
-  "volumeRatio": 0.74,
+  "performance20": -6.78,
+  "volumeRatio": 0.88,
   "recommendation": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2217.5,
+        "price": 2209.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2356.3333,
+        "price": 2350.75,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7435
+    "volumeRatio": 0.8825
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -4.25%。",
-    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
-    "RSI(14) 為 42.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.78%。",
+    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
+    "RSI(14) 為 41.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,9 +1168,28 @@
       "ma5": 2261.0,
       "ma20": 2217.5,
       "ma60": 2356.3333
+    },
+    {
+      "date": "2026-12-08",
+      "close": 2130.0,
+      "volume": 36599794,
+      "rsi": 41.62,
+      "ma5": 2231.0,
+      "ma20": 2209.75,
+      "ma60": 2350.75
     }
   ],
   "news": [
+    {
+      "title": "1101 台泥- 【即時新聞】台泥供貨台積電建廠工程，年底低碳混凝土出貨估達656萬立方公尺- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ya3JRWW9QYmdSUnpXaUlaZzJHa0lqeVVxUm1sdm1pNjFXaUdrTGpwbDNPaURPY0N2Z2tLeFdkN3lCS3diSHo4d2xPcHNSeXZsemZhS0pWWU4?oc=5",
+      "date": "2026-12-09T05:54:01+08:00"
+    },
+    {
+      "title": "【即時新聞】台泥供貨台積電建廠工程，年底低碳混凝土出貨估達656萬立方公尺 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazRJUFJUTzBpVXBqZHJVSTZFQlh5eVBhd2ljZEZjVk1RMTRaeWRkb3RsbUpCNm0zSVc3VERIUkhsT2VQajNUZ3RsOGJDWFBjQzVnWUg3dHAwSlc2RjY2ZU52QVJsVXBha0xPakEyRnNNZ1BiMXlXRWhJWHU5NFFCWWZxaTMtY0tIZ0oxaXpyWHQ?oc=5",
+      "date": "2026-12-09T05:53:59+08:00"
+    },
     {
       "title": "2330 台積電 - 〈台股盤前要聞〉11月CPI連7月突破通膨警戒、外資連四天減碼台積電- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDN1VfSURHWFh3ODJramhFTXNOR005bENZdGQyUXB6RW5wNGs4aDhkbnFpMkV5VHYxU0ZNU0tRbF9mX2dDeGFTUDVRdE1WcVVZMXRXNU9aUjg?oc=5",
@@ -1178,24 +1197,14 @@
     },
     {
       "title": "〈台股盤前要聞〉11月CPI連7月突破通膨警戒、外資連四天減碼台積電 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55eTZGdzhYQ3F3WV9aOHQ0ZXVMeE1WWkJ6SlRsN1hhUDRHck0wVWVQZUhZR2dvaENBUnJzYmhSNmYzcW1GVkwyQWpCOA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUUHVWbVFBdFNKaUM0X2hvdmoyQUdiYndFVkpJLXBwVDk3RTVTcWpIdEw3UHFqTVRRVkxXV21DN1Viek11UkFrVGdJa1oydzA?oc=5",
       "date": "2026-12-09T05:11:29+08:00"
     },
     {
       "title": "2330 台積電 - 《強勢美股特報》OKTA,FFIV,PANW,CDNS等8檔 - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TOHVSYmRJQlljVV9zRGtaSTdDQ2p1TWFQY3NEQ0xpY0lTRUNGRWVHd2VWMWhFQzh3NXpOVHJWV1JiZldrbXA1azdWTElOeTdGZjRsdTJJVHI?oc=5",
       "date": "2026-12-09T03:35:33+08:00"
-    },
-    {
-      "title": "美商務部長指台積電與政府綁一起 吳誠文：無政府協助母廠經營不易 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUUVfOHd5LXN3UFpBQWdTZjZtY0pvSjZ5ODltRUVoTzlpQTdubmVoSlNPRnNBU00tdk1tRkZ1RDVCS2V4czktMjlkblBpb3A0ZWx5bDQxek5TUFA4ZGdQYmFQRktNWXRUWUxsaTVjSUx5a1RfcGZkc3lmeEt4SFE0RzlmMndYU2NPOUVKMnh3?oc=5",
-      "date": "2026-12-09T02:29:00+08:00"
-    },
-    {
-      "title": "基金-FundDJ基智網 - MoneyDJ",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNl90WUotNDZQS3Y2T3RCcmVfVmtmQkxwZlk1WWN6d2VTbkd5akdlc2RBY3hJb1ZuV2V5elVhRmh1ZXk1Z0dPdnF5Yjc3SWlyWVlBdFlVNTBnRDFFWUtsXzhRZXRhdUlLaWllVVdtTWI4WXRjVzRJamFPTFRoLTlZUXZ4Z2w5R1U1NmcxWTB6cE0?oc=5",
-      "date": "2026-12-09T02:05:51+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T05:35:29.032242+08:00"
+  "updatedAt": "2026-12-09T06:20:59.622452+08:00"
 }

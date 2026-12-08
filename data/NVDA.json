@@ -9,7 +9,7 @@
   "close": 129.86000061035156,
   "change": -1.01,
   "changePct": -0.7718,
-  "volume": 228954744,
+  "volume": 229869305,
   "bias": "偏弱",
   "performance20": -27.32,
   "volumeRatio": 0.59,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5888
+    "volumeRatio": 0.5912
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -27.32%。",
@@ -1703,7 +1703,7 @@
       "low": 128.75,
       "date": "2026-12-08",
       "close": 129.86,
-      "volume": 228954744,
+      "volume": 229869305,
       "rsi": 31.47,
       "ma5": 140.366,
       "ma20": 151.85,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
+      "title": "NVIDIA、OpenAI、微軟與Notion成立「互通上下文」工作小組，聯手推進四大AI代理標準 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCV3F3T3B2YzZzQjg0dXdiMDN4azhHMW5yX3plaDdRUDZEanlBaktWSXg2aGtVVHBKMXZQSEJXT2h0U0dBczRsZlZKX2QwZEFVNVpPOHp5MDY0WDA4T2pNMkJIY040d3Ftb3FEUC1fRQ?oc=5",
+      "date": "2026-12-09T06:05:45+08:00"
+    },
+    {
+      "title": "黃仁勳復職｜眾議院公開泰特證詞 指NVIDIA與中國有「非公開協議」 與黃供詞現分歧 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxPVld5bWhndnBPbWEteTZkekhIM0NSeHlJMUNKdloyWGs3MUV6WVJ4eENrWTFXeXJpaHppdm5wQUxNNDYwbkx5MWdhZmJHNjRZVXFuR1RHUUhadzI4Zk5nYzdsY2NfVmwyZFJ3OHVDTDJWUzRsOG5HVkxSSVFmcGxMY1pkQmQ4Q2xXeURmSDgtbXVkWUxIR2tJMzFIVGJMMlEzQ3dsSEVTUDc5LWttdE1aMVJDNlZZakw1c1VYNHZ2dHphQXVVWHktTm9FWDdvNnVEaVFYalprMGt5TjZzbDZPMVMxRW5JaHF2aHBFN0ZZUTJpWk9zOXRfZFpoMXZ2cGJqUUllYklzR1U0QW9ZYlpHVjRDaldtckk3VkhvZGZLUlMwb1VWNkhpNG9CaHNNbHV4a1pvc3k5WFVzWGh3MFFEenplV21Qb0I1ZzlpNDJwTzhPaVk3eVQ5bVRqdDdxcXZhRXp0Zkxsb1FLRWVhMUVLS3JteHhjbllyZW40NmdNaW9rWFNUTm41OC1vUUFiWnFQWFRMSVR5ZHpqR25ibWFjU25YczdZcXVSdTRaU1BQa01GUThCWkdrLVhSaWFUaWM5VVpuZFhZMk1WWlgwcGIyUFZnTnZsSl8xaXN1NmxR?oc=5",
+      "date": "2026-12-09T05:38:33+08:00"
+    },
+    {
       "title": "Nvidia與京「秘密協議」條款曝光 CBS：承諾不轉移關鍵技術至美 變相助華企AI研發避管制 - 20261209 - 國際 - 明報新聞網",
       "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPVnREdl9Ec3luSktmdzVadmZkbjJ3SXlENGRJR2tXN3c2NkNJN0t5ZFZ4Zi03NkxJVF85UXJVOHl5bUsyd2FQZGlaemVPa0ZKMGcybVVBRTlRMG9UNHJMRzBoYmZua3p6ZVhPZXJIM1BybVpZTGRDUDU0UENJYmdQYmoxWHBlTnJaUkdsSFYtMldZZ3hkb25IOHhlMmZKZi1lR0dyMjRTd0VYZklIU1J5eXJxcTVYUWpZN2tnTWZQT25ldE9OQ2U5SzBKT3VyYU5XY25LV0s1bEhrZXctM0ZjanVqRmFuUUhMTXIteEFGY3hxSmFZWHVLeXZka3hJdlRiZGJlamFOX0hYTTQwbVhpMTZrb2s2cEs4eVlxS20yUnh5ajlPNW9QV1FWNUJqbi1WZGNSc1pkMjNyc1BMY1RoTDVidHZaTF96YjRfN3BiOHAtdHJsajltSWNOeUlfOGhXUVkya29XZXNPQ3JnYW1RTENYUzMyUm1yc0VBcWMwaFl1a0FRM3ZyZWRDX0pRS1pQbDlwcmpQVEdDRDl1ZHRjbzJqd1BKZERNYkM0NjVEaFV2THdKSHJENzdTSjc3bXFpREFsbW52S3U1VFFPYkRVcHloN1dYNFpnNlEtVk1lZHphYTdXZU9tenhqc3c3bWlvSWZ4bUhIRi1tbWhpZDE0aW9nMEhuV1NkaGVTNGVVcUhzNkE2dGRwRXJxOXdXNThQXzJmLTRSZ0NqQnNtVlE?oc=5",
       "date": "2026-12-09T04:30:00+08:00"
     },
     {
       "title": "DIGITIMES Today：台灣無人機出口首破百億大關| 反壟斷論述再成黃仁勳原罪| Nvidia法務長論證華為威脅超大 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDRqUWNXUWh0dWtlUDVCVEVWVWFVT0xveWZVNmZYN3o1YlZFY0VTWEJvb2l4Rk9BRW81eDdQS0lQTE5HdWJLMnNrelpmdDVGeW5VOUgtQkVkU2tvMlNJQWZPZl91dlJlalpyaUNDWUFianNRTVA4WEtNbEtJMGJuNnJwQlJ5anl2LVBhSVlZMmlieV9JcDNr?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjYyWVA1RUNfUTNRaEdWZDJVU3ZMTnJ2ajdYOHJJRUpDYmtJUGJORXJ2OEszZHJLcUVSSEs2aTVzbWhkdWF0MHh0TEtjQllKTWltUjhTc1B0UHhELU1TS2U3eUtnS2VqNmI0QUN1b1Y5ZWhrM2piWTQ0N3VxVlNQNjhteFhDV2ZSU3l4Vk1R?oc=5",
       "date": "2026-12-09T03:01:22+08:00"
     },
     {
       "title": "NVIDIA搬出豐田皮卡自清 AI晶片賣出後「客戶的客戶」誰負責？ - DIGITIMES",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXk3cWxXX3dRZVdURW9hZ2NxZmNQZ2ZfaHFpeU9jMnFqUFFjQkVvNmxzVHN0dkJtbGhOV0cyWWxtZG9ZakVBdXZWNjE1Rnp4Qi1pN0FFSUMweF9JbERlZl80TTVtekRUYUo2WU8yX0kyRko4U05BaWZ3ZTFqT25JVmZQNVpOeWp4Y1NJU2NKT3oxTFhDSkRmVWdoaFZ2VWtGbWc?oc=5",
       "date": "2026-12-09T02:55:00+08:00"
-    },
-    {
-      "title": "NVIDIA不自行切斷阿里巴巴交易 要求美方明確表態 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0MweWhvYVJWT3JmekNETHUxZVVPelVmZUVOUUprRFpMVUM0dllJLVJmdG9fU2RKS3RkTFNDLVZoV1BQNWN4RDVDWHRya3lZdWRoWk1LMFlKcFZaa0o2dHVpcDAwbkZoMzRZQjFhSmRya0lpS24wYzFjWkVVY2RrUDRXYVl0bDl2am0xQWt3?oc=5",
-      "date": "2026-12-09T02:45:00+08:00"
-    },
-    {
-      "title": "Fed前夕市場震盪微漲、美元回升；Nvidia延報加劇AI疑慮、股價承壓 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFZZbWNydlRhdUlsZ3F5M1ZEVXZYeWltNGZZV1BJZWw5RFNPQlVWaWplS2FwajJUVGZ6dTRMVnRvRnZvNmh1QXZBdUptTDNhU0hUTHhHbDE0UklteTFpUFY5azYzU0ViSjFXaC1KQUd5aTFfZXpMRTIycHVqdmJobVE1MXNxZk51SE9LaDRn?oc=5",
-      "date": "2026-12-09T02:07:40+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T05:35:31.774017+08:00"
+  "updatedAt": "2026-12-09T06:21:02.360540+08:00"
 }
