@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:08:54.278631+08:00",
+  "updatedAt": "2026-12-09T02:59:24.395467+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -7707,9 +7707,19 @@
       ],
       "news": [
         {
-          "title": "NVIDIA法務長揭黃仁勳盤算 不讓華為搶攻東南亞 - DIGITIMES",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hcEYzdWk1NWRGZ2ZHc3p1c3VXUHRuLVRydmpGZDBrOGhyU3ZyN04zSlE3cEJrSmhsd0JsZnFnWmZTQldjbUtFeVl6QlFvdnVsWTk1aVZwMUlpWlVZbFh3dVNxRndQT3laSDVj?oc=5",
-          "date": "2026-12-09T01:03:38+08:00"
+          "title": "輝達伺服器台鏈暫停出口？經長：沒收到此類消息 | 政經焦點 | 要聞 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HbFhycXhYdmVsQ0NuOE9sSGpadHNXRzJKWlRkQ2NoVzl2WUJIWnNHOW5pNm1DWE9jZTQ3S3RGWDVyc0VBLUFEZzZMLWk3RDdrR3pSWjlSd0F5eGFaaWViWkdBWlNlZEo0dDVjUDZGS21oVWp6OFZz?oc=5",
+          "date": "2026-12-09T02:31:06+08:00"
+        },
+        {
+          "title": "Fed前夕市場震盪微漲、美元回升；Nvidia延報加劇AI疑慮、股價承壓 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSYVZqNEZfbmZZTm40Rm1MU3B6cUJvWUNVXzlONGVMSFBYY1R6eVJIdndlVnB1YUdBMTV2SGRuaGdqMzJXSHd3RHFaY0pSR3AtREdDQXpJTGZIZ3lNMzhyaGl5SmcyZzg?oc=5",
+          "date": "2026-12-09T02:07:40+08:00"
+        },
+        {
+          "title": "司法部公佈增補起訴書 指中國高管與超微內部合謀走私約25億美元Nvidia晶片回中國 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTB6a3AyWUN0QTlkaG11VFdxRDRGZnVRRjV0TGVyUGk3djE1NHllOWpJTGFhTS1KaVo4a3U0SUlYTUxIQmJVcWRoOWFZdURNajI5ek5VMkxORzg3c2NnakNQSlJTSHhid3VzbnhjT0xGZ3NRV0pYWUZXRXJ3X2VxRDQtUzVUclJxSjlaRzN3?oc=5",
+          "date": "2026-12-09T02:07:33+08:00"
         },
         {
           "title": "NVIDIA不自行切斷阿里巴巴交易 要求美方明確表態 - DIGITIMES",
@@ -7717,22 +7727,12 @@
           "date": "2026-12-09T01:03:38+08:00"
         },
         {
-          "title": "NVDA 輝達- Chinese CEO charged in conspiracy to divert Nvidia tech to China - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zUWxlU1FHaGZUczdNcGRCa29MQmx1SlplYzdIOFQ3a1BxNjE2QnJsVnNuU0dWeVRNaFlFNG1zRWw1ZWRKVkwxNVlJZ29HU3lLTXJoVHNEamw?oc=5",
-          "date": "2026-12-09T00:55:57+08:00"
-        },
-        {
-          "title": "超微中國曝險不同於NVIDIA 中港22%營收多屬非管制PC、遊戲業務 - DIGITIMES",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb0RDb25FVjhXeFFuTmNqV3FLV1IxRVg5ODhXRXFBSTlCT2xsM0N5YUd6ZmFWZktfbUhzNXQ0dXNmbUlSbE56WE1EQ3IxbmVpM1hlUnZHczFDdDlaNDVJV2NQT3p4dWJaWV9B?oc=5",
-          "date": "2026-12-09T00:47:40+08:00"
-        },
-        {
-          "title": "DOJ Says Diversion of High-Speed Nvidia Chips to China Facilitated by Megaspeed, AP Reports - 富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTTdUbkxwYkNVOFMtN0lfdnE4T1d2NUxhUFp5X1V1UFRhbHp3SzVNakluZThrRFd4M0RlTnYyenl4dHY0LWhNbVhmTEtOdXM1X0RWUmpNUktMSENhQktJVzUwTUFoNlREdmEzM2RPWHptVV9LYm1mem1ZaXhNNGN0YTF5Sl9CS2pDRkllbXhmczEyUjBKWlJERVJ1XzJJUQ?oc=5",
-          "date": "2026-12-09T00:44:51+08:00"
+          "title": "NVIDIA法務長揭黃仁勳盤算 不讓華為搶攻東南亞 - DIGITIMES",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hcEYzdWk1NWRGZ2ZHc3p1c3VXUHRuLVRydmpGZDBrOGhyU3ZyN04zSlE3cEJrSmhsd0JsZnFnWmZTQldjbUtFeVl6QlFvdnVsWTk1aVZwMUlpWlVZbFh3dVNxRndQT3laSDVj?oc=5",
+          "date": "2026-12-09T01:03:38+08:00"
         }
       ],
-      "updatedAt": "2026-12-09T02:08:47.528381+08:00"
+      "updatedAt": "2026-12-09T02:59:17.329623+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9435,6 +9435,21 @@
       ],
       "news": [
         {
+          "title": "用QQQM長線收集Tesla及SpaceX - 信報網站",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTWxkMlU1cHB4OHlVOUFBTWU0bnJjcVp4bDZIQ0x5MlJiV3FnTHg4YUtjeVBHV3NUWm15R0s4M3NWeXVjNUVkMHZVNUxmSEk5SGpoa1RudXdLVDExbjdSVmdkX0xRWlE1eTZEbG1aQ0FyMVdQLU5MVFhjSlJHM0pET0d6OHgwMGNHX0Q4YWdtT1c4UU5EUVhlM2RGSTlFWXhqbENkV2pRVDVRa2NpVUhJRnRvZXhSNFVWS1M3U0VvbGVubzQ?oc=5",
+          "date": "2026-12-09T02:12:32+08:00"
+        },
+        {
+          "title": "Tesla合併告吹 太空霸權賠率重寫 - 信報網站",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNejlvNzNRcXhWQ3UzQlNsZWEycnRta09yVHd4SURZVTVMUG5ndzViQkNrbzU0dTBpdnZYcEpEck5KdnpYLTE4SFF4c1I0amp6Q0RLUEhrRE5UcnY4M2VPNVJxdTlaYjNCSjh2QVlwX0JSX0xIZUdmanFqQjVTQ1lVTE4tSEVWNF9vWHhPX0ZhU21lVG5vcmhwamthTjlPU0NqSGdpTEZyaWh6RUpTTTFZemVqUUxxYlNlRkxSVDNJVXhXOUdJdXVqYUhGbml3dlpWZXlYdlhFSloxOGdwUjRmQUxmblIwWm4xXzVNaUZXWmxQdkpTanc3ajdYcF9IZ1pXVXc?oc=5",
+          "date": "2026-12-09T02:12:13+08:00"
+        },
+        {
+          "title": "法國巴黎銀行將Tesla評等從「中立」調降至「劣於大盤」，目標價從420美元調降至268美元 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KLXNqUUhfWHJoejJSMHVTWlpSb0JrQzN6emhUVXZvRVVYMUx0ZXE1SVZHOXlyUzhXaG5CUi1oQktabVpsaEFjNHpuMzNPWGJkcW9QRlFYVmNTT2ZwUS1WaGVaTk9YSDZnNmk3MA?oc=5",
+          "date": "2026-12-09T02:01:52+08:00"
+        },
+        {
           "title": "兄弟登山 Tesla、SpaceX各自推進Elon Musk的AI帝國 - DIGITIMES",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NeEZfNWZWY3BkbFc1Q040WVVQdG1JM2FNcEN2bDVYWWxiZ0hsVFhiaWdmdGJDUkJrb3FkTzVUZTllVF9MLVZObHZ2YlNJcHVYd0xrVjdpZ216cUozcnBrTW5ETXpjLVNCblc0?oc=5",
           "date": "2026-12-09T00:32:02+08:00"
@@ -9443,24 +9458,9 @@
           "title": "Tesla Inc(TSLA)股票12月8日盤中下跌3.29%：關鍵驅動因素揭曉 - TradingKey",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcWZBTFBnT19hWUo0MUpzNjU4V0FzOVlTUDdKX0hCSFZESUt6Z1ZfUmJMU1M5dWlVQ0VyM1BRWldwUW11U3UyTnFfSS1pTEJnSzhOOS0xckRUM1NRUDN3eFJVWnZEQXJkNVVFVHFmYm82Zjh5R2dzTHlXbUJSTjZxQ3h5VWNXZURNQlhidFp1N184ZzJaUnc?oc=5",
           "date": "2026-12-09T00:16:45+08:00"
-        },
-        {
-          "title": "德銀指SpaceX合併談判告吹後 Tesla基本因素重新成為焦點 - AAstocks",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLXJRbUUzSWxGUmFScU1DS25YVFlLcGd6QmI1d2dLQ1Awc2IxZlBMcWdiNWRtUnY2NzB6RnlmOWdGa0VyU2JocVRtLU1LclhsT09VTE41NVVYRE9qUURYbFZxSE9IdDk1WXhQREMwV2RIckMxTE1zTHN3Z0JVSHFFd0l3ZTJncnl5WTV6OFNHUmlVSHM2MDIwMEpiekJWa3hmdkE?oc=5",
-          "date": "2026-12-09T00:08:00+08:00"
-        },
-        {
-          "title": "華爾街研判大洗牌：Ulta獲調升、Tesla遭降級，投行連串評等與目標價震盪市場 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1NxTjJFVWQydjFiY05USDZQaXVDb0dNUDQxWDZmMlNqZkhGa2xwUktiRHdacGVCRWFGUnRnSktBVm4zVXJpMHNtN1FsUFBENF9VcnpjeUVGcVdBYXZzR2EycDBOM0lBWW5GX25NTzFaSktzTTlva25hTXBOVGx1Y3ZySHZDbV8xTVlDc3ln?oc=5",
-          "date": "2026-12-08T23:07:30+08:00"
-        },
-        {
-          "title": "LG Energy Solution 遭網絡攻擊 全球廠房停產 Tesla 與 GM 電池供應添變數 - Techapple.com",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjOURCTjJkYzczU0NFaENHV0JOa2RmWnBEcGxfRktjd3V6ZDk5b0VVc1dEbnk3UWpsUkQxMTNRSEhJWG1zaTZyTDlQQ2U?oc=5",
-          "date": "2026-12-08T22:55:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-09T02:08:50.470960+08:00"
+      "updatedAt": "2026-12-09T02:59:21.955137+08:00"
     }
   ]
 }
