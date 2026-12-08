@@ -9,10 +9,10 @@
   "close": 130.8699951171875,
   "change": -7.94,
   "changePct": -5.7201,
-  "volume": 328936700,
+  "volume": 330417400,
   "bias": "偏弱",
   "performance20": -29.88,
-  "volumeRatio": 0.86,
+  "volumeRatio": 0.87,
   "recommendation": {
     "date": "2026-12-07",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8626
+    "volumeRatio": 0.8665
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -29.88%。",
-    "本日成交量為前 20 日均量的 0.86 倍，量能接近平常。",
+    "本日成交量為前 20 日均量的 0.87 倍，量能接近平常。",
     "RSI(14) 為 31.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1690,7 +1690,7 @@
       "low": 126.54,
       "date": "2026-12-07",
       "close": 130.87,
-      "volume": 328936700,
+      "volume": 330417400,
       "rsi": 31.81,
       "ma5": 145.728,
       "ma20": 154.2905,
@@ -1699,9 +1699,9 @@
   ],
   "news": [
     {
-      "title": "輝達伺服器台鏈暫停出口？經長：沒收到此類消息 | 政經焦點 | 要聞 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HbFhycXhYdmVsQ0NuOE9sSGpadHNXRzJKWlRkQ2NoVzl2WUJIWnNHOW5pNm1DWE9jZTQ3S3RGWDVyc0VBLUFEZzZMLWk3RDdrR3pSWjlSd0F5eGFaaWViWkdBWlNlZEo0dDVjUDZGS21oVWp6OFZz?oc=5",
-      "date": "2026-12-09T02:31:06+08:00"
+      "title": "DIGITIMES Today：台灣無人機出口首破百億大關| 反壟斷論述再成黃仁勳原罪| Nvidia法務長論證華為威脅超大 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDRqUWNXUWh0dWtlUDVCVEVWVWFVT0xveWZVNmZYN3o1YlZFY0VTWEJvb2l4Rk9BRW81eDdQS0lQTE5HdWJLMnNrelpmdDVGeW5VOUgtQkVkU2tvMlNJQWZPZl91dlJlalpyaUNDWUFianNRTVA4WEtNbEtJMGJuNnJwQlJ5anl2LVBhSVlZMmlieV9JcDNr?oc=5",
+      "date": "2026-12-09T03:01:22+08:00"
     },
     {
       "title": "Fed前夕市場震盪微漲、美元回升；Nvidia延報加劇AI疑慮、股價承壓 - CMoney",
@@ -1714,15 +1714,15 @@
       "date": "2026-12-09T02:07:33+08:00"
     },
     {
-      "title": "NVIDIA不自行切斷阿里巴巴交易 要求美方明確表態 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hYzBoanpMQ0RGM0xvMFBxTWoyaHdmMXoybVdIZVNwTHJHdWZpT1RuUFFuZzY5LVlyNUt2UkM0NEZmQi1hTTJiel84UnhEUEYwSEtVaVZMcjd5bmhBeWtjblI2NEJwR2VaNVFN?oc=5",
-      "date": "2026-12-09T01:03:38+08:00"
-    },
-    {
       "title": "NVIDIA法務長揭黃仁勳盤算 不讓華為搶攻東南亞 - DIGITIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hcEYzdWk1NWRGZ2ZHc3p1c3VXUHRuLVRydmpGZDBrOGhyU3ZyN04zSlE3cEJrSmhsd0JsZnFnWmZTQldjbUtFeVl6QlFvdnVsWTk1aVZwMUlpWlVZbFh3dVNxRndQT3laSDVj?oc=5",
       "date": "2026-12-09T01:03:38+08:00"
+    },
+    {
+      "title": "NVIDIA不自行切斷阿里巴巴交易 要求美方明確表態 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hYzBoanpMQ0RGM0xvMFBxTWoyaHdmMXoybVdIZVNwTHJHdWZpT1RuUFFuZzY5LVlyNUt2UkM0NEZmQi1hTTJiel84UnhEUEYwSEtVaVZMcjd5bmhBeWtjblI2NEJwR2VaNVFN?oc=5",
+      "date": "2026-12-09T01:03:38+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T02:59:17.329623+08:00"
+  "updatedAt": "2026-12-09T03:32:47.299780+08:00"
 }

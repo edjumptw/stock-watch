@@ -9,10 +9,10 @@
   "close": 368.1199951171875,
   "change": -42.53,
   "changePct": -10.3568,
-  "volume": 73427200,
+  "volume": 73601300,
   "bias": "中性",
   "performance20": 2.76,
-  "volumeRatio": 2.29,
+  "volumeRatio": 2.3,
   "recommendation": {
     "date": "2026-12-07",
     "action": "減碼",
@@ -37,11 +37,11 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 2.2936
+    "volumeRatio": 2.299
   },
   "commentary": [
     "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 +2.76%。",
-    "本日成交量為前 20 日均量的 2.29 倍，交易較熱絡。",
+    "本日成交量為前 20 日均量的 2.30 倍，交易較熱絡。",
     "RSI(14) 為 43.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1690,7 +1690,7 @@
       "low": 357.7,
       "date": "2026-12-07",
       "close": 368.12,
-      "volume": 73427200,
+      "volume": 73601300,
       "rsi": 43.07,
       "ma5": 410.516,
       "ma20": 390.8365,
@@ -1714,8 +1714,8 @@
       "date": "2026-12-09T02:01:52+08:00"
     },
     {
-      "title": "兄弟登山 Tesla、SpaceX各自推進Elon Musk的AI帝國 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NeEZfNWZWY3BkbFc1Q040WVVQdG1JM2FNcEN2bDVYWWxiZ0hsVFhiaWdmdGJDUkJrb3FkTzVUZTllVF9MLVZObHZ2YlNJcHVYd0xrVjdpZ216cUozcnBrTW5ETXpjLVNCblc0?oc=5",
+      "title": "Tesla保中國市場、SpaceX守國防定位 Terafab決定下一步走向 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoZ0g2SmtVNGNQRXdEVXFXUW5sRVljVEFOUFRNWmM0QzJoWnpTb3BGbWFTUWkzc2htb1Jiczdxc1RyVm1fdGkwVVpCZ0lNZDlxY24zeXZXY2hRa3BVZ0JadWlMYjB5Z1ZybTJz?oc=5",
       "date": "2026-12-09T00:32:02+08:00"
     },
     {
@@ -1724,5 +1724,5 @@
       "date": "2026-12-09T00:16:45+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T02:59:21.955137+08:00"
+  "updatedAt": "2026-12-09T03:32:50.137213+08:00"
 }
