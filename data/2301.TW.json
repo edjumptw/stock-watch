@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-08T00:00:00+08:00",
-  "close": 210.0,
-  "change": 4.0,
-  "changePct": 1.9417,
-  "volume": 10987641,
+  "date": "2026-12-07",
+  "dateTaipei": "2026-12-07T00:00:00+08:00",
+  "close": 206.0,
+  "change": -12.0,
+  "changePct": -5.5046,
+  "volume": 12938406,
   "bias": "中性",
-  "performance20": -10.06,
-  "volumeRatio": 0.6,
+  "performance20": -5.29,
+  "volumeRatio": 0.71,
   "recommendation": {
-    "date": "2026-12-08",
+    "date": "2026-12-07",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 208.35,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 175.5,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 239.0,
-        "source": "近 20 日最高收盤價"
+        "price": 209.525,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 247.2083,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 239.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5983
+    "volumeRatio": 0.7144
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -10.06%。",
-    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
-    "RSI(14) 為 47.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -5.29%。",
+    "本日成交量為前 20 日均量的 0.71 倍，量能較平淡。",
+    "RSI(14) 為 45.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,32 +1168,23 @@
       "ma5": 215.7,
       "ma20": 209.525,
       "ma60": 248.5833
-    },
-    {
-      "date": "2026-12-08",
-      "close": 210.0,
-      "volume": 10987641,
-      "rsi": 47.07,
-      "ma5": 214.7,
-      "ma20": 208.35,
-      "ma60": 247.2083
     }
   ],
   "news": [
     {
       "title": "宋恭源捐千張光寶科股票，市值2億！高雄囡仔聽媽媽的話「把書念好改變命運」：要當能解決問題的人 - 今周刊",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkhyQnhLZmM0WGNOV29OTi1GT2ZJU2tqbmpkMEN5QzE0TDl3WTdCUUNlQThydV8wM0hHeDhTVVFuZmw1R1lWbW4wNlNNTC1KQU9BWk93WkZaUWU5Rkg5dHo5NldoS3FDVVRIYjM5SUp0MXpWSm1zR1VsRXJ5ZENjVA?oc=5",
-      "date": "2026-12-08T19:08:37+08:00"
+      "date": "2026-12-09T01:12:04+08:00"
+    },
+    {
+      "title": "《自營商買超35-18》光寶科(295)、研 華(97)、智 邦(96) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaW0xSTkxYjNLcUpBR3BJRnRVWFM3NnB5Sng1a0lzb3JyTFZVQl85V3JGUk40eTdCbUp4TDdNQVlsaUtWZU9Iblc2dzVpNXRsYnZfZ3gwaVBOYjBXNWJRcEplai0ybXZYUW5wdlFVN2dDekZQdGpfVUN4UXNKMk1hRF9XeG9mQkpr?oc=5",
+      "date": "2026-12-08T16:49:00+08:00"
     },
     {
       "title": "2026台灣AI影響力獎「最佳IT雇主獎」｜光寶科技股份有限公司 - 天下雜誌",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nZFZubEo4ZzFaR3dpa2JFVFRPLWxYZVpkdFZ1NXdTODdHRW9CdGtESmxMUGdKM01nZm9xVzVCbDBrWG4xMnI1YURxWHBGdw?oc=5",
       "date": "2026-12-08T16:12:00+08:00"
-    },
-    {
-      "title": "助高科大育才 光寶創辦人捐股票 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SOFhTV3laUUhnUVJLTUpxMVJDeldvRDExR0dFQ0Z6YzhmbF84RThxT1B6NFM2d2xHbzI0dGNLeHlhbGVncS1jZEhyVEgtcXZHWUM2azNPNFpSTzTSAWBBVV95cUxOM1l3NU1xbU1nLVNqaWhralk3NlNXX21uWUdaRE52TEJ1Yzllc3RyT19ldWs1bFNzOXNRMS13VlU0YWkteHdpSDJzbWttNGJCNFpvc3lQRDdyZnNCUTdnUEg?oc=5",
-      "date": "2026-12-08T05:30:00+08:00"
     },
     {
       "title": "宋恭源捐贈高科大百萬股光寶科股票、市值逾2億元 南臺灣五校結盟培育科技菁英 - Yahoo新聞",
@@ -1210,5 +1197,5 @@
       "date": "2026-12-07T16:01:34+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T19:14:43.023559+08:00"
+  "updatedAt": "2026-12-09T02:08:45.782362+08:00"
 }

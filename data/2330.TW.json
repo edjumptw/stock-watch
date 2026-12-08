@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-08T00:00:00+08:00",
-  "close": 2130.0,
-  "change": -10.0,
-  "changePct": -0.4673,
-  "volume": 38474708,
+  "date": "2026-12-07",
+  "dateTaipei": "2026-12-07T00:00:00+08:00",
+  "close": 2140.0,
+  "change": -120.0,
+  "changePct": -5.3097,
+  "volume": 31219153,
   "bias": "中性",
-  "performance20": -6.78,
-  "volumeRatio": 0.93,
+  "performance20": -4.25,
+  "volumeRatio": 0.74,
   "recommendation": {
-    "date": "2026-12-08",
+    "date": "2026-12-07",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2209.75,
+        "price": 2217.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2350.75,
+        "price": 2356.3333,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9277
+    "volumeRatio": 0.7435
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.78%。",
-    "本日成交量為前 20 日均量的 0.93 倍，量能接近平常。",
-    "RSI(14) 為 41.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -4.25%。",
+    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
+    "RSI(14) 為 42.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,43 +1168,34 @@
       "ma5": 2261.0,
       "ma20": 2217.5,
       "ma60": 2356.3333
-    },
-    {
-      "date": "2026-12-08",
-      "close": 2130.0,
-      "volume": 38474708,
-      "rsi": 41.62,
-      "ma5": 2231.0,
-      "ma20": 2209.75,
-      "ma60": 2350.75
     }
   ],
   "news": [
     {
-      "title": "台積電「沒理由不看好」！陳慧明：明年本益比不到30 倍，AI 供應鏈再點兩條線【2027投資展望】｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxOTzJjT3UxSnlCeVljcTNOV24wZGM5M0NkUWowTDNTdWNHV1RfS3VSVm5LRVk1VUdseGRJUkJFM1Q5Rnc4UHQ1cWIwQzNCbkZMaVhNRERxbDloSnc1R2gwTEowTGZ3aFZnYm9YaGxDV0FqcnU5VFI3eC1adnN6dmk0emNiTGlmOTVVcENCbjRSX284YmVXN29leDgtZTdiMGFQNXRtMkJMV25QTUhVb0RTVHFvXzdoS0RPbXQtOFRmWGo3ZkR0ZmtRcDRWSUhlbENwSkxERGhBLWRVTUlsbUc5SHhxUm9fS1ptbTVKMDRfa3NtN2pRc2owTUJja0d4T0JJQW9oRDhVb3lRSXQxdTMzdjFGc3R6VzNDN3hUUk1EdXJ3aUZ5NnFYZktDOFdmMk9KVzdNUXVFQnN6UGZNV0hUcmtteEc0aFBWUElBd3hVbDFVQlhFUkxWQ1ozb1hqS1NyX3FYZGVTeDRVZ1h2YnVHSm1pNkl0WVk5WDk0MHNPQTZYbE03N25tdmk4QnNNSGdSNHB3cEdLQVQ0ZjJiczc1dUxCLTBMdzBaLTAzTkVxVWFSS0NfWUVJZ2JGUU9PdEdCVmRDdGI5bW9OZXlXZURlamZLajdhSWZvUFNKbTE4aUQ2bjFURFFmdDJjSkFNVjlkNFFlQmNKRmhBcm5wblVMSG9RM0pBbXdFbkIyVFVSN1lOZHpj?oc=5",
-      "date": "2026-12-08T18:58:02+08:00"
+      "title": "基金-FundDJ基智網 - MoneyDJ",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNl90WUotNDZQS3Y2T3RCcmVfVmtmQkxwZlk1WWN6d2VTbkd5akdlc2RBY3hJb1ZuV2V5elVhRmh1ZXk1Z0dPdnF5Yjc3SWlyWVlBdFlVNTBnRDFFWUtsXzhRZXRhdUlLaWllVVdtTWI4WXRjVzRJamFPTFRoLTlZUXZ4Z2w5R1U1NmcxWTB6cE0?oc=5",
+      "date": "2026-12-09T02:05:51+08:00"
     },
     {
-      "title": "台積電也愛！台泥低碳混凝土「驚人工程數量」採用 助降低建廠碳排放 - 好房網News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02VUloT0RRNUNRVDcxckQtdjFBZHBOYzBKZFRyT2VVcER3RllmQWE2VWRvczgxbVJ6ZDAzSzR0V2ZrWTVsWVJMdG1rLWEtN3pvQ0w0eWZna0ttSUVFYlNTNlpCZ1hyYzh3X1RR0gFwQVVfeXFMTjNHMmtzTDBQY2JEelBMQ2xueVI4ZXo3czE3cjBpTlhzeDVOZnJCSndueE5zbzNVMFJPeVhqRkllNC1Dd1o1TWtKdl9tMGNWZjlsV0JOYlRKUnkwY1dJVjRJMklxRXg2UTdVTlVxeTlKUg?oc=5",
-      "date": "2026-12-08T18:49:00+08:00"
+      "title": "台積電亞利桑那五廠動土，花旗喊目標價4,000元、看好77%上漲空間 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aYndPWEY0UE9oaFhDLWhXaWVzV1ZhZjg5MWhCQ3BHbnh4NHBUMk8yQ29ISHVVcHdZcXZnRTNJN01xMk9EYTY0M0RNZWdNRFNsaUZLc3JtWUpTUlpCVFItT0Vqck1MaXFZSk5TWGszT3lOSjV3T0tVSVJ3?oc=5",
+      "date": "2026-12-09T01:05:00+08:00"
     },
     {
-      "title": "台股3萬9得而復失 台積電跌10元 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTnYxbWVyQTZucEN1UmJOZVQwdlN4elJOeTRxbHJ3R3JfM3FxR2xCNGV4YlR0c0pPVjdhYjNmQnZWelF0V3pyLVB1dG8ycGtZYTBaV1g3UTRRMUlmMEdIaGNTU01QcU4wa0FLLS1BbHhtaUowSVZuQkFSeGlLbUFXWndvd1V0OFQtT0F1SDRndmdudmVuTzVoNUdjcXZsN0tVaUwxUUczUzZ5MllESEQtSkNmX3NYQmpJSUJEdV8xZ1Z1THJqWGU1WlNwOU5ObzUxU3hmVXRCVkhOaDV1eDYwTEJlaUphMzR4OXc?oc=5",
-      "date": "2026-12-08T18:40:00+08:00"
+      "title": "11月企業永續TOP 10！台積電買綠電、華邦電獎金上看30個月 全家唱出移工心聲｜每日調查 - 網路溫度計 DailyView",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6UXJieFRPUGQ2MDFHOVRCaEJtcEphOXQ4VXlSSGF4WVdaelRJMDRoSGhkVEt2SVZnWDNHdDNEQUZqY290alE?oc=5",
+      "date": "2026-12-09T00:00:00+08:00"
     },
     {
-      "title": "台積電在內！五大巨頭明年砸1.2兆美元投資前 外媒喊「這2檔」最值得買 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55aURaaEZabm1KZS1YbnVNNEc0REpzMExiRnIxZHMydVg3R3JzWnZfQzJEZndubHZwQzNhb2hRay1BbjE3WTllWnFEV0pQQlM2X1Vjd3VhRVA?oc=5",
-      "date": "2026-12-08T18:36:12+08:00"
+      "title": "2330 台積電 - 天崩開局,山搖地動- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZRXc0eE5oQWl1UkoxWG1KUWY1bWpLUWNLWEVoTklLQVFoOG1HTTYtZlVoMG0xR2pNdks1M2pwRm1ub25kZkVtdjZZZHVuU0Y2SHRfUUk0cHo?oc=5",
+      "date": "2026-12-08T23:48:22+08:00"
     },
     {
-      "title": "台泥首度供應台積電低碳混凝土北中南10廠供料| 產經 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SaE92QjJIN1lIQ1gtMkZjaWdkQnRfZGtXVV9ydndxdmxiWHhRYTRvMWFoSlo0WWhBRTdoWEJCM05iRmwxUG1qSDBLWGxyZElWOVNqZ0V1M3A5V3Jhb1E?oc=5",
-      "date": "2026-12-08T18:36:00+08:00"
+      "title": "2330 台積電 - 台股收紅0.23%，法人卻連3 天賣超964.9 億？ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93bkl4clEtLVdmQWdjVlRzVHhVbTg1WjBHRFh4aWsxckVDMUpGY3FiMXc4c0pwOVY5bnpnSnNVNkRKU2w4aEFGdU5wOUFYMU5sWTNZMC1JQnM?oc=5",
+      "date": "2026-12-08T23:17:41+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T19:14:42.478415+08:00"
+  "updatedAt": "2026-12-09T02:08:45.012513+08:00"
 }

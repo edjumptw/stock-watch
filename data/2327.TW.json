@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-08T00:00:00+08:00",
-  "close": 358.0,
-  "change": -2.5,
-  "changePct": -0.6935,
-  "volume": 39006712,
+  "date": "2026-12-07",
+  "dateTaipei": "2026-12-07T00:00:00+08:00",
+  "close": 360.5,
+  "change": -23.5,
+  "changePct": -6.1198,
+  "volume": 35960501,
   "bias": "中性",
-  "performance20": -14.05,
-  "volumeRatio": 0.85,
+  "performance20": -12.29,
+  "volumeRatio": 0.8,
   "recommendation": {
-    "date": "2026-12-08",
+    "date": "2026-12-07",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 361.375,
+        "price": 364.3,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8516
+    "volumeRatio": 0.802
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -14.05%。",
-    "本日成交量為前 20 日均量的 0.85 倍，量能接近平常。",
-    "RSI(14) 為 42.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -12.29%。",
+    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
+    "RSI(14) 為 43.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,43 +1168,34 @@
       "ma5": 381.0,
       "ma20": 364.3,
       "ma60": 485.3333
-    },
-    {
-      "date": "2026-12-08",
-      "close": 358.0,
-      "volume": 39006712,
-      "rsi": 42.87,
-      "ma5": 375.2,
-      "ma20": 361.375,
-      "ma60": 481.8833
     }
   ],
   "news": [
     {
-      "title": "【即時新聞】國巨*受惠AI需求強勁，11月營收達180億創歷史新高，年增高達47%！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSVM3b0htcTgxdUNEb3U1LWVPVThRdDZsdXdtS0pWemJPMTQzQkxaazdTSWZ6Tm5jTWhRNkktZktYaVp5X2I1ekppVzFXbkdWTG9PdE1TX0VIT29aRHA1enpyRG0xYjl4NmNMVzdfaVpSNnE3ckh3UmdxSUxGSU5HM1lyVDhzS3dyc0FfV05VTEM?oc=5",
-      "date": "2026-12-08T17:56:26+08:00"
+      "title": "國巨11月營收月增2.5% 寫單月新紀錄 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QUFp3V014MEJwTUN1LUwycWJOZzc3WHJDUGVPalotTDRGWHQ5SXhLZFlmQ0MwM0ZyRXVkMFFybUNzcHR4SkNLR05PeS0?oc=5",
+      "date": "2026-12-09T01:25:26+08:00"
     },
     {
-      "title": "年增47%創史上新高也沒用？國巨營收報喜股民怨歎：上面套牢冤魂太多 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxORGdxbUlLaEVvZlRhVEVPYnA4Q3N2SElHOGZtQmREeE9EOUxWSExwR3ROSE0xVGRxR2ZORnpMaU5ONWx3NEtuM0NQcC1taVVZeDBTZFdTNjlPaUxycEF3d3hoR3FYTGlJNUJHWUJud2stTWJSVVJWNEo5ajhCNGlOMVBtbXp6ZWFPU1U5dEJJdDA0c19aYzV6ODNleDNCYTQ3cFhuWVRvOW1pTjNIWDRKd2V5TzdzNjQtY0RCcDZmMFRLcFdzQktjT3NVb2RGaHhqc2hIVkp3MlVYakJGTENsN1h5cm5uQ3BXeTRRM0ROalRKZTBteTFUdWpSSDY5TVpnd1c0UkhYNWcyNTNKV1VEdkN0Uk5jb0tUcTUyakFzZFk5Yjc4Zmd6UUY1UnB1SmNJOGRETVdJdmFnQmI4Tm9iRzhCUHZ4cjFoOG1iVEhtMTdaOUFaeTZKOEtzaUltVERSYncwQWJnNVJZa2JwejhRVFg4NG9MeEtkUmV2VXpqUVU0bFZWMnlkVVpXYTVHMDRnY3U5NGwzZkhMUG1tLS01aTFaN0hnZ3c1ZkE?oc=5",
-      "date": "2026-12-08T17:49:00+08:00"
+      "title": "6706 惠特- AI 打破傳統淡季魔咒！國巨 11 月營收衝破180 億元改寫新高紀錄- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yaXdNa1p4TFhHZkNxUU0wN21pQ2VMdWJTN3dxMWp3YkgxOXVIZmJSalpkZEtkOWtNaERiWlF2YXBZV1BtamNZbV9WU0p4TktzbnN4VWUtZUM?oc=5",
+      "date": "2026-12-08T22:44:02+08:00"
     },
     {
-      "title": "國巨淡季不淡！AI需求強勁 11月營收突破180億元再創新高 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQWXdSZnpteUx5dm5fWWp3S01hb3IzZDhRdGlPVTNTeXhia0hnZ0puY2U3U3hqZl9uc3JZTFB1b05MYkxHNGR3aVgyU0ZnLVRGYkljTWlMNFZxalpTTl84NmV0TUlKc2lJWGtnVG9icmJtQ2lVTlZpOWZmRXRncXZVdkl0MEprdDVTLTcybTVnWGlKREVucG1RZVM5aVVab2NpZmxaLUdnbmZJSFVGanJUY253eXludlNyNHB6SEMxVEpvRDdhOURCOXZHeTR6VDBBX0Y3ODV0cTkzdmU2VnY2c19LVTFkbnI4NmhGUjFlNTZLZ01pRGRHWmZNSzc4MG9tbHBBbUJVeENqMGttVlJwdFNfVlhlT2pVS2JoZFkzZmVfckEwNVkyNE5obktoby1vR2FCWW5HS2RWcGdqbXQ1bEptWFJjQnprbnNzNjVaWjVSWU9Ubmw5ZVdIWQ?oc=5",
-      "date": "2026-12-08T17:42:24+08:00"
+      "title": "哲哲曝「最壞時期已過」：點名這3檔抱緊 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1OUJyX0RQRkhFX2I0NkJseDBBOHNfVFdpbllwcWZ0aDhDbHJoSnQ3Qlc4NTV5ZHhJM2VTZjhVd285dlhFa1RrNzFlemx5UWFzQkoxV3ZGWm5ScWpS?oc=5",
+      "date": "2026-12-08T22:40:00+08:00"
     },
     {
-      "title": "國巨11月營收創單月新高 第4季有望淡季不淡 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxONG01Ti1OVy1VRlFQTlBxSC16RHlHYWJkdnhXNkJkQWxqbTNYbUJDVUYyalBjOWVvU2R4b2dsQjV5YzJ5UkN3SkF6bTNMWUdac1RXYnNnSEdxYWJ0a2NVTjFLcmJXbTlKRUVndFZwakhaUURPR2RtNVc4NEUxX3dobzZTYUdPZFowNG1WQkxPd1VyVnhDMFBoblJ1Rl9pM2VMbnNKbTItVjVRWE15THhXYl9iX252djNsUkNKMm9fdHQ3N3dyYUhEenpYc1prMEtWR3BBNFJZeFkwOWVKTFRuWlh5ZzUwU1JTM0NjQTZhd0RWc3Roc2ZMeHdUUUNmR1dKRmR4ZGlSNk9pX0FXX2dRV3pkQVl5d3c0WWNGc05LRUVnam1qQWxFMkRGenR5clJoXzZFd2JWaHg?oc=5",
-      "date": "2026-12-08T17:21:00+08:00"
+      "title": "國巨*11月營收續創單月新高 華新科年增5成 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzMTZWRVNJNHQwT1VkNU9JZnExcC1JNlVXdkwzSENoUGZnNmZCQzExMEJNVFg1OEVLRDdsLU53UnZPakJid3l2d3V5WXNOMWs?oc=5",
+      "date": "2026-12-08T21:37:15+08:00"
     },
     {
-      "title": "國巨營收／11月180.31億元 連九個月創新高、年增47% - 優分析 UAnalyze",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVXFRWnYwWkQ0ZURiTWxwcnI0dFJ1a1NNQVJTVThOTXJmTzJ4VVFaU0djWWR5QzNZbUxCdnQxNFZGWEJnSlhqSDhYTUhBN1dHTFVaNllB?oc=5",
-      "date": "2026-12-08T17:17:50+08:00"
+      "title": "2327 國巨* - 【即時新聞】台股8日盤中劇烈震盪逾800點，國巨*展現抗跌韌性表現穩健！ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iNnZwcU5ETHRaYl8wbXlVUzNTOXBxNld2dXlOY01OMFM5TjYyUWJ3bEJSS2wyWjZGdnhKNlM1RXNCdXZHbEh0OGkzT0JmSi1XZ0ZMeEFsbHA?oc=5",
+      "date": "2026-12-08T19:59:49+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T19:14:40.831860+08:00"
+  "updatedAt": "2026-12-09T02:08:43.098976+08:00"
 }

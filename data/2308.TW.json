@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-08T00:00:00+08:00",
-  "close": 1075.0,
-  "change": -5.0,
-  "changePct": -0.463,
-  "volume": 15563722,
+  "date": "2026-12-07",
+  "dateTaipei": "2026-12-07T00:00:00+08:00",
+  "close": 1080.0,
+  "change": -120.0,
+  "changePct": -10.0,
+  "volume": 15488201,
   "bias": "中性",
-  "performance20": -15.69,
+  "performance20": -6.9,
   "volumeRatio": 0.79,
   "recommendation": {
-    "date": "2026-12-08",
+    "date": "2026-12-07",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1116.5,
+        "price": 1126.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7933
+    "volumeRatio": 0.7884
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -15.69%。",
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.90%。",
     "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
-    "RSI(14) 為 41.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "RSI(14) 為 41.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,15 +1168,6 @@
       "ma5": 1161.0,
       "ma20": 1126.5,
       "ma60": 1482.1667
-    },
-    {
-      "date": "2026-12-08",
-      "close": 1075.0,
-      "volume": 15563722,
-      "rsi": 41.31,
-      "ma5": 1143.0,
-      "ma20": 1116.5,
-      "ma60": 1470.1667
     }
   ],
   "news": [
@@ -1191,11 +1182,6 @@
       "date": "2026-12-08T19:01:19+08:00"
     },
     {
-      "title": "資料中心鬧缺電引爆基建潮！00935避開單壓風險布局聯發科、台達電衝出佳績| 存股族愛ETF | 股市 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vZ2VuUjBVRnowQ3ZRR2JIXzB4bVNwdGN4NkNFY1lvejlvalZfbnRKZkVTNHlpbFNOdnNtTFQtOGFOVy02aWJ3bmFocHE4RXVHMTRZ?oc=5",
-      "date": "2026-12-08T18:16:54+08:00"
-    },
-    {
       "title": "2308 台達電- 760億是關鍵！ - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56X0l0Zm9fYlNuWjhYUmxEUnhJOXdxVElvZ2lKLTVuYnpJRmlQcXBWNUhUaDMyX080SDE1Qng4ZTBjYXZvOFJkbzgyaUpzbXdvU0kyNmliaUw?oc=5",
       "date": "2026-12-08T17:44:05+08:00"
@@ -1204,7 +1190,12 @@
       "title": "12/8 00403A 台達電減到剩200張 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQSHFINkZCM2hfa0E3VVhueVRsVXFzNE5fRV83WEdJd1ZYM0V3UTYwa2RxQWhEUWo3dFZ3VlZZWE0xVUlOMlZ4cmdZT3dXN0NFaUstZkN6QU0?oc=5",
       "date": "2026-12-08T17:14:45+08:00"
+    },
+    {
+      "title": "【即時新聞】台達電Q4財測達2267億，單月營收拼760億新高！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRTNELXJPekkxaTVGbDNPS2x2eDQxQXlrN1A3ZnF3dFp4UmVuUEVobmVrM19heEZYMFo5YmE4ZExCalgyYllLV0luSnhuLU1UTDdxU1Y2bDRHWnZRZjE4eEVScVJqYUFqb2pycVBlUjBhOUZVZUpvZjhXcmRyZDdBTFI0WnU0T2ctdGxrX3NvOEc?oc=5",
+      "date": "2026-12-08T14:55:37+08:00"
     }
   ],
-  "updatedAt": "2026-12-08T19:14:41.684284+08:00"
+  "updatedAt": "2026-12-09T02:08:44.259609+08:00"
 }
