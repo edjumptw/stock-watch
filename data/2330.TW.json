@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-08T00:00:00+08:00",
-  "close": 2130.0,
+  "date": "2026-12-09",
+  "dateTaipei": "2026-12-09T00:00:00+08:00",
+  "close": 2120.0,
   "change": -10.0,
-  "changePct": -0.4673,
-  "volume": 36599794,
-  "bias": "中性",
-  "performance20": -6.78,
-  "volumeRatio": 0.88,
+  "changePct": -0.4695,
+  "volume": 26171302,
+  "bias": "偏弱",
+  "performance20": -11.48,
+  "volumeRatio": 0.63,
   "recommendation": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2209.75,
+        "price": 2196.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2350.75,
+        "price": 2345.25,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.8825
+    "volumeRatio": 0.6292
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.78%。",
-    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
-    "RSI(14) 為 41.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -11.48%。",
+    "本日成交量為前 20 日均量的 0.63 倍，量能較平淡。",
+    "RSI(14) 為 41.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 2231.0,
       "ma20": 2209.75,
       "ma60": 2350.75
+    },
+    {
+      "date": "2026-12-09",
+      "close": 2120.0,
+      "volume": 26171302,
+      "rsi": 41.01,
+      "ma5": 2193.0,
+      "ma20": 2196.0,
+      "ma60": 2345.25
     }
   ],
   "news": [
     {
-      "title": "看好每股淨值102元！不只加碼台積電 杜金龍61.2元低接台塑四寶「這檔」 持股水位衝98％：再跌我就要跪了 - 旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iN0lJZm9UNk1FNVN4aVRKM1RXZTVRTmpPbEplTk5qLXZZRktHV0pHdWpkUEkxUktIWTUwQTNndXBTTlQ4cGtJT3dVT2pOMnc4QnlJeTBaOWRhU05TNHhVRkw2X2hwQjNMZnc?oc=5",
-      "date": "2026-12-09T07:00:09+08:00"
+      "title": "台積電頻頻海外設廠還能有競爭優勢？經長龔明鑫：目前優勢無止盡| 財經焦點 - 太報 TaiSounds",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zVGtCMjN0cDROZ1k3UUgtMlA5S1RiQnc5OU1IOUoydTNYTGR4VE1WVjJRMjdwdUdhc3BCQ09EbUk3cXNyX3hUTWlDNzU4Nkd3Q2Z6a2M3M1d1Ti1r?oc=5",
+      "date": "2026-12-09T14:03:13+08:00"
     },
     {
-      "title": "台積電ADR跌0.93% 聯電ADR收紅 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTgxLV9aUUcyLUJ5aVoxTFlYbmxKZnE1QWtsMDFvOVpLUUY5V1JGa2gxWVoyUG9CNG4xVEdST0VRa05jcENUYVJZWFBTczZUQnh2YldKYWx0OFdXQzI4S3Y2aXpISjNMcjJvNXRjUFo2TVBOci1nU1VyTXVsV3Z3T3J2Q2s3WFJkVnBPZlNOQl9jVlBLZjY4MGxYRTAwcGwzN25TeHZ1Q3JnbHNTYXItYjZQT0VqV1cxSW94MmlWWnljQQ?oc=5",
-      "date": "2026-12-09T07:00:00+08:00"
+      "title": "台積電明除息 今為領息最後上車日 成交金額破520億元 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KODJkZUV2UG9qbHhnS1JtcUZYWl80WE5MdGJxWWd3QS1EbmcxVUhhekdYMDZJckJtZjlTN3hKM0RrN3VMcm4zQ0lqcC1RUUxMSGRpVXdlVmw?oc=5",
+      "date": "2026-12-09T14:02:10+08:00"
     },
     {
-      "title": "Fed公布利率決策前夕 美股多收高！台積電ADR挫近1% - 太報 TaiSounds",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZb0hQcENKUGJvTGlEOVhJcnpiTGllMEJSbUxjVkY2WURXa0ZrR2wzVUladFY4aHJ4R1NRT1EwaXlaOWstV0RXTkpGVnZqaGxRWlpMMWpxMVk3dG1E?oc=5",
-      "date": "2026-12-09T06:59:56+08:00"
+      "title": "台股收盤／台積電下挫10元！台股跌343點 網通、資安這幾檔硬扛 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQS09CVjh1S3RQd1Zwb0hoTWNKWnpxZmhELVNSbHpjbjZ6bDhab2JSSkppbGZ6RzBlMUlta05sM082ZWFyNjBKTFh3d0VtYmlSenRRN3VSZ0JZNWhIejNBckJySW5JRHhOWnk0VEJMQWZVNjNUc1JJdmNucTBwU21NeTBmazlVM00yemlpV3JJa01tQ0VSZ2t6cl8zRldYa25sdzNNOTJBekJlQS1MekhITGJYWTdJMm54aFRjV2NYWjlvQ0dYY3NMVU9TSlZUeVFuTC1rWmJaVkNhOGgtUVZNYnZTNWhJdGNZd2ltLTJjUTdrbUpmRy01Q0FCUDM2QVk0ZkF4VFE3U2h0VFVMUDROaVZqTVpHeU15cWU3UUdkT0xjV0QzcF80VjJhSFBBMFFvd2JHUW5SYlljaVlmQ1FTOGIxRjBlMFIwSHlvZVBSeFhWQVFuRjhkYi1TWnlYODdRYlgyMjI2eTlPM0ZITWNCZ3Z3bw?oc=5",
+      "date": "2026-12-09T14:00:20+08:00"
     },
     {
-      "title": "跌不停！費半、輝達及台積電ADR再收黑 台指期夜盤跌101點 - 知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LRzNfODhWRE42bGN1bUtNenBIaFhnQUtNOE9LN1g4cjBKWmp5bm5uSDNHbVQybE9VME5CSm5WQ0xBUjFlLTVTckJCS19ZR1pvT0otb05leThORlh5QXRUdnVRcXN6Ui1tbGg4N0tQOA?oc=5",
-      "date": "2026-12-09T06:47:00+08:00"
+      "title": "【即時新聞】台積電除息7元前夕買盤觀望，盤中回測2100元支撐 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFBOZDF1a3IwWGpnODh4U2JTTGVJUzM1NTJxMHB6akhseWlBeFNiendTTzdpUThLYzNCMnpnclpVMVg4ZjF2bGUzaEtxQ0lTZWlUaEN6a0NxN2dLTF9YY1h2dm80VDg4ZWtRTTNvMmtTTjB5bEFrUWMzYkVkYWpRQmh5YUdFM1Y3Y3BIaHY0Qjg?oc=5",
+      "date": "2026-12-09T13:54:07+08:00"
     },
     {
-      "title": "美股道瓊漲318點 台積電ADR跌近1% - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV1V5VGs1eFhxeFEwdTJMejM3dW1kYVRuS0hRMHQzLUV5Q0wxSmtOVVU4T19DSlhUcUNKaGZINTgtT29FVFJlOXVKbmRjZ1VvRnVlcDg4dXgtdHMtV19OWFVIeGcycW03RG9ENmlJV1RQaU5nMU1tc0NRWlF4Q19YRnJLdFZzQUpjRkRzN0pJUWdWc3AyUnBydEdZbXpRTEppRjdRdGQ1cC0xYndjTDBZU19abEhsMGF1ZllxNVdCTmowVDV3VG5zY0hnbTBrZkdVcnB5ZkFnZFhLZ2lvcVpvYTRB?oc=5",
-      "date": "2026-12-09T06:40:32+08:00"
+      "title": "今日台股》未見資金卡位除息行情！台積電下跌10元 台股終場下跌343點 - 卡優新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJTVBNcGttYUY4YUxNTjk4WkZYQWd6VW9tTXVRdHZic1h0VTduNGxxdmFqTWVERS0xQU54amEzajJKVjhweGFaY1cyOWhoZGJLUWU4WFFJQmxfWmtf?oc=5",
+      "date": "2026-12-09T13:51:46+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T07:37:55.649122+08:00"
+  "updatedAt": "2026-12-09T14:11:00.970669+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-08T00:00:00+08:00",
-  "close": 358.0,
-  "change": -2.5,
-  "changePct": -0.6935,
-  "volume": 38570370,
+  "date": "2026-12-09",
+  "dateTaipei": "2026-12-09T00:00:00+08:00",
+  "close": 356.0,
+  "change": -2.0,
+  "changePct": -0.5587,
+  "volume": 25017046,
   "bias": "中性",
-  "performance20": -14.05,
-  "volumeRatio": 0.84,
+  "performance20": -16.14,
+  "volumeRatio": 0.56,
   "recommendation": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 361.375,
+        "price": 357.95,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 424.5,
+        "price": 411.0,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8421
+    "volumeRatio": 0.5587
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -14.05%。",
-    "本日成交量為前 20 日均量的 0.84 倍，量能接近平常。",
-    "RSI(14) 為 42.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -16.14%。",
+    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
+    "RSI(14) 為 42.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 375.2,
       "ma20": 361.375,
       "ma60": 481.8833
+    },
+    {
+      "date": "2026-12-09",
+      "close": 356.0,
+      "volume": 25017046,
+      "rsi": 42.53,
+      "ma5": 371.6,
+      "ma20": 357.95,
+      "ma60": 478.2833
     }
   ],
   "news": [
     {
+      "title": "連3跌10%還沒止血！被動元件「這檔」11月營收登頂也失靈 禾伸堂挫4%、聚鼎重摔逾6% - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2LUJKcVA1UUFwcHR1YUhqeTNjaGNjTThZS0JObFNldHZTVE9BSzVUaXRSRE9kVzVGNDB3ZlpHc29IY0lwakRwTm1ucw?oc=5",
+      "date": "2026-12-09T11:40:00+08:00"
+    },
+    {
+      "title": "山頂全冤魂！國巨營收180億再創新高…3大投顧齊喊買「目標價最高812元」 散戶卻怕爆：12月股東發聖誕樹 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xWm0wQ0taSjQ0cTRET01LN1I0enFOclctdl9xSnROelFzV0d4bjNOcklvUE1oTldWRm5fMjZFY29vN0ZOZG9iMFNHckQwX29mcHplQjM2OFZPQ3hncHluckMxVHpjM3ZPZFE?oc=5",
+      "date": "2026-12-09T11:12:57+08:00"
+    },
+    {
+      "title": "綠油油一片太窒息！被動元件族群遭血洗 全靠「老大哥」一肩扛住士氣 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IWGtuR3pHd2pJd0JQSDJIV3MtVjRYOXc0VmVzaDdXYng1R3ZNanRDZzFsQmlrUDFHTjJ2RTdndzZ1U0pCZ3RmYW1oYw?oc=5",
+      "date": "2026-12-09T10:59:56+08:00"
+    },
+    {
+      "title": "《鋒燦晶算師》網友哭爆跟網紅買股慘賠510萬！謝文恩「檢傷分類」點名欣興、國巨：關鍵價位破了快逃！ - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOWjlBczdGTGs4Vlhod1hDYUd3Zk1pSEg0Z3JST1FlLUIxQVYwRTdxci1NdEJ5dXc5eTdrWWMwX1k1b1ZGOWk3RW9iU2l6S2J0TktBd1gtZGo3SFBSZ0VIMncxMGZHWTFXYUNwbnpFc081NDR2ZndtWlloNm9keHk1VDY0TTdvLW45SmJYRFpwanlzUTY2czlRdzVrQzZkLXpjMTlscmtpRVJ6ZjhRQ1NtTDRSZ2JRaTVSb2N1amxEcjV0QjZjckpkZ3RVSU1MczQwWFJocXhoa1RHVU8zOXpCbnM5S1dPZjFudnlpNnpxUS1DYVdvMFJveGlTaGVvYkFDcnFscTZYTnV5WXVZQzhpOVcwdlh5R08ya29sUEloeE8xQnk3X1NxbEhPWC1ibzBwQjlicnZlSUc4UUZqR2tTa013bWZKd0dPeUQtb1lteDlCMGFkSjlCeEt2Z3k0UHZsMWppWjdOdVA4WTM0YkVkemt6anNGenJucllJNTU3dk1nMG5CcXkzcFVROE5XUUpZUWZiZXhQR1I1QXRNU2hNel9hSm44eXdjVEhfRXJKSU03NVpt?oc=5",
+      "date": "2026-12-09T09:52:30+08:00"
+    },
+    {
       "title": "國巨1220元→358元、台達電也崩62％！同樣套牢命運大不同 蔡明翰看「AI純不純」：它反彈減碼、另1檔明年EPS估60元有撐 - 旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EMV9GLWpMZ3F0TDNvQXZJLWVyVVhNaEVZMjNRNm1kRDRoVTU3UFhXUUZMX05tLTd3eWlfN2Q0bmpvYWZvanNKOGtoMmlfWnJ3VmhwYVU3OEoxWC1XbE1vNExyZnh1TUVkMWc?oc=5",
       "date": "2026-12-09T05:39:21+08:00"
-    },
-    {
-      "title": "淡季不淡！MLCC家族營收火- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtdGpGb2x1aUZZZV9OMVhYSEN1YWNOM0Z2OEtxMUtMOFhRMC02dUNCaGZQMFZnYk43YmpiaDJjYjBweEJMRXdOUmFnUHNRUlNJaVdybXdPZVV6WXQ5YUhB?oc=5",
-      "date": "2026-12-09T03:00:00+08:00"
-    },
-    {
-      "title": "國巨11月營收月增2.5% 寫單月新紀錄 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QUFp3V014MEJwTUN1LUwycWJOZzc3WHJDUGVPalotTDRGWHQ5SXhLZFlmQ0MwM0ZyRXVkMFFybUNzcHR4SkNLR05PeS0?oc=5",
-      "date": "2026-12-09T01:25:26+08:00"
-    },
-    {
-      "title": "6706 惠特- AI 打破傳統淡季魔咒！國巨 11 月營收衝破180 億元改寫新高紀錄- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yaXdNa1p4TFhHZkNxUU0wN21pQ2VMdWJTN3dxMWp3YkgxOXVIZmJSalpkZEtkOWtNaERiWlF2YXBZV1BtamNZbV9WU0p4TktzbnN4VWUtZUM?oc=5",
-      "date": "2026-12-08T22:44:02+08:00"
-    },
-    {
-      "title": "哲哲曝「最壞時期已過」：點名這3檔抱緊 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1OUJyX0RQRkhFX2I0NkJseDBBOHNfVFdpbllwcWZ0aDhDbHJoSnQ3Qlc4NTV5ZHhJM2VTZjhVd285dlhFa1RrNzFlemx5UWFzQkoxV3ZGWm5ScWpS?oc=5",
-      "date": "2026-12-08T22:40:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T06:20:57.743603+08:00"
+  "updatedAt": "2026-12-09T14:10:59.745671+08:00"
 }

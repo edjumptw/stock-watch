@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-08T00:00:00+08:00",
-  "close": 538.0,
-  "change": -4.0,
-  "changePct": -0.738,
-  "volume": 16337822,
+  "date": "2026-12-09",
+  "dateTaipei": "2026-12-09T00:00:00+08:00",
+  "close": 527.0,
+  "change": -11.0,
+  "changePct": -2.0446,
+  "volume": 10872153,
   "bias": "中性",
-  "performance20": -11.07,
-  "volumeRatio": 0.65,
+  "performance20": -14.59,
+  "volumeRatio": 0.45,
   "recommendation": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 542.5,
+        "price": 538.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 617.0,
+        "price": 598.0,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6499
+    "volumeRatio": 0.4472
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -11.07%。",
-    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
-    "RSI(14) 為 45.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -14.59%。",
+    "本日成交量為前 20 日均量的 0.45 倍，量能較平淡。",
+    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 562.2,
       "ma20": 542.5,
       "ma60": 624.9333
+    },
+    {
+      "date": "2026-12-09",
+      "close": 527.0,
+      "volume": 10872153,
+      "rsi": 44.04,
+      "ma5": 554.8,
+      "ma20": 538.0,
+      "ma60": 622.8833
     }
   ],
   "news": [
+    {
+      "title": "個股：日月光投控(3711)獨家失效分析技術獲BGA驗證，將延伸至FOCoS - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONmZWcHNERVNYTjhGYzQxOWtScVlDMmZ3S29oal92TWZKOUF6ZDFSY2NLV2h0aVc3T3YzYmxPNFRXY1pWYjNKSERRbVNsWkFNb204Y3d0NU9sTlJrSDJpQXBqNG5sMkhDYUxRVU51MFhiTF9GVkZWVXQtV1RiWEgzcS1HX2NTeWZy?oc=5",
+      "date": "2026-12-09T10:58:00+08:00"
+    },
+    {
+      "title": "個股：半導體供應鏈核心業者擴產不停歇，日月光投控再買加州聖荷西建物 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTRDWHJrQ09PaE5mTWdQdjVWT19lVmtmOHF2S2dnS19WQ2E0MzlWcWdQWTNyYVRyMDBhczhXTUxhSjlZYTRFSnZEdk5UbnEwdi13c1BlTWVES0VMa0hxMFpPX01QX0Q2ZGx0MXZHbUVFZ3phRWp0ZDRWRVpIQXBoRGozcUJ2VEl0?oc=5",
+      "date": "2026-12-09T08:23:00+08:00"
+    },
+    {
+      "title": "日月光投控ADR週二收32.07美元，跌0.09美元或0.28%，折合台幣每股約528.81元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEZndXlnSmlITDBKMXRJT3lnNWpuYXJNVXRaREFjU0ZUQ1R4UlNhZHM0Yy1mZVZLdmFyek5OXzVweXRIWVdrT1hZTUFIanVRRXVtNFV6Q3oyRHJLel85anZZcHNmbVlpTFlzUW1laGY2WlVPcXV2WG9tQ21FYWZUbzhJeDN0T2RL?oc=5",
+      "date": "2026-12-09T08:15:00+08:00"
+    },
     {
       "title": "台積電ADR跌0.93% 聯電ADR收紅 - 蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Rd1RoWG9LVHpfUmk0VnFyekl3ZVNwRGJtd2hfQlV2SU44d3pWcTcwZTdQc2FJa3p6eXZLWFFkdXZhVFdzWk80SlFWek1pNEp6eUE?oc=5",
       "date": "2026-12-09T07:00:00+08:00"
     },
     {
-      "title": "日月光搶地擴產1／全力搶賺AI紅利 張虔生親督軍極速擴廠神推手 | 鏡週刊 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIU0ozekRhRkZfdzdWbERSZGhIanBVUmZyYl9HT3h4eXRZT0VuWlJGLXI0aFdvekFEZVp2ME5FSkJOWEcxV2hKOElmaFp4TFBHemhWNkN3?oc=5",
-      "date": "2026-12-09T06:39:18+08:00"
-    },
-    {
-      "title": "3711 日月光投控- 【日月光投控(3711)盤後解析】外資調節與投信逆勢承接日... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50YV9Nb211VlFmSV9KRFE4blRwaHNZOWtfZEFwbW5GTDBNb1piYm9FMGkxY0hzbjVlOWpUMlRubjlUa3VBa2pUN3BtT0lxb2lnZ2JPOVR5SmI?oc=5",
-      "date": "2026-12-08T21:18:02+08:00"
-    },
-    {
-      "title": "日月光投控：台灣福雷電子取得高雄仁武產業園區土地使用權資產，預計約6.52億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHJHMVQ5MVByQzRzTmdlN0RyMmJ6ampORFhNZERyR0lfeXJ6ekNKNGcwMmFaNW1hV2VTYWx1dEVtZFh6b0lEWUNtME1tc3ZEQzFpSDNET0lZbnRiOURUTlhJZi1EdVVjZV94cnRlYkpFYkV1dHFPSGpVUGpRODZWWU9wbDRiLUpwdGtvYXI5Y1BUZw?oc=5",
-      "date": "2026-12-08T20:08:25+08:00"
-    },
-    {
-      "title": "日月光投控：日月光半導體製造11/4~12/8向帆宣取得廠務工程，計約4.61億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSDlIYUlhdFV6MWtPZGdUY1Y0ZDNKelJucmFzWmNyRFZvRjgybFlQTU5qM0dYWFg1b1BsSy1Fa0UyOGJqaDlqVHdpc1Z1ekFjbUtsb2lvb0ZSVUZNMHVXUUk0TE5nQ0RpajdDMW8waTc4YVNHZlJJek1nS3hDZjhTVjdwX0hTR0JSQ2g1MjZSZGNuUQ?oc=5",
-      "date": "2026-12-08T20:03:51+08:00"
+      "title": "日月光搶地擴產1／全力搶賺AI紅利張虔生親督軍極速擴廠神推手| 鏡週刊 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvbl9OUVMxa2JZS3dWajIxS01nSEZjaFZKR3JFdlljZ2NnclRaajVDVVZxaXNucXU3T0dGUV8yYndoYkI1Nkk2ZnVOZHgyeTRyNGFhc2pwcmUydjB6Q3FTLW9hN3J4THdqcm1zR2RQZkdkSlFw?oc=5",
+      "date": "2026-12-09T06:47:31+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T07:37:56.910618+08:00"
+  "updatedAt": "2026-12-09T14:11:02.234242+08:00"
 }

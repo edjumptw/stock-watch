@@ -9,7 +9,7 @@
   "close": 129.86000061035156,
   "change": -1.01,
   "changePct": -0.7718,
-  "volume": 229869305,
+  "volume": 230735700,
   "bias": "偏弱",
   "performance20": -27.32,
   "volumeRatio": 0.59,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5912
+    "volumeRatio": 0.5934
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -27.32%。",
@@ -1698,12 +1698,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 130.69,
+      "open": 130.77,
       "high": 132.93,
       "low": 128.75,
       "date": "2026-12-08",
       "close": 129.86,
-      "volume": 229869305,
+      "volume": 230735700,
       "rsi": 31.47,
       "ma5": 140.366,
       "ma20": 151.85,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
-      "title": "美司法部起訴中國商人涉非法轉運Nvidia伺服器至中國 總值逾25 億美元 - 巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOak8xaHE3aFQ2czB6YVZlaUl2V1o1aTBIemtsT2YwNDR5aFJaV0pCZFc5b01IeTZSU1NYZUdEdXVLNDZQSndRUktjSFNxcllfTm5nZi1rOEk0NG5tT0U0M1hCanpRYlAzVGQzTGNoNVFEVmZYQ2hlcEI5OG5PUmp1Q3pheWlEb24xblh3dmtnX21YbWdILUhEaWo1cThxM0N5RFB1S0RkTjN5T3lhaXlwZFFfall2b09IbDcwOEhoMGhnYnliMnR4czRJaXlpaDNLVjE3QnhwbXhGdTF5bTh1dDhvQlctYVE3V1N0cWFoT1gyTUlhNHFHNmlTWGlJbG9HN1dndXJOTU5OLW8xT01obGhYLVpaUVNIUUJrNE5QMndNMFkzV2xxQ09DNW5SazJITkxlTktOZG5tYmhZdFJQMW1ENGlHOU5iQUdPQU54Z1k0aW9BMEtBZm5XSTgxbEZTWlk1bVM3WEpVUQ?oc=5",
-      "date": "2026-12-09T07:35:41+08:00"
+      "title": "Nvidia修補量子運算開發平臺CUDA-Quantum重大指令注入漏洞 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2QXAzd1l2d3NmcDNuTHQ0S1ZlWmhxbnBmYjNkaFl1Y0lOc1RfYUdPRl92bEZFSU1zZjBvcEVWRVN4blREckQtYlJndlFXdw?oc=5",
+      "date": "2026-12-09T13:12:33+08:00"
     },
     {
-      "title": "NVIDIA, OpenAI, Microsoft, and Notion Form \"Interoperable Context\" Working Group to Advance Four AI Agent Standards - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZcTNSSDg3cFZKclhRZkdrMzNMcHVfMlEzWVp5R3NPY294aUJoNlI4b1h0NnRFdHN2WWltbFpZMUV6STRhSE5EVFZvbF94d0s3QWFGZHBCOUY5VWF4TEgtVkFBOVlvMWRnV2dQTExOM0xIalItX0lUTlZR?oc=5",
-      "date": "2026-12-09T06:57:27+08:00"
+      "title": "輝達風暴燒向台廠！ 緊盯供應鏈簽證 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fVEhMd1ZmN2JnTFYyQnk2R0pTQ2l6YXZOVFd4emxxZzZxU0xRRUp3bjBEYkRtS0laVXVQcnJ2WTRySk56ZzlwRnhjZDl0NjBINHfSAVBBVV95cUxORHVzeTNUby1WYkZZUm4tLUhJNDdEdnY4REQzanJuSGxCWjQxQ2dZRVZXeEw0NVlvejdTLXpULTlQMm84eWk5aUdWOE9LMkFEcg?oc=5",
+      "date": "2026-12-09T13:11:00+08:00"
     },
     {
-      "title": "【英偉達間諜風波】美起訴中國企業高層涉走私25億美元Nvidia芯片 Megaspeed前高層黃樂傳聯繫國安部 - 香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTktR3prWFE3S0hYbTZxOGc4cTZSbkhHanB0ZWVHT01UOTcwVm5XR2tYMzZxckNQWkptM0tIc2ludjhqbWtabGdHeEFEbkZieTM2TzY5ZVN6emc3UDRzTmkxOHhrUWl1TUx3QmYxTW5BcDdfbFhEVmZjcGtHM1ZhTDJaYmZNcjdnb1VpdVdpUlZuYkQybDhRV1NpbFVnR3dHX05FR0wzNnY5SDA3UzlXQQ?oc=5",
-      "date": "2026-12-09T06:50:04+08:00"
+      "title": "黃仁勳「魔王關」來了！川普力挺回鍋 會計師PwC陷兩難 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EWDh4Rm14UVlBaG9kamRSOW9IV2pzaHR4bVBJOVN2NFdSd0JRUzlBZE1xYnYteFktVFBjb1dLRXBzN09XdE8yTzRTNWJ3ZGRnWGfSAVBBVV95cUxNZlNWUndWc1hLU0tndHQxMjZTbVhBaXIxRXR5d1lpbEV2cndVMjZGUUwyZ1VVRHV6Z2syemdfdXB4VkNDQWxBazdKLVJqTnd6Uw?oc=5",
+      "date": "2026-12-09T12:58:00+08:00"
     },
     {
-      "title": "搶先 NVIDIA 一步！Intel 發表首款「Super」顯卡 Arc Pro B65 Super，鎖定本地端 AI 算力戰場 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOVAxdFVFSFBSYUpSaHhKUXBQcUZxUEN5azVsT2Jic1hyN3hkZnBSY2dUb3pBTWVnYl9jUzFyZU0tSHR3ZGgyZUZBajV2M2plUUZFYk10NjVvZ09GSGhqOWJTNUg3bHZOTHIxWDlROUVJemNMdGFDZWVabHBMM0p0S3J2Y1JHVWFaVS0xa1ZKTmRLRDE3X2NCWkZfNVR6QXkzTTBDVXJBemk0aS1DcmZnaDJ2bnVUaGg1bnpZ?oc=5",
-      "date": "2026-12-09T06:33:46+08:00"
+      "title": "Nvidia財報今迎補交大限 1機構恐決定黃仁勳去留 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05Z2ZxNHA3NVdPbEpZbWdseDRCRFVBaF9La01TZE5CbHczcmtDU0NkS0ZKRjRwR25yN0RvTDRsTU5LRTR0T0hWV2llbVYyUWpPUWtJRVZKUkpsS09GMmlSSERn0gFnQVVfeXFMTnFSSjNlTlZ6bXgtLWZhQVhmbm9XcTIxSE5LTUtLSzFXYzdoU1lJVVhaclVIZHV5eHBUb3A5NHB3dS1WODNzNTI2UWtmaHRCMXgzOGRiVk5BcDVWeXJpbGRLUjdwRU14MA?oc=5",
+      "date": "2026-12-09T12:55:06+08:00"
     },
     {
-      "title": "Nvidia晶片流向中國再受關注 美起訴涉案中國商人 - SBS",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVI0QTdreUhNQUdmX2plZk1DU0FMV1ZYMjgyRm1XOW9QSU9MVWZ4WkdDMklmcnNKa0JiX3BkTWlONFRkdVhONllabXFfc2lSYmhERmtoTWlraEU0OXJCMTU3QXAxSGVJYlZzY2hWQl9CUXBLUEExZnRDbzFlRWZjcjdmWFBWeE5XWnNMeXVkekZsNDdKeWwtS0tMV3pNSDdTNEJhTTZrVDhtemlqaWdNWVB5UTNNSU4w?oc=5",
-      "date": "2026-12-09T06:31:27+08:00"
+      "title": "亞洲股市遭Nvidia疑雲與Fed利率前夕夾擊 晶片股重挫、美元走強市場謹慎 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSnBZdkFQeGV3Tjk0Q3E4MXpYTFo5UkpJOFVkQzNNM0gwNmRQYnpKWnpwbEZDSDJ0dWgxc1A4X1BiWDhxQ0VCT2N6SFRxMDUzYmRYTk5waUdSTFFES2tMTEV5SWFsYWhMTDE5U1ZlaWJka2F0dFZEZm1NY2ZIYkJlbXFBNTl4c2RLMmpaVnhR?oc=5",
+      "date": "2026-12-09T12:37:19+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T07:37:57.847154+08:00"
+  "updatedAt": "2026-12-09T14:11:02.730141+08:00"
 }
