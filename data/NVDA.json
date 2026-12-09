@@ -9,10 +9,10 @@
   "close": 132.82000732421875,
   "change": 2.96,
   "changePct": 2.2794,
-  "volume": 234625875,
+  "volume": 258616084,
   "bias": "偏弱",
   "performance20": -21.36,
-  "volumeRatio": 0.62,
+  "volumeRatio": 0.69,
   "recommendation": {
     "date": "2026-12-09",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6218
+    "volumeRatio": 0.6854
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -21.36%。",
-    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.69 倍，量能較平淡。",
     "RSI(14) 為 33.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1703,7 +1703,7 @@
       "low": 128.76,
       "date": "2026-12-09",
       "close": 132.82,
-      "volume": 234625875,
+      "volume": 258616084,
       "rsi": 33.72,
       "ma5": 136.586,
       "ma20": 150.0465,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
-      "title": "魯比歐：願赴國會作證 談Nvidia晶片銷中 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43RTVmcERFYTJ5UHp0UGtlZlFaeDJxWHRveUpTR3dsbndzNGtPUGlXaS1TSmM0bTRtVlVLZ3JfUEFiMWVkMXVYWTVFMWxCWDM3N3VtODBjLU5CRGNLODNGdnZR0gFnQVVfeXFMTU8yamV5X3gtMkRFUWdhZ3V3Ql9pYTVJbUptdXdUbS14ZVNPcENNTTY4WG1jZFRCSDktaV9rVVFoUnRPT1NiQnRpYV96YTBaclR0N2F3V1AzamxZdG4xOW1ING4tdnhXWQ?oc=5",
-      "date": "2026-12-10T05:14:55+08:00"
+      "title": "Nvidia Sees Potential Fines Over Taiwan Deliveries - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaWRXLWJuQkdEenBWM0JwMi0xNVlJVnRKQk5jQlNrT01RdmtFN2VDU3R0X2d0N2lkYzRkZWF1TXdWS09EdU5YS0lucUlOZVByakRYc1lXTTBYNHpkMkVmR1pnemcyUlIzcy1WcHNyTnNBUGdOa1g5VGVYdDhvV2R3RzBCS1hubG9KY04wdU9BaEt0VnBiSmM3dw?oc=5",
+      "date": "2026-12-10T06:26:49+08:00"
     },
     {
-      "title": "美司法部擴大25億美元NVIDIA伺服器走私案起訴範圍，追加起訴疑似中國飛彈零組件集團董座 - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNcWptejBOM09VYjdCRl9HRTVJcTBlUzJhTVllb2ppeEpCR09mNnkzdTBBbUFqY2pqOVZTQi1Vd1FNUDBwbWR6b3c2R2N2YzhKTU5zQzRIRWZRUzBlOWtsZHo1MDJTbDBfYUJRYmpCemhhd3M?oc=5",
-      "date": "2026-12-10T05:03:11+08:00"
+      "title": "輝達壓線補交財報，財務數字不變，坦承內部控制存在重大缺失 - 鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZ3pxY2RoMnZ4MWc4TnZCa1pvZ2ZWQmZjaFlZd1N1VC10OWcxMFRpX0tKdVBsaFR4Q2tpTTBncG1hc0FxTWtjVDQ1UDlvYi1aT2h2T2d3?oc=5",
+      "date": "2026-12-10T06:05:57+08:00"
     },
     {
-      "title": "美控華商轉運Nvidia技術 指為Megaspeed違法採購 - 20261210 - 國際 - 明報新聞網",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWjN2VENJYTh4SEFOTXhvak1Jbi1FMjdKWnEzWXh2bThFRHZENHd1MmcyTWd5OWRHU3dZT3JPY241bjZDWmVNMVdDNlJHdzJ5Vnpma0I0YWlaQWl1WS1nWGxKYmhxUlN5bEstbzR3SmxvQTRTUGdGckI0blVQSmJ4OXV3d3RNUzcxeDhXOE92bE9tMVRxU0hSQ2ItVXJUU3I3b29oVUktUGMtRlBfSW9mc01QcmJzWE1CY2RyN2lfdkljMnpQZzRnVWF3VmppTTVQMjh3c2NlZG5jS0FCSEFTVnlOQnpoZmZoWVpBVXNTSWMycXduNmNTMU9uUnQ3SDVpVmdaMVZZdFRDY0NZdkEzLTEyMnlmbkpMQWNKZ1V5TkRFT0swa0FQUzdHRkZRb1hveXNxd2FEMU5HbDdOdVVMR0oxQlp2RG1DY3hUZg?oc=5",
-      "date": "2026-12-10T04:26:15+08:00"
+      "title": "團隊熬夜趕工外媒：輝達財報台灣時間周四早上6點半前公布| 全球財經| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QaTBQczdIYVF1S3RjRUJQOEVqLXktazBSVVZER2ZFZm9fajhNa2p0OTdzLU13R2pnZDRTTWlGcGVTWkZlREUxVThaYldVdGox?oc=5",
+      "date": "2026-12-10T06:00:34+08:00"
     },
     {
-      "title": "AI晶片帝國震盪：Fed緊縮、華府圍攻下的Nvidia與Broadcom命運分岔路 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjVrRzJhbGQ4cTFjWUpnMTJxRlBpeGl2WHcwNi1OektiZnNhSVdfVDI4WkRld0hOYzBlWm5wRWdyMlJ5VlBZYm5XaEVUN19IckhTMW9nWk1VdHU1d1pfVno2MVFVekQ3a1lEcWpfY0Q0blNWblJhZlFvUkVaWmxwRjRzT0U1aG5MaFVzM0JR?oc=5",
-      "date": "2026-12-10T04:00:43+08:00"
+      "title": "NVIDIA壓線交季報 黃仁勳年薪砍至1美元 獎金股票停發至2028年 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sc1VEMFNtTUJpeWpGZ3NMS1ZFUGZ2OTRXQWpqZkZfWFNCRXRDdFhkc3FnZm0xcTlOYlptMlJ1bVhfZHV5Z3BOaU1obllOZGZT?oc=5",
+      "date": "2026-12-10T05:59:25+08:00"
     },
     {
-      "title": "Nvidia Spokesperson: Majority of Co's Informa - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjlDaWZWMXRxODNqSXFpREhkS0RCX2wyaDRZY1dOcWd3dmVpNlNDbi1WOEd5WEIycjR5bF9Jd0J2ZjJad2VzZHpnTkxRSHhOVi10ZGFtZFBMQlloa1A4eDNnOW9XekZRMXU5RkhCZDRvbnBEYW95SGZXejlYWk5Hd2tnd216NDh2clp5cER4R1hUUHk4QUpkLWZoSEYzaE8wTkF5LWJxM1lPcmVkQU1mRl9R?oc=5",
-      "date": "2026-12-10T03:26:26+08:00"
+      "title": "輝達補交季報：台灣出貨涉一客戶恐遭重罰，SEC、司法部都在查 - 鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JNi1HOHVEZWU4RHBtXy1yQlVsbUVtcjhUdTBlWURCUWRpUG1KUW85Tm1oczVBM2ZrcG5TeWRvNFBMYlNvYXJiYUh3aVhSNnVheEdhbEZSQXc?oc=5",
+      "date": "2026-12-10T05:48:24+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T05:37:29.602141+08:00"
+  "updatedAt": "2026-12-10T06:28:56.993036+08:00"
 }

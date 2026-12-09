@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-08T00:00:00+08:00",
-  "close": 1075.0,
-  "change": -5.0,
-  "changePct": -0.463,
-  "volume": 15099700,
+  "date": "2026-12-09",
+  "dateTaipei": "2026-12-09T00:00:00+08:00",
+  "close": 1040.0,
+  "change": -35.0,
+  "changePct": -3.2558,
+  "volume": 10597092,
   "bias": "中性",
-  "performance20": -15.69,
-  "volumeRatio": 0.77,
+  "performance20": -19.69,
+  "volumeRatio": 0.54,
   "recommendation": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 1116.5,
+        "price": 1103.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 1295.0,
+        "price": 1240.0,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7697
+    "volumeRatio": 0.5404
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -15.69%。",
-    "本日成交量為前 20 日均量的 0.77 倍，量能較平淡。",
-    "RSI(14) 為 41.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -19.69%。",
+    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
+    "RSI(14) 為 39.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,18 +1168,32 @@
       "ma5": 1143.0,
       "ma20": 1116.5,
       "ma60": 1470.1667
+    },
+    {
+      "date": "2026-12-09",
+      "close": 1040.0,
+      "volume": 10597092,
+      "rsi": 39.4,
+      "ma5": 1126.0,
+      "ma20": 1103.75,
+      "ma60": 1459.5833
     }
   ],
   "news": [
     {
-      "title": "11月營收速報》台達電年增逾4成 寫歷史次高 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CdEhHcU5MR2YtLW9tOGhlcG1jNEVVU3FrMmJjM2VLT25hMW5MTm5HdVpmQmhubk5iUHBJSDRDcEw0ZEx1RXk4Yy1uVy1adl9CcV9uZm1Nemk?oc=5",
+      "title": "11月營收速報》台達電年增逾4成 寫歷史次高 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjWmlLRE9wRDNxdXBBWUU0eEYwZ1ZvcGFVMWhTaXJ5UmdwaFZiYk0wZ01fYzd4M0xoRXNncFVWMW5sMUVVb0c2Q3JFazBlN1o4TW05andR0gFbQVVfeXFMUFktTVR0YXJ2dFgtRnlXaE5OMklwTUpLZ1V3VjNlUk9ZcDdRTXpDemcwRU5oVDFZUUtNQzJqSHRmeVZNS2pkMGJwVXROd0hWcDhYeE1oZjI2VUY3Yw?oc=5",
       "date": "2026-12-10T05:30:00+08:00"
     },
     {
       "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56VjRxWldfMVNRbkFaYzJCMTRmSzRGZmthYi1jbXp3LU5hUVpKTDFleUhyOUZNT2p5MHJ5T1VVSTFWVnhSTWgwbWsxNDh5VGs?oc=5",
       "date": "2026-12-10T05:11:22+08:00"
+    },
+    {
+      "title": "台達電11月營收年增42%、寫歷史次高！光寶科月增近1成、創同期新高| 產經 - 非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ldEtkLTR5RFJxTy1ZVWNabVFLNFBTRVpDeHdUcG1RME1rT281SzFPQ096S3dRSzJQbngyaUNfWlRaa3FxZEZGMEZndmxlRC03dzRsMmQ4eGFfemt2dzNXbw?oc=5",
+      "date": "2026-12-10T04:45:14+08:00"
     },
     {
       "title": "AI 伺服器、液冷拉貨熱 台達電11月營收寫同期最佳 - 經濟日報",
@@ -1190,12 +1204,7 @@
       "title": "台達電11月營收719.59億元 寫同期新高、單月次高 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1veTdCTXhvSVRQa3NpZ1R2eXJDQWhiT1pza2U5VGtsbVZFaTRkOVRhV3hwSGE1TWl3Qlp4dEpVNmk3N244cHowcVpOQUZxU2s?oc=5",
       "date": "2026-12-09T20:19:04+08:00"
-    },
-    {
-      "title": "台達電11月營收創歷史次高 前3季液冷營收超2025全年 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0swa1RBeVU5RGlYMHU1RGV4c2hXQ1FUNHhGbXMzdVdfQVhfNm8tUUk5cG1Nb0FScUc3RlZmV1lrUE8zNGdvSmVfU2hWZmFSTW9adWpudW1CVUZ6VGQ4MjJRemNaWFpnRDJXS081dUs5MlBXZFJkMVRkQzNkaEFpdDFSQjBnc2RrdkpCYlVB?oc=5",
-      "date": "2026-12-09T19:57:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T05:37:26.766315+08:00"
+  "updatedAt": "2026-12-10T06:28:54.408923+08:00"
 }

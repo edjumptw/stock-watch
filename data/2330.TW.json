@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-08T00:00:00+08:00",
-  "close": 2130.0,
+  "date": "2026-12-09",
+  "dateTaipei": "2026-12-09T00:00:00+08:00",
+  "close": 2120.0,
   "change": -10.0,
-  "changePct": -0.4673,
-  "volume": 36599794,
-  "bias": "中性",
-  "performance20": -6.78,
-  "volumeRatio": 0.88,
+  "changePct": -0.4695,
+  "volume": 24644380,
+  "bias": "偏弱",
+  "performance20": -11.48,
+  "volumeRatio": 0.59,
   "recommendation": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2209.75,
+        "price": 2196.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2350.75,
+        "price": 2345.25,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.8825
+    "volumeRatio": 0.5925
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.78%。",
-    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
-    "RSI(14) 為 41.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -11.48%。",
+    "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
+    "RSI(14) 為 41.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1168,43 @@
       "ma5": 2231.0,
       "ma20": 2209.75,
       "ma60": 2350.75
+    },
+    {
+      "date": "2026-12-09",
+      "close": 2120.0,
+      "volume": 24644380,
+      "rsi": 41.01,
+      "ma5": 2193.0,
+      "ma20": 2196.0,
+      "ma60": 2345.25
     }
   ],
   "news": [
     {
-      "title": "張忠謀：台積電營運核心當然在台灣 AI不是泡沫且會領先人類 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jb1JwYkhvVFFYR0VxcEpSV25Pd19YQmFEbk54MmQwaHRFU2M1V1BoUWY5VllvNGE2VUg1ZHJUREU0QmNQeFJKZHlPdFlVTEliUHfSAVBBVV95cUxNSHI2TFdmanUxOWtYM1ZDVkgtOENlLUhmRVlBMko0M045NjkwV2dSVTdhNUhXS2pidTNmTW1aZzA2ZFVRd0JqZ2UwRHlhUGVnbQ?oc=5",
-      "date": "2026-12-10T05:29:00+08:00"
+      "title": "劉峻誠觀點／川普不只拿走台積電金鏟 還有台灣矽盾？ - 聯合報數位版",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXaW55UFQ4czl1WFhNcmI2a3MzVTNRSDkxb3ZteDZGek9Yb2tEbFBLX19QZjBxX0VQSHhRemtGR1oxZktlQXBRVU5pT3NCaEFZeDlSUWE2d3lFeHg4SWZyWHd5OUNsUXdXNTkzNDFWWXFvWDAyTmVCZw?oc=5",
+      "date": "2026-12-10T06:00:00+08:00"
     },
     {
-      "title": "😘台指期收盤大漲千點😘 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tczBOQ2pCM2JxWk1fSjB0ZlROa3BUVy11OG1FWktmaV9qMHVXTWs5TTVVcldyTWNKUWo1a3dJMXRKX3g5bUt6UDdkWWJsUlZ5WmpVRkxTS08?oc=5",
-      "date": "2026-12-10T05:14:09+08:00"
+      "title": "張忠謀大實話》寧可賠錢也要交貨 揭台積電贏客心機 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOZW9FWW9LUFdlNURVMW1pdDVEUUlaTi01bXJYRUhMZnNzNVlkc25Kbkh5TnVEY1dXWFhvTC1wbmdkajlweS02bWZWcHJickZleTdXWHVQOGhfUTBlVFlvczZsUGZ4bmppcWNGXzNFOTVvUFNmdG5TcVVINEtPd21aOVRPbElQTFU3R0tyVVp0eVFHWlVkTWhkeFVEVEtmSWhXU1pjb0EtUUp4dnJmMWhpcHRWNnlQbkVqRkhldGpCaV9jTFItZjhpM2FIV25JMlllUmVQM1hUb09FR190SlE2c3loOXU4STVaYmFEdlZXYWdJTXZZNnJ0dDJpUXQyaDBKVS1taURZVzdyY1B6Z2pMbVRtZU1meDVsb1hDelAyVkxQcUgwUkh4T3ZFMGh4Mi1oOE1PclpBQ1lhcm5wWm1heXluZ3pCOHdycnRjR1hSWnB0Q05WZjhfdFpOOHcwdw?oc=5",
+      "date": "2026-12-10T05:59:28+08:00"
+    },
+    {
+      "title": "2330 台積電 - FOMC 決策重點- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VTk9sMmoyXzVFX21QQldWZ1dkeGpyRUZTTHVjcXhKVDg4U2FlUEFPdjhSMzJQZEZCRHNNYW9aNWFzOVUwVUZSOGdlcmZ1QjBuZmlSTERWYTA?oc=5",
+      "date": "2026-12-10T05:43:58+08:00"
+    },
+    {
+      "title": "2330 台積電 - 大家早安 美國指數供參考! - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAteS10cXd1SjBZSXJqYnVKUGdlQmJJZ2c3TkJQQ3N0enhOUnNTUl80N3l2LVBsc1Y1b0NkZXhrZUVJYmxOY0l1OU1xbVJlZjF4YVVqeDZqRFA?oc=5",
+      "date": "2026-12-10T05:21:57+08:00"
     },
     {
       "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56VjRxWldfMVNRbkFaYzJCMTRmSzRGZmthYi1jbXp3LU5hUVpKTDFleUhyOUZNT2p5MHJ5T1VVSTFWVnhSTWgwbWsxNDh5VGs?oc=5",
       "date": "2026-12-10T05:11:22+08:00"
-    },
-    {
-      "title": "台積電、聯發科營運看俏- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wNGxPd1VsX1h2R0FDVXhVQ2dObE9NWGdOOG1oUGYzMWJQWmFLWWJUbkZLVnBOUVVNOGtEUE9BdFg0cGFBaFZjMG5QNjU3bU4ydmZiOE1rUzF0dWpwTWl3?oc=5",
-      "date": "2026-12-10T03:00:00+08:00"
-    },
-    {
-      "title": "台股量縮跌343點收38633 台積電回測2100元 - 非凡新聞台",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tVVJqc1pOdy1zbVhPT3Z1WmhWNlBScTZvUVgyNUEwVVlQWmJYMkhqcFhMX29rdDJoNjBfU2VqRDBwVzZVWVhqQ21FWm1WalF0cEtIS1RnR1B4Q2c3?oc=5",
-      "date": "2026-12-10T02:39:58+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T05:37:27.342302+08:00"
+  "updatedAt": "2026-12-10T06:28:54.962674+08:00"
 }

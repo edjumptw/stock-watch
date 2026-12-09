@@ -9,10 +9,10 @@
   "close": 349.0199890136719,
   "change": -15.68,
   "changePct": -4.2994,
-  "volume": 37613326,
+  "volume": 38122055,
   "bias": "中性",
   "performance20": -8.1,
-  "volumeRatio": 1.1,
+  "volumeRatio": 1.12,
   "recommendation": {
     "date": "2026-12-09",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.103
+    "volumeRatio": 1.1179
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.10%。",
-    "本日成交量為前 20 日均量的 1.10 倍，量能接近平常。",
+    "本日成交量為前 20 日均量的 1.12 倍，量能接近平常。",
     "RSI(14) 為 38.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1703,7 +1703,7 @@
       "low": 348.18,
       "date": "2026-12-09",
       "close": 349.02,
-      "volume": 37613326,
+      "volume": 38122055,
       "rsi": 38.35,
       "ma5": 383.45,
       "ma20": 388.631,
@@ -1722,11 +1722,6 @@
       "date": "2026-12-10T03:22:47+08:00"
     },
     {
-      "title": "Tesla、SpaceX合併告吹 中國依賴成Elon Musk更大難題 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXRCT2J6RmxmSy1ENUZpX1hlNkhIWllPQlFLTkh4X085eDFxSzVuQUN0dktVeUQ5cjNRTzh2VU1vaTVRcDc0VEFxczA1TXJMNXdRN3N0Y25sTFh3UW1sNWM1SFJHS20wSFZ2UE0yQzhwU2xEanYxbFhIRDA4eExDMzZGN0lpdmF6UVhMaW9B?oc=5",
-      "date": "2026-12-10T02:41:00+08:00"
-    },
-    {
       "title": "SpaceX財務長表示即使沒有「婚姻」仍希望與特斯拉維持關係 - Business Insider Taiwan",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RR1JQS1ZzZkhRaktLQV9UTk43NHN4eTM4QjYwT0kxTTIwY0FyRTVGa2VTOHJZb0JBRTFxYzB1RTU2aERPNVdMOVVfWXJIZkNQTW04VktWSQ?oc=5",
       "date": "2026-12-10T00:20:51+08:00"
@@ -1735,7 +1730,12 @@
       "title": "Tesla 4680 電池主管傳離職，不到三年兩度換將，電池供應仍是車輛生產瓶頸 - INSIDE",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODVtRlRyalBEV1hUWVFib1QxbDZZZk5la005ajBqVUJRMk5uT0NuYmlxLU9YUHFpT0g1aXlmeF9FNEZJX1J2OW92anczLS05bXU2enJ0M291a3B3U2VOcHhXVGtnRXFqWnpIVmFOc0EwT2NKVkJ1NUVOMllWUjdkWEtFUy0ydmdYVzktS3FPQmc?oc=5",
       "date": "2026-12-09T17:19:52+08:00"
+    },
+    {
+      "title": "《美股主題週報》軟體定義自駕—TSLA、NXPI、F - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0dxSlMyVXZRYjBTaDZjS2JGQUFianJxbFluRUZIS1NNMUJESVQ1aVNFanlXbzA4Wlo4Sks4bEI4UEMtQk90T1hDMnBfSmdfa25fVEhTeUxfRnZVaUotSW05WTNVSEl0TFBlRzRVVU8yT01XLXlHNzlQRm5ZWS1JLWk4NHdBV2o0OEFJS1pOY09Mdw?oc=5",
+      "date": "2026-12-09T16:51:41+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T05:37:34.352712+08:00"
+  "updatedAt": "2026-12-10T06:28:59.641683+08:00"
 }
