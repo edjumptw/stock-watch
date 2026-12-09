@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-09",
-  "dateTaipei": "2026-12-09T00:00:00+08:00",
-  "close": 1040.0,
-  "change": -35.0,
-  "changePct": -3.2558,
-  "volume": 10994764,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-08T00:00:00+08:00",
+  "close": 1075.0,
+  "change": -5.0,
+  "changePct": -0.463,
+  "volume": 15099700,
   "bias": "中性",
-  "performance20": -19.69,
-  "volumeRatio": 0.56,
+  "performance20": -15.69,
+  "volumeRatio": 0.77,
   "recommendation": {
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,31 +28,22 @@
     ],
     "resistance": [
       {
-        "price": 1103.75,
+        "price": 1116.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 1240.0,
+        "price": 1295.0,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5607
+    "volumeRatio": 0.7697
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -19.69%。",
-    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
-    "RSI(14) 為 39.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -15.69%。",
+    "本日成交量為前 20 日均量的 0.77 倍，量能較平淡。",
+    "RSI(14) 為 41.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-08",
-      "close": 2255.0,
-      "volume": 13577277,
-      "rsi": 52.33,
-      "ma5": 2359.0,
-      "ma20": 2238.75,
-      "ma60": 1919.9167
-    },
     {
       "date": "2026-06-09",
       "close": 2415.0,
@@ -1177,18 +1168,24 @@
       "ma5": 1143.0,
       "ma20": 1116.5,
       "ma60": 1470.1667
-    },
-    {
-      "date": "2026-12-09",
-      "close": 1040.0,
-      "volume": 10994764,
-      "rsi": 39.4,
-      "ma5": 1126.0,
-      "ma20": 1103.75,
-      "ma60": 1459.5833
     }
   ],
   "news": [
+    {
+      "title": "AI 伺服器、液冷拉貨熱 台達電11月營收寫同期最佳 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iU2dKelhoMU5pMVdEODhTVFA3WHpZVXg3cUdrbE9VUktVaFlqUTR1WGd2S0dvOS1xZHpJMmNUbDBSUW03YXg3ODFOWkE1MjBSQVBES1BNdVNiYWvSAWBBVV95cUxQYUlpQjZweHhiYTBob2NET19sU3NLT3g3WmpqbTJkZzNndVZnZWNaajVvVUZkTG4xamlyTDJzQ2JNNFZJYlF5VE9lWVJBbER5WVd6UjNlWjlhVFVBbTdIbkQ?oc=5",
+      "date": "2026-12-10T02:59:43+08:00"
+    },
+    {
+      "title": "台達電11月營收719.59億元 寫同期新高、單月次高 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1veTdCTXhvSVRQa3NpZ1R2eXJDQWhiT1pza2U5VGtsbVZFaTRkOVRhV3hwSGE1TWl3Qlp4dEpVNmk3N244cHowcVpOQUZxU2s?oc=5",
+      "date": "2026-12-09T20:19:04+08:00"
+    },
+    {
+      "title": "台達電11月營收創歷史次高 前3季液冷營收超2025全年 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0swa1RBeVU5RGlYMHU1RGV4c2hXQ1FUNHhGbXMzdVdfQVhfNm8tUUk5cG1Nb0FScUc3RlZmV1lrUE8zNGdvSmVfU2hWZmFSTW9adWpudW1CVUZ6VGQ4MjJRemNaWFpnRDJXS081dUs5MlBXZFJkMVRkQzNkaEFpdDFSQjBnc2RrdkpCYlVB?oc=5",
+      "date": "2026-12-09T19:57:00+08:00"
+    },
     {
       "title": "【00403A】12/09 操作日報｜砍台達電轉進矽智財與光學 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51Vi16Tk9pLV9DbkNpY29oZGprcF94ZDdZSnU5NEhQak1JbEtvRHpjTnJkeXFpY3BISng2WHZ2alY2Q1VtZFVGRlE0ZmJHR3MtRHZha3doUjVZemVKd2hJUlNoVTM1eE1USHBzZ3dPUlZTdzRFdHk0bWtxTUpBZw?oc=5",
@@ -1198,22 +1195,7 @@
       "title": "台達電11月營收寫歷史次高；本季/下季皆看季成長 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVExsY1BaWWlvdm9DaHp2RUF2SS1JYnJHVWRsZDJ1c25zUmEwQUJsVnl1aWlrVXJHLVA3dDNFNVp1aFUzandpdzRrOU5FMmpPeVFKVUtIYU9PdFhIc2piOFZlVnJuaUpDLXc3X2Q5MTFUM3U2UVN1ZVBzSk1qSkxiMmpxY1NkMjAwdGxDZzR0ZEhUdw?oc=5",
       "date": "2026-12-09T18:37:36+08:00"
-    },
-    {
-      "title": "AI與雲端需求旺，光寶科11月營收寫同期新高 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2c2UzQ4VW5kRXRxNFZ0cFQ5ckw2azBLZTl3WTQ5NGRfaGdWVnNnY3pRZmg4VEMtNWJRNGVEaWhiazdQX1BWQXM1UjNBZ0xSUllFd0RGNUdQcktrLS1aQ2dCSGY5Vm1UYVptSVRYRjFhTDdtVXdRM2ZMZVJoWVVCLXZHWVpkOXFFQ21ITTFwSnRQb1dBVkxFM3hTT3Y?oc=5",
-      "date": "2026-12-09T18:35:08+08:00"
-    },
-    {
-      "title": "伺服器散熱沒跟上 台達電11月營收寫歷史次高 董座「Q4營收勝Q3」可望達陣 - 鏡報",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUZDYtZEtZSHd2ZUh5NWhVUWdOVks3Q2VhWHEyRkZOb1Y5NVFJWUdCcHBTQ2pKMnJjQnJVdUxfYktUV1lRYmZpM2Vjamlkc25iUHJV?oc=5",
-      "date": "2026-12-09T18:35:00+08:00"
-    },
-    {
-      "title": "AI伺服器業績大躍進 華碩、台達電11月營收都創歷年同期高 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPWWdOTl9oYWROekoycDM1TGlQSXctbWV1NEMwVXpLcmJFZWZrQlhsTEIzQ3NrRTdZSTc1VUNmdTI0RjhHblZ0akNyYU5xSy1oRzFqNE9KeDYzakw5SDYwWE5sNWNPNjVlb0R1UFFITlppYUJkcmZhdWhPb2s2ZnZzUFp1ZWctMGFhWlVJU0N3cXowTTZpM0pKcDBXeTRBM2RwS0dzczVwUkhIWjlRT0ZsWUhxR3lKbkRsdUdncGxuTnBYbmNzeFk4QXZyYzVpcFF1RHlhTUozRVpPLWtMNlFKN1NOREE5VnJzbVVXeVJWMGhMa2dKaTk3cUV3WkF1U2l1SGJBbTgtNVRDcTJSTHdpZ0ZxMHV6RGExYzMtZUx5eWptWHA3bVpQbVJRc01uNnNWRFFTM1dDVnBoTE9tdV9nUkVRUjFhcENKRzVaWWEzb2tzaHRjNy1DS0V6QUZUU2NfcUVQMENVWjZRT1FXd1N3?oc=5",
-      "date": "2026-12-09T18:00:28+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T19:57:41.695300+08:00"
+  "updatedAt": "2026-12-10T04:42:41.387100+08:00"
 }

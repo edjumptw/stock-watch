@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-09",
-  "dateTaipei": "2026-12-09T00:00:00+08:00",
-  "close": 208.0,
-  "change": -2.0,
-  "changePct": -0.9524,
-  "volume": 7186217,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-08T00:00:00+08:00",
+  "close": 210.0,
+  "change": 4.0,
+  "changePct": 1.9417,
+  "volume": 10907430,
   "bias": "中性",
-  "performance20": -12.97,
-  "volumeRatio": 0.41,
+  "performance20": -10.06,
+  "volumeRatio": 0.59,
   "recommendation": {
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 206.8,
+        "price": 208.35,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,31 +32,22 @@
     ],
     "resistance": [
       {
-        "price": 231.5,
+        "price": 239.0,
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 245.825,
+        "price": 247.2083,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.4076
+    "volumeRatio": 0.5939
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -12.97%。",
-    "本日成交量為前 20 日均量的 0.41 倍，量能較平淡。",
-    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -10.06%。",
+    "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
+    "RSI(14) 為 47.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-08",
-      "close": 218.5,
-      "volume": 22485908,
-      "rsi": 51.32,
-      "ma5": 234.9,
-      "ma20": 223.7,
-      "ma60": 184.5583
-    },
     {
       "date": "2026-06-09",
       "close": 224.0,
@@ -1181,43 +1172,34 @@
       "ma5": 214.7,
       "ma20": 208.35,
       "ma60": 247.2083
-    },
-    {
-      "date": "2026-12-09",
-      "close": 208.0,
-      "volume": 7186217,
-      "rsi": 46.36,
-      "ma5": 214.4,
-      "ma20": 206.8,
-      "ma60": 245.825
     }
   ],
   "news": [
+    {
+      "title": "TWA00 加權指數- 神達華碩光寶科齊報喜！伺服器發威營收創高- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yLUZCZzRWNl81TGluWE94NTRnbm9xVFV5anA0anFRNlZTWmFDVmJkcGc2M3RNeHdLQ2ZoSGpnX3NFMy16bWhqcU9WZW43UkFfcmlfMEZoUUs?oc=5",
+      "date": "2026-12-10T01:06:08+08:00"
+    },
+    {
+      "title": "營收速報 - 光寶科(2301)11月營收220.05億元年增率高達54.46％ - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSXdRNUtXOTNTZDNab0pkN2FCOXZUVnNWNHR2b1o2ckY4MEU5V0tMVWc1cmZlS0FDNjhxV2RpaUF0elA1bWNsWmFKZURDTVBxU1ZOeDBXblVHVEtNeUlJLTdzYmo?oc=5",
+      "date": "2026-12-09T21:25:25+08:00"
+    },
+    {
+      "title": "【即時新聞】光寶科11月營收220億創同期新高！AI電源與BBU需求暢旺推升財報表現 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVZpaHhVNHh4bFZQV2t1cjM0UzctUW11b1l3dDVPMGZ6Y3dpSDBXRk56Q3dBUTFITFFhelN5WVFSNVpLN1BScC01YnRvdVJ6U2NIUTg0eWNaX1hGY2hKQ05GZ3NpZTRzTGNSM3kyX0VMbmJ3QXNCUmxEX0FxRVVyOWVxXzR3dnFESHNkVWpkd1M?oc=5",
+      "date": "2026-12-09T19:55:24+08:00"
+    },
     {
       "title": "光寶科(2301)EPS 8.08 元創新高！AI 電源、BBU 成長機會有多大？-小資女艾蜜莉 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrMmd5YXdTLWVIbVNaQ1FhQnJWVTVIOGxsbmdheDJzNl9sQ2FWQ2RidkFpN0kxX0dqbk5jYVJsMnJ0T192cUN5aU9nZEZCRV9wLTZ4cVJMSkUxTVZidXhEVllvd1EzVUZnU21RSTA0RTRpbE5KUE92NTM3WmY?oc=5",
       "date": "2026-12-09T19:39:00+08:00"
     },
     {
-      "title": "宋恭源捐千張光寶科股票，市值2億！高雄囡仔聽媽媽的話「把書念好改變命運」：要當能解決問題的人 - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkhyQnhLZmM0WGNOV29OTi1GT2ZJU2tqbmpkMEN5QzE0TDl3WTdCUUNlQThydV8wM0hHeDhTVVFuZmw1R1lWbW4wNlNNTC1KQU9BWk93WkZaUWU5Rkg5dHo5NldoS3FDVVRIYjM5SUp0MXpWSm1zR1VsRXJ5ZENjVA?oc=5",
-      "date": "2026-12-09T19:16:21+08:00"
-    },
-    {
-      "title": "伺服器電源與BBU助攻 光寶科11月營收220億創新高 - 鏡報",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HZnNaWlRxYlMwVGlzZXp0TG9GbVJ1Smt3eWQ5RHd1Y29VV0xuY2FLT0tDN0JIdFI0UTUxSElKYXhWLWNOd2JGZUZqMXdKR3Y0bmJZ?oc=5",
-      "date": "2026-12-09T19:09:00+08:00"
-    },
-    {
       "title": "AI與雲端需求旺，光寶科11月營收寫同期新高 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa0tEX1RWMkRuNEhZSUwwekZRWE9sSHFheHZQcWxYVlltNG5TeXZ4M1hpQm5sU2pKV1pwRGxqNlJYQjEyQjFTUVhVMjVzSGNjbUFvZWtfNS1paHBpMzZHSHg4UXo5Y25VTHJPVGpOU0twejNBdVI2UHRjS0xRSWVFZEtsSUVrSXZ1YUdrM0xIRlhsdw?oc=5",
       "date": "2026-12-09T18:35:08+08:00"
-    },
-    {
-      "title": "光寶科11月營收220月年雙增創同期新高 AI電源出貨暢旺 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mM29iTkJEVzNtemRzel9ubUlReEFaZ1VHUi1rcUVMdmY1dWRrUnh3dUxlOU9ZdU9jeXNqbnhDV0pWcEJPTjZ0cVNoQWEtM2w2UlFpYl9RU2I?oc=5",
-      "date": "2026-12-09T18:21:48+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T19:57:42.934696+08:00"
+  "updatedAt": "2026-12-10T04:42:43.208507+08:00"
 }

@@ -9,10 +9,10 @@
   "close": 129.86000061035156,
   "change": -1.01,
   "changePct": -0.7718,
-  "volume": 230735700,
+  "volume": 232135800,
   "bias": "偏弱",
   "performance20": -27.32,
-  "volumeRatio": 0.59,
+  "volumeRatio": 0.6,
   "recommendation": {
     "date": "2026-12-08",
     "action": "觀望",
@@ -37,27 +37,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5934
+    "volumeRatio": 0.597
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -27.32%。",
-    "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
     "RSI(14) 為 31.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "source": "Yahoo Finance",
-      "open": 210.18,
-      "high": 210.47,
-      "low": 206.0,
-      "date": "2026-06-08",
-      "close": 208.64,
-      "volume": 138372800,
-      "rsi": 46.71,
-      "ma5": 213.994,
-      "ma20": 218.7765,
-      "ma60": 199.7928
-    },
     {
       "source": "Yahoo Finance",
       "open": 210.62,
@@ -1703,7 +1690,7 @@
       "low": 128.75,
       "date": "2026-12-08",
       "close": 129.86,
-      "volume": 230735700,
+      "volume": 232135800,
       "rsi": 31.47,
       "ma5": 140.366,
       "ma20": 151.85,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "Nscale現金告急 放棄以16.5億美元收購Anyscale、改推合作並倚賴NVIDIA信貸背書保命 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR19oWDlnZkM0QkRwUXNsQ2N1YmhyaHNEbmJsbHgta2FWOGFrdk1ySmlkWFRmZGNRY0xrTy1pejE2ZnFvWGQteHZUMUlmZ202a0F2NTNUblJOUkdkRDYyY3VHcFMxdTNpZzhxdFg4eE1weHhybVVEdlc3YjlvZHZPZzFHM055bWVLWVUzSTZ3?oc=5",
-      "date": "2026-12-09T18:37:56+08:00"
+      "title": "美控華商轉運Nvidia技術 指為Megaspeed違法採購 - 20261210 - 國際 - 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWjN2VENJYTh4SEFOTXhvak1Jbi1FMjdKWnEzWXh2bThFRHZENHd1MmcyTWd5OWRHU3dZT3JPY241bjZDWmVNMVdDNlJHdzJ5Vnpma0I0YWlaQWl1WS1nWGxKYmhxUlN5bEstbzR3SmxvQTRTUGdGckI0blVQSmJ4OXV3d3RNUzcxeDhXOE92bE9tMVRxU0hSQ2ItVXJUU3I3b29oVUktUGMtRlBfSW9mc01QcmJzWE1CY2RyN2lfdkljMnpQZzRnVWF3VmppTTVQMjh3c2NlZG5jS0FCSEFTVnlOQnpoZmZoWVpBVXNTSWMycXduNmNTMU9uUnQ3SDVpVmdaMVZZdFRDY0NZdkEzLTEyMnlmbkpMQWNKZ1V5TkRFT0swa0FQUzdHRkZRb1hveXNxd2FEMU5HbDdOdVVMR0oxQlp2RG1DY3hUZg?oc=5",
+      "date": "2026-12-10T04:26:15+08:00"
     },
     {
-      "title": "別急定罪！摩根大通：將Nvidia比作Enron太過草率，風險仍以事實為準 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSDdKdEEtZ1RsR0NnYXpMa1hVNW5UX0VTMmdSVG4wMGdtSFhTYUowWGpNZW1JQW9FN2lycko5bWw4aGFTV0VXMmRLMzNyU2VWaXl2Y0NkbHI0bmtESHpXT1JHUlQ0aTlmWnpHdkU5QV9sNVNiUXUxT0hzMXRYdVZXSVAxWWg4RmQzZkd4NWJR?oc=5",
-      "date": "2026-12-09T18:37:40+08:00"
+      "title": "AI晶片帝國震盪：Fed緊縮、華府圍攻下的Nvidia與Broadcom命運分岔路 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjVrRzJhbGQ4cTFjWUpnMTJxRlBpeGl2WHcwNi1OektiZnNhSVdfVDI4WkRld0hOYzBlWm5wRWdyMlJ5VlBZYm5XaEVUN19IckhTMW9nWk1VdHU1d1pfVno2MVFVekQ3a1lEcWpfY0Q0blNWblJhZlFvUkVaWmxwRjRzT0U1aG5MaFVzM0JR?oc=5",
+      "date": "2026-12-10T04:00:43+08:00"
     },
     {
-      "title": "NVIDIA為何不再呈現新加坡營收？ 黃仁勳、法務長都未正面回答 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5US2w0eXJ6LVZDdlV6eElQVXhya1dseTBKcWJoS2xPYXpySENILTdELUxtNWdTbjlPcmxHdmJwTm9UQ0NPUU9vdUY1azhfSnZCYkhac3dYRHpwRWh3cjlSS1U2cnV5TFVLWTBr?oc=5",
-      "date": "2026-12-09T18:26:00+08:00"
+      "title": "Nvidia Spokesperson: Majority of Co's Informa - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjlDaWZWMXRxODNqSXFpREhkS0RCX2wyaDRZY1dOcWd3dmVpNlNDbi1WOEd5WEIycjR5bF9Jd0J2ZjJad2VzZHpnTkxRSHhOVi10ZGFtZFBMQlloa1A4eDNnOW9XekZRMXU5RkhCZDRvbnBEYW95SGZXejlYWk5Hd2tnd216NDh2clp5cER4R1hUUHk4QUpkLWZoSEYzaE8wTkF5LWJxM1lPcmVkQU1mRl9R?oc=5",
+      "date": "2026-12-10T03:26:26+08:00"
     },
     {
-      "title": "【資安日報】12月9日，韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞 - iThome",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10aU5QQXA5dXo4a2ZPYXNKTUNMQlBFUEpHZF9idzdnVnRHX2RHYlJOSDUwUVloUnZlNkpXRzVJXzdVRXV3QUY2QUlUX1pMZw?oc=5",
-      "date": "2026-12-09T18:04:47+08:00"
+      "title": "華倫警告：放任危險AI高層將面臨牢獄之災，Nvidia參院聽證成導火線 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEVMQy1VNXViSlNFRWx4TVZOeEpKWllIaGhTNGloTzBPel81bFNIQ1BCUDhtb2JVS3ZhRGR0Q0NmV2Z2Z3ZYNE4wTG1uU0FCdGJETGdSQVJCblZvd01tckxEMThoaDg3bS1jakZMd0JKdkpFbXFGX2FYLXpZQUY4VVJSaXpBZFVXTGl3UW5B?oc=5",
+      "date": "2026-12-10T02:48:23+08:00"
     },
     {
-      "title": "NVIDIA伺服器走私案擴大！美司法部追加起訴中國企業董座涉25億美元非法轉運 - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNcWptejBOM09VYjdCRl9HRTVJcTBlUzJhTVllb2ppeEpCR09mNnkzdTBBbUFqY2pqOVZTQi1Vd1FNUDBwbWR6b3c2R2N2YzhKTU5zQzRIRWZRUzBlOWtsZHo1MDJTbDBfYUJRYmpCemhhd3M?oc=5",
-      "date": "2026-12-09T17:02:04+08:00"
+      "title": "AI資金潮掀企業債風暴：Nvidia、Micron等晶片巨頭帶動2.3兆美元融資壓力全面爆發 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZkh0dHVNNVBYMnlmRDVXRno0SkZBTHM1YkxmSDlCRHFCZ1VDTzRBYm9zR2I3QnhIR3J6N0VWT2p6dmVaT0FnRmgyZ3F1NHBraWJNSlYtNmZVRnVwY1hlVlRnMC1tQnBXVGF3UklXZjRIdmY4TDhjRl9Eamg5WmVWLWFDTlR6ZGpNVTVLOHNn?oc=5",
+      "date": "2026-12-10T01:00:22+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T19:57:44.088978+08:00"
+  "updatedAt": "2026-12-10T04:42:44.853479+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-09",
-  "dateTaipei": "2026-12-09T00:00:00+08:00",
-  "close": 527.0,
-  "change": -11.0,
-  "changePct": -2.0446,
-  "volume": 10872153,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-08T00:00:00+08:00",
+  "close": 538.0,
+  "change": -4.0,
+  "changePct": -0.738,
+  "volume": 16337822,
   "bias": "中性",
-  "performance20": -14.59,
-  "volumeRatio": 0.45,
+  "performance20": -11.07,
+  "volumeRatio": 0.65,
   "recommendation": {
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,31 +28,22 @@
     ],
     "resistance": [
       {
-        "price": 538.0,
+        "price": 542.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 598.0,
+        "price": 617.0,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.4472
+    "volumeRatio": 0.6499
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -14.59%。",
-    "本日成交量為前 20 日均量的 0.45 倍，量能較平淡。",
-    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -11.07%。",
+    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
+    "RSI(14) 為 45.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-08",
-      "close": 540.0,
-      "volume": 24681994,
-      "rsi": 47.94,
-      "ma5": 583.6,
-      "ma20": 567.7,
-      "ma60": 467.8
-    },
     {
       "date": "2026-06-09",
       "close": 569.0,
@@ -1177,43 +1168,34 @@
       "ma5": 562.2,
       "ma20": 542.5,
       "ma60": 624.9333
-    },
-    {
-      "date": "2026-12-09",
-      "close": 527.0,
-      "volume": 10872153,
-      "rsi": 44.04,
-      "ma5": 554.8,
-      "ma20": 538.0,
-      "ma60": 622.8833
     }
   ],
   "news": [
     {
+      "title": "日月光11月營收月增7.2% 連五月創高 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00bUg4NmJKUUowRkNxdEl5aE9RSFdrS1BpN2c4dTY1UWo4TE02c3o4TzZwd01xTmtNSHQ0dklvc1NHaDFuX2hNQ3FWX2M2Sk5X0gFWQVVfeXFMTnZnOW5ZUmlCWHhtWnJFUXZvUVV5bUdHYS11YXdyQjQ4bTI0OUYzWlh1U2RIZ3JES3Y1U1k4blNpaVdNeXEwZU1IbHdTTHFzTWIwLUhfWFE?oc=5",
+      "date": "2026-12-10T03:01:20+08:00"
+    },
+    {
+      "title": "日月光營收連5月創高 推1秒抓漏技術搶攻AI封裝 - 翻爆",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBcmNYQWFPWGtQRE1oY1d4NWZ3UV9VS1pKYi11LXFwRFZ5bGQ1TjB1OHY5OVd6V0Zfa0pQQzZPZ3FKS3o3aXRIaU5jMXhlblI1QkwxUFI1MmVRLWpEUVJTYVJDWDdlV0JURTd1QTU5aw?oc=5",
+      "date": "2026-12-09T22:26:12+08:00"
+    },
+    {
+      "title": "3711 日月光投控 - 🍍輝達財報+利率升降🍍關關難過‘’關關過‘’明天99%舞... - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kd09xUjI1Tm1iUnd4amRyblBQX1Y5QUE0eEFKdmNNM3k3bGRzS1A0M24tT2RCLTNGU3FCMDlwb05BXzlra2FpVEl2LU5LU1NqNWV2RElTdkw?oc=5",
+      "date": "2026-12-09T22:09:30+08:00"
+    },
+    {
+      "title": "營收速報 - 日月光投控(3711)11月營收950.30億元年增率高達61.56％ - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95THN6SzVkYW0xSXkyR0ZtMHB3U3oxazRpNlBpQjdrUjlkUUVRaHl2LU9MUHVqeTdVTHVza1l5eUgwUVhsb0hydkxhaVF4ZV9jdk83WE5tTHI4T1pqVzVyczJxWGo?oc=5",
+      "date": "2026-12-09T19:21:28+08:00"
+    },
+    {
       "title": "3711 日月光投控- 💯 - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNDhtWVhWdlJDeEY2T21NQ3lUOUJKZndQaW9KenhpdUlRSkZXNHdjbnk0N3Q2RE1aTmRJMmVnc3hlRllEQ0R1Ym5nWUdTS0E0ajJ0ZERXVEM?oc=5",
       "date": "2026-12-09T17:42:01+08:00"
-    },
-    {
-      "title": "日月光投控連五個月營收締新猷，AI 先進封測續擴產 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04aHFlSFJkSU9HOS1jU1BuTjRySFpWMVRQeENKS2VrVE1yU0ZaMHZzeHkwbEl4blhXc0lQcUxoZ2E5N2VKRGF0dF9aMFJzUTJSTmc5ZkF1MjFUemZRRm82cg?oc=5",
-      "date": "2026-12-09T17:31:47+08:00"
-    },
-    {
-      "title": "日月光投控11月營收950億元 連續5個月創新高 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBIYnVELWI3b1hoc2o5OEtOTjJPbkZtLS1LTVJkWHprVFpla2J1OWs5TEhoWl96b3Z3STJKX1ljVnN6V0U2RGhNcFZMRVQ?oc=5",
-      "date": "2026-12-09T17:30:49+08:00"
-    },
-    {
-      "title": "【即時新聞】日月光投控(ASX)11月營收暴增逾6成達950億，封裝測試需求強勁！ - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSOHRQLWhBb3FwS0FKZzBBOGZiTE9Edzh6NmJnOTR0UTByRFF3Uks2QXpRVDhiU09fajhnbEd1MlpzWkZNT2Z1ekRwVjZyTjQ4SmpQRU5GZWE?oc=5",
-      "date": "2026-12-09T17:23:41+08:00"
-    },
-    {
-      "title": "日月光投控11月營收950.30 億元 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRaEk4WjNKZnh1NUg5d1hhV3dJQ1cwVklrdHY1TWhGNmhCWEhUTjBaSmtLNV9KYndXazI1MTBMemFMTzVlQ2w4TEhOSTlnLXlVUWh1dnBjT0VENFVET0l2RVdiMVp5cnF1V3ExR2FQQ3dkbmU5MFlJMTlpeDVvQQ?oc=5",
-      "date": "2026-12-09T17:21:14+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T19:57:43.546222+08:00"
+  "updatedAt": "2026-12-10T04:42:44.089606+08:00"
 }

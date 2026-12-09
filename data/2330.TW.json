@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-09",
-  "dateTaipei": "2026-12-09T00:00:00+08:00",
-  "close": 2120.0,
+  "date": "2026-12-08",
+  "dateTaipei": "2026-12-08T00:00:00+08:00",
+  "close": 2130.0,
   "change": -10.0,
-  "changePct": -0.4695,
-  "volume": 26171302,
-  "bias": "偏弱",
-  "performance20": -11.48,
-  "volumeRatio": 0.63,
+  "changePct": -0.4673,
+  "volume": 36599794,
+  "bias": "中性",
+  "performance20": -6.78,
+  "volumeRatio": 0.88,
   "recommendation": {
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,31 +28,22 @@
     ],
     "resistance": [
       {
-        "price": 2196.0,
+        "price": 2209.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2345.25,
+        "price": 2350.75,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6292
+    "volumeRatio": 0.8825
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -11.48%。",
-    "本日成交量為前 20 日均量的 0.63 倍，量能較平淡。",
-    "RSI(14) 為 41.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.78%。",
+    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
+    "RSI(14) 為 41.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-08",
-      "close": 2295.0,
-      "volume": 44721632,
-      "rsi": 52.81,
-      "ma5": 2370.0,
-      "ma20": 2293.0,
-      "ma60": 2100.8333
-    },
     {
       "date": "2026-06-09",
       "close": 2305.0,
@@ -1177,43 +1168,34 @@
       "ma5": 2231.0,
       "ma20": 2209.75,
       "ma60": 2350.75
-    },
-    {
-      "date": "2026-12-09",
-      "close": 2120.0,
-      "volume": 26171302,
-      "rsi": 41.01,
-      "ma5": 2193.0,
-      "ma20": 2196.0,
-      "ma60": 2345.25
     }
   ],
   "news": [
     {
-      "title": "台股觀望量縮至5403億！台積電明除息蒸發大盤55.53點 法人開講後市 - 品觀點",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16SjQ0Zk1kREwwT2xhQnViN0dqc0FJZTlmRy1DMlREejlTcmhLdE5TTk1LbDU5VW5FdEJkX3U0V3k4TFl3dDk2NjhvcG9lc2xPcUVRTQ?oc=5",
-      "date": "2026-12-09T19:40:43+08:00"
+      "title": "張忠謀上 Podcast 不認為台積電是台灣矽盾 強調不會介入地緣政治問題 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xNEZucmZyb3I4SlFyLWJaYTMtUndIajhsNVRSeGVWYkpJN2NyWk02UFdZS2lYOEJwaENmT1RBVEZVaTJwa0o0dVMzalpXWjMwa3Jnb0JhY2pTUdIBX0FVX3lxTE1SVjYwV1cyelN2bDM0ZGtBM3VMUm5fZUdRblF5S3BLREttV3ZaV2wwMXJQM1I4aDNsd1hmTk0zTE9sOGh3TTA3dEZ1anE1UXRiY0paOFBiUUpSOU1tajNF?oc=5",
+      "date": "2026-12-10T03:44:49+08:00"
     },
     {
-      "title": "台積電擬德州設廠！當地民眾說明會公開反對 官員連忙緩頰 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WSVFEN2FSSnU1QVE1Z3dMdUZMb0laVi1WY0U4d0dUcjFINElpcGh6TlB5em41V1dCc3ItSnR2aXpRamtKc2l3UGVINknSAVJBVV95cUxQOTBTbklmR0RMRDhyQ3VGRE1GajVnZFMwUDZIRHZGeDUyN2pSMVdhckxrN3o5ZGE0WU9yRUZKWWRVdFdVLTNNVmpwbVE1V1hncWFB?oc=5",
-      "date": "2026-12-09T19:32:17+08:00"
+      "title": "台積電、聯發科營運看俏- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wNGxPd1VsX1h2R0FDVXhVQ2dObE9NWGdOOG1oUGYzMWJQWmFLWWJUbkZLVnBOUVVNOGtEUE9BdFg0cGFBaFZjMG5QNjU3bU4ydmZiOE1rUzF0dWpwTWl3?oc=5",
+      "date": "2026-12-10T03:00:00+08:00"
     },
     {
-      "title": "張忠謀打臉「台積電矽盾論」！直言不信能保台 曝國外建廠跟缺電有關 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOd1VYSF80YXlRaV9MdlBqWFdWQ3dXVE5ROExWaWdSSUhET04yRVBYS2VpNDFUTFZsNGxmR3BYbVlhZEs4Y1hLM2ZkRGtRb0tMcUpVS0FnbUl1ZHdWQjc2dGtleDVyZXNsUHJwbmcxcmdvNXhrdXFpRFJjV3AxYnYxenRYMDBnMlJ0T0lla2Jlb2JYczJOQ3pnZDlMdnozSGR0YTU1dzE1LW4xZy1lUmVvbWh1S1ZLa1RZaGFOcndMNHdwYkU4TTRLNl9XaFlLa2V1OS10eHYydmFYbV9UYXJyUjMxZXpZZ1FxZ3VhVDZ0SzEzYXZrUmp2WktXQTRsTEdjM2dVSElzUkVHLUhuYWJVZHpJVjlGV1p5SW5fN0hjSUNpN0cwcjNtTXJWWUE5SkFHV0hydHktdG42aEZGTFp1MlY5X0ZFUTVka2dqZkpLVnVITVRoVi1qQXJBNmhYQkljaS00V2p1N1FlMmJqVHJpSm5vTF9DMmhhRFlVMEI4bDVEVDBZNHhNeURhWGlPNHpBWVpLV3dKWFhDTU1Rb202UFlZeTQtaVE?oc=5",
-      "date": "2026-12-09T19:28:52+08:00"
+      "title": "台股量縮跌343點收38633 台積電回測2100元 - 非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tVVJqc1pOdy1zbVhPT3Z1WmhWNlBScTZvUVgyNUEwVVlQWmJYMkhqcFhMX29rdDJoNjBfU2VqRDBwVzZVWVhqQ21FWm1WalF0cEtIS1RnR1B4Q2c3?oc=5",
+      "date": "2026-12-10T02:39:58+08:00"
     },
     {
-      "title": "2330 台積電 - 盤後筆記｜量縮不到5400億！輝達一旦失守，AI股恐慌擴大- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wckNXN2Exb1FHSG9Yekprbmg1TUhQdjVEczMtSmJmeXg5TTNnaXlKMlVJQ1I3NEV0aXlyYjVtaXNSOThZRUo2NmZHZGtUVHB5dTB3Q1dJVUk?oc=5",
-      "date": "2026-12-09T18:51:10+08:00"
+      "title": "TWA00 加權指數- 美晶片禁令擴大！台積電偕先進封裝鏈迎爆發- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10WFk2TmdmTTJ3NXMtcXRUNDAzNWVZdXpGMU9pUFlyU2p6TC1KaVBpMW50WHdDYVVqejVOd1h1bzFYei1XZlBEVGlBTENvVWxxT1N6Yml1TFU?oc=5",
+      "date": "2026-12-10T02:33:47+08:00"
     },
     {
-      "title": "台積電、迅得明除息 影響大盤指數55點 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15NnpUUnlxQzFpYU54Wmg3RXlYcTFkVElSSWQ5VE9NS2ZPd1phVkp6NHR0SjZsNkM0a1d5SGFEbFZzM0JsVmQwOXRqMWEyWXg4YlHSAVBBVV95cUxPWUxwRW1NbEpCYi1ZWU5DUTRFUTg4Rm5MaTliTnVRZ0xJYmUwRGVHSHNra3BSaGg3U1ZYQl9SaVBHWDNaZnppR2RhSTNPV3FoUA?oc=5",
-      "date": "2026-12-09T18:48:00+08:00"
+      "title": "2330 台積電 - 周杰倫也看不下去！華人廚師遭3未成年「狂踩痛毆」慘死 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aSGJFZjIyTHdsLVplc1FibjBJOHdxa1Y1NlJGSHV1SVlXVmxjM0JnQzUxRnRpVzh5dExEZ3ZCejJpbWdlQnRYNXo4TmlmVXZNX1BieGhYTnk?oc=5",
+      "date": "2026-12-10T01:45:37+08:00"
     }
   ],
-  "updatedAt": "2026-12-09T19:57:42.361261+08:00"
+  "updatedAt": "2026-12-10T04:42:42.241770+08:00"
 }
