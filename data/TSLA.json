@@ -4,22 +4,22 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-08",
-  "dateTaipei": "2026-12-09T05:00:00+08:00",
-  "close": 364.70001220703125,
-  "change": -3.42,
-  "changePct": -0.929,
-  "volume": 41199900,
+  "date": "2026-12-09",
+  "dateTaipei": "2026-12-10T05:00:00+08:00",
+  "close": 349.0199890136719,
+  "change": -15.68,
+  "changePct": -4.2994,
+  "volume": 37613326,
   "bias": "中性",
-  "performance20": -3.53,
-  "volumeRatio": 1.22,
+  "performance20": -8.1,
+  "volumeRatio": 1.1,
   "recommendation": {
-    "date": "2026-12-08",
-    "action": "減碼",
-    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
+    "date": "2026-12-09",
+    "action": "觀望",
+    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
-      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
-      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
+      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
+      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
     ],
     "support": [
       {
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 380.0683,
+        "price": 379.9423,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 390.169,
+        "price": 388.631,
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.2169
+    "volumeRatio": 1.103
   },
   "commentary": [
-    "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 -3.53%。",
-    "本日成交量為前 20 日均量的 1.22 倍，交易較熱絡。",
-    "RSI(14) 為 42.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.10%。",
+    "本日成交量為前 20 日均量的 1.10 倍，量能接近平常。",
+    "RSI(14) 為 38.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -53,7 +53,7 @@
       "date": "2026-06-09",
       "close": 396.68,
       "volume": 59940200,
-      "rsi": 43.88,
+      "rsi": 43.87,
       "ma5": 407.756,
       "ma20": 422.486,
       "ma60": 394.2627
@@ -92,7 +92,7 @@
       "date": "2026-06-12",
       "close": 406.43,
       "volume": 63514500,
-      "rsi": 48.89,
+      "rsi": 48.88,
       "ma5": 398.56,
       "ma20": 415.7435,
       "ma60": 394.2553
@@ -1695,6 +1695,19 @@
       "ma5": 398.564,
       "ma20": 390.169,
       "ma60": 380.0683
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 359.575,
+      "high": 361.1999,
+      "low": 348.18,
+      "date": "2026-12-09",
+      "close": 349.02,
+      "volume": 37613326,
+      "rsi": 38.35,
+      "ma5": 383.45,
+      "ma20": 388.631,
+      "ma60": 379.9423
     }
   ],
   "news": [
@@ -1710,8 +1723,8 @@
     },
     {
       "title": "Tesla、SpaceX合併告吹 中國依賴成Elon Musk更大難題 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02cnJYSmctVGZHa1BxQXpMaV9QOGV3a0hlQzNTZzlVSUlhMWc3NHo3RGFraWN5bDd5aS1KNjRsdmJWY2xreVh0d0NycUw1d25rZ2pRcGMzNVZRX3B3NGhlMVdUUW5vWlF2aV9B?oc=5",
-      "date": "2026-12-10T00:43:47+08:00"
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXRCT2J6RmxmSy1ENUZpX1hlNkhIWllPQlFLTkh4X085eDFxSzVuQUN0dktVeUQ5cjNRTzh2VU1vaTVRcDc0VEFxczA1TXJMNXdRN3N0Y25sTFh3UW1sNWM1SFJHS20wSFZ2UE0yQzhwU2xEanYxbFhIRDA4eExDMzZGN0lpdmF6UVhMaW9B?oc=5",
+      "date": "2026-12-10T02:41:00+08:00"
     },
     {
       "title": "SpaceX財務長表示即使沒有「婚姻」仍希望與特斯拉維持關係 - Business Insider Taiwan",
@@ -1724,5 +1737,5 @@
       "date": "2026-12-09T17:19:52+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T04:42:47.800660+08:00"
+  "updatedAt": "2026-12-10T05:37:34.352712+08:00"
 }
