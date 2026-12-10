@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:28:50.709452+08:00",
+  "updatedAt": "2026-12-11T07:27:41.222166+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -2398,6 +2398,11 @@
       ],
       "news": [
         {
+          "title": "市場變化日報︱穩懋再添新商機，台達電GM露曙光，波若威卻遭下修！哪些投資邏輯變了？ - 優分析 UAnalyze",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pREJyRkFVTGlNMy13cWtKOV9xRVMyUTFzMHRtcGxhbE9MMmhVU0E1UmlKSUFZNGFiRTh3c19vdVN1WVJsdV84T2s3dDhFM2loZFRqY0x3?oc=5",
+          "date": "2026-12-11T07:00:00+08:00"
+        },
+        {
           "title": "擁AI題材台達電、智邦明年營運看俏- 日報 - 工商時報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vaFJ5MXhNejJscjNhbVJGc0NHTGw4QVVVU2UzbDNBeWVJWGs0MGZteW9scTAwODZXRlFKRGRaaW5aRm40OTc3VmljUnFIRFpsWXBrZzhSdFBocWhIc2dz?oc=5",
           "date": "2026-12-11T03:00:00+08:00"
@@ -2416,14 +2421,9 @@
           "title": "2308 台達電 - 【台達電(2308)盤後解析】千元大關多空拉鋸 今日台達電微... - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iZGdOcFgzdFBQNmRoYlFaU0t3WFNWRmg4U0tTUkJpcVVjeEFfTndGZWZCeGRHTDlYNUVVaHVHTllWQ3FWOUkxTXJiR2YzTktfNHh3TDJldW8?oc=5",
           "date": "2026-12-10T20:22:27+08:00"
-        },
-        {
-          "title": "比台達電更猛！「這檔AI電源大廠」營收暴增54％ 雲端業務狂飆近130％ - FTNN 新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oTGJQb2stY2RRYTRrV2FZZ1o4V1F3cm5faU1uSnRIY1V6R0w5YzhQVkpXVklCSDVkTHk1MG1mSUJPQlNUZ3Zuai14QQ?oc=5",
-          "date": "2026-12-10T13:00:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T06:28:42.054459+08:00"
+      "updatedAt": "2026-12-11T07:27:30.607001+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3608,6 +3608,16 @@
       ],
       "news": [
         {
+          "title": "台積電ADR收盤大跌5% 台指期大跌1,273點 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81aWZyZXk3c3FMTGN3ZW5JOE84R3VzcnMwakE2aHVLQnZ3bnlJRkZVSmgwNkxGN2ZvbWdFelRGQnl4cVdybnBKMWJFa2hlTnRyZ2FSMF9MR3p5VnJG0gFiQVVfeXFMT1R5QjNwWV9WX2lDaGZFNmY2YS1mMmhhelEyVWJjYTJYS1UtUWV2LVRfWFdNUHJkSUd0MGFuT2NyZTZoSkxlNVl5Ui1rZkczWlVoTURLd1RLM0pQUjZueXZuanc?oc=5",
+          "date": "2026-12-11T07:18:55+08:00"
+        },
+        {
+          "title": "美股大逃殺！道瓊慘崩1586點 台積電ADR摔近5% - 壹蘋新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQXRva0t5NzEteE5fZjhSelQ5SENlX2hmSFlCVW5GYXlGZHhTVWZQYWV3X1JBMnhlMllWS2xkd0c4bXVLWGd3OUhvMFpPZFhDZGlpWkRuZkp0Q0pQMFgtOG5VTUw0amU0QmNCSlVXZFRWeHloaGlxV3NVMks5bkZkMUp3?oc=5",
+          "date": "2026-12-11T06:36:00+08:00"
+        },
+        {
           "title": "美股收盤》AI疑慮再起！道瓊暴跌1586點 台積電ADR跌近5％ - 自由財經",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UOC0yUmJzanBWRDg4UU9xNFRsYUo5eVhJY0xRZENNX0VYUTQ4bl9OQjZ1TnFYRGtWUFU4TFc3OE1mYnZjdlVNdkpVUWFZSXNXYy0tSGRWbzBsN1o5Rk9F0gFkQVVfeXFMTmo0N0xDYmVxTFJCU0dlR1BuS1ZfTk1uaHdjOXBNTm9rYUpLRlNEX1NlbWdYU0J5Y09wVnotRWM2TmRxT1Zqb2RfOTBSZ1VTNmVldUlucDdrQTZ5bElTYmUyT0xpTQ?oc=5",
           "date": "2026-12-11T06:07:43+08:00"
@@ -3621,19 +3631,9 @@
           "title": "日本聯手輝達挑戰台積電！Rapidus祭出AI新戰法 打造虛擬晶圓廠 - 鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3eUlxcGJtTGptUW1MOVNCaU1JT2RvRFBob3JXWEdybWdHQnhxTzhFSjlEVTRiVW1VOUlhdkhmOFVYTmNaM1NueTZuZ0R6c2s?oc=5",
           "date": "2026-12-11T05:46:37+08:00"
-        },
-        {
-          "title": "2330 台積電 - 社論》蔣萬安應在「雙城論壇」講這件事- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2YzB6VVhodzBtZzJMdHZVUmZkR0FNWUtrd2Y1RFZuMHhFQ04zaXVmRFlCd3hoczctc3gzV3R4ODdLX3Fsbm5zZEQwYVNOU3loNGE5eG1UdHA?oc=5",
-          "date": "2026-12-11T05:34:02+08:00"
-        },
-        {
-          "title": "2330 台積電 - 大家早安 美國指數供參考! - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UTThPX2loblNLSGpvM3NDUDRnTTRWSWNGUkhSaGVEcTFPVGtsdnBkbl9NMk1FRk51d3VZWGctTDlaMlZnNWV4d1hnRXN2VmxaWlNzMDRCWFY?oc=5",
-          "date": "2026-12-11T05:29:04+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T06:28:42.776266+08:00"
+      "updatedAt": "2026-12-11T07:27:31.215630+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -6036,6 +6036,11 @@
       ],
       "news": [
         {
+          "title": "個股：新光鋼子公司3/24～12/10取得日月光投控股票586張，平均每股519.13元 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVU5VXy1wcGVyamN6c1FQLXNDSDBwVWNyaHVLaWRWWktGd1c2WFdISko2aDNfUkJrSmt0RGZtWk5EeFRDeTJfYS03ZjBRSjZuQzRHdTdpQ1lQSG96LUtSaXptTFJUTXFDNGJZUmllV2FkMS1aZEp4aV9wMXIxdG1NMjFjdHhROFJx?oc=5",
+          "date": "2026-12-11T07:18:00+08:00"
+        },
+        {
           "title": "日月光投控：矽品精密工業1/19~2/10向辛耘取得營業用機器設備9批，計約12.7億元 - 台視全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWk3YWhuTmNtLVRCS0R5SmM4N1pTVUlQaFU1aU5TYzRTZ2NsZERmSWRncFVmUHZ0U3FMTzl6Z0tYNGxvdVRZZ3Q5b1V4TElUVDY2cTBwcUszckZOQlJtZTlzOUt1V2tRbjFWOUpYWDBGQUM5NjNJMnYwVndLN1VZOFZXa3BrcFBWdnVrVThVeXhZdw?oc=5",
           "date": "2026-12-10T19:35:12+08:00"
@@ -6054,14 +6059,9 @@
           "title": "營收連5月登頂！「半導體封測廠」11月營收年增61.56% 明年LEAP挑戰80億美元 - FTNN 新聞網",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xR0RidVdvRlY3Q3dZZFFNc0ZQN1hPY0FpdW9DWWJzYXdYUHlzY2RlazBiMXQ2eDBSeEU4MmdaU3VHdGtER3RLcDI0TQ?oc=5",
           "date": "2026-12-10T17:20:00+08:00"
-        },
-        {
-          "title": "AI封測訂單爆了也沒用？「這檔」營收連5月創高！外資近5日卻賣超5173張先進封測明年營收拚倍增 - FTNN 新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WT3V2OVNKWTdZQkxPZk5IYVlBRFZkalp1WWNHV0d3MXBYbTNWdE5kWkVkZVZyTnNqSVlzX1RFLWxEUWlmQzhSa2lxOA?oc=5",
-          "date": "2026-12-10T14:47:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T06:28:44.048107+08:00"
+      "updatedAt": "2026-12-11T07:27:32.652014+08:00"
     },
     {
       "symbol": "NVDA",
@@ -7779,7 +7779,12 @@
         {
           "title": "AWS、NVIDIA 齊推 SRAM 分離式推論，CSP 可沿用既有架構彈性擴充 - TechNews 科技新報",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDh0RUw0Z3gxbWdfMXZHc1p5TnItdXZvSkp1dEYydFEwczVRZ3F4WHQ1djcxdHNYSld3T1Z1Z3Brbm02Z0FCbXpEX1ctdmVoMWRUNzZtcWh3Q0R3cWVpM1RKZ0NqLVlPSWZZSDFWYVJhOWpreE9haUJTbzlUdHVBWmlwdGhVeDRfaXpSazhjemdRQQ?oc=5",
-          "date": "2026-12-11T06:25:06+08:00"
+          "date": "2026-12-11T07:24:47+08:00"
+        },
+        {
+          "title": "【Nvidia美國會聽證】英偉達黃仁勳認保安失當遭促辭CEO 推3招堵AI芯片流向中國、Vera Rubin改新供貨模式 - 香港經濟日報HKET",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZmtvWFFwZ0J2bi1ScGo0dmVldXNzOTFXRnpYQnR4TXgyRFM3RHNKZ0dGUFlJS3RtcVBvQVJtSjQ0aFM5UktRS1hyUTlNMmNoMEJaYlhQMVFxZ2RIUGNyY29RMG9Ic2dGTmVJX25yQmNTOEt5czdvVmJIWXlneHVDMnJPVjdVakNwX3MzQlVFSDNzM2RGcjBHQ2RfXzNTQlZYYkRtQmhleEloWk43YVRJ?oc=5",
+          "date": "2026-12-11T07:08:13+08:00"
         },
         {
           "title": "NVIDIA 保留 AI 系統所有權 Vera Rubin 只供合規雲端商 - Yahoo",
@@ -7795,14 +7800,9 @@
           "title": "AI 金融戰升溫！華府封殺中國晶片卡關之際 Rogo 狂掃華爾街、Nvidia 被迫自保 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDlzUW9CZFo5cGg3OV9PTUNxYlo5NDUwcW5hUFRKbmpLaGFzMmRaTVU2dEsydDBBZ2c0U3MyWjZ3WGNmQWM3bWU1UXhsRV9sVmhVODFsQkhvdDdjS0M0Q21yYmRmNzhEOWQyV0VMaHFzenlGQmdOVV9SbUxUYnpPVWhBUF9sZEQ0RUVWMHB3?oc=5",
           "date": "2026-12-11T06:00:35+08:00"
-        },
-        {
-          "title": "Nvidia、Broadcom搶基板，韓國三星電機、LG Innotek與日台廠商掀擴產潮 - BigGo 財經",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9acEZNVTFiaUstSks0Q05oUTV5emItY3ZxSDYybWdZQ0o3VkVzd0hRYXdONThZZ3Q1WVJSOUFfc3N0U0x3bE0waTVHSjB1UVNZWVdORzFDSnI3QUhhNlFYYXpURlY2SW5sMWtvYXdNMUN2U0hhM0ZkVHh3?oc=5",
-          "date": "2026-12-11T05:35:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T06:28:44.697389+08:00"
+      "updatedAt": "2026-12-11T07:27:33.275534+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9518,6 +9518,11 @@
       ],
       "news": [
         {
+          "title": "馬斯克夢碎 SpaceX、特斯拉合併破局 輝達成原因之一？ - 聯合報數位版",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON3pjN2hETGxjVkV5SkZUeWFhc2VadEhYMVJFVmlBMDVqT293U0tBSUpsY0hSVm44QmFkTkt5cWVxOTNKY0lmUGR1NWpESUxjaDJtSkJhQTNuR0tsY0s3V2p5eEFtYmkyWnJrTW80U3MwT3ZWTFhQbk9lQkVlc29Gb215OA?oc=5",
+          "date": "2026-12-11T06:00:00+08:00"
+        },
+        {
           "title": "Tesla 擴展無人駕駛 Cybercab 服務至邁阿密 - Techritual",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51Ym5TcURQaThwclJPeU1uV082RXNpNVZXMDhQYWhFbWxMaG1PNXlJOVJ2SExxXzQtYm1VSkZPRHUzNGFkeUZIb1djMUhVNmRRbU94dUxrMUk?oc=5",
           "date": "2026-12-10T19:25:38+08:00"
@@ -9536,14 +9541,9 @@
           "title": "Tesla Cybercab無人駕駛計程車台灣巡展開跑！全台6城市展出、抽免費韓國FSD體驗之旅 - SiCAR 愛車酷",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwSXphWWx4bHNLQkZTb05xNEZUSkt4VHlBWTM3blVWRDh0d0pSMG1fRzYyOEk1ZmxRcy16R05hZ2tZR19HdDkzR3VXcTFvaWVJWlpFMnJ3U3otZEFsLVlaR2V1YUFzTW92UzdVSQ?oc=5",
           "date": "2026-12-10T11:01:54+08:00"
-        },
-        {
-          "title": "Rivian(RIVN.US)推全新免手控點對點駕駛系統 以加強與Tesla競爭 - AAstocks",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkd0WWVyRnhSOGhJV2tMV3VVeWhyOXhlcDlqNndkV211azJ5SUZzRk5ZZy1SNFRrZjF6SGFKTXdub2F6czJpWXVjeWVNdktTdVV1b1doVW00bE16M21TVkVSYU9OeDJ6TlRBWUFRX3VDUGNGWC16dmJsQV9EYTl1azZDNkE4ODVwUXdrTnNIVTNqeXNHalRvdmtpU2I1d1VVRmc?oc=5",
-          "date": "2026-12-10T10:13:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T06:28:46.962548+08:00"
+      "updatedAt": "2026-12-11T07:27:37.036679+08:00"
     }
   ]
 }
