@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-09",
-  "dateTaipei": "2026-12-09T00:00:00+08:00",
-  "close": 1040.0,
-  "change": -35.0,
-  "changePct": -3.2558,
-  "volume": 10597092,
-  "bias": "中性",
-  "performance20": -19.69,
-  "volumeRatio": 0.54,
+  "date": "2026-12-10",
+  "dateTaipei": "2026-12-10T00:00:00+08:00",
+  "close": 1045.0,
+  "change": 5.0,
+  "changePct": 0.4808,
+  "volume": 10975046,
+  "bias": "偏弱",
+  "performance20": -15.73,
+  "volumeRatio": 0.57,
   "recommendation": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1103.75,
+        "price": 1094.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5404
+    "volumeRatio": 0.5731
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -19.69%。",
-    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
-    "RSI(14) 為 39.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -15.73%。",
+    "本日成交量為前 20 日均量的 0.57 倍，量能較平淡。",
+    "RSI(14) 為 39.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 1126.0,
       "ma20": 1103.75,
       "ma60": 1459.5833
+    },
+    {
+      "date": "2026-12-10",
+      "close": 1045.0,
+      "volume": 10975046,
+      "rsi": 39.83,
+      "ma5": 1088.0,
+      "ma20": 1094.0,
+      "ma60": 1450.0
     }
   ],
   "news": [
     {
+      "title": "台股3萬9千點得而復失！終場漲246點收38880點 台積電翻黑跌0.24%、聯發科大漲逾5% - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05TmxJNnFJSC1vZTVCdnQ4UUp1Y2ZtQ3FDN0NhakhyS09XYjVFRks5QTZzNURaV2tlS1FCS3ZQU0V3RXlQeTFWWTNzMA?oc=5",
+      "date": "2026-12-10T13:50:00+08:00"
+    },
+    {
+      "title": "比台達電更猛！「這檔AI電源大廠」營收暴增54％ 雲端業務狂飆近130％ - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oTGJQb2stY2RRYTRrV2FZZ1o4V1F3cm5faU1uSnRIY1V6R0w5YzhQVkpXVklCSDVkTHk1MG1mSUJPQlNUZ3Zuai14QQ?oc=5",
+      "date": "2026-12-10T13:00:00+08:00"
+    },
+    {
+      "title": "2308 台達電- 外資對台達電按兵不動2500｜今日4份研報- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mb0MweTBFa0dXc3VMWHg0NU04MUNZMDZPcEsyem1nNE9XR3pJUHJwdjV0X1pqZWVrQTVFRVBGS3ZGQnE3NkFxNkJFMEhDX0Zvb3hFODZmT00?oc=5",
+      "date": "2026-12-10T12:00:36+08:00"
+    },
+    {
+      "title": "台達電11月營收出爐！年增逾4成卻月減3.6% 股民崩潰喊：人生阿達 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrRlNSRU5MU3M5UXJjaXJjTUw0U3M5MVYwMGhLS0Z5NzZnSUFzaE5OcWNOSm03TEk5OFJ3RmdQRTg3Y1dqM3BaMnlGNA?oc=5",
+      "date": "2026-12-10T11:15:00+08:00"
+    },
+    {
       "title": "大摩看台達電明年Q1營收再季增雙位數- 新聞 - MoneyDJ",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVHItWk5GOGVXQ3BOajFiaHMtZWVRYXdtVVhIZ3lIR2tSaVRjaHhqY2FWTmt2aEs5THhHODlFRVk4dktCZHlndW0zV1ZQS0pmQ1VYM2NkZVdLNlBraGFKYzRDaDRuMjI0bEdhc1p3eExFUFZuQ1hJVW5rUV81bHdqM2pJNEM3a0pqcUV4QkxnMDZKZw?oc=5",
       "date": "2026-12-10T10:56:00+08:00"
-    },
-    {
-      "title": "【即時新聞】台達電缺料情況改善有望逐季增溫，獲券商列為台股焦點個股觀察！ - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHRFoxSnNLbmZWWWd3UGFnY3hmSHVHNGFVZENDOHV0SXpKd2ZlcXhfVWFGTjI0Y1NsaGVLY2VvMjNSNVgtN0UwTmtraXg4dnJnMkRkNG5TRVk?oc=5",
-      "date": "2026-12-10T10:55:39+08:00"
-    },
-    {
-      "title": "台達電營收連2月破700億、法人卻估12月明顯月減！4家財測1表看：目標價最高喊2140元 - 旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMMTdJVlZlRUNKb2FNNXhCdVpyOThIX0d5aDFzSjc3OEJfS1VZSUQ0RHdZNjhxWXdwcTZGaXRabi11V2pIWmpIRFdRWHd3MnU5WWVnYTFNSkg0RndxNExyOTd4SkJGc1h6cUE?oc=5",
-      "date": "2026-12-10T10:26:15+08:00"
-    },
-    {
-      "title": "勤益科大氫能與燃料電池永續發展中心12/9揭牌攜手台達電布局AI時代低碳能源| 產學研訓| 商情 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TU25QZm5lanNfZmhWRnVFZUdRY2xxQm5hUDllcDczMEIzODRqSUQ4R3dCRjRCb2ExaF9PNWtwMW83TFNSRWpnRE1zMXdBdmY1SlA0aXdOYnJmQQ?oc=5",
-      "date": "2026-12-10T10:02:12+08:00"
-    },
-    {
-      "title": "〈台股開盤〉輝達壓線交財報、台積電秒填息 一度漲逾900點遇月線反壓震盪 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMcFU0QVlOcXdvVlFOUUhveEpSSmZEbFBpXzd5aW1zMW5fLXhEZWtsRmV0SzNGdkxLaTRaVGVtQWZXTWVYTnhEN1JUVzlNcGs?oc=5",
-      "date": "2026-12-10T09:49:31+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T11:17:32.951179+08:00"
+  "updatedAt": "2026-12-10T17:58:12.369999+08:00"
 }

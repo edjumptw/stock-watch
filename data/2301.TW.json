@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-09",
-  "dateTaipei": "2026-12-09T00:00:00+08:00",
-  "close": 208.0,
-  "change": -2.0,
-  "changePct": -0.9524,
-  "volume": 7117664,
+  "date": "2026-12-10",
+  "dateTaipei": "2026-12-10T00:00:00+08:00",
+  "close": 211.0,
+  "change": 3.0,
+  "changePct": 1.4423,
+  "volume": 10558007,
   "bias": "中性",
-  "performance20": -12.97,
-  "volumeRatio": 0.4,
+  "performance20": -7.46,
+  "volumeRatio": 0.61,
   "recommendation": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 206.8,
+        "price": 205.95,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 245.825,
+        "price": 244.725,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.4037
+    "volumeRatio": 0.6085
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -12.97%。",
-    "本日成交量為前 20 日均量的 0.40 倍，量能較平淡。",
-    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.46%。",
+    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
+    "RSI(14) 為 47.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1181,43 @@
       "ma5": 214.4,
       "ma20": 206.8,
       "ma60": 245.825
+    },
+    {
+      "date": "2026-12-10",
+      "close": 211.0,
+      "volume": 10558007,
+      "rsi": 47.64,
+      "ma5": 210.6,
+      "ma20": 205.95,
+      "ma60": 244.725
     }
   ],
   "news": [
+    {
+      "title": "比台達電更猛！「這檔AI電源大廠」營收暴增54％ 雲端業務狂飆近130％ - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oTGJQb2stY2RRYTRrV2FZZ1o4V1F3cm5faU1uSnRIY1V6R0w5YzhQVkpXVklCSDVkTHk1MG1mSUJPQlNUZ3Zuai14QQ?oc=5",
+      "date": "2026-12-10T13:00:00+08:00"
+    },
+    {
+      "title": "大摩估光寶科Q4營收衝600億，明年聚焦800V電源 - MoneyDJ",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFNyUjNXVUtjVDd6bGpsX1p6R1oxR1FxdC1EV3NUYkVGMGhWM2dLdkhFVXhaV1ZxdWh5cnozc081NENqMEszUVlmQVhtVWZuYjhWVm4wbnJQYnpKczVDLUdaSWJ3UGtyOTlucFdXNVVRVENqRndZdlZwMjBKX3F4MmlCOHl5Nm9LMWI4eFdvakVwUQ?oc=5",
+      "date": "2026-12-10T11:19:00+08:00"
+    },
+    {
+      "title": "《自營商賣超36-15》滬深2X(92)、光寶科(91)、中石化(91) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDJ1dmxUS2x1VWpWN1RpUnZxc2FNWTVWUkdsUGgtZk12M3pZZmtSZWticGVCSkYxZi1KajFNN0hkSHNLczhxQWJNa2xaT0FMb2JwUlRFNWVITFZCeW1TRWNmSnVRM3VhZ2dmMG9sbDViRndyUzY4QnZGV2V6UW52TzA1VGVkVGlk?oc=5",
+      "date": "2026-12-10T07:36:00+08:00"
+    },
     {
       "title": "《12月9日融資動態13-10》光寶科(1.66%)、定穎投(1.60%) - 富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaExvSUlvSm5BVlhvWmRnTkFLcThaUDAzZHltM2ZxOHdrVzNxM1NJNGR4OTdNbU1wSjVFRDVuNFA3WDhBNEtLdnNpX0NjdnIyUmNxSHJFTkV1QVRUU0tpUEhxRnVrQXFiZTdSMkNDQzdHNVNvQk5TaldMRWh0QU9LSXJaYjB3Ynly?oc=5",
       "date": "2026-12-10T07:34:00+08:00"
     },
     {
-      "title": "台達電11月營收年增42%、寫歷史次高！光寶科月增近1成、創同期新高| 產經 - 非凡新聞台",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ldEtkLTR5RFJxTy1ZVWNabVFLNFBTRVpDeHdUcG1RME1rT281SzFPQ096S3dRSzJQbngyaUNfWlRaa3FxZEZGMEZndmxlRC03dzRsMmQ4eGFfemt2dzNXbw?oc=5",
-      "date": "2026-12-10T04:45:14+08:00"
-    },
-    {
       "title": "台達電、光寶科11月營收年增逾四成法人看好明年營收、獲利呈雙位數成長- 日報 - 工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTWNKS2JURm1fRFpkVnRwNng0XzB4eTh6dWFHUDM2R2Y3elJMWkFEaFUzd0V2S2tkd0VaMjY3TG1ybng5cGNQSVpfTEdjZVZUNG1WLTc4MWZXaThxQlNr?oc=5",
       "date": "2026-12-10T03:00:00+08:00"
-    },
-    {
-      "title": "TWA00 加權指數- 神達華碩光寶科齊報喜！伺服器發威營收創高- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yLUZCZzRWNl81TGluWE94NTRnbm9xVFV5anA0anFRNlZTWmFDVmJkcGc2M3RNeHdLQ2ZoSGpnX3NFMy16bWhqcU9WZW43UkFfcmlfMEZoUUs?oc=5",
-      "date": "2026-12-10T01:06:08+08:00"
-    },
-    {
-      "title": "營收速報 - 光寶科(2301)11月營收220.05億元年增率高達54.46％ - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSXdRNUtXOTNTZDNab0pkN2FCOXZUVnNWNHR2b1o2ckY4MEU5V0tMVWc1cmZlS0FDNjhxV2RpaUF0elA1bWNsWmFKZURDTVBxU1ZOeDBXblVHVEtNeUlJLTdzYmo?oc=5",
-      "date": "2026-12-09T21:25:25+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T11:17:34.328031+08:00"
+  "updatedAt": "2026-12-10T17:58:13.689726+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-09",
-  "dateTaipei": "2026-12-09T00:00:00+08:00",
-  "close": 356.0,
-  "change": -2.0,
-  "changePct": -0.5587,
-  "volume": 24730731,
+  "date": "2026-12-10",
+  "dateTaipei": "2026-12-10T00:00:00+08:00",
+  "close": 367.5,
+  "change": 11.5,
+  "changePct": 3.2303,
+  "volume": 23676380,
   "bias": "中性",
-  "performance20": -16.14,
-  "volumeRatio": 0.55,
+  "performance20": -9.71,
+  "volumeRatio": 0.54,
   "recommendation": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 355.975,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 296.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 357.95,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 411.0,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 475.3417,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5523
+    "volumeRatio": 0.5404
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -16.14%。",
-    "本日成交量為前 20 日均量的 0.55 倍，量能較平淡。",
-    "RSI(14) 為 42.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -9.71%。",
+    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
+    "RSI(14) 為 45.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,9 +1181,33 @@
       "ma5": 371.6,
       "ma20": 357.95,
       "ma60": 478.2833
+    },
+    {
+      "date": "2026-12-10",
+      "close": 367.5,
+      "volume": 23676380,
+      "rsi": 45.2,
+      "ma5": 365.2,
+      "ma20": 355.975,
+      "ma60": 475.3417
     }
   ],
   "news": [
+    {
+      "title": "量縮震盪擴底、就待利空鈍化與解除、同亨、立端、國巨 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSQ0pOTzgxOEJaZzBVMEIzZjhYVU1DTDRFcnE3c1cybEsyeHZxQTRoYlNkY0xxYlNFb2NUaTFnRV9qak1VOTZzclVDMmhmazg?oc=5",
+      "date": "2026-12-10T17:31:14+08:00"
+    },
+    {
+      "title": "《漾台中》12月號出刊 國巨基金會典藏展66件作品登台中市美館 - 報新聞 Mega News",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPNi14SmhyN0FNSzA1bzBhT3Mxa3QwNzlyMmRhU19pTXlaNUQyRDNkNVppSjh4YnZuQWdRVmZYeWxRRHN6Qjhld0pmNjRZTVZubm9FSHZmUmdJMUlEaW1YSXBhbFZVX1R0cGFJVGI0MllCempvV0hnYVl2bWlCZHRVZkNhNHo4VFVTRllRcFM5dU0zNjRFVFRKZWtQckhTakpHR2NVWGljV1Y5TDhKLWItb0NWZkJnVm9LQVFoQ3c1THdlQmtVdnNuVlBsbExUQVdaTjJhUXJtX242bjI0bi0wN2t1UnVWUXZGWFlRdGl4UGZfUFpiaFJmcmQyWWI3OGs2WEFDQm5laVlpQkhQX1ZlOUdITXFETnp3QnBJTi1EcnlPSThpdHJubEQ4T2VLMFdhUEgyZmhTY2w2b2dxOTIwTEpDNjc0YUc3aEhQTkQyZXg0dGFVQkU2NlRSRmVaNVd4?oc=5",
+      "date": "2026-12-10T14:30:10+08:00"
+    },
+    {
+      "title": "股價連4跌挫近11%！國巨前11月營收衝1677億元 股民嘆：主力不想炒，你年增500%都沒用 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jWEo5bXM5SExjanVxZTR5TjRpVFpIcDgzX2M2Y010UDVTV3JDV0M4M2VZWjFQS1NoaWoxUEQzUW55Uy1GSWxMc1lNYw?oc=5",
+      "date": "2026-12-10T11:24:00+08:00"
+    },
     {
       "title": "2327 國巨* - 《國巨*》12/9 誰在倒貨？【摩根大通】賣超680 張居冠 - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWcV9CeUxqLVdiWWMxaE5FYXpBbDM1SkI0c0tHMEl1ZjNyVnl0RTduUzZwM19TdzQ0UWRWdkFyZTFtckMyWGltZW5kOGt2MEVYb0gwQ1ppR3o?oc=5",
@@ -1189,22 +1217,7 @@
       "title": "MLCC漲不停難救股價！被動元件綠光罩頂、國巨領軍4連跌 禾伸堂、華新科攜23檔同步收黑 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQUXlJUVR6Q0NZRklzLVk3TFFYdU9ZRWZPUjlCVlNScTEteFN1SGJJWEhiZ1BNRTV1R1RWeTJTOU15b3VuT0FrbkM2LXZSU1RDM1diMmR0MDBXS2FUa08xOFJFNXBBY2F6NTBWekVvOGxxY0QwdjkzUWZVM2c2c3ktdkxzWTdzRmllYmEzekpEOWdpSkRSZGFXdUdMUlctYjA4MU5LdzRtRllycnp3ODZrXzc0dG5VYWsyREdSR0lmbnhXSEtnZ0plX3h4cHczb1B4bzZRZ0tsZFdta0NQQ3F4Qm5VUDhXckxqdW9Ldk1hTFVBM1h1TnNHTElIVUZLbkp0OHZLcExZRnRCLURJNkJIb2NuVTFQV0UwcjNTTEwwMlp4ZVhFQzJUU1VVTDIxMkpZb05jMUhkM2ltM1pGc1VoTWpETzJaVHVRdVN4ZEVyX056dHBXcDc2MTUzT2JqYWNzdnQwcThNS0dfd282UDZBR1hEYWVkNjB4Q1MyNzZtOVl5VU9sMDZ0UGg5Qk5EM3lKemduR2xfS0NxeWdsd2hJZEsza2NiMW4tb0hzVjYtWlVwcTZRVmpPZkx0UmR4MXFEbWdHeUs2eHdTbzJHMmJuOTIxY0JjSUs2Y3p6YkQ3Mk4xRFY4M1hWMzdyY0YwZlJoSDVGdUx3?oc=5",
       "date": "2026-12-09T20:30:00+08:00"
-    },
-    {
-      "title": "國巨營收創高撐盤，被動元件族群力抗大盤跌勢- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBObHNVSjQtWEdQbEh2aVZ3SWdBcXhIa3A0eTBNbjM5ZEF4eHNzV3Bkd0tNMjRvUzFQYXdxQW1NMWVfQkNKeU96SWZMNlpueDRuMThJYUhhckduZHQzQlNXQXYyemo1S3kySnVGaEtmbkxFc1h2X0VGdEVn?oc=5",
-      "date": "2026-12-09T19:17:10+08:00"
-    },
-    {
-      "title": "輝達風暴這麼傷？「被動元件大哥」11月營收衝180億創高仍收黑 這幾檔同樣臉綠 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sSm95dS1JeGdtMEtrQWFJYk9WMEV6aTN5RTY5NlZxZ200VUc1S3NOaFNJdE5YZTZXeXFyRk41NGQ3YjIzdlA1VUdYNA?oc=5",
-      "date": "2026-12-09T19:05:00+08:00"
-    },
-    {
-      "title": "1802 台玻- 🥰週四台玻南亞華經定穎立端大衆控/跌大量富喬國巨敬鵬穩懋燿- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1X3gwTklOWXFpS2NmTW9GZFVYMTJlNU53NDdHRFE5bVNRa01la0pISEdRSU1NMUdlN3F6WTZhWDRXNFVzVlJLcmN4WlVDWnBRR0g0RWo0YVo?oc=5",
-      "date": "2026-12-09T18:26:11+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T09:27:45.547890+08:00"
+  "updatedAt": "2026-12-10T17:58:11.583652+08:00"
 }
