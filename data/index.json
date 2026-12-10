@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:23:28.341373+08:00",
+  "updatedAt": "2026-12-10T09:27:59.313003+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -150,7 +150,7 @@
           "date": "2026-06-25",
           "close": 1125.0,
           "volume": 58912037,
-          "rsi": 79.55,
+          "rsi": 79.54,
           "ma5": 1068.0,
           "ma20": 887.75,
           "ma60": 549.2917
@@ -1204,12 +1204,12 @@
           "date": "2026-12-09T19:05:00+08:00"
         },
         {
-          "title": "股價殺到只剩三分之一！套牢國巨、台達電韭菜命運大不同「這檔」有望先翻身資深分析師：EPS估60元有撐 - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNYVRFNW9pTEtCeHBfVWlWRlNuQ0ZORFJUa0dCTkc5c19RVXZnZjYtRV9oeXg2MTdLbTltc0lESkhkZ1kwNjI4cnBHdW44WkE0OWRpdWZaNXczNTAxSmxlbUVvaERFUEpseG5kSHpuTWw4cE9hUXBXdVg5RkVjV21fM0E0N2g0NHA1NGJaVF9odWNFNXA2UUoxVUdmN2Rqd3p1VUNWWHYzc1pwQmVnVWJIY0ZBWW5fazN4TlZ3R2w0ZFRsMUR5aVNJdWNlR1RxTGFPNEdJZVV5MUpSdFZYWkJwX213cElqRklZYTFGWkNJZldZemZoWlRIb0F3ZkszaEtVbWVjZmt2bmFGejFGeUFSaV94N1hfTW9LVmJQY0pDS3lzeVp6ek1wYzVNdUJvQlEzRjNVWTNUdjRyaXRXVEdvb0N0NU1zR2FMN3JwczQ0Y3lueVlRM1p4MlFESEpOTW9PbV9iVjcyVkxHTVkyc0ZEc01Rd2ZFS0NURW1pZVRLMVJmZWctZHFQTEFHczF4QzF3cU5rTzFuQmlJcXAwU0tmNmIwVWhEMzFxWW5oZDBJNXdPM2JLRFFBNVNwTno3SDlaSGlaYkRlQWQ?oc=5",
-          "date": "2026-12-09T16:27:05+08:00"
+          "title": "1802 台玻- 🥰週四台玻南亞華經定穎立端大衆控/跌大量富喬國巨敬鵬穩懋燿- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1X3gwTklOWXFpS2NmTW9GZFVYMTJlNU53NDdHRFE5bVNRa01la0pISEdRSU1NMUdlN3F6WTZhWDRXNFVzVlJLcmN4WlVDWnBRR0g0RWo0YVo?oc=5",
+          "date": "2026-12-09T18:26:11+08:00"
         }
       ],
-      "updatedAt": "2026-12-10T07:30:21.416516+08:00"
+      "updatedAt": "2026-12-10T09:27:45.547890+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -2394,14 +2394,14 @@
       ],
       "news": [
         {
+          "title": "快訊／台股多頭大反攻！開盤衝上39600點、台積電秒填息、聯發科、台達電齊揚 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQRjM4TkFYbTY5bVMzR251X0QwdklhVTA3RlF0YlBha1J1d1BzSDlUTGlBU09HMS00US0zcHV1UXVSMk55LXgyb1Q0V1gwLUN6UGtCcVk5Uzd3TGIzYW9EWjZMVkF4ZjF3WkNzN1NpanFVS25QN3llNy1pLVhKR2x6MEx3U0dxb0pvVHpIY3p1UTRpUElxT1FZcE9BVkUxclFhdUtjQ2VubmNHVjdQMkpjTmVzeTYwbU9SaTN2U1VSV1FuUWhwWVk5dEN1Yzk2OUJWYlBTeS1rUjF3LWZkMnFrcXZSeTJuSllRM0xSZl9ydlpRdDFfTEx4RWJsMm9nSm80eEpvZmkzNzUwZC1PVTBZb3h6T3o5dmZ6YVhrMS15UWh6c3BEdC1KdV9JazdoM2NOck84S3dRR3lXeFR1bGQ5U2ZvV2ZQSFJKMUxESTl6ekM5Y2kwcUlxdFhrZmlRenVfN21LZDh2cEp1MXlrSDFlRDUyX2UxVnRBS0F3?oc=5",
+          "date": "2026-12-10T09:24:54+08:00"
+        },
+        {
           "title": "個股：台達電11月營收寫單月次高，連續第2個月站上700億元，前11月創同期高 - 富聯網",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0Yxd25BbEhkTm1IRERkb1JWcEFwRlpqOVphcVNKOEx1Z2lDMGJkM3FjZVFLcnQ1V1hJN3Nqald2bmYyOF9sM0ZKSlU3b2J2Vm4tQjhrX0VSNVMtYUhDcW1RazFtTDZtRlQzdVNFT1p1d3R0emhaRUZkdzQ2M21PUFlTRjJtVFZF?oc=5",
           "date": "2026-12-10T07:34:00+08:00"
-        },
-        {
-          "title": "AI伺服器、液冷拉貨熱 台達電11月營收寫同期最佳 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNRW1meHZfdGFiUWRQTUREUVR1MWxTMzJkUWhQREJZNWJwR1gtN2p1QmpNX3dxN3JFeVdlcjFySVJMVzg3NFo4V01UcFhZMmc1SGxHeU5adTRMUHNzYUJta2lIekhaeERqWnVjQktpLVVhOHVOb1RKTU5MVVVLSi1aVWN1dUZNeEZoWUpXM2I5WGJqS3l4emlELUw1UHFDN3FvUC1Bd1hUR0YyNVFpQjQyYU1tOGxvOTlfcVdMeVI4RmdXVFEtalJsaHk0S1RxemRVUnlkNzh0bXlpbVJLMGMzVGo4M3BKMFV5c3gwN2ZrX21maXNPM3FaOE9OQVQzd1IzaGFLVEZVQVRwd3FXV3JrRFFKanc4WGRzRUhRclkzQ3pUQ1BxaXp3T0hjZDVWYmNJUk1HMEp2ZnR4YS0xWEdR?oc=5",
-          "date": "2026-12-10T06:38:51+08:00"
         },
         {
           "title": "11月營收速報》台達電年增逾4成 寫歷史次高 - 自由財經",
@@ -2419,7 +2419,7 @@
           "date": "2026-12-10T04:45:14+08:00"
         }
       ],
-      "updatedAt": "2026-12-10T08:23:17.014947+08:00"
+      "updatedAt": "2026-12-10T09:27:46.644129+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3604,32 +3604,32 @@
       ],
       "news": [
         {
-          "title": "台積電當台灣矽盾張忠謀不認同- 上市櫃 - 旺得富理財網",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fd1VaVmxoeE93cTJOd25aQzU0SXY5SHhTdklMNHVWVDNMUzV6V1V1NVdFUDRVMnR6YURfU2xXNEdjVnlfMTdGSXcydlBhWXJtTTdRT3dmN0ZtcUNCYUVXTVRlSWpubmwxZmc?oc=5",
-          "date": "2026-12-10T08:01:57+08:00"
+          "title": "台積電開盤秒填息！台股反彈700點站穩3萬9大關營收出爐前市場先報喜：看好CoWoS產能年增8成 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxPRHRaQkItdmxjemlzZEM2V0hfTVREODNURzlWZXBwOUNOMFdEOXdGaGRJeDU1RnZ5UWI3UkVSQU5YOGRfQXQtNEtOT1FCUmlCMGRRUnFXendlVy1VdlNMTWJ2Z29oU05BZWNaTDBCY0NIQTVBaXZyaHFkWXVqZWRiUEIxSExXU3JGZFhkQlVXUTU0dzB3S0VjQU9BNjJIQzU4TGlwMEtKazYydmE0T05fVjJubEFkWGFJNkxudFZldDQ5VkpYMTJmZGxUY0NSdW9nRE1ENjdOczVzcVBUSFM0NlJObzdrX3lPOTVBdWJxT21RTkhwb3p6Umxzd0hLT1pBVUR5NVBTdFNhQi1tbEo2YVJMTW9Ub0RjNmppSVIxUWlKaTAtSmJHcmdSczhhamdfQ1lqMzdyYURKRGg0ZDJhbDlya2w4aTE5VHFKNVYwbkJyWDZGR1gydTBjclBFT054Wk9kZ0JMZVowQTVKdWVSQ0VRS0YzME1TcUI5VnlSdnBheG9mLVZVS0x3RUs0N0x3UlFIb1FYWkVBYTFialJpWjFpVnlVUFNXR3JjVXE4SlMwV2tPY3NTNE5KRkFKN05xYkp1TkZiNU5oaHlyd0owVVVjUjg1SkFtX3VqR004N2p3cW1GOHo5bThQWjNwZW9aWk1PNDdMQVBjVlVIS0FzdWl3UjRQZWdvOWJTNXhtaFJUZw?oc=5",
+          "date": "2026-12-10T09:24:55+08:00"
         },
         {
-          "title": "台積電擬砸逾7400億元赴德州設廠！ 居民憂污染、房價受衝擊 - ETtoday新聞雲",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yQmpfeHB3enFvZERzaW1CSVczVnZTQm9ySVJ6c3dDVENHSWVaNFRpV3ZGS016UlZXQUVsRExPVVROZ0RIRy1qVXh4SGNnamNDdDA3SElnc3R0eGgyVXfSAUtBVV95cUxOUGdKUWMtNGpkQWFrSzdvU29QZDRKSndqUkt4ZVJfQ1lDN2xZWUlIM1dGZFVJRUZudmJQanJidWZUZjBUWlBDVFE0MVk?oc=5",
-          "date": "2026-12-10T07:56:00+08:00"
+          "title": "快訊／台股多頭大反攻！開盤衝上39600點、台積電秒填息、聯發科、台達電齊揚 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQRjM4TkFYbTY5bVMzR251X0QwdklhVTA3RlF0YlBha1J1d1BzSDlUTGlBU09HMS00US0zcHV1UXVSMk55LXgyb1Q0V1gwLUN6UGtCcVk5Uzd3TGIzYW9EWjZMVkF4ZjF3WkNzN1NpanFVS25QN3llNy1pLVhKR2x6MEx3U0dxb0pvVHpIY3p1UTRpUElxT1FZcE9BVkUxclFhdUtjQ2VubmNHVjdQMkpjTmVzeTYwbU9SaTN2U1VSV1FuUWhwWVk5dEN1Yzk2OUJWYlBTeS1rUjF3LWZkMnFrcXZSeTJuSllRM0xSZl9ydlpRdDFfTEx4RWJsMm9nSm80eEpvZmkzNzUwZC1PVTBZb3h6T3o5dmZ6YVhrMS15UWh6c3BEdC1KdV9JazdoM2NOck84S3dRR3lXeFR1bGQ5U2ZvV2ZQSFJKMUxESTl6ekM5Y2kwcUlxdFhrZmlRenVfN21LZDh2cEp1MXlrSDFlRDUyX2UxVnRBS0F3?oc=5",
+          "date": "2026-12-10T09:24:54+08:00"
         },
         {
-          "title": "95歲張忠謀發聲：台積電無法阻中共犯台！停產恐讓手機消失、親解為何產能外移對台灣是好事「AI得控管」 - 今周刊",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONUFsSWp0eFE4a3FBVnMtQVRPRmRHS1JwYk5mWndXRmRLeUJuT0RyNS1aWXV4Tk8xLVZBZDh5aWN4ejcwUXpYVDZkMjNqOC1CNUUyYlFxMm9GRVlPMEpTbDI3VHBpb05TSG5xTGdScE9icjYtYURxaW5tenNMb1NsYg?oc=5",
-          "date": "2026-12-10T07:53:06+08:00"
+          "title": "台積電除息開盤衝2160元 上演秒填息 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0R5aklkd0NOMDhnWWtZcWxaNDRLcUJCV1lNWlhRNU9DbndvSlkxVW54N0l6Vl9PbERXUmZyb1lqR05nd3Q4eDR3UnFkTTJQaWlaZmZXMDRHOTVuQjdKQ2tmR0Rld1VjdDUwQ2JXMld5OHQ1ejJONExtdUh5aUl3eVZBLU9hMXg0NDNiWC10bEHSAV9BVV95cUxNR09Xc2ktVEFJR3c3SmtHX0dlT2VmRy0yZHhDSnYzYzk5ZTgtbGtXSEFaRU15ZXZtWGpLWDd4b2xVeVlhUkVuV2M4T091bXpsbGJEbXE0endTY3dRYlB4RQ?oc=5",
+          "date": "2026-12-10T09:24:46+08:00"
         },
         {
-          "title": "張忠謀專訪駁「矽盾說」 曝台積電美國廠成本翻倍 - 中天新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yNWtEVnhJTkdYZUlvZnNBM1RGbDBrMlE5NGQxTTQ3cHFPc1ZVTjM5SWVjVzFVYlgyQW16WVhyWEIwUWp2V2FTREZNc3NZdWg1MmxR?oc=5",
-          "date": "2026-12-10T07:44:20+08:00"
+          "title": "台積電秒填息 跳空以2,160元開盤 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFZpZjJ4RmYxZ000aWpmanZJbzllQ0JSWU9MRkRUdGFFbTBRM3g2LUtzSEEtMkdwV2FGSFR6U2x1YXR0WlBYNmt1azgxUHFUVVY0cDFjdXE5WHVCY2twWC04SlIxWnV6OFBQM1otcUhiYWhsenVMVnJhMzZDbEJGNmNTOWtxQWFJLUNvN1Z5RWLSAV9BVV95cUxPRGdXU080Y0oxMU80MFlMa1lxV3lLLThsRGJqWmhFQ2ZaeVpJT1BwVmI3bUV3dDl6ZTYtSHlCQzZVYUNLUkU1LVBmdGNycm9kUDJCZVRucl9TY1RvSlhkWQ?oc=5",
+          "date": "2026-12-10T09:21:54+08:00"
         },
         {
-          "title": "台積電今天除息「每股配7元」 影響台股55.53點 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQdFFJZlRFZXVVbE0ybW9WcmdnYzZWNjJPZ091UG1DdGRaODhhTHZpeEc4RW1hUlB1Q2ozd2JhYTJsbUZSLWhXYzdQMVVLS3BxNVhLQmN5T24zanFqbkRhZWdSc2ZKSnFYTTVqcVdCUGV6a3NBcm9QQjQ0MUUwNkdzc19RX2NZSklha056dTNXdnVGUGRBQU9lS0lmYm1SV2tFWXdrLWFlTmpHV29UNG9IVFJTQTBSODNYS0FmQ1ExSElXUkZpMjJ4RzJoaUVNQ2M4LXRnQThXYWU5cGJ0MVlkSVR2dVduNVUzUWNIZG9QTHJUdXlyV1ZIR28weGhFMl92aGdFVlBVdTFtVWNoam5qUHhmNjd4NTgzNUdYTTFR?oc=5",
-          "date": "2026-12-10T07:26:00+08:00"
+          "title": "台股開盤／台積電漲40元填息！台股大漲逾900點 AI概念這幾檔強勢反攻 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNYkM2TVBjcDN4UFhJUlh4LXpIWUllZ0tIM2MybmhxVHkyWTU2OXlEX05nemVnTnlmNXVkS0lDSVBaSmdJX0JtdGxTS1VzV0FLUGlMd1VoMzFHd01OQUw4NXVQeW5ucjd3TVJaQjIxRHB0ZVZUS3hYV0UwdDJCbUp6RU1kb0ZnTEJrb2RqQm1GU2N3Zm9XYklLT08xSEVCcXZldzE0bkJvdVlncXU1VzRuVXZBalIyNnBSZHY0d0NaaDNFc3I0THNlR1hPNWlaNzRNempoSTRoV3VCd0Z3MlVEY1B0Qi1rbHMzMF90OEF5ME5GbFZhVnpWTmJjYnZXUlRQemluSzlra3FOQlRiT0gyd1F3X0JqQU9RRFR5eDZtVTR0OXlhVWdHYVlVOHMzRzl4MFNUblFiN0ZCV2R0aFFqWTJiZ1FXZG9ZMGFjSmd2OVgwUFd6OVVleXpwMjBGNWc1akFrbWJQenZwZUxucTAtN04yMTVkOGRwd1U5TkFRbE0zUENYNjBESTh6eFVER1dMV09tN09NcUU?oc=5",
+          "date": "2026-12-10T09:19:53+08:00"
         }
       ],
-      "updatedAt": "2026-12-10T08:23:17.785147+08:00"
+      "updatedAt": "2026-12-10T09:27:47.381307+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -4818,9 +4818,19 @@
       ],
       "news": [
         {
+          "title": "《12月9日融資動態13-10》光寶科(1.66%)、定穎投(1.60%) - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaExvSUlvSm5BVlhvWmRnTkFLcThaUDAzZHltM2ZxOHdrVzNxM1NJNGR4OTdNbU1wSjVFRDVuNFA3WDhBNEtLdnNpX0NjdnIyUmNxSHJFTkV1QVRUU0tpUEhxRnVrQXFiZTdSMkNDQzdHNVNvQk5TaldMRWh0QU9LSXJaYjB3Ynly?oc=5",
+          "date": "2026-12-10T07:34:00+08:00"
+        },
+        {
           "title": "台達電11月營收年增42%、寫歷史次高！光寶科月增近1成、創同期新高| 產經 - 非凡新聞台",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ldEtkLTR5RFJxTy1ZVWNabVFLNFBTRVpDeHdUcG1RME1rT281SzFPQ096S3dRSzJQbngyaUNfWlRaa3FxZEZGMEZndmxlRC03dzRsMmQ4eGFfemt2dzNXbw?oc=5",
           "date": "2026-12-10T04:45:14+08:00"
+        },
+        {
+          "title": "台達電、光寶科11月營收年增逾四成法人看好明年營收、獲利呈雙位數成長- 日報 - 工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTWNKS2JURm1fRFpkVnRwNng0XzB4eTh6dWFHUDM2R2Y3elJMWkFEaFUzd0V2S2tkd0VaMjY3TG1ybng5cGNQSVpfTEdjZVZUNG1WLTc4MWZXaThxQlNr?oc=5",
+          "date": "2026-12-10T03:00:00+08:00"
         },
         {
           "title": "TWA00 加權指數- 神達華碩光寶科齊報喜！伺服器發威營收創高- 股市爆料同學會 - CMoney",
@@ -4828,22 +4838,12 @@
           "date": "2026-12-10T01:06:08+08:00"
         },
         {
-          "title": "營收速報 - 光寶科(2301)11月營收220.05億元年增率高達54.46％ - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSXdRNUtXOTNTZDNab0pkN2FCOXZUVnNWNHR2b1o2ckY4MEU5V0tMVWc1cmZlS0FDNjhxV2RpaUF0elA1bWNsWmFKZURDTVBxU1ZOeDBXblVHVEtNeUlJLTdzYmo?oc=5",
-          "date": "2026-12-09T21:25:25+08:00"
-        },
-        {
           "title": "光寶科11月營收220.05億元年增54.46% 1—11月達1956.35億元 - 鉅亨網",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pSXpwT0x1SVZXMVpIMHRETXhBcy01YVpsNjFBU0lQaTZEbkxvbE9OTGYyeE54akpGQlNhdk1hNmVQdk5CdXpRb3VkOFJlOGs?oc=5",
           "date": "2026-12-09T20:44:18+08:00"
-        },
-        {
-          "title": "【即時新聞】光寶科11月營收220億創同期新高！AI電源與BBU需求暢旺推升財報表現 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVZpaHhVNHh4bFZQV2t1cjM0UzctUW11b1l3dDVPMGZ6Y3dpSDBXRk56Q3dBUTFITFFhelN5WVFSNVpLN1BScC01YnRvdVJ6U2NIUTg0eWNaX1hGY2hKQ05GZ3NpZTRzTGNSM3kyX0VMbmJ3QXNCUmxEX0FxRVVyOWVxXzR3dnFESHNkVWpkd1M?oc=5",
-          "date": "2026-12-09T19:55:24+08:00"
         }
       ],
-      "updatedAt": "2026-12-10T07:30:24.208660+08:00"
+      "updatedAt": "2026-12-10T09:27:48.217832+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -4922,7 +4922,7 @@
           "date": "2026-06-12",
           "close": 590.0,
           "volume": 22530387,
-          "rsi": 56.19,
+          "rsi": 56.18,
           "ma5": 556.4,
           "ma20": 569.9,
           "ma60": 482.5667
@@ -4931,7 +4931,7 @@
           "date": "2026-06-15",
           "close": 590.0,
           "volume": 21686237,
-          "rsi": 56.19,
+          "rsi": 56.18,
           "ma5": 566.4,
           "ma20": 573.9,
           "ma60": 486.4417
@@ -6028,6 +6028,16 @@
       ],
       "news": [
         {
+          "title": "11月營收：日月光、台玻創新高，訊達年增182% - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40cVVIaHdjSzhWNWx0cE1YcEhFX2dBX1V6SWk5RXNTRnFqbG9pbGo4SjNVUW5FeEd2R0hGcThWX1poSGtIdTN2NWI5T293RmM4R2lxZ2dCa1I?oc=5",
+          "date": "2026-12-10T08:39:57+08:00"
+        },
+        {
+          "title": "日月光投控ADR週三收32.98美元，漲0.91美元或2.84%，折合台幣每股約544.43元 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYUJycW5VbV9Sd1VvcDR2a1ExOUVWMkkzdmRjaTg1ckZzaTgzcVpiMkh2RzIzUTEwQkE5VHRHZ0s5dmZkMzdoUlRFT1pXeVd5VktEMVo4MFhjaExOaVZvRzRtc2RqdDE3VmVreC1oR0JWSnQyQU9pOGp4UXg4MVQtTTZaS0FPeFVO?oc=5",
+          "date": "2026-12-10T08:15:00+08:00"
+        },
+        {
           "title": "《日月光投控》12/9 誰在大買？【國泰】買超 717 張居冠 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zZFBaQ2RyZXJ0cTR3aHJFb1JaQVowY0l4V1ZEMHB5LXd0bkVydnJSeE1wZ0wtcnhDcXlsR3ZhcFZvVWRZLU5zVnFwX1hYMHFCNUZjSWNlM1Q?oc=5",
           "date": "2026-12-10T07:00:51+08:00"
@@ -6041,19 +6051,9 @@
           "title": "日月光11月營收月增7.2% 連五月創高 - UDN",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00bUg4NmJKUUowRkNxdEl5aE9RSFdrS1BpN2c4dTY1UWo4TE02c3o4TzZwd01xTmtNSHQ0dklvc1NHaDFuX2hNQ3FWX2M2Sk5X0gFWQVVfeXFMTnZnOW5ZUmlCWHhtWnJFUXZvUVV5bUdHYS11YXdyQjQ4bTI0OUYzWlh1U2RIZ3JES3Y1U1k4blNpaVdNeXEwZU1IbHdTTHFzTWIwLUhfWFE?oc=5",
           "date": "2026-12-10T03:01:20+08:00"
-        },
-        {
-          "title": "日月光營收連5月創高 推1秒抓漏技術搶攻AI封裝 - 翻爆",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBcmNYQWFPWGtQRE1oY1d4NWZ3UV9VS1pKYi11LXFwRFZ5bGQ1TjB1OHY5OVd6V0Zfa0pQQzZPZ3FKS3o3aXRIaU5jMXhlblI1QkwxUFI1MmVRLWpEUVJTYVJDWDdlV0JURTd1QTU5aw?oc=5",
-          "date": "2026-12-09T22:26:12+08:00"
-        },
-        {
-          "title": "3711 日月光投控 - 🍍輝達財報+利率升降🍍關關難過‘’關關過‘’明天99%舞... - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kd09xUjI1Tm1iUnd4amRyblBQX1Y5QUE0eEFKdmNNM3k3bGRzS1A0M24tT2RCLTNGU3FCMDlwb05BXzlra2FpVEl2LU5LU1NqNWV2RElTdkw?oc=5",
-          "date": "2026-12-09T22:09:30+08:00"
         }
       ],
-      "updatedAt": "2026-12-10T08:23:19.431008+08:00"
+      "updatedAt": "2026-12-10T09:27:48.946284+08:00"
     },
     {
       "symbol": "NVDA",

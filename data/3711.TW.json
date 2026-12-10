@@ -75,7 +75,7 @@
       "date": "2026-06-12",
       "close": 590.0,
       "volume": 22530387,
-      "rsi": 56.19,
+      "rsi": 56.18,
       "ma5": 556.4,
       "ma20": 569.9,
       "ma60": 482.5667
@@ -84,7 +84,7 @@
       "date": "2026-06-15",
       "close": 590.0,
       "volume": 21686237,
-      "rsi": 56.19,
+      "rsi": 56.18,
       "ma5": 566.4,
       "ma20": 573.9,
       "ma60": 486.4417
@@ -1181,6 +1181,16 @@
   ],
   "news": [
     {
+      "title": "11月營收：日月光、台玻創新高，訊達年增182% - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40cVVIaHdjSzhWNWx0cE1YcEhFX2dBX1V6SWk5RXNTRnFqbG9pbGo4SjNVUW5FeEd2R0hGcThWX1poSGtIdTN2NWI5T293RmM4R2lxZ2dCa1I?oc=5",
+      "date": "2026-12-10T08:39:57+08:00"
+    },
+    {
+      "title": "日月光投控ADR週三收32.98美元，漲0.91美元或2.84%，折合台幣每股約544.43元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYUJycW5VbV9Sd1VvcDR2a1ExOUVWMkkzdmRjaTg1ckZzaTgzcVpiMkh2RzIzUTEwQkE5VHRHZ0s5dmZkMzdoUlRFT1pXeVd5VktEMVo4MFhjaExOaVZvRzRtc2RqdDE3VmVreC1oR0JWSnQyQU9pOGp4UXg4MVQtTTZaS0FPeFVO?oc=5",
+      "date": "2026-12-10T08:15:00+08:00"
+    },
+    {
       "title": "《日月光投控》12/9 誰在大買？【國泰】買超 717 張居冠 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zZFBaQ2RyZXJ0cTR3aHJFb1JaQVowY0l4V1ZEMHB5LXd0bkVydnJSeE1wZ0wtcnhDcXlsR3ZhcFZvVWRZLU5zVnFwX1hYMHFCNUZjSWNlM1Q?oc=5",
       "date": "2026-12-10T07:00:51+08:00"
@@ -1194,17 +1204,7 @@
       "title": "日月光11月營收月增7.2% 連五月創高 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00bUg4NmJKUUowRkNxdEl5aE9RSFdrS1BpN2c4dTY1UWo4TE02c3o4TzZwd01xTmtNSHQ0dklvc1NHaDFuX2hNQ3FWX2M2Sk5X0gFWQVVfeXFMTnZnOW5ZUmlCWHhtWnJFUXZvUVV5bUdHYS11YXdyQjQ4bTI0OUYzWlh1U2RIZ3JES3Y1U1k4blNpaVdNeXEwZU1IbHdTTHFzTWIwLUhfWFE?oc=5",
       "date": "2026-12-10T03:01:20+08:00"
-    },
-    {
-      "title": "日月光營收連5月創高 推1秒抓漏技術搶攻AI封裝 - 翻爆",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBcmNYQWFPWGtQRE1oY1d4NWZ3UV9VS1pKYi11LXFwRFZ5bGQ1TjB1OHY5OVd6V0Zfa0pQQzZPZ3FKS3o3aXRIaU5jMXhlblI1QkwxUFI1MmVRLWpEUVJTYVJDWDdlV0JURTd1QTU5aw?oc=5",
-      "date": "2026-12-09T22:26:12+08:00"
-    },
-    {
-      "title": "3711 日月光投控 - 🍍輝達財報+利率升降🍍關關難過‘’關關過‘’明天99%舞... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kd09xUjI1Tm1iUnd4amRyblBQX1Y5QUE0eEFKdmNNM3k3bGRzS1A0M24tT2RCLTNGU3FCMDlwb05BXzlra2FpVEl2LU5LU1NqNWV2RElTdkw?oc=5",
-      "date": "2026-12-09T22:09:30+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T08:23:19.431008+08:00"
+  "updatedAt": "2026-12-10T09:27:48.946284+08:00"
 }
