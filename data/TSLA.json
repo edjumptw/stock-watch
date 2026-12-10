@@ -4,17 +4,17 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-09",
-  "dateTaipei": "2026-12-10T05:00:00+08:00",
-  "close": 349.0199890136719,
-  "change": -15.68,
-  "changePct": -4.2994,
-  "volume": 38649400,
+  "date": "2026-12-10",
+  "dateTaipei": "2026-12-11T05:00:00+08:00",
+  "close": 347.8699951171875,
+  "change": -1.15,
+  "changePct": -0.3295,
+  "volume": 31957892,
   "bias": "中性",
-  "performance20": -8.1,
-  "volumeRatio": 1.13,
+  "performance20": -10.99,
+  "volumeRatio": 0.92,
   "recommendation": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,35 +29,22 @@
     ],
     "resistance": [
       {
-        "price": 379.9423,
+        "price": 379.7722,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 388.631,
+        "price": 386.4825,
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.1334
+    "volumeRatio": 0.9172
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.10%。",
-    "本日成交量為前 20 日均量的 1.13 倍，量能接近平常。",
-    "RSI(14) 為 38.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -10.99%。",
+    "本日成交量為前 20 日均量的 0.92 倍，量能接近平常。",
+    "RSI(14) 為 38.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "source": "Yahoo Finance",
-      "open": 411.03,
-      "high": 418.5,
-      "low": 384.24,
-      "date": "2026-06-09",
-      "close": 396.68,
-      "volume": 59940200,
-      "rsi": 43.87,
-      "ma5": 407.756,
-      "ma20": 422.486,
-      "ma60": 394.2627
-    },
     {
       "source": "Yahoo Finance",
       "open": 391.54,
@@ -92,7 +79,7 @@
       "date": "2026-06-12",
       "close": 406.43,
       "volume": 63514500,
-      "rsi": 48.88,
+      "rsi": 48.89,
       "ma5": 398.56,
       "ma20": 415.7435,
       "ma60": 394.2553
@@ -1703,14 +1690,32 @@
       "low": 348.17,
       "date": "2026-12-09",
       "close": 349.02,
-      "volume": 38649400,
+      "volume": 38871000,
       "rsi": 38.35,
       "ma5": 383.45,
       "ma20": 388.631,
       "ma60": 379.9423
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 349.348,
+      "high": 362.4499,
+      "low": 345.7505,
+      "date": "2026-12-10",
+      "close": 347.87,
+      "volume": 31957892,
+      "rsi": 38.07,
+      "ma5": 368.072,
+      "ma20": 386.4825,
+      "ma60": 379.7722
     }
   ],
   "news": [
+    {
+      "title": "Tesla 擴展無人駕駛 Cybercab 服務至邁阿密 - Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51Ym5TcURQaThwclJPeU1uV082RXNpNVZXMDhQYWhFbWxMaG1PNXlJOVJ2SExxXzQtYm1VSkZPRHUzNGFkeUZIb1djMUhVNmRRbU94dUxrMUk?oc=5",
+      "date": "2026-12-10T19:25:38+08:00"
+    },
     {
       "title": "未來世界的計程車正式登陸台灣！特斯拉 Cybercab 全台巡展資訊一次看 - JUKSY 街星",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pU1RlaEhqZWV1bFVqbkJmTkhlblNWVFJUUng2RmpaMHp2S3VLTGNEa0ZmeUtHYjRoYjMxaVVJdlhhRDRTUE5XYjlkVXY?oc=5",
@@ -1730,12 +1735,7 @@
       "title": "Rivian(RIVN.US)推全新免手控點對點駕駛系統 以加強與Tesla競爭 - AAstocks",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkd0WWVyRnhSOGhJV2tMV3VVeWhyOXhlcDlqNndkV211azJ5SUZzRk5ZZy1SNFRrZjF6SGFKTXdub2F6czJpWXVjeWVNdktTdVV1b1doVW00bE16M21TVkVSYU9OeDJ6TlRBWUFRX3VDUGNGWC16dmJsQV9EYTl1azZDNkE4ODVwUXdrTnNIVTNqeXNHalRvdmtpU2I1d1VVRmc?oc=5",
       "date": "2026-12-10T10:13:00+08:00"
-    },
-    {
-      "title": "XPEL隔熱紙年終優惠開跑！全車20,500元起、Tesla專屬23,500元起，首度參展台北歐洲冬季嘉年華 - SiCAR 愛車酷",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RdlB6WWFBcG43Ym52clRraThIZUFIWm5mT1hsMzFzNHJMOWdDVFRiLXhIUmpPUDdUNVU1NVB2NGRoMk5pWUpncEhFdklvS1lXVkptUVEtLXVCRDNnVVNHSWdGbHpmcjRDUGdCUFgyVDg3YmI2RHNDaQ?oc=5",
-      "date": "2026-12-10T10:11:52+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T17:58:18.094836+08:00"
+  "updatedAt": "2026-12-11T06:28:46.962548+08:00"
 }

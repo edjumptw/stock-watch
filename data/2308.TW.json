@@ -8,10 +8,10 @@
   "close": 1045.0,
   "change": 5.0,
   "changePct": 0.4808,
-  "volume": 10975046,
+  "volume": 10718823,
   "bias": "偏弱",
   "performance20": -15.73,
-  "volumeRatio": 0.57,
+  "volumeRatio": 0.56,
   "recommendation": {
     "date": "2026-12-10",
     "action": "觀望",
@@ -36,23 +36,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5731
+    "volumeRatio": 0.5598
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -15.73%。",
-    "本日成交量為前 20 日均量的 0.57 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
     "RSI(14) 為 39.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-09",
-      "close": 2415.0,
-      "volume": 14588560,
-      "rsi": 59.31,
-      "ma5": 2370.0,
-      "ma20": 2249.75,
-      "ma60": 1937.3333
-    },
     {
       "date": "2026-06-10",
       "close": 2200.0,
@@ -1181,7 +1172,7 @@
     {
       "date": "2026-12-10",
       "close": 1045.0,
-      "volume": 10975046,
+      "volume": 10718823,
       "rsi": 39.83,
       "ma5": 1088.0,
       "ma20": 1094.0,
@@ -1189,6 +1180,16 @@
     }
   ],
   "news": [
+    {
+      "title": "擁AI題材台達電、智邦明年營運看俏- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vaFJ5MXhNejJscjNhbVJGc0NHTGw4QVVVU2UzbDNBeWVJWGs0MGZteW9scTAwODZXRlFKRGRaaW5aRm40OTc3VmljUnFIRFpsWXBrZzhSdFBocWhIc2dz?oc=5",
+      "date": "2026-12-11T03:00:00+08:00"
+    },
+    {
+      "title": "台股明會飛高 避震盪先看國家隊護持15檔 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iSk41dVhjbjRXaS1pXzlORWhSSnpzMDRiT0xNVnBwenNvVkNrd3oyNXByT3FBcmExVjE4WVcyanh4TmV3RDhXZlZXU3dBRXF5MXdiNHZla2V5Tjhu?oc=5",
+      "date": "2026-12-11T03:00:00+08:00"
+    },
     {
       "title": "郭哲榮激喊「現在就是用力進場時機」！首選10檔AI股 欣興、台達電、國巨全入列 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOLUNGTzZjb1RxNTRCQWtLNmdkeHgwcUktc0hCNUF0RG1nbXpRMU11a1NPOHBOcTgxcktFOWxQRzNVMTFRZEkwUExTZl91UTMzT21SQWx6TzlTM19FNnVJSUdualRVWVJDb3ZxYk80R25oOEljLVppNm81ODE1WDRLc3Z3VkF4Z2VoOEU0bkgyUTM0cjhsSHpXVjRCMG1TeVFrM0lIRWx1UVYzNklFOU1ac2FtYUV0eXY3akdUbkltR21JeVZKaDlUanNjdnZSQTNZY0M0RUY2RFRWVWNfR1pUMGt1Q3NUZGRpNDFnQmxpTmc5OE4yT3R4STVlZU9DWjlhZVEtU091bGlnOTVZUW1qLVd0SkZhQ1lGenp3LXQyX1NSTUZDbDlfYmdwYThXa2VyaUFRVFVZenNYbmdYLU5Cd2NDRC1QdzBoamQwTmh3Q1JIc0I3aDQ4RGxBSml3Qy14MnlNSERVRUQwZExYaExKaGNmVjkxNTQwMWhYMDREdXZUcnkwd0E?oc=5",
@@ -1203,17 +1204,7 @@
       "title": "比台達電更猛！「這檔AI電源大廠」營收暴增54％ 雲端業務狂飆近130％ - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oTGJQb2stY2RRYTRrV2FZZ1o4V1F3cm5faU1uSnRIY1V6R0w5YzhQVkpXVklCSDVkTHk1MG1mSUJPQlNUZ3Zuai14QQ?oc=5",
       "date": "2026-12-10T13:00:00+08:00"
-    },
-    {
-      "title": "2308 台達電- 外資對台達電按兵不動2500｜今日4份研報- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mb0MweTBFa0dXc3VMWHg0NU04MUNZMDZPcEsyem1nNE9XR3pJUHJwdjV0X1pqZWVrQTVFRVBGS3ZGQnE3NkFxNkJFMEhDX0Zvb3hFODZmT00?oc=5",
-      "date": "2026-12-10T12:00:36+08:00"
-    },
-    {
-      "title": "台達電11月營收出爐！年增逾4成卻月減3.6% 股民崩潰喊：人生阿達 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrRlNSRU5MU3M5UXJjaXJjTUw0U3M5MVYwMGhLS0Z5NzZnSUFzaE5OcWNOSm03TEk5OFJ3RmdQRTg3Y1dqM3BaMnlGNA?oc=5",
-      "date": "2026-12-10T11:15:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T22:50:21.399618+08:00"
+  "updatedAt": "2026-12-11T06:28:42.054459+08:00"
 }

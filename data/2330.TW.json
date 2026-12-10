@@ -8,10 +8,10 @@
   "close": 2110.0,
   "change": -10.0,
   "changePct": -0.4717,
-  "volume": 25142663,
+  "volume": 23894428,
   "bias": "偏弱",
   "performance20": -9.83,
-  "volumeRatio": 0.61,
+  "volumeRatio": 0.58,
   "recommendation": {
     "date": "2026-12-10",
     "action": "觀望",
@@ -36,23 +36,14 @@
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6088
+    "volumeRatio": 0.5786
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -9.83%。",
-    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.58 倍，量能較平淡。",
     "RSI(14) 為 40.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-09",
-      "close": 2305.0,
-      "volume": 33252041,
-      "rsi": 53.79,
-      "ma5": 2355.0,
-      "ma20": 2295.5,
-      "ma60": 2107.8333
-    },
     {
       "date": "2026-06-10",
       "close": 2255.0,
@@ -1181,7 +1172,7 @@
     {
       "date": "2026-12-10",
       "close": 2110.0,
-      "volume": 25142663,
+      "volume": 23894428,
       "rsi": 40.37,
       "ma5": 2152.0,
       "ma20": 2184.5,
@@ -1190,30 +1181,30 @@
   ],
   "news": [
     {
-      "title": "張忠謀談台灣供電疑慮 經部：未聽聞台積電反映水電問題 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GenZIVXNJYy1MaUFLNUxxb3l4Q0FBQWdvOUFJcnZ3REZzQWxPYnVhUVFiOC1CS01MSnppWGk5QlgyN1c3cnU1cUlpamVDcWx4aWRvNktrRkJqUm5PVU1KU0ZR0gFnQVVfeXFMTS1WTGNEdG9tOVdJNDNCQmJGVkF3YU1nYk8wUzFyeVJzVnJMODJ4bDJiMGNRaXpYVExhWGNLR1NhYmlmdVhvZWZWY25LZVMxdTJCalhDRW9RcHRISWhSWml0TmZGU2NjVQ?oc=5",
-      "date": "2026-12-10T22:03:00+08:00"
+      "title": "美股收盤》AI疑慮再起！道瓊暴跌1586點 台積電ADR跌近5％ - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UOC0yUmJzanBWRDg4UU9xNFRsYUo5eVhJY0xRZENNX0VYUTQ4bl9OQjZ1TnFYRGtWUFU4TFc3OE1mYnZjdlVNdkpVUWFZSXNXYy0tSGRWbzBsN1o5Rk9F0gFkQVVfeXFMTmo0N0xDYmVxTFJCU0dlR1BuS1ZfTk1uaHdjOXBNTm9rYUpLRlNEX1NlbWdYU0J5Y09wVnotRWM2TmRxT1Zqb2RfOTBSZ1VTNmVldUlucDdrQTZ5bElTYmUyT0xpTQ?oc=5",
+      "date": "2026-12-11T06:07:43+08:00"
     },
     {
-      "title": "怎麼看張忠謀曝「台積電缺電」？童子賢揭台灣能源癥結：真正缺的是這3種電 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPSHcyOG9RcS1acjRVejg4NUtjZTVydjJsU3dYc0h5MmlKRjBYbjJYWl90VmdaZElXcFk1QThqY1hKcTBRSGNNVVhNV2lWN0M2SnlSa1RCOEp1TlVacjJRT25fZ1lOcnQ5WHZhRXB4VnFTYkFEUWlqUHlwT3lwSzlKRW5iTDdRVVVsX1JuaENIdTZ0bjFZbEJIUEgwbU02VkttMl83bHBCci1qaTdVd19zcU9nczJNaWc5aEl2a1hxUkg4YkJLZXY0VzAtWHlGS2V3Q2RoMVpOQU1GcjRSVk10OVQ2UHB4UUQ3MDlNdlpicU9fSDBkOVlHVmQ1UVA3Q1hwNWRabVhIMVYyQ2t0YlVHbWdkZFJaOXBsR1dLaGt2SV9oQy1PSTBORUViU3Roc0dpRi1IZFduOG1CVzI3UzlCRXdWaUROREMwdzZWbHJVZHRDcjJ0Vm1HczAtWUdVMEk3ZEx0cU10NnVDbHhTcW1CazZUcXJQZUs5Q2VFTzJfSFBjYXhkMUZ0Z0ZpQWlhbk52UnlINUFTekctUjVZOXJtaFdYQ0ZFZmtyaWpqd3phdlFIVk1LaDRmOHJQRzNfRUg0?oc=5",
-      "date": "2026-12-10T21:00:00+08:00"
+      "title": "台積電點名設備商供貨不足 SpaceX自建晶片廠可望受惠 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JcGx1d1hlN3VCcHRybXpTNVh6LUJjc0ZZbWZtVUhMNExKRDY5U2R3SG5xQW1SdUdvczNvbzFWRzh1NUZucFZRWEh5QWs0Rnc?oc=5",
+      "date": "2026-12-11T06:03:58+08:00"
     },
     {
-      "title": "伯恩斯坦仍看好台積電：維持\"跑贏大盤\"評級 ADR目標價為600美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10a0VaRTRSbl9zZnFoeVEzc1IzVW1IMTZsbVBuN0xQR01ZX2E5eHVDR1R5ZGZpRDhRNHBBN2NmNzVJOV92azhVT1BVaVN4SlpLWFI1b3hFeUk5V0tudWhBSjdnaHFNT0paZXc?oc=5",
-      "date": "2026-12-10T20:53:07+08:00"
+      "title": "日本聯手輝達挑戰台積電！Rapidus祭出AI新戰法 打造虛擬晶圓廠 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3eUlxcGJtTGptUW1MOVNCaU1JT2RvRFBob3JXWEdybWdHQnhxTzhFSjlEVTRiVW1VOUlhdkhmOFVYTmNaM1NueTZuZ0R6c2s?oc=5",
+      "date": "2026-12-11T05:46:37+08:00"
     },
     {
-      "title": "台積電上榜！外媒點名「這5檔AI股」2027衝上顛峰 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOdE55SUdLZnRHYXg0VWVJSnN4bW1rZmplV054WXhJekV0X1N3MXhfYWF3Q0FYV2p1RF9sYkdVMHVPQzdxZE16RUtCemlJdTEzVzNRb05CYTRWQjBrTHNjSzZZRWRhRllYNmhSd3NZU3p2bVpHd2Z0MExGSFU0MGFwUl9vaFRpMGtrNzlGTmxhMlE5RzJOd3dmVWNqMTZ1MUI3WlBxWkVNYUFCRldYZzBkZUUyU0VFNjhfQ2JPTWt0TnJ0UWJzUW5YQ3R6Y2hHdlZUYmNyTmR3ak9EZ1hvNTh5ZlczYXBEZ3FLY0JQT0hnbkxwT0JSZzRhTDRBd2dJOWNQR2VXS2ktUGdhU2ZFY2xEVWVKS29Sa3g3Y01NUDNrc3cxZUtUb3JZdQ?oc=5",
-      "date": "2026-12-10T19:54:02+08:00"
+      "title": "2330 台積電 - 社論》蔣萬安應在「雙城論壇」講這件事- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2YzB6VVhodzBtZzJMdHZVUmZkR0FNWUtrd2Y1RFZuMHhFQ04zaXVmRFlCd3hoczctc3gzV3R4ODdLX3Fsbm5zZEQwYVNOU3loNGE5eG1UdHA?oc=5",
+      "date": "2026-12-11T05:34:02+08:00"
     },
     {
-      "title": "張忠謀談缺電 經部：未聞台積電反映 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQLXczZEQtdEktNzQtdktObVM4MGx1b1J3WTlYdDNtLS1NUTl6VHRGOHZQd2JWV0RQV3U2T1A5R244QTVoSGFxM05GcFVzMThpLUFQWGV1NjNCSFdHdjJBTWlrYUZMazlhbW91c3JyLXVNRHVEdl9yc1g1anpOd0gxWUp5YTFick9tY2k4aWFwU2t3MXR1NmZ0bGhPQUc5VGs1OTFGcDNiYzBHU3VIUkRRT2FsWlFDT1hQUnpvWHVkcWJ4RmwyWGJnUGVDRUxnNFUxWmRTZzBDZGpZLUhxZDNsdm55bk5ITUxYUGRiNXMtY0FVLTRzS2pkRE1VT205QU5hZVFSTm94RC1Vdw?oc=5",
-      "date": "2026-12-10T18:50:00+08:00"
+      "title": "2330 台積電 - 大家早安 美國指數供參考! - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UTThPX2loblNLSGpvM3NDUDRnTTRWSWNGUkhSaGVEcTFPVGtsdnBkbl9NMk1FRk51d3VZWGctTDlaMlZnNWV4d1hnRXN2VmxaWlNzMDRCWFY?oc=5",
+      "date": "2026-12-11T05:29:04+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T22:50:22.043654+08:00"
+  "updatedAt": "2026-12-11T06:28:42.776266+08:00"
 }

@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-09",
-  "dateTaipei": "2026-12-10T05:00:00+08:00",
-  "close": 132.82000732421875,
-  "change": 2.96,
-  "changePct": 2.2794,
-  "volume": 269721500,
+  "date": "2026-12-10",
+  "dateTaipei": "2026-12-11T05:00:00+08:00",
+  "close": 125.56999969482422,
+  "change": -7.25,
+  "changePct": -5.4585,
+  "volume": 263043196,
   "bias": "偏弱",
-  "performance20": -21.36,
+  "performance20": -27.72,
   "volumeRatio": 0.71,
   "recommendation": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,35 +29,22 @@
     ],
     "resistance": [
       {
-        "price": 150.0465,
+        "price": 147.6385,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 173.73,
+        "price": 166.19,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7148
+    "volumeRatio": 0.7118
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -21.36%。",
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -27.72%。",
     "本日成交量為前 20 日均量的 0.71 倍，量能較平淡。",
-    "RSI(14) 為 33.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "RSI(14) 為 31.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "source": "Yahoo Finance",
-      "open": 210.62,
-      "high": 211.4,
-      "low": 199.34,
-      "date": "2026-06-09",
-      "close": 208.19,
-      "volume": 180962500,
-      "rsi": 46.39,
-      "ma5": 211.068,
-      "ma20": 218.214,
-      "ma60": 200.2585
-    },
     {
       "source": "Yahoo Finance",
       "open": 204.43,
@@ -144,7 +131,7 @@
       "date": "2026-06-18",
       "close": 210.69,
       "volume": 241272000,
-      "rsi": 50.37,
+      "rsi": 50.38,
       "ma5": 208.078,
       "ma20": 211.7945,
       "ma60": 203.559
@@ -196,7 +183,7 @@
       "date": "2026-06-25",
       "close": 195.74,
       "volume": 149550000,
-      "rsi": 39.58,
+      "rsi": 39.59,
       "ma5": 202.824,
       "ma20": 208.851,
       "ma60": 205.5727
@@ -1703,39 +1690,52 @@
       "low": 128.76,
       "date": "2026-12-09",
       "close": 132.82,
-      "volume": 269721500,
+      "volume": 274179900,
       "rsi": 33.72,
       "ma5": 136.586,
       "ma20": 150.0465,
       "ma60": 194.8497
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 130.77,
+      "high": 132.8896,
+      "low": 125.08,
+      "date": "2026-12-10",
+      "close": 125.57,
+      "volume": 263043196,
+      "rsi": 31.03,
+      "ma5": 131.586,
+      "ma20": 147.6385,
+      "ma60": 193.3775
     }
   ],
   "news": [
     {
-      "title": "AI教父捲入國安風暴、晶片股震盪：華府聽證叩問〈Nvidia〉的中國風險 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGVxUHpOZk5XdlpnXzFoaUdJYmxaaWJSaDNFb0kxWmRjOGV0R2Z6Q2dWYUVLbWFSTVQ3VFlQWFRLMklReXVpd1dBTGJuY1VFMnFwcmJVOC1lM2ZQT25kN2lCVU5wTW8xMU1CRDB5ekpUblRoTHZDT0VCSmlnb1EtVks3NG1HX2dkSG9va2Nn?oc=5",
-      "date": "2026-12-10T22:00:59+08:00"
+      "title": "AWS、NVIDIA 齊推 SRAM 分離式推論，CSP 可沿用既有架構彈性擴充 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDh0RUw0Z3gxbWdfMXZHc1p5TnItdXZvSkp1dEYydFEwczVRZ3F4WHQ1djcxdHNYSld3T1Z1Z3Brbm02Z0FCbXpEX1ctdmVoMWRUNzZtcWh3Q0R3cWVpM1RKZ0NqLVlPSWZZSDFWYVJhOWpreE9haUJTbzlUdHVBWmlwdGhVeDRfaXpSazhjemdRQQ?oc=5",
+      "date": "2026-12-11T06:25:06+08:00"
     },
     {
-      "title": "NVDA 輝達- Jensen Huang's House Intelligence hearing: how Nvidia got here, and the security-clearance question lawmakers may ask - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CVHJVRmFjSWJ6QXRRZHdacnJRWHdWQzdfdWlWLWlXZFVWMFc0bTd2TlVXT2R1T2NQYVlzSEptQnEzSkw5bXoxSXZTaG96OUZFX0p4enIycnI?oc=5",
-      "date": "2026-12-10T21:58:47+08:00"
+      "title": "NVIDIA 保留 AI 系統所有權 Vera Rubin 只供合規雲端商 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGhiaHNyaXVrTUZpb0NWS2ZpX05rQlRXQ19abmJBZml1TTJHdWlfM2J6ekszdExVN3BjSnZfY1JvSkZpUUt3SmpCNzMyNFBjOE5nbDV0TWJ6V0FvWUlHLVdPN0xWM2txdkl4cXJOclBXN1A4cHo2MTl1R2xzYXd3b0x3ZVZPTmIzeFE3MmMtb19rUlB3Vmx2YXFqcU5ISWgzalEzbGF0X3g3Skd3czgwR085MndxQzNqa2M5Yg?oc=5",
+      "date": "2026-12-11T06:13:33+08:00"
     },
     {
-      "title": "Gigabyte fights back against Nvidia chip-smuggling rumors - Formosa News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZUzVlUUtLZ3Q2RFQ1dWhVS3JXTzB3MldRU2dOclg5Ujl1ZXdWa3R2YlVLVTd0emRnRENEMjBZNy10cGVSM2owMG9mN25rYW9YU3hQdGlRMGNPWFRJ?oc=5",
-      "date": "2026-12-10T21:53:32+08:00"
+      "title": "Anthropic總裁Amodei：不賣晶片給中國才是正道，與Nvidia正面交鋒 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUDgwSExMVGZ4RmN4RGpna3RUeHNKS1BfZ0RaZlo4U2Q1YV9zU0RvS3Bmd2tsWldVdGpTcjRRSE45VU55SEU2SW16OEtqZ0lOZ09nMlV1aUx5dHNuM1ZVNTlQUXRBVmx6SmwxSnFnOVhISGNWaEZqSzd3?oc=5",
+      "date": "2026-12-11T06:05:00+08:00"
     },
     {
-      "title": "NVIDIA 計畫讓特定 AIC 合作夥伴推出 Ampere GPU 架構的 GeForce RTX 3070 Ti 顯示卡 - BenchLife.info",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWTFWcTFMRE85d09USHoyOUNqUndNbXFSNzFnbjhWeEdUZzJ0MzdYTEptZEgwOVhFSjN3ZzgyWk9NRVB2RGo1VC1ibEZNYUhQSlFKNUpnZHdSdDJSLTNxWnNxSjNvQUJyRlhfNkFXTWh6YVY5SzlSa0xJZnIzRUwtYy0xX1d0TXBj?oc=5",
-      "date": "2026-12-10T21:44:45+08:00"
+      "title": "AI 金融戰升溫！華府封殺中國晶片卡關之際 Rogo 狂掃華爾街、Nvidia 被迫自保 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDlzUW9CZFo5cGg3OV9PTUNxYlo5NDUwcW5hUFRKbmpLaGFzMmRaTVU2dEsydDBBZ2c0U3MyWjZ3WGNmQWM3bWU1UXhsRV9sVmhVODFsQkhvdDdjS0M0Q21yYmRmNzhEOWQyV0VMaHFzenlGQmdOVV9SbUxUYnpPVWhBUF9sZEQ0RUVWMHB3?oc=5",
+      "date": "2026-12-11T06:00:35+08:00"
     },
     {
-      "title": "標題 : 美股期指受鷹派Fed衝擊下挫、美元飆向21個月高點，AI供應鏈疑雲拖累NVIDIA與市場情緒 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmVyMDZyYmsxdGxJVWFCOElkcDV4dFVDTy1URWpZTmVuQXVJQ0hMeXNTek5HVTRGejQtR2Z0Y0tMbWcwcU15aGpfb3Q0QTFmNFZWTVJXTWhhSzdyNjBUbEJwMlVodXhtR2o2czg5UktNN0R2SDhybzQxX1MyMENzNm0tbUJ4VmdKazlPeV9n?oc=5",
-      "date": "2026-12-10T21:24:21+08:00"
+      "title": "Nvidia、Broadcom搶基板，韓國三星電機、LG Innotek與日台廠商掀擴產潮 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9acEZNVTFiaUstSks0Q05oUTV5emItY3ZxSDYybWdZQ0o3VkVzd0hRYXdONThZZ3Q1WVJSOUFfc3N0U0x3bE0waTVHSjB1UVNZWVdORzFDSnI3QUhhNlFYYXpURlY2SW5sMWtvYXdNMUN2U0hhM0ZkVHh3?oc=5",
+      "date": "2026-12-11T05:35:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T22:50:24.099023+08:00"
+  "updatedAt": "2026-12-11T06:28:44.697389+08:00"
 }

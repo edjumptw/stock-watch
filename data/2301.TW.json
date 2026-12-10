@@ -8,10 +8,10 @@
   "close": 211.0,
   "change": 3.0,
   "changePct": 1.4423,
-  "volume": 10558007,
+  "volume": 10469504,
   "bias": "中性",
   "performance20": -7.46,
-  "volumeRatio": 0.61,
+  "volumeRatio": 0.6,
   "recommendation": {
     "date": "2026-12-10",
     "action": "觀望",
@@ -40,23 +40,14 @@
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6085
+    "volumeRatio": 0.6034
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.46%。",
-    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
     "RSI(14) 為 47.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-09",
-      "close": 224.0,
-      "volume": 30059898,
-      "rsi": 53.62,
-      "ma5": 234.2,
-      "ma20": 223.175,
-      "ma60": 185.6333
-    },
     {
       "date": "2026-06-10",
       "close": 213.0,
@@ -1185,7 +1176,7 @@
     {
       "date": "2026-12-10",
       "close": 211.0,
-      "volume": 10558007,
+      "volume": 10469504,
       "rsi": 47.64,
       "ma5": 210.6,
       "ma20": 205.95,
@@ -1209,15 +1200,15 @@
       "date": "2026-12-10T11:19:00+08:00"
     },
     {
-      "title": "《12月9日融資動態13-10》光寶科(1.66%)、定穎投(1.60%) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaExvSUlvSm5BVlhvWmRnTkFLcThaUDAzZHltM2ZxOHdrVzNxM1NJNGR4OTdNbU1wSjVFRDVuNFA3WDhBNEtLdnNpX0NjdnIyUmNxSHJFTkV1QVRUU0tpUEhxRnVrQXFiZTdSMkNDQzdHNVNvQk5TaldMRWh0QU9LSXJaYjB3Ynly?oc=5",
-      "date": "2026-12-10T07:34:00+08:00"
-    },
-    {
       "title": "SpaceX、亞馬遜雙大單助攻！ - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NQ0xXdjYxNUJDT1JkQ2QtX2hYOGw4NnJBaTYtNjBTTzBlUnY3Szg1VUVxZVI0WnpBNGhtdEI0djJyRUpVaERrMjBnUE1jSjBwOFpwcWMydFo?oc=5",
       "date": "2026-12-10T04:53:48+08:00"
+    },
+    {
+      "title": "台達電、光寶科11月營收年增逾四成法人看好明年營收、獲利呈雙位數成長- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTWNKS2JURm1fRFpkVnRwNng0XzB4eTh6dWFHUDM2R2Y3elJMWkFEaFUzd0V2S2tkd0VaMjY3TG1ybng5cGNQSVpfTEdjZVZUNG1WLTc4MWZXaThxQlNr?oc=5",
+      "date": "2026-12-10T03:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-10T22:50:22.715814+08:00"
+  "updatedAt": "2026-12-11T06:28:43.423560+08:00"
 }
