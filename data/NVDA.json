@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-10",
-  "dateTaipei": "2026-12-11T05:00:00+08:00",
-  "close": 125.56999969482422,
-  "change": -7.25,
-  "changePct": -5.4585,
-  "volume": 265929300,
+  "date": "2026-12-11",
+  "dateTaipei": "2026-12-12T05:00:00+08:00",
+  "close": 127.52999877929688,
+  "change": 1.96,
+  "changePct": 1.5609,
+  "volume": 271591579,
   "bias": "偏弱",
-  "performance20": -27.72,
-  "volumeRatio": 0.72,
+  "performance20": -23.26,
+  "volumeRatio": 0.74,
   "recommendation": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,35 +29,22 @@
     ],
     "resistance": [
       {
-        "price": 147.6385,
+        "price": 145.7055,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 166.19,
+        "price": 165.05,
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7196
+    "volumeRatio": 0.742
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -27.72%。",
-    "本日成交量為前 20 日均量的 0.72 倍，量能較平淡。",
-    "RSI(14) 為 31.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -23.26%。",
+    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
+    "RSI(14) 為 32.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "source": "Yahoo Finance",
-      "open": 204.43,
-      "high": 207.22,
-      "low": 199.92,
-      "date": "2026-06-10",
-      "close": 200.42,
-      "volume": 161746600,
-      "rsi": 41.07,
-      "ma5": 208.202,
-      "ma20": 217.196,
-      "ma60": 200.5452
-    },
     {
       "source": "Yahoo Finance",
       "open": 201.49,
@@ -196,7 +183,7 @@
       "date": "2026-06-26",
       "close": 192.53,
       "volume": 179304100,
-      "rsi": 37.49,
+      "rsi": 37.5,
       "ma5": 199.192,
       "ma20": 207.765,
       "ma60": 205.8748
@@ -209,7 +196,7 @@
       "date": "2026-06-29",
       "close": 194.97,
       "volume": 148835700,
-      "rsi": 40.08,
+      "rsi": 40.09,
       "ma5": 196.456,
       "ma20": 206.9565,
       "ma60": 206.1952
@@ -287,7 +274,7 @@
       "date": "2026-07-08",
       "close": 204.12,
       "volume": 147419100,
-      "rsi": 50.98,
+      "rsi": 50.99,
       "ma5": 197.802,
       "ma20": 201.695,
       "ma60": 207.8843
@@ -430,7 +417,7 @@
       "date": "2026-07-23",
       "close": 208.76,
       "volume": 110505300,
-      "rsi": 52.92,
+      "rsi": 52.93,
       "ma5": 206.84,
       "ma20": 202.7755,
       "ma60": 209.0425
@@ -1703,39 +1690,52 @@
       "low": 125.08,
       "date": "2026-12-10",
       "close": 125.57,
-      "volume": 265929300,
+      "volume": 269026700,
       "rsi": 31.03,
       "ma5": 131.586,
       "ma20": 147.6385,
       "ma60": 193.3775
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 125.33,
+      "high": 128.92,
+      "low": 123.88,
+      "date": "2026-12-11",
+      "close": 127.53,
+      "volume": 271591579,
+      "rsi": 32.6,
+      "ma5": 129.33,
+      "ma20": 145.7055,
+      "ma60": 191.8473
     }
   ],
   "news": [
     {
-      "title": "AAPL 蘋果 - Nvidia stock tests a 13-year floor at a valuation not seen since 2008 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15LUw3X2o5UFFBMkpmQndwOGNSNXk0WE8tVElBNy14aEF0MHdwRGd0T0Q1b1RLX0xDNUZMWUJObDIzN3FuOXdIZEtoa0ZOX0FWaEd6cHpEaFc?oc=5",
-      "date": "2026-12-11T23:28:57+08:00"
+      "title": "IREN股價暴跌10％｜Nvidia在10?Q點名夥伴風險，資金缺口與建設延宕引爆市場拋售 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52Q1lhYmlaQ1V3T0xBX2xiakZ5TVN5bWRVZHpzM0szaVJRNG1yd1ZGUlpxdm1Xc0ZkYVRzd2xIQ1ZtV2pJQzI3S0lIOFlGWS1MLU44MFlhN1F2RERScEVXVFk4czJjd0k?oc=5",
+      "date": "2026-12-12T05:08:45+08:00"
     },
     {
-      "title": "StoneX維持NVIDIA「買進」評等，目標價從270美元調降至200美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qQzRObW5NNlVOZ0tYdkc2T0w5b1RMeVpUTE5wVDg5ZVY2QkVveVFERjhzMzB5X2NHZ2hlcVdhb0dGMjBUMjZON19IR3pmWlJ5TlhPenlKdTQxYV9kSWd3WUhaQ2RJWTZpTEQzag?oc=5",
-      "date": "2026-12-11T23:07:39+08:00"
+      "title": "Nvidia晶片改只租不賣 阻轉售保合規 非美國客戶須通報所有終端用戶身分 裝位置追蹤軟件 - 20261212 - 國際 - 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNMGlCWUdJaGM1RnFyTHljTXE4Y2k1R3VwUUhjSWJ6bnh2ZV9zd09DZnVQcDlscmZlSDZPU2tFS214T2xaOXRWSjJiVklFZFM3YzREbXFJWThQeE53M3RYRk92enlJenJOTEs4aHg4amxwa2QzSlZDN3V5M3NMT05YN2UwTmEyUUpnbkdvcE5xSk5NNnJIYjBqUmVYM0tEMEs1NTdpTVdlSXAwZXZjdE9tQ1cxU1otTEFRaE9EUTJOT2Q4cERZREthT3pMTFBnMGdWUFNfWGs2S2xjeWplQjFyNVFUM3duRzdVVHJwLWFFSFNkU1NoMWc5cnZnXzJBRGlzSkZ3cTczSTlIZ1I2cVRYX2YtX3N3RHhTeW1zcWdRQUtMNERoc0NrMEtvM2pqa0RDWmJTUXlNaTVrOWZ0U3ZlWER4QjkyMDQ2M3FLeVJxaVdnTU9yV2J0VmVfYTVpdjd4QmpiY19YbGE0N2dBcjh4UkIzVTBkNFl4LVMyQlBPbzdCY3F6YlRZVEtjUG9PY1Q2Q2dwUXB3Q1BJdlQ0dTNFdG4tUDc1UjZwNmN5dnRBOC1vSTYtUDloYzA2TnE0djJHZzZ0WlZEVFlEX3dUMjJxdE50eDJrRXNyN294VjBXcmlON0Y3bmJjYnBsMk9IUHVsOWw3NEhjRDhjYXJuYXFaVktKcGxiTzI0VWtVNFNrSFRxaHFIak5hUG9PbXhSZzVjMDVmbXdleUdCV3ItOUNvWHJSRGpTcVF5Y2FxRmJGVDVfNWdUR1pYeFFESQ?oc=5",
+      "date": "2026-12-12T04:30:00+08:00"
     },
     {
-      "title": "【23:06 即時新聞】IREN 重挫逾10%／Nvidia 10-Q 點名 neocloud 風險、資本支出預期大砍牽動賣壓 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNTRWVkNSdUszREtmU0NHUnp4eVJ5OWFmclBkUDcwZ1puQjY1b3l1OG11bWRjblFXQWFSTmVWVWd6eGFaZ245ZkJGQUdOcVVGREIwT256Z2ZhaW9OR0dxMmR1RjZnc211cFFLamtKOXZaYzd3ZTZmRmNoYTdsaUFtU1JmRWZEQno1NkNoZWh3?oc=5",
-      "date": "2026-12-11T23:06:28+08:00"
+      "title": "NVIDIA對雲端商調整銷售模式》台灣先進封裝、測試廠受惠- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wYWpVNHc3aXlWamVHb0NDem93dDRxaW1UVHBfQlFWX0RQbFRhUjNETlVfVXBwbTB2UGhsWWpvT3h1ZElVelpiSFI0OTl4QzhERS1aYWRNVHk2NkdPX3pJ?oc=5",
+      "date": "2026-12-12T03:00:00+08:00"
     },
     {
-      "title": "【22:40 即時新聞】Nebius Group N.V.（NBIS）跌5.02%／AI neocloud 資金壓力與Nvidia風險警示衝擊股價 - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONERicE5xWU9pRHdnNTh2SldiODZ6UjJxc3VnVE1qRHAtdUxqQXFpcFYwRzRPQUwxb2szRjFlZkhQOFFwTnVkdjhlNk1kdmNDRlNSc1F3bm9LT1J1S0tGSElnOUNoZmYwTnU4c3BYMFMxV2NsNVZFNGFJb0l6ZTI2d0RwSnRtbU5sd1owTUwycmtnRW5N?oc=5",
-      "date": "2026-12-11T22:40:31+08:00"
+      "title": "【Nvidia】比爾蓋茨潑冷水：沒有黃仁勳 英偉達照樣發展 轟特朗普干預董事會 - 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNTmNmUDdtbTh6SVNiUG0wYVF5SjZYZ1JadnlieTdJQTAtd0JFUTZybzdWSTcwRGF6VE1xNHdiS3hCb1l5ckZvX2hIM3Fza3lTdjZMX3lBX2RIZFJVQ3FNc2VFbFpEam5fREpDcGpaODJqa3U4Uk9kd1lnQUJTRldIRm5kNzc5Q3RQOE4zVUV1S2d6R20xdFFwSmktdnVzbmRkYkFNMXBxMnJZSUNTMi1adTVrOTg4WnhfRGhvNXN4N1JlS3R0dlBhYXNFTXAzRENiemdMcm1NU0tES04tMkxNSklnNjRPb0M0NjF3UzBCX2Utbng0aURBTFFmM19MMm1Ed1I4dGRwMGJRUGJtVVlMb2NZbzJQdE9fSTB3NDl3WG5EaDJNME8zLW1ZYU1hM2pmc2d2LUkyc0NQemhuUmd5cU5qNVpDMk9TWmxoWkpUQWo1NXZLcUVLWGhESjNlV2JELVhPTWZ4U282Vk1fX2pWUkpjanplUFZrd1MxVFk5TmNDa2NYWFNvZFQxYWxqV3VHckdtY2RDTVVReXFidWlaVXBxU2F3d1h1QnVjb0s0TWR5MHlGRlhJNkstdFB6ckJtUGFKaHJ0M05jQWZtNThqRlFvTkFJTlA0cEZfYWF4WUM5c29fdTRESE00bTFmdVFYMWhxZw?oc=5",
+      "date": "2026-12-12T02:31:06+08:00"
     },
     {
-      "title": "美股開市｜Nvidia擬「只租不賣」堵晶片走私 油價急瀉5% - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOOXZFeG8wQURHQnlhOUY5UXFQUHBqVGpNWTI0WlFTZUxvTDE4M3lDYnY1M3c4dGNXbXU5OEd2ZEpOQ1pyY2swNFBxaXU2RWFNLWRFV0p4YlQ4Zzl1Y2RxR3d2OFY0RVo5RXdwVFc4QVBDVGw1SUVjaDJOVi1kNks2SWRZNzJtcW1zWFRWLXMwc1pWN2p4Y1dUR2c4VEZxWmY4eGI5S2l5ZVZReFRacm9vdXJHQXRjTlMybXo4R0M1WVMwbGJRSFdQbGtScFlHS3czYk5YZWl5T2N5VWRrNEtpcDhLNnhrUG5LdEMtMXEydGZ2U01oS0xwMjN3dUhoZ2hkWWVKQllTOVdzVWlkT1k1Ql9GME5zbXF3eHNVMndlS2IxaEJyWmRUVWNscksteVlyZk1tMjczQXQxb3RwR1VN?oc=5",
-      "date": "2026-12-11T22:36:52+08:00"
+      "title": "從AI晶片到串流世足：Nvidia風暴與Netflix攻城，重塑全球科技權力版圖 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16U1E0RW5Sb2VleWsyRXlGQ3BVZ2xuWjhSbEFOS3ZHMmtERklON21ObC0yaW1LWHBTaC1HLVhTLV9JU21vczQzLS1tRTNxTUZVUHQyT252YmZsN2hFX0RtSFJmc2lPSlU?oc=5",
+      "date": "2026-12-12T02:00:45+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T23:43:43.157871+08:00"
+  "updatedAt": "2026-12-12T07:18:02.806192+08:00"
 }

@@ -8,10 +8,10 @@
   "close": 2010.0,
   "change": -100.0,
   "changePct": -4.7393,
-  "volume": 37535888,
+  "volume": 32852446,
   "bias": "偏弱",
   "performance20": -14.47,
-  "volumeRatio": 0.91,
+  "volumeRatio": 0.8,
   "recommendation": {
     "date": "2026-12-11",
     "action": "觀望",
@@ -36,23 +36,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9148
+    "volumeRatio": 0.8006
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -14.47%。",
-    "本日成交量為前 20 日均量的 0.91 倍，量能接近平常。",
+    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
     "RSI(14) 為 34.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-10",
-      "close": 2255.0,
-      "volume": 42608467,
-      "rsi": 48.37,
-      "ma5": 2321.0,
-      "ma20": 2297.25,
-      "ma60": 2114.3333
-    },
     {
       "date": "2026-06-11",
       "close": 2250.0,
@@ -1181,7 +1172,7 @@
     {
       "date": "2026-12-11",
       "close": 2010.0,
-      "volume": 37535888,
+      "volume": 32852446,
       "rsi": 34.55,
       "ma5": 2102.0,
       "ma20": 2167.5,
@@ -1190,30 +1181,30 @@
   ],
   "news": [
     {
-      "title": "台積電2027年徵才招募面談會明年1月登場 開放跨區職缺面談 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uUGFYbEE2Z3BDR240TF9jTlJVQ1VaS0JXUWREQVQyX1hmempkYldYWGdRN3gzNGY2cWlZaDRPTkJseWZFbnBiSl9UcnNkWHNuWmpfVVNKVWw3T1B4OEgzTHQ4SnpYeEZLRGJJb2RHWnhjZ9IBVkFVX3lxTE90TksxcDBPQldUVW90a3VxNW9UZmh2TXYwRnpxQ29Kd1pwQnpVQnpuU3ppQjlDdExLS3lidnh5MWxTWUFWMC12aTZLUmhtYzdLUW5UeHZB?oc=5",
-      "date": "2026-12-11T23:31:54+08:00"
+      "title": "美股收盤》晶片股反彈！費半勁揚4.24％、道瓊收黑 台積電ADR漲2.07％ - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RdGtUZEZUTzU0R0ZNVkVNX1R2MzE5cjFKZVMtRWNwQWd2RTUtWGQtbmhoR2tGTy0zdHV6WkF6WlMtcVZnODk2anpYb1FrNnVHZmxfeXBvOU5HTUkyRFNF0gFkQVVfeXFMTlFldzBITnBCQWpJT1NkaUE4TWNfYmJSQkMyVThjOWlmbkhhc1NWR2VlZnhqUlFJd0JvU3BzUXhhNWRTcVpYYVBsemxzdUZfTFRQb1ZZdjMzb1N0VzZyNWZlYTFtdQ?oc=5",
+      "date": "2026-12-12T06:33:45+08:00"
     },
     {
-      "title": "韓智庫：中國海警隔離 台積電2到4週停擺 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMm1qUEo1LVZIMk1SOHkwS2luN19VeVhfaXJvMDlLVWhvWVJlb1hoZHZHWVBfZVdoRmFxWXNUZGZDdjVuXzMwNFpZUTByaWZIeHowdkNka1ZwYUJRaW5UcW5yeVhPbU5pY0Y2ckViMVA2T2llRjJSbHdDU0xKTUNfR1FjN19VTzR2NENPeG8yS2RHdDhRTEpDS0ZCWnlIT0o1eDdOdzJ2aEJHUzU2MTVhQXZVQWNlVTcwVHJEVGFpNWozdVdoaEZzaDNYSUwwQnRndC1EUDBvQ1dSa005NFQ2N1VsLUJCZ2htWV9sY08zeWxscWlTM2NtU1hPZmFUODJvOU9CTXJvRnJHT3VWekhoOXFTZmZBRzRV?oc=5",
-      "date": "2026-12-11T23:00:00+08:00"
+      "title": "輝達、台積電與美國VS華為、中芯與中國 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYzBmYmdkLTU2UGZtMlZkU2F5cHd2U3Awci1KRzRIZFNyLUl0VVowUzlUQjZlY3pPc2l1OEVkZG1ZeXFkTE1mQmhHWG9qNU9XbVpHZ3ExcWFJVEFZSEE0b0NodmRyQjJ0bUw4WDE3d0ZEUTNSYkFWaDNoZ2NmNTJnVWFwbENQSzF0dEJmVUNfQnVYNEtCOUJBWkFsUEJTSENscnFvV0VNUHZ2dUs5ODg1ZS1PU3pBU0laN05DNFBGRmYzQmdOd1RPMElwejFJajdVb1hET0ZndlAwRXlaOHhuRk1WaVkxaTh6SWNwNWdmS3NjSjAtUWpPQXFaMUt5YjAyejlWUmRCTnYySFhi?oc=5",
+      "date": "2026-12-12T06:00:00+08:00"
     },
     {
-      "title": "美股早盤／四大指數均震盪「費半漲近0.8%」！博通、美光續揚 台積電ADR小跌0.29% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQazJJOF9uWUtqU2NOb2M3VllIMnZxdWppVlpDcTBucVlJUWtNWGM4eDY0Ql9XMndGZGx0T0FKVTVqR1RuZnYyMDRZWWhQOGFVMGY4bmhHcVdnd2MyZDFTZEZUcTFfWXlMcVJHTEk0azJ5OTh4R1YzWnc3RVpyRXN6dUxNZ1IzangtWmNNdlF6eWh4X3BHTi1RaXFFREVOSVpObjJUOC1RbDVGeklOZGhsMHRPdUtrT1dNTl9OQ2ZhUHVrQk5YbnBHUDVod19Gd3FVUHlCdFYzX2ZEQlBxdDdJdGJzdHdocFRDVUExRzFPQ3FzWnJEcHQ1MEdqTmFLUkJOVmZncXd5N0d2djNHTWpJYl9jMUM4VTlUVjdoRUJpVXZmUUx5ZXlRLTRNcktfLUE?oc=5",
-      "date": "2026-12-11T22:55:00+08:00"
+      "title": "【即時新聞】聯準會偏鷹衝擊！台積電領跌大盤狂瀉，單日大跌100元平史上第五大 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnRFFNckR3V3BhZzJsQ1JmSEo3VEI1RFpkLWVDZ1V2YnFJQXdrenZfOUVsVFI1d2RfQ0s5cktmSHM2RnFEV19BcmlhSTZfMzdlRWtEU3FTQ3c?oc=5",
+      "date": "2026-12-12T05:55:32+08:00"
     },
     {
-      "title": "【即時新聞】台積電(TSM)受惠AI熱潮營收大增64%！微軟與好市多動向解析 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa0ZxejIzeEdxUVJtaVgwdUltODVGc210cWpOczY0VUtBRGlhWjNTNzk3YWNwOXhZWVNiT0w1SnJ4SGNHbFB6elo4bDlyYUJrOHVQTnhwczMtZVpXR1hnM3RwcmZhNE8zdWhONEtPS1BzcWZLQ0Y5cG1jdDZJM21aY3BQWjNZTWs2Q1NPc29oY2Q?oc=5",
-      "date": "2026-12-11T22:25:55+08:00"
+      "title": "【即時新聞】台積電暫停出貨陸企先進晶圓，外資力挺營收成長35%，市場聚焦1月法說會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCZzE3cFBZTHdUZWlwdHVKaDZxQkF3eVp6cTRyTTEwY2dhSVNhbjdmcWlKTWJKMEVUUy04WGh0ZkpKb3pYT3cyVk1ya2dncDZHbnRGN0Qwd2s?oc=5",
+      "date": "2026-12-12T05:54:12+08:00"
     },
     {
-      "title": "三星光學引擎下周亮相 2027年量產叫陣台積電 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xVXNRM3kxZWdhVkt1MUpMa0RfTFRldC1pNWIxc1lVZWtPX2ZFaDJhSmJldERxVDVmbjZwOHpvY3phNHMzd1JUSzBubFRneWQzLXYtTGx6bmNmZ9IBX0FVX3lxTE40cTBERjZoX2xiY1VTNWtGRE9LeFR0Y0oxbUFFQS15TTJvbTZfSk9QUDNuR0I3NHE5NWp6QzNkMUZvdHJzYVVVQ0lrU0ZvNmhXZHA2NmhtdWh2S1A2TDIw?oc=5",
-      "date": "2026-12-11T22:18:25+08:00"
+      "title": "日本聯手輝達挑戰台積電！Rapidus祭出AI新戰法 打造虛擬晶圓廠 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3eUlxcGJtTGptUW1MOVNCaU1JT2RvRFBob3JXWEdybWdHQnhxTzhFSjlEVTRiVW1VOUlhdkhmOFVYTmNaM1NueTZuZ0R6c2s?oc=5",
+      "date": "2026-12-12T03:10:25+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T23:43:40.807636+08:00"
+  "updatedAt": "2026-12-12T07:18:00.343946+08:00"
 }

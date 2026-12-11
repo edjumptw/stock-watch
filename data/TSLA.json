@@ -4,17 +4,17 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-10",
-  "dateTaipei": "2026-12-11T05:00:00+08:00",
-  "close": 347.8699951171875,
-  "change": -1.15,
-  "changePct": -0.3295,
-  "volume": 32647600,
+  "date": "2026-12-11",
+  "dateTaipei": "2026-12-12T05:00:00+08:00",
+  "close": 349.1700134277344,
+  "change": 1.3,
+  "changePct": 0.3737,
+  "volume": 31088557,
   "bias": "中性",
-  "performance20": -10.99,
-  "volumeRatio": 0.94,
+  "performance20": -12.15,
+  "volumeRatio": 0.89,
   "recommendation": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,35 +29,22 @@
     ],
     "resistance": [
       {
-        "price": 379.7722,
+        "price": 379.4883,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 386.4825,
+        "price": 384.0685,
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.937
+    "volumeRatio": 0.886
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -10.99%。",
-    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
-    "RSI(14) 為 38.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -12.15%。",
+    "本日成交量為前 20 日均量的 0.89 倍，量能接近平常。",
+    "RSI(14) 為 38.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "source": "Yahoo Finance",
-      "open": 391.54,
-      "high": 397.09,
-      "low": 380.15,
-      "date": "2026-06-10",
-      "close": 381.59,
-      "volume": 49695600,
-      "rsi": 39.37,
-      "ma5": 399.334,
-      "ma20": 419.893,
-      "ma60": 394.0298
-    },
     {
       "source": "Yahoo Finance",
       "open": 388.28,
@@ -79,7 +66,7 @@
       "date": "2026-06-12",
       "close": 406.43,
       "volume": 63514500,
-      "rsi": 48.89,
+      "rsi": 48.88,
       "ma5": 398.56,
       "ma20": 415.7435,
       "ma60": 394.2553
@@ -209,7 +196,7 @@
       "date": "2026-06-29",
       "close": 411.84,
       "volume": 57645800,
-      "rsi": 54.02,
+      "rsi": 54.01,
       "ma5": 384.762,
       "ma20": 400.3555,
       "ma60": 397.609
@@ -1703,39 +1690,52 @@
       "low": 345.75,
       "date": "2026-12-10",
       "close": 347.87,
-      "volume": 32647600,
+      "volume": 32798400,
       "rsi": 38.07,
       "ma5": 368.072,
       "ma20": 386.4825,
       "ma60": 379.7722
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 345.82,
+      "high": 352.9499,
+      "low": 343.6,
+      "date": "2026-12-11",
+      "close": 349.17,
+      "volume": 31088557,
+      "rsi": 38.61,
+      "ma5": 355.776,
+      "ma20": 384.0685,
+      "ma60": 379.4883
     }
   ],
   "news": [
+    {
+      "title": "ONON On - Tesla could bring electric car showroom back to Chicago - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DQUVfWGRHVjBOVVV3d21pbW9YUDdkMEtNaUg1MGtYRmhLZVlaem1jMUtRblBmb2lsVmZIOE50QmFyZUhRVXFGTllqc2xpQWdVeExyRktNdHo?oc=5",
+      "date": "2026-12-12T01:28:50+08:00"
+    },
+    {
+      "title": "Tesla 都在內？SpaceX Colossus 3 供應鏈與晶片之謎｜AI 新聞 - Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuRUhxd2tscXBRNWtocUtNQXVlYkprUDdHZVZkTlhNQ1RQOEJqOUI0TEFuSmlQQ01OSGdxYlJzeGpLSFAtTlg4cmlHSWV0NmJoMW9pcGltdU4wSDBIRERJ?oc=5",
+      "date": "2026-12-12T00:49:31+08:00"
+    },
     {
       "title": "富國銀行首次涵蓋Tesla，給予「中立」評等，目標價定為345美元 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZMVlCa2VUMHJ3SUxvZHF5RllIZFlDSTNWdEw4N2Ixb0hMa1V6c3dPTTdKbnBBbEdfY0FXejRaVHRyY3UwX2xmUk96NElmUVJlNTR5Sm1kVkhyNG1wQmZpNmFJSWV4UUVleS1uOA?oc=5",
       "date": "2026-12-11T22:28:41+08:00"
     },
     {
-      "title": "市場傳聞：歐洲就特斯拉自動駕駛軟件意見分歧 歐盟表決前現爭議 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnhPRzRibXVLRmF1TGVqWGNtdlFxMEVRMzRaLWFqVWxGaVFPVXNlSXJtWHp4Q25RY243ZVhfV2hUNDlzWDJobzhRZDJNMUh5OG1QRVBxVmtRY2tXY0lZMW1EUV9pTUtfUGFqS0ZObWw5N3g5VHNGZ2M5c0hiSXBISko1d0pFdURSMFIzN2h4bEpnVDZTYVlDUHFYR1JoUHJNdFE?oc=5",
-      "date": "2026-12-11T17:30:00+08:00"
+      "title": "夏威夷電網獲30億美元貸款承諾，Tesla儲能案能否如期在2027年商轉？-基本面選股技法 - 邱柏 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzF1aWdRMkdyUzlLRDIzdllOR19qSHlfV3l0VmczajFnSFZ2M1k1aDJUTmNWalNFRmtFekNQTG1OS3BVeVhjZ0ZTSnlwa1dEVFIyS2xXcHpTWTgxUkdkdDE1dUxmNUI5Z3lWNHZZZmRKdGNIQ2F1MTZPZl9jMzNfM0pn?oc=5",
+      "date": "2026-12-11T16:51:03+08:00"
     },
     {
       "title": "馬斯克談無人計程車難題！乘客車內做「這件事」：座椅恐留體液 - TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fQ3Z4eGdZRFQ4dkFrbXFWWjFxbVJUY1h2dGo0TVQyMU0zcDRrQzJXT3BRVzRvZmRuU2VhcWVBUEZxcVV2dkVHV3dfTVRWZw?oc=5",
       "date": "2026-12-11T15:32:00+08:00"
-    },
-    {
-      "title": "Lucid Cosmos、Earth平價登場｜5萬美元以下拚Model Y - Yahoo - 汽機車",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWVVCUDFQcEUxcUNwUng5eHA5ckNUZmRldnk2MFlRUWkzMlF5bDFmZ29ON1VldWxETlliWkRaS1kyQmU5c09QUGl3M3pWS3lWMmxsc2FSVl9aYUlScVVwUzE0Z3V1U2V2UHNpcDdFMzRhX1lnRkphZ0s4dTZtTEtNMEhjWmIzOS1HR0IxX0E3M3kySlo4cHk3QUJfWHhKM29FTGN6NXpPUXYxbVNDaHMyRW5iV0o4QXkxMl9rVU0yY1lhdHV4MXR4djVTdUtsblRrNWVvOUx1ZHdtMUdud0piWk5HVTQzRVFJNG5rZk5lakk?oc=5",
-      "date": "2026-12-11T15:00:41+08:00"
-    },
-    {
-      "title": "加州擴大自駕計程車資訊揭露要求，Tesla 保密主張未獲採納卻暫不受新規約束 - INSIDE",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VeTFzYXdpRjlRS3ZzajluTVpBZnRPcjJNVTYzUVBFbG15TkdpdTdiWkJEWmdXRHc4TVlSVWRiOXdsRjVSTlYxaFp3MFJoVmRuUWtqakhqM04zOFhqakE1TDhpb3R6N09OSVhHR3dkbHUzZXc?oc=5",
-      "date": "2026-12-11T14:43:49+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T23:44:47.056358+08:00"
+  "updatedAt": "2026-12-12T07:18:06.660169+08:00"
 }

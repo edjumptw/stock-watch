@@ -8,10 +8,10 @@
   "close": 196.5,
   "change": -14.5,
   "changePct": -6.872,
-  "volume": 10776248,
+  "volume": 10604166,
   "bias": "中性",
   "performance20": -15.12,
-  "volumeRatio": 0.63,
+  "volumeRatio": 0.62,
   "recommendation": {
     "date": "2026-12-11",
     "action": "觀望",
@@ -36,23 +36,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6265
+    "volumeRatio": 0.6165
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -15.12%。",
-    "本日成交量為前 20 日均量的 0.63 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
     "RSI(14) 為 42.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-10",
-      "close": 213.0,
-      "volume": 36532075,
-      "rsi": 48.66,
-      "ma5": 226.8,
-      "ma20": 223.25,
-      "ma60": 186.4
-    },
     {
       "date": "2026-06-11",
       "close": 208.5,
@@ -1181,7 +1172,7 @@
     {
       "date": "2026-12-11",
       "close": 196.5,
-      "volume": 10776248,
+      "volume": 10604166,
       "rsi": 42.39,
       "ma5": 206.3,
       "ma20": 204.2,
@@ -1193,11 +1184,6 @@
       "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
       "date": "2026-12-11T17:00:00+08:00"
-    },
-    {
-      "title": "《投信賣超5-5》矽力KY(353)、奇鋐(212)、光寶科(199) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXM5Wl81MlRHcEtkUlppaHUyRktsVWdyNnVLdUlqVVM3blFHaUdYLWNRTUg5RUJ0b0pxUnhpVWpkSGF6X002YmNIX1d2RGVNcEVjemxVeXQteDBNZ0VYck5LYnJheXhiUUhaTHF6RXhUY1pzc1BZU1pFc3U0ZXE2ZzFnaEZybTZs?oc=5",
-      "date": "2026-12-11T16:10:00+08:00"
     },
     {
       "title": "大摩估光寶科Q4營收衝600億，明年聚焦800V電源 - Yahoo股市",
@@ -1213,7 +1199,12 @@
       "title": "台達電、光寶科11月營收年增逾四成法人看好明年營收、獲利呈雙位數成長- 日報 - 工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTWNKS2JURm1fRFpkVnRwNng0XzB4eTh6dWFHUDM2R2Y3elJMWkFEaFUzd0V2S2tkd0VaMjY3TG1ybng5cGNQSVpfTEdjZVZUNG1WLTc4MWZXaThxQlNr?oc=5",
       "date": "2026-12-10T03:00:00+08:00"
+    },
+    {
+      "title": "TWA00 加權指數- 神達華碩光寶科齊報喜！伺服器發威營收創高- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yLUZCZzRWNl81TGluWE94NTRnbm9xVFV5anA0anFRNlZTWmFDVmJkcGc2M3RNeHdLQ2ZoSGpnX3NFMy16bWhqcU9WZW43UkFfcmlfMEZoUUs?oc=5",
+      "date": "2026-12-10T01:06:08+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T23:43:41.727133+08:00"
+  "updatedAt": "2026-12-12T07:18:01.120569+08:00"
 }

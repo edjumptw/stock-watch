@@ -8,10 +8,10 @@
   "close": 955.0,
   "change": -90.0,
   "changePct": -8.6124,
-  "volume": 17498781,
+  "volume": 15898298,
   "bias": "偏弱",
   "performance20": -22.98,
-  "volumeRatio": 0.92,
+  "volumeRatio": 0.84,
   "recommendation": {
     "date": "2026-12-11",
     "action": "觀望",
@@ -36,23 +36,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9238
+    "volumeRatio": 0.8393
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -22.98%。",
-    "本日成交量為前 20 日均量的 0.92 倍，量能接近平常。",
+    "本日成交量為前 20 日均量的 0.84 倍，量能接近平常。",
     "RSI(14) 為 35.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-10",
-      "close": 2200.0,
-      "volume": 15899110,
-      "rsi": 48.94,
-      "ma5": 2319.0,
-      "ma20": 2251.5,
-      "ma60": 1950.9167
-    },
     {
       "date": "2026-06-11",
       "close": 2160.0,
@@ -1181,7 +1172,7 @@
     {
       "date": "2026-12-11",
       "close": 955.0,
-      "volume": 17498781,
+      "volume": 15898298,
       "rsi": 35.04,
       "ma5": 1039.0,
       "ma20": 1079.75,
@@ -1200,20 +1191,20 @@
       "date": "2026-12-11T21:56:25+08:00"
     },
     {
-      "title": "法人動向／外資連6日賣超逾1,700億元 投信減碼台達電、逆勢買健策 - 優分析 UAnalyze",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54QkNNNUxXX2pNMEgyMEJQbTZsX3lybUlKbHptYUVCYThpaUlKZFNFU2ZEbHZrcHpCMUxSV0htT283M0NlbE1yMlRHV1RoMThQX0lnTl9n?oc=5",
-      "date": "2026-12-11T20:54:00+08:00"
-    },
-    {
       "title": "國家隊股災大撒幣！八大行庫「連6買」豪砸702億接刀 台積電、0050、台達電護盤金額最大 ETF、個股低接清單一次看 - 旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsc2JqdkhoUV9SOFkxQmxrcEtkTU95LV9BWlh5OVREU0FlUzh1enRFWDdxaXNhTEhTXzd0RGlWYXlUZkNxLWxuYkRud2ZEWDc3SUx3aWdVeUlYMUl4RnQ0YXJRaFh5cERuNHc?oc=5",
-      "date": "2026-12-11T19:49:02+08:00"
+      "date": "2026-12-11T19:50:08+08:00"
     },
     {
       "title": "2308 台達電- 兩大千金股成焦點！ - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KV2FaM01SeVVURWlpZnkwQWk0V1oxaXpWNERwOXNMaUYzdWhhOUdHb3RjQnZtbEEzOGdkVTdkNnc2SmRSSTEzN3pmOU9FY0ZMaTVZcWtJV2Q?oc=5",
       "date": "2026-12-11T17:04:41+08:00"
+    },
+    {
+      "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
+      "date": "2026-12-11T17:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T23:43:40.096211+08:00"
+  "updatedAt": "2026-12-12T07:17:59.696975+08:00"
 }
