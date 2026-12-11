@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:13:19.214263+08:00",
+  "updatedAt": "2026-12-11T09:39:01.651004+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -145,7 +145,7 @@
           "date": "2026-06-25",
           "close": 1125.0,
           "volume": 58912037,
-          "rsi": 79.54,
+          "rsi": 79.55,
           "ma5": 1068.0,
           "ma20": 887.75,
           "ma60": 549.2917
@@ -1213,7 +1213,7 @@
           "date": "2026-12-10T17:31:14+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T08:13:09.329531+08:00"
+      "updatedAt": "2026-12-11T09:38:49.883063+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -2398,32 +2398,32 @@
       ],
       "news": [
         {
+          "title": "台股盤中狂瀉逾1800點！3萬8關卡沒了 市值蒸發近6兆元 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOblBJQ1FKMFRnTTgzeVNxdDBpT3l4WkhkNVcwclhBZk5WbzhIb1FUQnhJTE54aXFPWGJtVjZtMDI0ZGNjQ1A4UjRUeldLR0drakhXMEdUMk5aSnNYZF9rNWJTQXNZUkVsQmUwRXB2RjZFT3NVREFYd3NFWjF1VS0zc3pGdXNYX0M2Qk1qbmNWU3BramE0Z2RtWTZDTV81V192WlZVTlVPWXRuZWtURjI1dVdwWkRmZ0otR2lENHI0XzBrRWlxODdfUUZJVEU0eEhxZlZqYnNZa2VfZVB3SFlsU1BpZ0pqTUpmMEtfMUNzWWs1R1hHblFhR1kxaW8wWUVtaVItTW14NElCU0VIX1FVMWRjcmJIaU43cE9LdFFlOVhVcU1XQXhzTXhMUHJBcklSS01Tc2xnVkd1RkJKVUNGaHE4eXZTcVlHWHkyRy16bTZNcjhXbnlLNTItMnQ1c2d6blE?oc=5",
+          "date": "2026-12-11T09:22:01+08:00"
+        },
+        {
+          "title": "台達電崩8%、聯發科挫5%！台積電重摔100元至2010元 台股開低跌1814點失守37100點大關 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNWEFzNVNLTF9Qc2djanc5Z0d5czlWR2RnY2dqZ21rWHBWeUpvZkwzd09KZXU5VzlCT1k2Xy1NcjNObk5pNEw0emZUVklxZmVOZExXRjRzanNfWnlCcEZ2MVFVX0dmNFpqMlhDS2FpT0IxYTk1WWY0Q0ZLTTFubGI1TDZKQlpIb2l4Y2JGdUcwS0VNUUhMbUdoWUUtVHZlZ2dNcW1ZX182azdnc1loRFlaSFhacTZ1aV9IamV6NGJ6TXlsbzBIaTVLOXRNZkY3X2RXM0VGOW5NMnhsdHVjcU85TEVpemRkMnA3c2tkR2l0N2E5NWx1cnpZQXlVSGN6aVpFNDhKR25qc3BIZU5PM2ZGcTJxQmYydV83M1E1UnhEeEM3T2RtTGc5LWNuNW9MS0FVbk9iTHhrZFplcmR0aERzb05NdXNCZ0Y1dVpPRDA1cDl5Xy1nWEFRS2o5UURqNkg0V19zN0pPMF9WNVB2YU1wUmZpSFN2ZHUwUU11b1pTR3BhcUg3NTV1OE4yNkw1emdsVlh1SHZ0SkJwTWc5bUdiREtYU2pkcE5XUE0xQXlJYmFsdmNjUnpCN3VTQQ?oc=5",
+          "date": "2026-12-11T09:15:05+08:00"
+        },
+        {
+          "title": "台達電第三季營收年增31%，資料中心占比首破五成，子公司斥3.7億買設備！ - JUKSY 街星",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EakhILVFCRUloRDZJRDRrSUpYTm5VYVR0eFF1MWlOWFMzdWxoWko1WXNCS2ZzaVl4RWJfU1VQdnpwR1pjQl94cnpmSWU?oc=5",
+          "date": "2026-12-11T08:19:36+08:00"
+        },
+        {
           "title": "市場變化日報︱穩懋再添新商機，台達電GM露曙光，波若威卻遭下修！哪些投資邏輯變了？ - 優分析 UAnalyze",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pREJyRkFVTGlNMy13cWtKOV9xRVMyUTFzMHRtcGxhbE9MMmhVU0E1UmlKSUFZNGFiRTh3c19vdVN1WVJsdV84T2s3dDhFM2loZFRqY0x3?oc=5",
           "date": "2026-12-11T07:00:00+08:00"
         },
         {
-          "title": "擁AI題材台達電、智邦明年營運看俏- 日報 - 工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vaFJ5MXhNejJscjNhbVJGc0NHTGw4QVVVU2UzbDNBeWVJWGs0MGZteW9scTAwODZXRlFKRGRaaW5aRm40OTc3VmljUnFIRFpsWXBrZzhSdFBocWhIc2dz?oc=5",
-          "date": "2026-12-11T03:00:00+08:00"
-        },
-        {
-          "title": "台股明會飛高 避震盪先看國家隊護持15檔 - 鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iSk41dVhjbjRXaS1pXzlORWhSSnpzMDRiT0xNVnBwenNvVkNrd3oyNXByT3FBcmExVjE4WVcyanh4TmV3RDhXZlZXU3dBRXF5MXdiNHZla2V5Tjhu?oc=5",
-          "date": "2026-12-11T03:00:00+08:00"
-        },
-        {
-          "title": "郭哲榮激喊「現在就是用力進場時機」！首選10檔AI股 欣興、台達電、國巨全入列 - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOLUNGTzZjb1RxNTRCQWtLNmdkeHgwcUktc0hCNUF0RG1nbXpRMU11a1NPOHBOcTgxcktFOWxQRzNVMTFRZEkwUExTZl91UTMzT21SQWx6TzlTM19FNnVJSUdualRVWVJDb3ZxYk80R25oOEljLVppNm81ODE1WDRLc3Z3VkF4Z2VoOEU0bkgyUTM0cjhsSHpXVjRCMG1TeVFrM0lIRWx1UVYzNklFOU1ac2FtYUV0eXY3akdUbkltR21JeVZKaDlUanNjdnZSQTNZY0M0RUY2RFRWVWNfR1pUMGt1Q3NUZGRpNDFnQmxpTmc5OE4yT3R4STVlZU9DWjlhZVEtU091bGlnOTVZUW1qLVd0SkZhQ1lGenp3LXQyX1NSTUZDbDlfYmdwYThXa2VyaUFRVFVZenNYbmdYLU5Cd2NDRC1QdzBoamQwTmh3Q1JIc0I3aDQ4RGxBSml3Qy14MnlNSERVRUQwZExYaExKaGNmVjkxNTQwMWhYMDREdXZUcnkwd0E?oc=5",
-          "date": "2026-12-10T22:00:00+08:00"
-        },
-        {
-          "title": "2308 台達電 - 【台達電(2308)盤後解析】千元大關多空拉鋸 今日台達電微... - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iZGdOcFgzdFBQNmRoYlFaU0t3WFNWRmg4U0tTUkJpcVVjeEFfTndGZWZCeGRHTDlYNUVVaHVHTllWQ3FWOUkxTXJiR2YzTktfNHh3TDJldW8?oc=5",
-          "date": "2026-12-10T20:22:27+08:00"
+          "title": "台股明會飛高高？ 避震盪先看國家隊護持15檔 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HZlBVT0NtYi1fM1YxS2JRQ1Fja3pUaHFyM2dTNkxfNnVaOVl0ZFdHWnhsUFhmQlFDYW5nSFpSU2ZnRVFKLWd1N2dVVQ?oc=5",
+          "date": "2026-12-11T03:05:12+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T07:27:30.607001+08:00"
+      "updatedAt": "2026-12-11T09:38:51.033502+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3608,32 +3608,32 @@
       ],
       "news": [
         {
-          "title": "11月企業永續TOP 10！台積電買綠電、華邦電獎金上看30個月全家唱出移工心聲| 產業綜合| 產經 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BeGd0OS1IT2pkNktrNGYyaUhpVXRrMUNrVW0yUGo2cC15eG1vd2lWdFdGVjJxZnhDTS1DM3dEajBVNGhvQjhtRG56VHdyMUFF?oc=5",
-          "date": "2026-12-11T08:05:19+08:00"
+          "title": "台股早盤跌逾1800點 台積電跌100元 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcXc0RjdpNUtsVHVwZDBFS1ZDLVhTSVJvMzhXMmhELVB0RzZMckJMX085TDg2UUJlaXRWOU0xVExQNXU0THkxaV82d3dDVW4yTDNfMl9qVWNDOE9oNVlLSGJlT1JONC0xMkNBOUZHcm4yb2ptTHpoRUpPWE5ab3d3S0h3OGFISm9SVTBMMndsU2NKUmZIc3VSbTlkUE5qc2pQOUthZVJINWpuRy00Wm5WMTdYMlVxblM5eVY4cGwzemFfMFhMVmczY0lsckZHM2VIbWRKY2pNUDNRM21HV0dERmFlUUFqRUlsb0pkQUh3?oc=5",
+          "date": "2026-12-11T09:25:20+08:00"
         },
         {
-          "title": "台積電ADR跌約5%較台股溢價收斂至約1.5% - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xVDFyVkVzblllcjRJbkNEaUp5M3MxR3hDcWhMOWdlVjJjb0JOM1h6aENLU1VrUWJDRTFoZzVORWxBeVR5SzRMajRBb2hpeWs?oc=5",
-          "date": "2026-12-11T08:00:15+08:00"
+          "title": "台股開盤／台積電重挫85元！台股開盤崩近1600點 AI股又成重災區 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPbmlfTVAyV2VnWUk5SUpXQ2FEWE44d1hYeTVzLXYwbzcwNkZYd0NhVkQwSGFoQ0xzYzJ3RTk3YzFiTlMzd1gxSl8wM3dLdll6UjZqQV9ma2xmRTFaakFrS09IY1hja1J3RFJKY2hwc1NNbng0SEZUelpOYnNjNmtuMnk2TDZyUDhTODFESjlYYVJIRjBDMGNmMjJHZG0wdkhUZE0tdUQzeU1aRUdvTlF2SlF5RnZSR0hzdjJ5Z1MyQXhZWUtHOUowenJlbFlkbnVPRjkyZkpOQkdFWlpUYndXelNNV1FNYmpzT25SbnpCcWlEcUVKemZTc3RENVFQTDlFVkNoMDFnTDhtYWx0TXZleFlZR09kRUJyMW05aDNfeXpQYlpaUkxzQU40WTh6eF80N0xhMzVlemMxcjFBYjFnamFZaTZ0OVJ0ZU1DZktKX3RubEdZdnU3Q1d0cXl5ZF9VMzdTSzlTNFNXSU95TnAxRDVWMnBZdw?oc=5",
+          "date": "2026-12-11T09:18:31+08:00"
         },
         {
-          "title": "早安世界》全球十大晶圓代工廠第3季產值創高台積電市占74%穩居龍頭| 生活 - 中央社 CNA",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xaDR4bnNCTzMtT2Jlemh2MGxIYmpVUVlRTWZCOW5oeHBHeXpRRHExdkJITnk0c1pOMHJNMHRXQXVZUFVaeEljVzZzNU1aeDdQTE9OSkl3cmJnZ2JHb1I4?oc=5",
-          "date": "2026-12-11T07:43:00+08:00"
+          "title": "台股開盤跌逾千點失守38K 台積電下跌85元 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZmZOZFNCT2pYc2pYMjZ2NVZ5ZUw0M0o2bzB4U2ZBN2N6ZUowSUNMWHpJY01mTEJrSjRYbXhONzEwLXNoczF0YWtKQW0ybmlYaXNQYmFEc0VRQkVBWFZfek5uOFdGWGFfRE93cnB2dFRQckliS0hmWjB2bWFHejhzYmNuVDlGSjRZZGdsWS1pSzJJT1hWMHRlUmlTcDRJNXByWnIyaDhUVkV0MFNNdXkyUlU1SUwzOUd2Qzg1YVFvam0yZFMxTlV1RTljNHh2OTRHVnBjdG1YMkNMZ2dsd1M3SkQ0c3R5dEp0bnVMQ29xbnEtZVI5SDBDUVhKUEdocDRHX09iS2JiQUJyRDRPeDhRaFpqYThUbV8xSEI4?oc=5",
+          "date": "2026-12-11T09:18:31+08:00"
         },
         {
-          "title": "台積電第4季營收恐落後預期 伯恩斯坦：美晶片禁令衝擊出貨 | 國際焦點 | 國際 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HTDdtZlJZd1FyQms4bi11aVRvNG44eEh2aVZzUGZkRG5QZ0NtQU0xVGc3WjFwY3JXWGMwNjZZUmxUak90YTVQM3Vxc2RiS3JxdWtiaHNSR3VpUQ?oc=5",
-          "date": "2026-12-11T07:39:03+08:00"
+          "title": "2330 台積電 - 切記‘’ - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uT19tTmwyTUtzT215QkhNVFFJOU5oWElhdWltQmZ2Yk5CUDItVGxXdkJkclNOMjNnbF9yUGpmYlpTME5lVnFzZ043eTlud3ZxcC1CcExRcGU?oc=5",
+          "date": "2026-12-11T09:15:20+08:00"
         },
         {
-          "title": "台積電第4季營收恐落後預期伯恩斯坦：美晶片禁令衝擊出貨| 全球財經| 全球 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iYjhmTXo2SVgwSDAzcTNHQXY3ZnlSVzFCUXdyWmh5U3duLTJoOXJzMXpEektfbmdiNDdJQmRoMjhOX0wxemhIQUVNWkVpUmFD?oc=5",
-          "date": "2026-12-11T07:39:02+08:00"
+          "title": "台股開低一度急殺逾1,800點！台積電開盤跌百元、多檔千金股跌停 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkaUk4X1d6eXFFQWpwTUpSM01MNjlwRlpXd0hZa0Q5MDNBX0tIcXZKaDBjN0otdm84RGx5RkMydmJFX29xVlJLR3NXS2w5UkZw0gFWQVVfeXFMTmZCTjc4SGwzWHFNNEZEbGNfblpQbTJEenp6UmFQVnNLQ1BfdUFjczY0RVcwQjRSLUxEaUUtdDRGWHlVYUlfZXlSNElLN0Q5aVhkN2dMV3c?oc=5",
+          "date": "2026-12-11T09:15:18+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T08:13:11.288758+08:00"
+      "updatedAt": "2026-12-11T09:38:51.934219+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -3779,7 +3779,7 @@
           "date": "2026-06-25",
           "close": 215.0,
           "volume": 35088597,
-          "rsi": 49.61,
+          "rsi": 49.62,
           "ma5": 219.4,
           "ma20": 222.95,
           "ma60": 195.6333
@@ -4827,11 +4827,6 @@
           "date": "2026-12-10T20:15:00+08:00"
         },
         {
-          "title": "比台達電更猛！「這檔AI電源大廠」營收暴增54％ 雲端業務狂飆近130％ - FTNN 新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oTGJQb2stY2RRYTRrV2FZZ1o4V1F3cm5faU1uSnRIY1V6R0w5YzhQVkpXVklCSDVkTHk1MG1mSUJPQlNUZ3Zuai14QQ?oc=5",
-          "date": "2026-12-10T13:00:00+08:00"
-        },
-        {
           "title": "大摩估光寶科Q4營收衝600億，明年聚焦800V電源 - MoneyDJ",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFNyUjNXVUtjVDd6bGpsX1p6R1oxR1FxdC1EV3NUYkVGMGhWM2dLdkhFVXhaV1ZxdWh5cnozc081NENqMEszUVlmQVhtVWZuYjhWVm4wbnJQYnpKczVDLUdaSWJ3UGtyOTlucFdXNVVRVENqRndZdlZwMjBKX3F4MmlCOHl5Nm9LMWI4eFdvakVwUQ?oc=5",
           "date": "2026-12-10T11:19:00+08:00"
@@ -4845,9 +4840,14 @@
           "title": "台達電、光寶科11月營收年增逾四成法人看好明年營收、獲利呈雙位數成長- 日報 - 工商時報",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTWNKS2JURm1fRFpkVnRwNng0XzB4eTh6dWFHUDM2R2Y3elJMWkFEaFUzd0V2S2tkd0VaMjY3TG1ybng5cGNQSVpfTEdjZVZUNG1WLTc4MWZXaThxQlNr?oc=5",
           "date": "2026-12-10T03:00:00+08:00"
+        },
+        {
+          "title": "TWA00 加權指數- 神達華碩光寶科齊報喜！伺服器發威營收創高- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yLUZCZzRWNl81TGluWE94NTRnbm9xVFV5anA0anFRNlZTWmFDVmJkcGc2M3RNeHdLQ2ZoSGpnX3NFMy16bWhqcU9WZW43UkFfcmlfMEZoUUs?oc=5",
+          "date": "2026-12-10T01:06:08+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T06:28:43.423560+08:00"
+      "updatedAt": "2026-12-11T09:38:52.909035+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -6036,6 +6036,16 @@
       ],
       "news": [
         {
+          "title": "日月光投控ADR週四收31.22美元，大跌5.34%，折合台幣每股約515.25元 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0FIczRzeXFwdUhtZHpjdWozcHpraTBmUktNczUwWm1Ub1pNc2VVQkNldndMUUNfdzBDdkVGWjhJcmlNZ2Fkcmo5VHVWRF9weV9hTHlWTXZ6YnVSUjI1dWtyTmlpcWNBODBsZDV4eXJodmJyRmVBN0JHZGlENTRHRnNrMWRBMDRm?oc=5",
+          "date": "2026-12-11T08:15:00+08:00"
+        },
+        {
+          "title": "《半導體》日月光先進封裝火 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmtkbVhqZU9nZWxCVmxaa3dkakthbHVxcHl3NnI3SzExaXhxVno0RFotRk16RnhkUk9rRDQweWlxRHFvQ0k2QkozSGgxN0NZSE4zN0NwRG00eG5LZ1VnZ2VTVnpZN1NvOVpfbTB2SGM2WHlSMDBFNktvVlRHNmpOcFFtMUhKbWRM?oc=5",
+          "date": "2026-12-11T08:06:00+08:00"
+        },
+        {
           "title": "《個股重大訊息》個股動態：日月光投控、宜特、胡連 - 富聯網",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVEtV1VjaGlSTi1JMUFTVG16X2RoZWdseXBaTl9JelUwekctRk12R01kX0w3YW4wZFkyZk5xQ0hzUWN5MUdpaWlaYkFWTVdHQ2RNWlRMakJZRzRvaXNNcUVrLXEtVkFGVlRKYk1EeDhJbGdMczgwdEljdnNaa1BsOWxXWWtJNGZo?oc=5",
           "date": "2026-12-11T08:04:00+08:00"
@@ -6049,19 +6059,9 @@
           "title": "日月光投控：矽品精密工業1/19~2/10向辛耘取得營業用機器設備9批，計約12.7億元 - 台視全球資訊網",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWk3YWhuTmNtLVRCS0R5SmM4N1pTVUlQaFU1aU5TYzRTZ2NsZERmSWRncFVmUHZ0U3FMTzl6Z0tYNGxvdVRZZ3Q5b1V4TElUVDY2cTBwcUszckZOQlJtZTlzOUt1V2tRbjFWOUpYWDBGQUM5NjNJMnYwVndLN1VZOFZXa3BrcFBWdnVrVThVeXhZdw?oc=5",
           "date": "2026-12-10T19:35:12+08:00"
-        },
-        {
-          "title": "3711 日月光投控- 【00406A】12/10 操作日報｜集中火力！經理人重押半導體封測與IP - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0UmNtcVZSdF9mNTdWWHFxQzNtcGZhb1MtOTBEczdMVVdkUWRsc05kclZabV9XX2d2Nkl6SXg4cjR0T0FfbmhReURBYjNmYnVIam4yTjJtdkk?oc=5",
-          "date": "2026-12-10T17:40:34+08:00"
-        },
-        {
-          "title": "日月光投控營收連5月創高、外資卻連賣！頎邦漲停成封測黑馬 - 聚財網",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YdFIweWFIcWJNUnRHZ1dzVElkY0dVSDB3UWFDWlhKN0tjWGtCNWUyZE9vS1JXbnpRQlZuS3p3U0xRRVlxREV3MUhjY2U?oc=5",
-          "date": "2026-12-10T17:28:52+08:00"
         }
       ],
-      "updatedAt": "2026-12-11T08:13:12.836430+08:00"
+      "updatedAt": "2026-12-11T09:38:53.761449+08:00"
     },
     {
       "symbol": "NVDA",
