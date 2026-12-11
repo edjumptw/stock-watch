@@ -9,10 +9,10 @@
   "close": 347.8699951171875,
   "change": -1.15,
   "changePct": -0.3295,
-  "volume": 31957892,
+  "volume": 32647600,
   "bias": "中性",
   "performance20": -10.99,
-  "volumeRatio": 0.92,
+  "volumeRatio": 0.94,
   "recommendation": {
     "date": "2026-12-10",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9172
+    "volumeRatio": 0.937
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -10.99%。",
-    "本日成交量為前 20 日均量的 0.92 倍，量能接近平常。",
+    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
     "RSI(14) 為 38.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1698,12 +1698,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 349.348,
-      "high": 362.4499,
-      "low": 345.7505,
+      "open": 349.3,
+      "high": 362.45,
+      "low": 345.75,
       "date": "2026-12-10",
       "close": 347.87,
-      "volume": 31957892,
+      "volume": 32647600,
       "rsi": 38.07,
       "ma5": 368.072,
       "ma20": 386.4825,
@@ -1712,14 +1712,19 @@
   ],
   "news": [
     {
-      "title": "馬斯克夢碎 SpaceX、特斯拉合併破局 輝達成原因之一？ - 聯合報數位版",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON3pjN2hETGxjVkV5SkZUeWFhc2VadEhYMVJFVmlBMDVqT293U0tBSUpsY0hSVm44QmFkTkt5cWVxOTNKY0lmUGR1NWpESUxjaDJtSkJhQTNuR0tsY0s3V2p5eEFtYmkyWnJrTW80U3MwT3ZWTFhQbk9lQkVlc29Gb215OA?oc=5",
-      "date": "2026-12-11T06:00:00+08:00"
+      "title": "特斯拉Cybercab邁阿密開跑！一趟「5美元」台灣能坐嗎 - TEEPR 亮新聞",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PVUxHbndLYUx6TVBxQXJvUjNsNkhzVnZJcXhQN3BETmYwVFFtQ1ZJSlhZRkRFM21xeTZ0Q3ExdzRVb0NTQWV4VlgwTHFHVVlEbG5ucEhHUW5zTUJWWVJkLURUY01PR29aN0xtYnp1a1o4TXpuWThtdUtLX2w?oc=5",
+      "date": "2026-12-11T08:06:51+08:00"
     },
     {
       "title": "Tesla 擴展無人駕駛 Cybercab 服務至邁阿密 - Techritual",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51Ym5TcURQaThwclJPeU1uV082RXNpNVZXMDhQYWhFbWxMaG1PNXlJOVJ2SExxXzQtYm1VSkZPRHUzNGFkeUZIb1djMUhVNmRRbU94dUxrMUk?oc=5",
       "date": "2026-12-10T19:25:38+08:00"
+    },
+    {
+      "title": "iKnow - 科技產業資訊室",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ydktqc0RSay1DcE8wS1h6VEFua0k2R25lcm9kUjVpazdPckIyeVZTdTlYc2owN01iSFc3TkRqZXlsQ3VVUGNSbzBQQmF5NVBHbm1pb1NiNUJWQQ?oc=5",
+      "date": "2026-12-10T17:00:05+08:00"
     },
     {
       "title": "未來世界的計程車正式登陸台灣！特斯拉 Cybercab 全台巡展資訊一次看 - JUKSY 街星",
@@ -1730,12 +1735,7 @@
       "title": "中央社新聞粉絲團. . 特斯拉無人駕駛計程車Cybercab在台灣亮相，體驗店陸續巡迴全台6個城市。這輛車主打完全沒有方向盤與踏板，美國市場訂價約新台幣98萬元。 - Facebook",
       "url": "https://news.google.com/rss/articles/CBMiiAZBVV95cUxPZzBOcGdqVGl3dHFRN2JfTEtycVUxTW92TVk1R3JYcWNDUnRkcjh3XzhUSEluaEtBT3lCcTNxZkZJMkRXTGsteFd1QzhBQlRWc2VKVUdyR1BiTXZkUnh5WnNNNUJrbXBDY2xwMDBzN1ZaQUpzRXFwM2w0WmVuTmVpdHJ6OGl4M3dmdnd1YXFqMGhQMjJSSzRtbkIxNUVta0lWZjZHWlU5UlRNUU5ZNEtCWHNtNG5BTlBmR0cyMkJTU3pmaUhnT25BNU1ZckhhWlJ5eThyVXBEdGV3QUJGSDdzNFc1OHJNUmd3TjV3dFVaNG1jSlV4QWJ0TzhrVHJUdV9hSHFSOS1VLW5ZLVkxMXY1dmZKZnB5aTNpRXIwN2pXNTdKVmgwVERGbW5TZjVWZkFuWjNOdGxNeklBalNHQVdKbk9QNUFLckMzeGl4al9PWXBhcEZNTHRGclVNcUZxa0c2MHRpZ1B4SzJ0TlN1NEdLUFl2UGNDdnNBazE5ZFdBRWJIaHRFWjFrWmRHeS1jLWRydlcxQmhKUmo0dHhFS1hMbTRma3puLWhTVjBQeEVYTExhQW9sYkNFNXdxTzJBSWJYamxzd3V3aC0yREgyMWFWZXhlSVlhTWtXaXB2S3VjSFpNMGh0WmxTblVfRWJ3dGYtX2xKRVBwRWs3Tk5sUEpxLTFYTFNqS0d5allSVWxqNEhLaVNHWEtkdERxVlVuc3NHaGxzTVlPdlZqcXh6Z2gzOTFkQTdWd2F2R0JYSjhGLXVlelJGdFgyNklYRWFkYW5TRTJib3VwcS1sYy1mOEdhdEM0R0Y4LVJPS2RuUW01eldSUHVvRWluQTY2NWswcnlaWV9YQlU4Tk5LazBhVklTd2VmejV0bkRha2dXRlJQaTRWeGFxblBjekk4dmZEM0N3TG1zOEtxaDhyelM5d0ZJTzhqQ3NQOFl1ZjlRazBEak5EdVAzWG0zWVNGeDVsZGdodzZ0QTRvM1ZzRDc5cHlEMjRGVFlfM3pURWU1eV9acUV6cllQVHBUdw?oc=5",
       "date": "2026-12-10T11:40:57+08:00"
-    },
-    {
-      "title": "Tesla Cybercab無人駕駛計程車台灣巡展開跑！全台6城市展出、抽免費韓國FSD體驗之旅 - SiCAR 愛車酷",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwSXphWWx4bHNLQkZTb05xNEZUSkt4VHlBWTM3blVWRDh0d0pSMG1fRzYyOEk1ZmxRcy16R05hZ2tZR19HdDkzR3VXcTFvaWVJWlpFMnJ3U3otZEFsLVlaR2V1YUFzTW92UzdVSQ?oc=5",
-      "date": "2026-12-10T11:01:54+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T07:27:37.036679+08:00"
+  "updatedAt": "2026-12-11T10:55:22.440314+08:00"
 }

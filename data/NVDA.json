@@ -9,10 +9,10 @@
   "close": 125.56999969482422,
   "change": -7.25,
   "changePct": -5.4585,
-  "volume": 263043196,
+  "volume": 265929300,
   "bias": "偏弱",
   "performance20": -27.72,
-  "volumeRatio": 0.71,
+  "volumeRatio": 0.72,
   "recommendation": {
     "date": "2026-12-10",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7118
+    "volumeRatio": 0.7196
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -27.72%。",
-    "本日成交量為前 20 日均量的 0.71 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.72 倍，量能較平淡。",
     "RSI(14) 為 31.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1698,12 +1698,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 130.77,
-      "high": 132.8896,
+      "open": 130.74,
+      "high": 132.89,
       "low": 125.08,
       "date": "2026-12-10",
       "close": 125.57,
-      "volume": 263043196,
+      "volume": 265929300,
       "rsi": 31.03,
       "ma5": 131.586,
       "ma20": 147.6385,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
+      "title": "Panasonic深化NVIDIA供應鏈布局 電池、電容雙軌搶攻AI商機 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTlfTk1UX2JGTjhCZ04yRTBmUWY2S0lhWUdNNUcwUHRHa2NOOUdMNlZWcFJzZWN1N216dkowZzBwejZKZkROYnVGb0tvQjl2Qi00VjFLT2wxMUhGMm5SZlV2UFFXQldmVFN0Tmd0OGZzTHdZbGpoWFpFSVRkR25rRS10aVpMNUhJZ01SOEFseFQ1QzZrbkZHVw?oc=5",
+      "date": "2026-12-11T10:41:00+08:00"
+    },
+    {
       "title": "AWS、NVIDIA 齊推 SRAM 分離式推論，CSP 可沿用既有架構彈性擴充 - TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDh0RUw0Z3gxbWdfMXZHc1p5TnItdXZvSkp1dEYydFEwczVRZ3F4WHQ1djcxdHNYSld3T1Z1Z3Brbm02Z0FCbXpEX1ctdmVoMWRUNzZtcWh3Q0R3cWVpM1RKZ0NqLVlPSWZZSDFWYVJhOWpreE9haUJTbzlUdHVBWmlwdGhVeDRfaXpSazhjemdRQQ?oc=5",
-      "date": "2026-12-11T08:09:44+08:00"
+      "date": "2026-12-11T10:40:32+08:00"
     },
     {
-      "title": "【Nvidia美國會聽證】英偉達黃仁勳認保安失當遭促辭CEO 推3招堵AI芯片流向中國、Vera Rubin改新供貨模式 - 香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZmtvWFFwZ0J2bi1ScGo0dmVldXNzOTFXRnpYQnR4TXgyRFM3RHNKZ0dGUFlJS3RtcVBvQVJtSjQ0aFM5UktRS1hyUTlNMmNoMEJaYlhQMVFxZ2RIUGNyY29RMG9Ic2dGTmVJX25yQmNTOEt5czdvVmJIWXlneHVDMnJPVjdVakNwX3MzQlVFSDNzM2RGcjBHQ2RfXzNTQlZYYkRtQmhleEloWk43YVRJ?oc=5",
-      "date": "2026-12-11T07:08:13+08:00"
+      "title": "Nscale 因缺錢縮減施工，會拖累 NVIDIA 和銀行嗎？-下午先生 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XaDFQWnlXR2piSTVkWUc0UW5jRHhoYmItSko0cmpIV0VJNXlyMkJZRzhiZ1p1SXQ5UUtWVlhVYnYyMkpQdkFRSlRyUmRFb0pOS1d4Wm1DdUdIQ1FJZ0NsckVfeWNMMkN3dXJzVWM5NWFSNG1iTzhQUi1OSQ?oc=5",
+      "date": "2026-12-11T10:15:56+08:00"
     },
     {
-      "title": "NVIDIA 保留 AI 系統所有權 Vera Rubin 只供合規雲端商 - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGhiaHNyaXVrTUZpb0NWS2ZpX05rQlRXQ19abmJBZml1TTJHdWlfM2J6ekszdExVN3BjSnZfY1JvSkZpUUt3SmpCNzMyNFBjOE5nbDV0TWJ6V0FvWUlHLVdPN0xWM2txdkl4cXJOclBXN1A4cHo2MTl1R2xzYXd3b0x3ZVZPTmIzeFE3MmMtb19rUlB3Vmx2YXFqcU5ISWgzalEzbGF0X3g3Skd3czgwR085MndxQzNqa2M5Yg?oc=5",
-      "date": "2026-12-11T06:13:33+08:00"
+      "title": "Meta 用上 NVIDIA 新機櫃，效能變快就能少買 GPU 嗎？-下午先生 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jUlZxaU5hVnZZSGMtNmM0akhVMjlMTFpuUDJOZUYwajZEdmxoM3dmYzBpRTdQWEJQYzJOVHJTc3pjN2VTOGp6RUdCRlNaLU9DUWVLYVhNeTJEVVpBWEYtbGxjRk9zblRwcEU3TTlyRzhDcjZKWHptSGhZbw?oc=5",
+      "date": "2026-12-11T09:54:48+08:00"
     },
     {
-      "title": "Anthropic總裁Amodei：不賣晶片給中國才是正道，與Nvidia正面交鋒 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lUDgwSExMVGZ4RmN4RGpna3RUeHNKS1BfZ0RaZlo4U2Q1YV9zU0RvS3Bmd2tsWldVdGpTcjRRSE45VU55SEU2SW16OEtqZ0lOZ09nMlV1aUx5dHNuM1ZVNTlQUXRBVmx6SmwxSnFnOVhISGNWaEZqSzd3?oc=5",
-      "date": "2026-12-11T06:05:00+08:00"
-    },
-    {
-      "title": "AI 金融戰升溫！華府封殺中國晶片卡關之際 Rogo 狂掃華爾街、Nvidia 被迫自保 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDlzUW9CZFo5cGg3OV9PTUNxYlo5NDUwcW5hUFRKbmpLaGFzMmRaTVU2dEsydDBBZ2c0U3MyWjZ3WGNmQWM3bWU1UXhsRV9sVmhVODFsQkhvdDdjS0M0Q21yYmRmNzhEOWQyV0VMaHFzenlGQmdOVV9SbUxUYnpPVWhBUF9sZEQ0RUVWMHB3?oc=5",
-      "date": "2026-12-11T06:00:35+08:00"
+      "title": "黃仁勳宣布輝達晶片供應新模式！Vera Rubin擬不賣斷，防晶片流入中國 - 數位時代",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWHJYNDZ3YU1ZQ3Y3S3dUNXowWVFaYkhBZmNsMVQwN3Z5NUV6TmlkQVZrNWw1UG95eGUtTnJRbnZhNzZWTngzLVRWU0dfdjYtU0lvemlPVWFKTkV4alhRNkxQeldSSDBUbmJSZ2s4dVJ5NVJiNnVxTXpTc2NERzcwbGNKcURLd2Z5VS1QNGlYSzc?oc=5",
+      "date": "2026-12-11T09:37:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T08:13:13.822955+08:00"
+  "updatedAt": "2026-12-11T10:55:20.125712+08:00"
 }
