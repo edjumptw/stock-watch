@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-10",
-  "dateTaipei": "2026-12-10T00:00:00+08:00",
-  "close": 536.0,
-  "change": 9.0,
-  "changePct": 1.7078,
-  "volume": 12303625,
-  "bias": "中性",
-  "performance20": -8.53,
-  "volumeRatio": 0.51,
+  "date": "2026-12-11",
+  "dateTaipei": "2026-12-11T00:00:00+08:00",
+  "close": 490.0,
+  "change": -46.0,
+  "changePct": -8.5821,
+  "volume": 19311133,
+  "bias": "偏弱",
+  "performance20": -18.06,
+  "volumeRatio": 0.83,
   "recommendation": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 535.5,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 457.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 598.0,
-        "source": "近 20 日最高收盤價"
+        "price": 530.1,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 621.5167,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 588.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5149
+    "volumeRatio": 0.8252
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.53%。",
-    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
-    "RSI(14) 為 45.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -18.06%。",
+    "本日成交量為前 20 日均量的 0.83 倍，量能接近平常。",
+    "RSI(14) 為 39.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1177,33 @@
       "ma5": 544.4,
       "ma20": 535.5,
       "ma60": 621.5167
+    },
+    {
+      "date": "2026-12-11",
+      "close": 490.0,
+      "volume": 19311133,
+      "rsi": 39.43,
+      "ma5": 526.6,
+      "ma20": 530.1,
+      "ma60": 619.4833
     }
   ],
   "news": [
+    {
+      "title": "日月光投控：矽品精密工業12/10~11取得營業用機器設備3批，計約17.83億元 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRVN1eno4TjdTb3FHaXNYUGVoNkdmbWQ4eVBfTm5kWGJydUdsbzdWZ1o2Nl9CaTRFQWtVTmVoWTlEX0Q3Q2FacWdiOGdDZjd3RTBZQ1dVZm5iVG8tZ2VoNS1VNkZxaWRFaXJhZjlXMXpicUp5a3BrNG9uYktESmNzMEYzNnBRbFJFa1FKRUxyNWItZw?oc=5",
+      "date": "2026-12-11T19:08:27+08:00"
+    },
+    {
+      "title": "狂蓋22座新廠！日月光營收連5個月創高 高階封測佔比增有底氣 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpbktibzM5aThRQlpVRE1JNDlqQmUzNHExTFpBUTdMalEtSy1waXh6VU5HNWdOOTRMUmVJdThmQlF5Y1Zfdl84c1dMVzc1bjBYWktsOFZHQVVKblBsck9sVGVZTUk?oc=5",
+      "date": "2026-12-11T14:44:00+08:00"
+    },
+    {
+      "title": "輝達18檔概念股營收報捷！廣達、緯穎、日月光雙增 法人點出反攻契機、示警2大風險 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nZERySXA2cm1PSHhaTWpzZ2VZZ01HX2FMX09mS1dXREJXU0piWHhhWm9oeUVOTUwzQllVbHczRndZVmczU0kxVGMwZw?oc=5",
+      "date": "2026-12-11T14:10:00+08:00"
+    },
     {
       "title": "年報全方位解密—(3711) 日月光投控｜理柴知道:法說最速報! - 方格子 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VUzBia2VnOGg0em45Nm5rZnNKUTRwYWZVRmNhUWViZ1d4RnZoZEloOG14RmRxRVR3VER4akpMNWc5UzhxeXN4aGRfQkptWGpSNXFNaUtYaUFPYjl4RUHSAWNBVV95cUxQRUNOWVZYdERRRXNXOEVOcDREb3FUMU5mN0ktYTBWa2tzN2twcjZodXNqNHU1RjBCbTlIY1NlbnJZZU1xY21LdTNTbjdnbDZKZHpkQ0xZQkdqQldqUzg1WU5lX1k?oc=5",
@@ -1193,22 +1213,7 @@
       "title": "日月光先進封測營收拚翻倍！單月狂收950億、連5月刷新歷史 CoWoS、CPO兩大商機全面爆發 - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tcTVSWGtvbVQ5YW9QNElkRGFxN2JPMGNkbEUzb3c5VDhWUk5CYklYLVJDQ3MwaDVDcEQ1eC1zS01SenE2YjQ0Q2s0OA?oc=5",
       "date": "2026-12-11T12:02:00+08:00"
-    },
-    {
-      "title": "日月光投控：日月光半導體製造8/31~12/10取得供營業用之機器設備一批，計約10.68億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1dyUkY4MVdXU0hsdnRPU0x4YUR6R2NmdGVGZzE4WkY2VV94V1h5dWlLSFZwV0lXMEJLbkNXSEd2dWNKNlFPUUZFOVNMSHRhSjQ1SHEzMFhrVWNkTVZYbmQ2TE9Rb2pHcl9QY2RCcHIwMTVfcGR0dnhVeDB6T2VYQzhJTmJ4NzVfOHBoRUd0Z0JfQQ?oc=5",
-      "date": "2026-12-11T11:51:36+08:00"
-    },
-    {
-      "title": "台積電ADR收324美元 輝達跌5.5% - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rX08yZ0M5VE5NRzY1cnM2T08wTEw4cVo3WVRJd2F6MVJWQnh4R3dJVDctR3ZLSUpVWE8taU5qOGZ1QXB0Tmc2TjZNOG1hMXFPUUE?oc=5",
-      "date": "2026-12-11T10:55:00+08:00"
-    },
-    {
-      "title": "3711 日月光投控 - 能135麻能漲停嗎😭 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mRVVFMER2eHp1QnVyX25KVHo1MTFNT0k2alEtaE9CaW1NYlZfNjEtcDZidmJEWU9YT2tHWTdGa2VweUlQYkpNWXJrak5VVW1DTzFHOE51S0U?oc=5",
-      "date": "2026-12-11T09:48:22+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T13:57:45.828736+08:00"
+  "updatedAt": "2026-12-11T19:10:58.688471+08:00"
 }

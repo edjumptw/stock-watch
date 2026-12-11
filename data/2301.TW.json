@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-10",
-  "dateTaipei": "2026-12-10T00:00:00+08:00",
-  "close": 211.0,
-  "change": 3.0,
-  "changePct": 1.4423,
-  "volume": 10469504,
+  "date": "2026-12-11",
+  "dateTaipei": "2026-12-11T00:00:00+08:00",
+  "close": 196.5,
+  "change": -14.5,
+  "changePct": -6.872,
+  "volume": 10776248,
   "bias": "中性",
-  "performance20": -7.46,
-  "volumeRatio": 0.6,
+  "performance20": -15.12,
+  "volumeRatio": 0.63,
   "recommendation": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 205.95,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 175.5,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 231.5,
-        "source": "近 20 日最高收盤價"
+        "price": 204.2,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 244.725,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 230.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6034
+    "volumeRatio": 0.6265
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.46%。",
-    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
-    "RSI(14) 為 47.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -15.12%。",
+    "本日成交量為前 20 日均量的 0.63 倍，量能較平淡。",
+    "RSI(14) 為 42.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1177,28 @@
       "ma5": 210.6,
       "ma20": 205.95,
       "ma60": 244.725
+    },
+    {
+      "date": "2026-12-11",
+      "close": 196.5,
+      "volume": 10776248,
+      "rsi": 42.39,
+      "ma5": 206.3,
+      "ma20": 204.2,
+      "ma60": 243.375
     }
   ],
   "news": [
+    {
+      "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
+      "date": "2026-12-11T17:00:00+08:00"
+    },
+    {
+      "title": "《投信賣超5-5》矽力KY(353)、奇鋐(212)、光寶科(199) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0dybGh5Qm5uYUlKTjdSdUpnYTYwYjBDaEhHZG95VTBWTGRnWjBCWjNJMnRqeG42MkttWUxsdk5WcWw3NGozanZLeWI3WTZjOVlVTWhZWklqZjh0QVpBdkFjakVnMnhRaFVjWUlRTndITk1QaEdJeWVWcExXaHAzS25qYUhkU0dw?oc=5",
+      "date": "2026-12-11T16:10:00+08:00"
+    },
     {
       "title": "大摩估光寶科Q4營收衝600億，明年聚焦800V電源 - MoneyDJ",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFNyUjNXVUtjVDd6bGpsX1p6R1oxR1FxdC1EV3NUYkVGMGhWM2dLdkhFVXhaV1ZxdWh5cnozc081NENqMEszUVlmQVhtVWZuYjhWVm4wbnJQYnpKczVDLUdaSWJ3UGtyOTlucFdXNVVRVENqRndZdlZwMjBKX3F4MmlCOHl5Nm9LMWI4eFdvakVwUQ?oc=5",
@@ -1198,17 +1213,7 @@
       "title": "台達電、光寶科11月營收年增逾四成法人看好明年營收、獲利呈雙位數成長- 日報 - 工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTWNKS2JURm1fRFpkVnRwNng0XzB4eTh6dWFHUDM2R2Y3elJMWkFEaFUzd0V2S2tkd0VaMjY3TG1ybng5cGNQSVpfTEdjZVZUNG1WLTc4MWZXaThxQlNr?oc=5",
       "date": "2026-12-10T03:00:00+08:00"
-    },
-    {
-      "title": "TWA00 加權指數- 神達華碩光寶科齊報喜！伺服器發威營收創高- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yLUZCZzRWNl81TGluWE94NTRnbm9xVFV5anA0anFRNlZTWmFDVmJkcGc2M3RNeHdLQ2ZoSGpnX3NFMy16bWhqcU9WZW43UkFfcmlfMEZoUUs?oc=5",
-      "date": "2026-12-10T01:06:08+08:00"
-    },
-    {
-      "title": "營收速報 - 光寶科(2301)11月營收220.05億元年增率高達54.46％ - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSXdRNUtXOTNTZDNab0pkN2FCOXZUVnNWNHR2b1o2ckY4MEU5V0tMVWc1cmZlS0FDNjhxV2RpaUF0elA1bWNsWmFKZURDTVBxU1ZOeDBXblVHVEtNeUlJLTdzYmo?oc=5",
-      "date": "2026-12-09T21:25:25+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T13:57:45.198233+08:00"
+  "updatedAt": "2026-12-11T19:10:57.794857+08:00"
 }

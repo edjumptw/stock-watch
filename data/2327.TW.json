@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-10",
-  "dateTaipei": "2026-12-10T00:00:00+08:00",
-  "close": 367.5,
-  "change": 11.5,
-  "changePct": 3.2303,
-  "volume": 23371030,
+  "date": "2026-12-11",
+  "dateTaipei": "2026-12-11T00:00:00+08:00",
+  "close": 331.0,
+  "change": -36.5,
+  "changePct": -9.932,
+  "volume": 22199566,
   "bias": "中性",
-  "performance20": -9.71,
-  "volumeRatio": 0.53,
+  "performance20": -19.46,
+  "volumeRatio": 0.51,
   "recommendation": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 355.975,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 296.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 411.0,
-        "source": "近 20 日最高收盤價"
+        "price": 351.975,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 475.3417,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 399.5,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5334
+    "volumeRatio": 0.5143
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -9.71%。",
-    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
-    "RSI(14) 為 45.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -19.46%。",
+    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
+    "RSI(14) 為 39.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,6 +1177,15 @@
       "ma5": 365.2,
       "ma20": 355.975,
       "ma60": 475.3417
+    },
+    {
+      "date": "2026-12-11",
+      "close": 331.0,
+      "volume": 22199566,
+      "rsi": 39.0,
+      "ma5": 354.6,
+      "ma20": 351.975,
+      "ma60": 471.775
     }
   ],
   "news": [
@@ -1192,7 +1197,7 @@
     {
       "title": "國巨川湖亮燈跌停、鴻海友達英業達慘套怎麼辦？網議「這輩子買過最後悔的股票」阮慕驊3招解套神救援 - 今周刊",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2d0eHoyMWpSb2MwX0ZnckxnLVlKSWx3a1NxNGg1NXdJaE1LOW5HSl95SFZMa2l4MDdXWG1WWk1QYmFsWF9JajBMbjVZQjJLUlBIWlY2blhUVGlYaTJscFRzaWRKS0tKTzRaeXVQa2NnLVdJY3V4eTJhZkkxbnpkaA?oc=5",
-      "date": "2026-12-11T11:50:00+08:00"
+      "date": "2026-12-11T12:00:18+08:00"
     },
     {
       "title": "被動元件全軍覆沒！國巨、華新科、禾伸堂全亮綠燈「這檔」營收雙增也救不了、同鈺邦等11檔重摔逾9% - Yahoo股市",
@@ -1210,5 +1215,5 @@
       "date": "2026-12-11T07:45:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-11T13:57:42.475350+08:00"
+  "updatedAt": "2026-12-11T19:10:54.381167+08:00"
 }
