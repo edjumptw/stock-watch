@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:18:11.199946+08:00",
+  "updatedAt": "2026-12-12T07:53:25.547262+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -2404,6 +2404,11 @@
           "date": "2026-12-11T21:56:25+08:00"
         },
         {
+          "title": "法人動向／外資連6日賣超逾1,700億元 投信減碼台達電、逆勢買健策 - 優分析 UAnalyze",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54QkNNNUxXX2pNMEgyMEJQbTZsX3lybUlKbHptYUVCYThpaUlKZFNFU2ZEbHZrcHpCMUxSV0htT283M0NlbE1yMlRHV1RoMThQX0lnTl9n?oc=5",
+          "date": "2026-12-11T20:54:00+08:00"
+        },
+        {
           "title": "國家隊股災大撒幣！八大行庫「連6買」豪砸702億接刀 台積電、0050、台達電護盤金額最大 ETF、個股低接清單一次看 - 旺得富理財網",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsc2JqdkhoUV9SOFkxQmxrcEtkTU95LV9BWlh5OVREU0FlUzh1enRFWDdxaXNhTEhTXzd0RGlWYXlUZkNxLWxuYkRud2ZEWDc3SUx3aWdVeUlYMUl4RnQ0YXJRaFh5cERuNHc?oc=5",
           "date": "2026-12-11T19:50:08+08:00"
@@ -2412,14 +2417,9 @@
           "title": "2308 台達電- 兩大千金股成焦點！ - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KV2FaM01SeVVURWlpZnkwQWk0V1oxaXpWNERwOXNMaUYzdWhhOUdHb3RjQnZtbEEzOGdkVTdkNnc2SmRSSTEzN3pmOU9FY0ZMaTVZcWtJV2Q?oc=5",
           "date": "2026-12-11T17:04:41+08:00"
-        },
-        {
-          "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
-          "date": "2026-12-11T17:00:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-12T07:17:59.696975+08:00"
+      "updatedAt": "2026-12-12T07:53:14.613008+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3604,6 +3604,21 @@
       ],
       "news": [
         {
+          "title": "台積電ADR溢價近9% 輝達漲1.6% - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaEFheE4zeUlYZW9iRVphOV9BR1BuR3hWWjlJbWVxRU01MlQxWGtaTHpKaEEyM2xkV1AtNjJOYlI5RkdoT3BjclBtWU16OUJPaWxwYnA4SkhHclFHUXlBVUNoVTZtMkVNTnV1UHlqSUVxdjh6VEk1UFlUU05VT0VaRk5lRkQwelFRbXhScW1ad3RYSERzMUtYQ2UwRzRCVEFHQXJvQkVqaDNBQm1sU1J3TldVcUcwV3VYM0hFajNQaUxFX2c0SXRyV0JB?oc=5",
+          "date": "2026-12-12T07:30:00+08:00"
+        },
+        {
+          "title": "張忠謀留下的制度還管用嗎？魏哲家身兼兩職、獨董一做逾20年揭台積電治理新考驗- 產業 - 工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9STS1iYXhyVUtHSm1BcUZPd3Zabk5LU3RDaDBaZkRodEZ3YkliRDFRbmQyc2d2bGp5R1RMMWZobU1MdlZXQ1hqeW9rRFJIOFp4QXQ5UWNEMExFSm5aZnRF?oc=5",
+          "date": "2026-12-12T07:17:00+08:00"
+        },
+        {
+          "title": "科技權值股回神！美光狂漲6%、美股四指數漲多跌少 台積電ADR上揚2.07% - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZEZIRHpyTklmSTFwNW1PVEFuWGFtWlZ0eFlFNENOYmxPd2IzLVQwTDIzdjRXSDgzZ1lKQ1U2amVReTBWMkdCWU82QVhPNVNnNUk1RkhtMTIwRVNkcFcwVE1xSEpsbHgxTmlyakVNX0dGMm9fREhxS3dGazFFQzJQU01oYmJqV3B1MDQtVFBVRy1lQkM2bVZFQjdYT2x1Q2R6SmJsRFZNWGd0dk4zUlVSQjdDRV9Nei1DRzNnVmRhTnNwa002eFhCcmR0djNKZVh0WnhaSU9WN1R5Z0tsbHFtaGpPMzc2T3IxRUVsWmlZdHByMW4xZjhlXzVlQjRVNWhYZlNtamJESWxwdzFzZzFCOTF2T3ZBeEVCVzFyMzl2eTh3R2k5MEVnaVhUUnhCUXh2U2lGZ2hsZGx4cXpkMmtXN1MzTWktRkN3V3JqdUFHRlViUGFQTk42YTBSWmlsTE1YSjNpX2otbHRsZHdydzVXMEJQWTlhZDFLVkVha0UzdDNRcHpEUXdYS2JzV0VicDBIaExhRE1B?oc=5",
+          "date": "2026-12-12T07:15:00+08:00"
+        },
+        {
           "title": "美股收盤》晶片股反彈！費半勁揚4.24％、道瓊收黑 台積電ADR漲2.07％ - 自由財經",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RdGtUZEZUTzU0R0ZNVkVNX1R2MzE5cjFKZVMtRWNwQWd2RTUtWGQtbmhoR2tGTy0zdHV6WkF6WlMtcVZnODk2anpYb1FrNnVHZmxfeXBvOU5HTUkyRFNF0gFkQVVfeXFMTlFldzBITnBCQWpJT1NkaUE4TWNfYmJSQkMyVThjOWlmbkhhc1NWR2VlZnhqUlFJd0JvU3BzUXhhNWRTcVpYYVBsemxzdUZfTFRQb1ZZdjMzb1N0VzZyNWZlYTFtdQ?oc=5",
           "date": "2026-12-12T06:33:45+08:00"
@@ -3612,24 +3627,9 @@
           "title": "輝達、台積電與美國VS華為、中芯與中國 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYzBmYmdkLTU2UGZtMlZkU2F5cHd2U3Awci1KRzRIZFNyLUl0VVowUzlUQjZlY3pPc2l1OEVkZG1ZeXFkTE1mQmhHWG9qNU9XbVpHZ3ExcWFJVEFZSEE0b0NodmRyQjJ0bUw4WDE3d0ZEUTNSYkFWaDNoZ2NmNTJnVWFwbENQSzF0dEJmVUNfQnVYNEtCOUJBWkFsUEJTSENscnFvV0VNUHZ2dUs5ODg1ZS1PU3pBU0laN05DNFBGRmYzQmdOd1RPMElwejFJajdVb1hET0ZndlAwRXlaOHhuRk1WaVkxaTh6SWNwNWdmS3NjSjAtUWpPQXFaMUt5YjAyejlWUmRCTnYySFhi?oc=5",
           "date": "2026-12-12T06:00:00+08:00"
-        },
-        {
-          "title": "【即時新聞】聯準會偏鷹衝擊！台積電領跌大盤狂瀉，單日大跌100元平史上第五大 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnRFFNckR3V3BhZzJsQ1JmSEo3VEI1RFpkLWVDZ1V2YnFJQXdrenZfOUVsVFI1d2RfQ0s5cktmSHM2RnFEV19BcmlhSTZfMzdlRWtEU3FTQ3c?oc=5",
-          "date": "2026-12-12T05:55:32+08:00"
-        },
-        {
-          "title": "【即時新聞】台積電暫停出貨陸企先進晶圓，外資力挺營收成長35%，市場聚焦1月法說會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCZzE3cFBZTHdUZWlwdHVKaDZxQkF3eVp6cTRyTTEwY2dhSVNhbjdmcWlKTWJKMEVUUy04WGh0ZkpKb3pYT3cyVk1ya2dncDZHbnRGN0Qwd2s?oc=5",
-          "date": "2026-12-12T05:54:12+08:00"
-        },
-        {
-          "title": "日本聯手輝達挑戰台積電！Rapidus祭出AI新戰法 打造虛擬晶圓廠 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3eUlxcGJtTGptUW1MOVNCaU1JT2RvRFBob3JXWEdybWdHQnhxTzhFSjlEVTRiVW1VOUlhdkhmOFVYTmNaM1NueTZuZ0R6c2s?oc=5",
-          "date": "2026-12-12T03:10:25+08:00"
         }
       ],
-      "updatedAt": "2026-12-12T07:18:00.343946+08:00"
+      "updatedAt": "2026-12-12T07:53:15.310878+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7765,6 +7765,11 @@
       ],
       "news": [
         {
+          "title": "TWA00 加權指數- NVIDIA從賣GPU變成收租，到底在恐慌什麼？ - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uWUpRMWdnLV9Vbm1Dc1lIczB0QmNHVFZLdHhVODQ0MENGN0hDaVhwUHJrRVNPM2VWbndLV1lySkdGUmxuY05JSHphYnZ1MWtvdHlhVHk3Sjc?oc=5",
+          "date": "2026-12-12T07:03:47+08:00"
+        },
+        {
           "title": "IREN股價暴跌10％｜Nvidia在10?Q點名夥伴風險，資金缺口與建設延宕引爆市場拋售 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52Q1lhYmlaQ1V3T0xBX2xiakZ5TVN5bWRVZHpzM0szaVJRNG1yd1ZGUlpxdm1Xc0ZkYVRzd2xIQ1ZtV2pJQzI3S0lIOFlGWS1MLU44MFlhN1F2RERScEVXVFk4czJjd0k?oc=5",
           "date": "2026-12-12T05:08:45+08:00"
@@ -7783,14 +7788,9 @@
           "title": "【Nvidia】比爾蓋茨潑冷水：沒有黃仁勳 英偉達照樣發展 轟特朗普干預董事會 - 香港經濟日報HKET",
           "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNTmNmUDdtbTh6SVNiUG0wYVF5SjZYZ1JadnlieTdJQTAtd0JFUTZybzdWSTcwRGF6VE1xNHdiS3hCb1l5ckZvX2hIM3Fza3lTdjZMX3lBX2RIZFJVQ3FNc2VFbFpEam5fREpDcGpaODJqa3U4Uk9kd1lnQUJTRldIRm5kNzc5Q3RQOE4zVUV1S2d6R20xdFFwSmktdnVzbmRkYkFNMXBxMnJZSUNTMi1adTVrOTg4WnhfRGhvNXN4N1JlS3R0dlBhYXNFTXAzRENiemdMcm1NU0tES04tMkxNSklnNjRPb0M0NjF3UzBCX2Utbng0aURBTFFmM19MMm1Ed1I4dGRwMGJRUGJtVVlMb2NZbzJQdE9fSTB3NDl3WG5EaDJNME8zLW1ZYU1hM2pmc2d2LUkyc0NQemhuUmd5cU5qNVpDMk9TWmxoWkpUQWo1NXZLcUVLWGhESjNlV2JELVhPTWZ4U282Vk1fX2pWUkpjanplUFZrd1MxVFk5TmNDa2NYWFNvZFQxYWxqV3VHckdtY2RDTVVReXFidWlaVXBxU2F3d1h1QnVjb0s0TWR5MHlGRlhJNkstdFB6ckJtUGFKaHJ0M05jQWZtNThqRlFvTkFJTlA0cEZfYWF4WUM5c29fdTRESE00bTFmdVFYMWhxZw?oc=5",
           "date": "2026-12-12T02:31:06+08:00"
-        },
-        {
-          "title": "從AI晶片到串流世足：Nvidia風暴與Netflix攻城，重塑全球科技權力版圖 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16U1E0RW5Sb2VleWsyRXlGQ3BVZ2xuWjhSbEFOS3ZHMmtERklON21ObC0yaW1LWHBTaC1HLVhTLV9JU21vczQzLS1tRTNxTUZVUHQyT252YmZsN2hFX0RtSFJmc2lPSlU?oc=5",
-          "date": "2026-12-12T02:00:45+08:00"
         }
       ],
-      "updatedAt": "2026-12-12T07:18:02.806192+08:00"
+      "updatedAt": "2026-12-12T07:53:17.649563+08:00"
     },
     {
       "symbol": "TSLA",
