@@ -9,7 +9,7 @@
   "close": 127.52999877929688,
   "change": 1.96,
   "changePct": 1.5609,
-  "volume": 271591579,
+  "volume": 272607300,
   "bias": "偏弱",
   "performance20": -23.26,
   "volumeRatio": 0.74,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.742
+    "volumeRatio": 0.7447
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -23.26%。",
@@ -1698,12 +1698,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 125.33,
+      "open": 125.35,
       "high": 128.92,
       "low": 123.88,
       "date": "2026-12-11",
       "close": 127.53,
-      "volume": 271591579,
+      "volume": 272607300,
       "rsi": 32.6,
       "ma5": 129.33,
       "ma20": 145.7055,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
-      "title": "TWA00 加權指數- NVIDIA從賣GPU變成收租，到底在恐慌什麼？ - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uWUpRMWdnLV9Vbm1Dc1lIczB0QmNHVFZLdHhVODQ0MENGN0hDaVhwUHJrRVNPM2VWbndLV1lySkdGUmxuY05JSHphYnZ1MWtvdHlhVHk3Sjc?oc=5",
-      "date": "2026-12-12T07:03:47+08:00"
+      "title": "NVIDIA 的麻煩 AMD 也躲不掉？放空機構點名中國黑名單與客戶融資兩大隱憂 - 草根影響力新視野",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0VUFibFdweGg0Nm90SzVmNmNqS09VTF9icjRYazdDUUhrRGY5TUlDd1BvTmgyLWxZSDRxYlZ6emtTUlpUdHRwMEdB?oc=5",
+      "date": "2026-12-12T10:31:34+08:00"
     },
     {
-      "title": "IREN股價暴跌10％｜Nvidia在10?Q點名夥伴風險，資金缺口與建設延宕引爆市場拋售 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52Q1lhYmlaQ1V3T0xBX2xiakZ5TVN5bWRVZHpzM0szaVJRNG1yd1ZGUlpxdm1Xc0ZkYVRzd2xIQ1ZtV2pJQzI3S0lIOFlGWS1MLU44MFlhN1F2RERScEVXVFk4czJjd0k?oc=5",
-      "date": "2026-12-12T05:08:45+08:00"
+      "title": "蓋茲批川普力促黃仁勳復職「不尋常」 稱Nvidia換人掌舵也能蓬勃發展 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSlA2NTQyLU1BV3p1eVBDYzN1QWtwUW1xSFF4VGhzNUNBMXF5OFVMenF0azU4M0IwRFhNZXZTZ3QyUmhldk5IeXc2RkMwTWcwbWtIYXIxUVg4VnRpNVA1cWp0ZHBHd0xmUUxodWRjUlBKZWVUMF9WY1hOajZ6Mkhvd2J30gFnQVVfeXFMT1V2a3N3SGIybDMtOXd1VlRiVm93eS1NLUlVcVlxSVRPX0RDZjVZYTFqOGlTUjl1UmF5Skl3OGczakNTRG1wbGJBb0t5Vm9qX1NSX3FrMEtCc0lhT2xXMFo0T3EtTTVnOA?oc=5",
+      "date": "2026-12-12T10:09:34+08:00"
     },
     {
-      "title": "Nvidia晶片改只租不賣 阻轉售保合規 非美國客戶須通報所有終端用戶身分 裝位置追蹤軟件 - 20261212 - 國際 - 明報新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNMGlCWUdJaGM1RnFyTHljTXE4Y2k1R3VwUUhjSWJ6bnh2ZV9zd09DZnVQcDlscmZlSDZPU2tFS214T2xaOXRWSjJiVklFZFM3YzREbXFJWThQeE53M3RYRk92enlJenJOTEs4aHg4amxwa2QzSlZDN3V5M3NMT05YN2UwTmEyUUpnbkdvcE5xSk5NNnJIYjBqUmVYM0tEMEs1NTdpTVdlSXAwZXZjdE9tQ1cxU1otTEFRaE9EUTJOT2Q4cERZREthT3pMTFBnMGdWUFNfWGs2S2xjeWplQjFyNVFUM3duRzdVVHJwLWFFSFNkU1NoMWc5cnZnXzJBRGlzSkZ3cTczSTlIZ1I2cVRYX2YtX3N3RHhTeW1zcWdRQUtMNERoc0NrMEtvM2pqa0RDWmJTUXlNaTVrOWZ0U3ZlWER4QjkyMDQ2M3FLeVJxaVdnTU9yV2J0VmVfYTVpdjd4QmpiY19YbGE0N2dBcjh4UkIzVTBkNFl4LVMyQlBPbzdCY3F6YlRZVEtjUG9PY1Q2Q2dwUXB3Q1BJdlQ0dTNFdG4tUDc1UjZwNmN5dnRBOC1vSTYtUDloYzA2TnE0djJHZzZ0WlZEVFlEX3dUMjJxdE50eDJrRXNyN294VjBXcmlON0Y3bmJjYnBsMk9IUHVsOWw3NEhjRDhjYXJuYXFaVktKcGxiTzI0VWtVNFNrSFRxaHFIak5hUG9PbXhSZzVjMDVmbXdleUdCV3ItOUNvWHJSRGpTcVF5Y2FxRmJGVDVfNWdUR1pYeFFESQ?oc=5",
-      "date": "2026-12-12T04:30:00+08:00"
+      "title": "輝達、CSP大單雙引擎！「這ABF載板大廠」獲利暴增358% 目標價曝光 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rdW1mUi1PWWlYVWllNF9sOE5GNGExZldPd0tpLWlxM0NWMTlaV0xzNmpzaU96OVR5ZllZU2Y2Ti1QekJIZXVzYlc1TQ?oc=5",
+      "date": "2026-12-12T10:05:09+08:00"
     },
     {
-      "title": "NVIDIA對雲端商調整銷售模式》台灣先進封裝、測試廠受惠- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wYWpVNHc3aXlWamVHb0NDem93dDRxaW1UVHBfQlFWX0RQbFRhUjNETlVfVXBwbTB2UGhsWWpvT3h1ZElVelpiSFI0OTl4QzhERS1aYWRNVHk2NkdPX3pJ?oc=5",
-      "date": "2026-12-12T03:00:00+08:00"
+      "title": "Nvidia晶片流入中國誰負責？盧特尼克備戰國會聽證 試圖反咬貝森特 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10Z1AwUmZoT2E5N1MtT2ZfOWgyUEQtdHhSS0xWVlc3akNhdXlxdnpiOXlQLWJwbkV2bTlaM0VlNC14NmV2elU5R2FTQlRCNFMxMWdTRUF6LWpjeXZHRmVnUUhB0gFnQVVfeXFMT0VLb21oTE5Yd0p1TldUNEMzVXVBQ1ZvZXpwa0tfYUlzNzRNWVdQT2ZoaV9vanJiaHZmR3h1ZUhtcGhDSzdkYnpFX0p0SFZJdldtTmdIaXFON0p0N3NubkFDOU55Rmtvaw?oc=5",
+      "date": "2026-12-12T09:33:08+08:00"
     },
     {
-      "title": "【Nvidia】比爾蓋茨潑冷水：沒有黃仁勳 英偉達照樣發展 轟特朗普干預董事會 - 香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNTmNmUDdtbTh6SVNiUG0wYVF5SjZYZ1JadnlieTdJQTAtd0JFUTZybzdWSTcwRGF6VE1xNHdiS3hCb1l5ckZvX2hIM3Fza3lTdjZMX3lBX2RIZFJVQ3FNc2VFbFpEam5fREpDcGpaODJqa3U4Uk9kd1lnQUJTRldIRm5kNzc5Q3RQOE4zVUV1S2d6R20xdFFwSmktdnVzbmRkYkFNMXBxMnJZSUNTMi1adTVrOTg4WnhfRGhvNXN4N1JlS3R0dlBhYXNFTXAzRENiemdMcm1NU0tES04tMkxNSklnNjRPb0M0NjF3UzBCX2Utbng0aURBTFFmM19MMm1Ed1I4dGRwMGJRUGJtVVlMb2NZbzJQdE9fSTB3NDl3WG5EaDJNME8zLW1ZYU1hM2pmc2d2LUkyc0NQemhuUmd5cU5qNVpDMk9TWmxoWkpUQWo1NXZLcUVLWGhESjNlV2JELVhPTWZ4U282Vk1fX2pWUkpjanplUFZrd1MxVFk5TmNDa2NYWFNvZFQxYWxqV3VHckdtY2RDTVVReXFidWlaVXBxU2F3d1h1QnVjb0s0TWR5MHlGRlhJNkstdFB6ckJtUGFKaHJ0M05jQWZtNThqRlFvTkFJTlA0cEZfYWF4WUM5c29fdTRESE00bTFmdVFYMWhxZw?oc=5",
-      "date": "2026-12-12T02:31:06+08:00"
+      "title": "輝達晶片風暴 前談判代表：自由市場論述難適用極權國家 - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hcFVEN3JLVjBLTWpkR3ZrcnlHQ2hlem9qRVl0TXQyTE5nRHo3bXhNTDlWODEyTlc5OUZ2UGxfZ3dPTmRGbFYwbzQydzR3dnlVTENPVXN0UUk?oc=5",
+      "date": "2026-12-12T09:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-12T07:53:17.649563+08:00"
+  "updatedAt": "2026-12-12T10:52:47.677162+08:00"
 }

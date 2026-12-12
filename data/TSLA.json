@@ -9,7 +9,7 @@
   "close": 349.1700134277344,
   "change": 1.3,
   "changePct": 0.3737,
-  "volume": 31088557,
+  "volume": 31165600,
   "bias": "中性",
   "performance20": -12.15,
   "volumeRatio": 0.89,
@@ -37,7 +37,7 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.886
+    "volumeRatio": 0.8882
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -12.15%。",
@@ -1699,11 +1699,11 @@
     {
       "source": "Yahoo Finance",
       "open": 345.82,
-      "high": 352.9499,
+      "high": 352.95,
       "low": 343.6,
       "date": "2026-12-11",
       "close": 349.17,
-      "volume": 31088557,
+      "volume": 31165600,
       "rsi": 38.61,
       "ma5": 355.776,
       "ma20": 384.0685,
@@ -1711,6 +1711,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Tesla Cybercab 即將交付，相關文件透露車主須知細則 - Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03eld1S1JxR0NjZlE0ZFprQkQ1M0pKeWVWRXdkWURyaE56UU83OUI0dS1CRW44b1FscXRQcktrd21DRmpKSFRFTFdVOU5LaDhaLTU0cnpLYXU?oc=5",
+      "date": "2026-12-12T09:32:00+08:00"
+    },
+    {
+      "title": "SpaceX合併破局後又遇Autopilot死亡訴訟，Tesla股價暴跌10.4% - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iRGZjTTR5VXFUamRyOEhVTEFRdjF2WEhQRDlrdEVRQjVrZjk4NzZyYTVtcmVIbl9EMWtYN2ZIM3pjUEpwM0NqX1dKX0lxTzVYY3A0M24xQzBkSU82WG8zUTVuaXVZS21HOF9kd3BVRUZxRExfQWJheFln?oc=5",
+      "date": "2026-12-12T09:25:00+08:00"
+    },
     {
       "title": "ONON On - Tesla could bring electric car showroom back to Chicago - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DQUVfWGRHVjBOVVV3d21pbW9YUDdkMEtNaUg1MGtYRmhLZVlaem1jMUtRblBmb2lsVmZIOE50QmFyZUhRVXFGTllqc2xpQWdVeExyRktNdHo?oc=5",
@@ -1725,17 +1735,7 @@
       "title": "富國銀行首次涵蓋Tesla，給予「中立」評等，目標價定為345美元 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZMVlCa2VUMHJ3SUxvZHF5RllIZFlDSTNWdEw4N2Ixb0hMa1V6c3dPTTdKbnBBbEdfY0FXejRaVHRyY3UwX2xmUk96NElmUVJlNTR5Sm1kVkhyNG1wQmZpNmFJSWV4UUVleS1uOA?oc=5",
       "date": "2026-12-11T22:28:41+08:00"
-    },
-    {
-      "title": "夏威夷電網獲30億美元貸款承諾，Tesla儲能案能否如期在2027年商轉？-基本面選股技法 - 邱柏 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzF1aWdRMkdyUzlLRDIzdllOR19qSHlfV3l0VmczajFnSFZ2M1k1aDJUTmNWalNFRmtFekNQTG1OS3BVeVhjZ0ZTSnlwa1dEVFIyS2xXcHpTWTgxUkdkdDE1dUxmNUI5Z3lWNHZZZmRKdGNIQ2F1MTZPZl9jMzNfM0pn?oc=5",
-      "date": "2026-12-11T16:51:03+08:00"
-    },
-    {
-      "title": "Tesla FSD v15 成功避免 T-bone 車禍事故｜AI 新聞 - Techritual",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZWGVTNGFxQkdJMk0xeVZpTDA5TTRaUktjOTEtMFVEaWRCSm5sdWRSVnB3T2kzRHZuU29GREZBLWJza202Ti0zSVQ4dVF6NExENXFYOWtTUnlUdXN5TUQ0SG9nejFjM2lkOTQw?oc=5",
-      "date": "2026-12-11T16:26:49+08:00"
     }
   ],
-  "updatedAt": "2026-12-12T08:32:03.939086+08:00"
+  "updatedAt": "2026-12-12T10:53:49.811786+08:00"
 }
