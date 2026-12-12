@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:53:25.547262+08:00",
+  "updatedAt": "2026-12-12T08:32:07.617681+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -2404,11 +2404,6 @@
           "date": "2026-12-11T21:56:25+08:00"
         },
         {
-          "title": "法人動向／外資連6日賣超逾1,700億元 投信減碼台達電、逆勢買健策 - 優分析 UAnalyze",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54QkNNNUxXX2pNMEgyMEJQbTZsX3lybUlKbHptYUVCYThpaUlKZFNFU2ZEbHZrcHpCMUxSV0htT283M0NlbE1yMlRHV1RoMThQX0lnTl9n?oc=5",
-          "date": "2026-12-11T20:54:00+08:00"
-        },
-        {
           "title": "國家隊股災大撒幣！八大行庫「連6買」豪砸702億接刀 台積電、0050、台達電護盤金額最大 ETF、個股低接清單一次看 - 旺得富理財網",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsc2JqdkhoUV9SOFkxQmxrcEtkTU95LV9BWlh5OVREU0FlUzh1enRFWDdxaXNhTEhTXzd0RGlWYXlUZkNxLWxuYkRud2ZEWDc3SUx3aWdVeUlYMUl4RnQ0YXJRaFh5cERuNHc?oc=5",
           "date": "2026-12-11T19:50:08+08:00"
@@ -2417,9 +2412,14 @@
           "title": "2308 台達電- 兩大千金股成焦點！ - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KV2FaM01SeVVURWlpZnkwQWk0V1oxaXpWNERwOXNMaUYzdWhhOUdHb3RjQnZtbEEzOGdkVTdkNnc2SmRSSTEzN3pmOU9FY0ZMaTVZcWtJV2Q?oc=5",
           "date": "2026-12-11T17:04:41+08:00"
+        },
+        {
+          "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
+          "date": "2026-12-11T17:00:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-12T07:53:14.613008+08:00"
+      "updatedAt": "2026-12-12T08:31:57.494207+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3604,6 +3604,11 @@
       ],
       "news": [
         {
+          "title": "台股盤前／科技股回血費半飆4.2%！台積電期貨盤後漲35元 台股拚止跌 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOVlhKb3dLaGhESE5mQW1IQXFxbXZTOWJYSmFRUk5yVExJc2tKT041Z2hlcnpMaEIxbk9MZy00RkE4TmZjV1VSeEhXMk85a2pVazMtMEtRa09XUzNVV0JnV29lQ0NTams2blotS2pFNFlWWkM4c3M5bTUwdDBxV1ZOSEpmUXJYZmlSUjJBQkxmMWs4bW5TRzlMa3pQZ0RSYllRTzRhc2hwcFpDREhTVXVib0ZtcVBGNnFSazk2M1Z0VWZVYkFqLTlRaTQ2cVdWTTJJcVBkOEE2MDkwTGlwYnpUQWZ1ZTlXN2tIbzdHV2VEalNaQ25qdEhMbjAwNllockFnVUVIQURPZUFSMkl1LXdKeXcxRnBmc0Q5YXREUXNacHZENGlrTzlPMGoyRlg2QmRwcTh6c2pqUHNuUVMzcElfQlFJVFNsZE5DWWx5RmxFUllwa0dNUVl0cnYtYWhPMkNnZTc1VFZNNWd0cjM4eWs3UXpjWXRHQWVBbTVZeF9SeVFNdXIzRGl0eEFsVlpNZzZIeVFhWmhn?oc=5",
+          "date": "2026-12-12T07:50:00+08:00"
+        },
+        {
           "title": "台積電ADR溢價近9% 輝達漲1.6% - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaEFheE4zeUlYZW9iRVphOV9BR1BuR3hWWjlJbWVxRU01MlQxWGtaTHpKaEEyM2xkV1AtNjJOYlI5RkdoT3BjclBtWU16OUJPaWxwYnA4SkhHclFHUXlBVUNoVTZtMkVNTnV1UHlqSUVxdjh6VEk1UFlUU05VT0VaRk5lRkQwelFRbXhScW1ad3RYSERzMUtYQ2UwRzRCVEFHQXJvQkVqaDNBQm1sU1J3TldVcUcwV3VYM0hFajNQaUxFX2c0SXRyV0JB?oc=5",
           "date": "2026-12-12T07:30:00+08:00"
@@ -3622,14 +3627,9 @@
           "title": "美股收盤》晶片股反彈！費半勁揚4.24％、道瓊收黑 台積電ADR漲2.07％ - 自由財經",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RdGtUZEZUTzU0R0ZNVkVNX1R2MzE5cjFKZVMtRWNwQWd2RTUtWGQtbmhoR2tGTy0zdHV6WkF6WlMtcVZnODk2anpYb1FrNnVHZmxfeXBvOU5HTUkyRFNF0gFkQVVfeXFMTlFldzBITnBCQWpJT1NkaUE4TWNfYmJSQkMyVThjOWlmbkhhc1NWR2VlZnhqUlFJd0JvU3BzUXhhNWRTcVpYYVBsemxzdUZfTFRQb1ZZdjMzb1N0VzZyNWZlYTFtdQ?oc=5",
           "date": "2026-12-12T06:33:45+08:00"
-        },
-        {
-          "title": "輝達、台積電與美國VS華為、中芯與中國 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYzBmYmdkLTU2UGZtMlZkU2F5cHd2U3Awci1KRzRIZFNyLUl0VVowUzlUQjZlY3pPc2l1OEVkZG1ZeXFkTE1mQmhHWG9qNU9XbVpHZ3ExcWFJVEFZSEE0b0NodmRyQjJ0bUw4WDE3d0ZEUTNSYkFWaDNoZ2NmNTJnVWFwbENQSzF0dEJmVUNfQnVYNEtCOUJBWkFsUEJTSENscnFvV0VNUHZ2dUs5ODg1ZS1PU3pBU0laN05DNFBGRmYzQmdOd1RPMElwejFJajdVb1hET0ZndlAwRXlaOHhuRk1WaVkxaTh6SWNwNWdmS3NjSjAtUWpPQXFaMUt5YjAyejlWUmRCTnYySFhi?oc=5",
-          "date": "2026-12-12T06:00:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-12T07:53:15.310878+08:00"
+      "updatedAt": "2026-12-12T08:31:58.182658+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -4814,11 +4814,6 @@
       ],
       "news": [
         {
-          "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
-          "date": "2026-12-11T17:00:00+08:00"
-        },
-        {
           "title": "大摩估光寶科Q4營收衝600億，明年聚焦800V電源 - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWkczdDAwb3Y0MnlRODdreVBuTWxNemNwZ1p4LXJPZFRyMlcxV0R2VWh0N1JFYXBvRlVzU1BSSlcyVl9Ib1VxdUNUYnpRbG5Wam5LLTRuUXlQQi1RSVR1c25mM0V6amZqWXBmOE9VZmsxZ2FvLXNvRjZiVnVqdFlVQXRFN3pHTjRmRmRnc0Qtdk1FNmJsRmVFWVBNNkJhQWo3NjJiUGJnb0Q4c3llb3FNUGlqTzNLaWs2aEEtUnZpQ1YxU0ZFUDFqTGFibEpXS0xzT3RmM0VGRm9BUkdJMDhIT0VycUhBVU13TzhyYXhvdW5mekNjSElHNWJNMG1VQzZ5R010bmltMnlOdGI5bUpSY1hFbjZvSEVGdmRhOHpNZl9Odmc3Nnc2bw?oc=5",
           "date": "2026-12-10T12:31:34+08:00"
@@ -4837,9 +4832,14 @@
           "title": "TWA00 加權指數- 神達華碩光寶科齊報喜！伺服器發威營收創高- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yLUZCZzRWNl81TGluWE94NTRnbm9xVFV5anA0anFRNlZTWmFDVmJkcGc2M3RNeHdLQ2ZoSGpnX3NFMy16bWhqcU9WZW43UkFfcmlfMEZoUUs?oc=5",
           "date": "2026-12-10T01:06:08+08:00"
+        },
+        {
+          "title": "營收速報 - 光寶科(2301)11月營收220.05億元年增率高達54.46％ - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSXdRNUtXOTNTZDNab0pkN2FCOXZUVnNWNHR2b1o2ckY4MEU5V0tMVWc1cmZlS0FDNjhxV2RpaUF0elA1bWNsWmFKZURDTVBxU1ZOeDBXblVHVEtNeUlJLTdzYmo?oc=5",
+          "date": "2026-12-09T21:25:25+08:00"
         }
       ],
-      "updatedAt": "2026-12-12T07:18:01.120569+08:00"
+      "updatedAt": "2026-12-12T08:31:59.161444+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -9526,12 +9526,12 @@
           "date": "2026-12-11T16:51:03+08:00"
         },
         {
-          "title": "馬斯克談無人計程車難題！乘客車內做「這件事」：座椅恐留體液 - TVBS新聞",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fQ3Z4eGdZRFQ4dkFrbXFWWjFxbVJUY1h2dGo0TVQyMU0zcDRrQzJXT3BRVzRvZmRuU2VhcWVBUEZxcVV2dkVHV3dfTVRWZw?oc=5",
-          "date": "2026-12-11T15:32:00+08:00"
+          "title": "Tesla FSD v15 成功避免 T-bone 車禍事故｜AI 新聞 - Techritual",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZWGVTNGFxQkdJMk0xeVZpTDA5TTRaUktjOTEtMFVEaWRCSm5sdWRSVnB3T2kzRHZuU29GREZBLWJza202Ti0zSVQ4dVF6NExENXFYOWtTUnlUdXN5TUQ0SG9nejFjM2lkOTQw?oc=5",
+          "date": "2026-12-11T16:26:49+08:00"
         }
       ],
-      "updatedAt": "2026-12-12T07:18:06.660169+08:00"
+      "updatedAt": "2026-12-12T08:32:03.939086+08:00"
     }
   ]
 }
