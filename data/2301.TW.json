@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-11",
-      "close": 208.5,
-      "volume": 23892563,
-      "rsi": 46.76,
-      "ma5": 218.8,
-      "ma20": 223.325,
-      "ma60": 187.125
-    },
-    {
       "date": "2026-06-12",
       "close": 217.0,
       "volume": 16911551,
@@ -1181,9 +1172,14 @@
   ],
   "news": [
     {
-      "title": "《外資買超16-5》光寶科(761)、日月光(745)、中鼎(743) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0hjTi1wcWp1M2RpOGcta3Uybk5HNDk5MWN5ODNWT092OHdmTHk4YW9KT3FGbnNBUzA3Wld3U0dGYTRkOFRDMG1XUkF6bVpIcVBiT0lJeEhRcjRLWlZnZGpYQjNKMjF5dTNkR1ZKcGlDc0tXYXlMUHVsMmxyV21BM1A3dkI4eGZD?oc=5",
-      "date": "2026-12-12T09:02:00+08:00"
+      "title": "《一週投信買超12-4》光寶科(1843)、中租KY(1792)、高息低(1702) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlB4OWdTcEplbHozRUg5WHVhc281RHZtTDlqZm1mTWJsdV9yeWlOZVFOc2VCLTh2Nk9OaVpkQ3NWUjFtUkJEbkNGaXI0TFRFMGE3bENBY0lpTVlGdk9ESXUwa0VMOUgybU13cGZkaUdiRjBYRXZSSzZwLVlmRUUtYUVmenBjX3Jx?oc=5",
+      "date": "2026-12-13T09:01:00+08:00"
+    },
+    {
+      "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
+      "date": "2026-12-11T17:00:00+08:00"
     },
     {
       "title": "SpaceX、亞馬遜訂單同步爆發！「電源大廠」11月改寫同期新高 訂單能見度直達2028年 - Yahoo股市",
@@ -1191,20 +1187,15 @@
       "date": "2026-12-10T20:15:00+08:00"
     },
     {
+      "title": "比台達電更猛！「這檔AI電源大廠」營收暴增54％ 雲端業務狂飆近130％ - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oTGJQb2stY2RRYTRrV2FZZ1o4V1F3cm5faU1uSnRIY1V6R0w5YzhQVkpXVklCSDVkTHk1MG1mSUJPQlNUZ3Zuai14QQ?oc=5",
+      "date": "2026-12-10T13:00:00+08:00"
+    },
+    {
       "title": "大摩估光寶科Q4營收衝600億，明年聚焦800V電源 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWkczdDAwb3Y0MnlRODdreVBuTWxNemNwZ1p4LXJPZFRyMlcxV0R2VWh0N1JFYXBvRlVzU1BSSlcyVl9Ib1VxdUNUYnpRbG5Wam5LLTRuUXlQQi1RSVR1c25mM0V6amZqWXBmOE9VZmsxZ2FvLXNvRjZiVnVqdFlVQXRFN3pHTjRmRmRnc0Qtdk1FNmJsRmVFWVBNNkJhQWo3NjJiUGJnb0Q4c3llb3FNUGlqTzNLaWs2aEEtUnZpQ1YxU0ZFUDFqTGFibEpXS0xzT3RmM0VGRm9BUkdJMDhIT0VycUhBVU13TzhyYXhvdW5mekNjSElHNWJNMG1VQzZ5R010bmltMnlOdGI5bUpSY1hFbjZvSEVGdmRhOHpNZl9Odmc3Nnc2bw?oc=5",
       "date": "2026-12-10T12:31:34+08:00"
-    },
-    {
-      "title": "SpaceX、亞馬遜雙大單助攻！ - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NQ0xXdjYxNUJDT1JkQ2QtX2hYOGw4NnJBaTYtNjBTTzBlUnY3Szg1VUVxZVI0WnpBNGhtdEI0djJyRUpVaERrMjBnUE1jSjBwOFpwcWMydFo?oc=5",
-      "date": "2026-12-10T04:53:48+08:00"
-    },
-    {
-      "title": "台達電、光寶科11月營收年增逾四成法人看好明年營收、獲利呈雙位數成長- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTWNKS2JURm1fRFpkVnRwNng0XzB4eTh6dWFHUDM2R2Y3elJMWkFEaFUzd0V2S2tkd0VaMjY3TG1ybng5cGNQSVpfTEdjZVZUNG1WLTc4MWZXaThxQlNr?oc=5",
-      "date": "2026-12-10T03:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-12T13:57:47.328710+08:00"
+  "updatedAt": "2026-12-13T12:38:45.123847+08:00"
 }

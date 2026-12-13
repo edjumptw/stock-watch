@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 201.49,
-      "high": 205.66,
-      "low": 199.54,
-      "date": "2026-06-11",
-      "close": 204.87,
-      "volume": 158643200,
-      "rsi": 44.96,
-      "ma5": 205.444,
-      "ma20": 216.148,
-      "ma60": 200.9275
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 204.86,
       "high": 207.07,
       "low": 203.44,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "黃仁勳無可取代？比爾蓋茲直言「No」，批川普介入 NVIDIA 董事會決策 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfbU1lTUxqUlZ4dGpOWWFVUEFRNlA1ZjRrM1VwWGNmcWJwdVV4bXRvYlZzXzRUWkFaRmdLeVgwVU9KSEVQRFJtMWw3VFQ?oc=5",
-      "date": "2026-12-12T17:58:49+08:00"
+      "title": "分析｜輝達Vera Rubin「只租不賣」扛折舊風險 華爾街看營收前景反應兩極 - 知新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ad2NLMGdCTlZaNW1hTWJ4Wk5TbExHRTVtNUlOR2pZMzBXR2RDMWZwVG40bEw2UFFIQWpoTU1JWUpEZk9UZU1vZkhwdXlfZlhuSXRaSV9WVDZ0ODNpa3Z3aU9GYU1RTnNsT1BhT0VjOA?oc=5",
+      "date": "2026-12-13T11:20:00+08:00"
     },
     {
-      "title": "美商務部長下周就Nvidia晶片事件作證 美媒：盧特尼克擬卸責稱執行財長政策 (16:31) - 20261212 - 國際 - 明報新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOblRqMHAyYUZnZ2l6ZExRck9IeHB6Wk9OT3B0ZDg4WUFGVHF5Z3hNb0NVM244SVJMX1UwcVpPbm5rcTZvQ1AzZmJubU9iVG1oZjRrdnlJendiOUEzRUh3dUladm1wTlVUb3V1a2Y5Skxha1AyazRzS1dybjhNVVJmNnRHOWNCZEp4aGxMTWt3RENkRkUtaVpPSG0wVVZGNDRSRnA1d3RDUW1VS21TbWgtUHdhakdJS3k0c0ozRVUwQVBuODZ1UWlhbkRLUTFfU3VGenA1SlVWaU9jcUh2bDRfTzF1ZF9DazNuMWV6dTA5UWlJYlRISW8zNWNELWFlWUg3SW40N21JQ1B2X2RseG9waC0yT3p1a1pFR2xZLXNqcF9JS0dRdXViUTY4bTI1ZlZqMklOM0p2Uk1qMGVnN3psdnhWX0k5UVQ0NDVCQ0w0VXEtaEhBRnc3SVZRLVhOLUl5SFNaQ2NCRUE0QUNydE9uNHJmVjhIRkg3b3VrLWFONGRvbkZyaVVabGJjMVhUcV9oWkdWaGlkWFhFSml5SExkaVVqb3BJQ3RpdWNxMkwwYlk5Y0ttYUs0V1BTWHpPdERySktqWTItbm5ST3VOZVFabU52bjUyMWdEcVZWSlpiblVkR20yVzE4VmVJR0JvTlJPbm9IRWRTTmpmWkNMRmNuV2J3?oc=5",
-      "date": "2026-12-12T16:31:44+08:00"
+      "title": "黃仁勳與川普關係密切 商務部調查Nvidia晶片走私案傳受阻 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zM0Y1ZVliSzdPbHlRZm5HNkpEanB4aWxwaWZsX1hFN0xfVGFJWnl1Sm1ObzZXUlBGNE8zZUNNYVRlNUloTmxCdHRwcWZ5MHhHSC1pOW92aHNrYUwzSkxaRUdPYXR1NmUyaV83Q0txaE9YdElJWHlURmd6aUxWYmvSAWdBVV95cUxOSzBSY2d5UFIwTFdsUXVGX21sc3RRVjZ4NFRVd1BMeGloMmlaQmozeG0zV1R4M3JxVXJKS3pkaW16LTFsRGV2VktPZDhNeXVMa2pkdFdTeUJ3MEVpNlBDY3dRblVJalNZ?oc=5",
+      "date": "2026-12-13T10:32:58+08:00"
     },
     {
-      "title": "NVIDIA 目標價傳從 270 美元砍到 200 美元，StoneX 為什麼還給買進？-下午先生 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJdDBlTDBBU2hwY1JjQlYxdXZldUM5czZEb0dVb0VROUp6YVRkMWMyc3pneG5wWTBWRDE5Y1JhZDF6aGYtNVV1MG5iMEFRX1JTMXU2QXdLdjU2TklYNlVhSURZU1pROHIzY3FrT3ZORE1rV3JHS1J6OEthaw?oc=5",
-      "date": "2026-12-12T15:20:18+08:00"
+      "title": "NVIDIA｜美媒：特朗普政府起內訌 商務部長斥財長應為晶片輸華負責 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNa05Ob2VTZXA4cDhtalQtZzNTNTZ4UGlUTmxTYTlZcE1qUkV0anJYMlZscHpaZHQ4R0VEOXRHb0NEaVlzT2lXcHhSTTZKcWpVVW8xTngzZVhPUExYTTk5UzUwdEYtSm5DVDQyWVJvQXRWelhRbTRBQnI4WUZFR0Rad0lxTGt6TThZakZ6R0RmX2ViX2xSVkpnRDMxS0JxNFBCbVFjd09YV1hkNnhGN3VOeDFnN0Fnc2JFWEc1VUZXZm1fbGtRQnRISjEya1hDVzNhRW1veDRjeU9aWHNLVVJMNEU5MjVQVGhhb2FJX3V2X25zcjBsLUFjeWV0SF9MZmdja2xZa3dGUVRmNU82YkJvNWRzX2ZRNnNacV9JRzRmaXo1azA2RDFqSk1fOUMxV1otQ2pabGpUdFdKSGlxaFFVZmZ5WHl3Y1NRd1BESkFCWlk5Um9sbmpXelFEdDhEVXRZRzVLMXpGam9rOGxuWUhvdEt1aEV1NU9FekFQcTBCQ3p5cE5RUERZZWlKc2U3TGhBdE9jUA?oc=5",
+      "date": "2026-12-13T08:55:38+08:00"
     },
     {
-      "title": "「極具實力的領導者」Palantir 執行長打破沉默談黃仁勳：NVIDIA 無可取代 - INSIDE",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDdQZ2RiQTJXalczREZLSmdZcUhWSUJvY2tiY1dYeFRWSWxwUXhOeHJkU0Nha2RKWlFMVlNScHRUS09RYzdieUZOTWQtOVZNc3RCR0JqSXByNnQzWndKT0thYks0ZUJCalRzOGd5cldtM1lNRGluVVVKYkVuT2lDVHNR?oc=5",
-      "date": "2026-12-12T15:19:45+08:00"
+      "title": "輝達GB300機櫃現蹤上海？黃仁勳才說不可能 郭正亮爆內幕：緊張到不穿皮衣了 | 許恩祐 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43SkxEa3N5ck5kdFdmUTUtekdoOTg3Wm1iTjkxOWp3dDc5OTJ4eFVMcWVGdmJWdk41VjY4U3AtY3ZoVy1IcDRYMzNaOGJRZw?oc=5",
+      "date": "2026-12-13T08:40:00+08:00"
     },
     {
-      "title": "輝達加強自主審查！技嘉葉培城稱「審過才排產」，肯定黃仁勳貢獻 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHQTJrbnZKaHQwbXhKdWM5cGJMaEpNVWtVTlZMY3RiNXI1dklUYlpVQ0JURTNNQXM5Vm55Ylc0TjhSN1pWTmtZc2NoSGxQRXUyc29GdTRVVHVSN3I5VWJMMmhCbUxtamdpaTlIVm1hVW1wQnJCa2I5ODNoVFk?oc=5",
-      "date": "2026-12-12T15:08:35+08:00"
+      "title": "NVIDIA Nemotron 3.5 Lightning SoloSpec 與基礎模型對比 - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMFExWkJUWnVYY3R0YlNxSENqc3VGTnZTVGlKOVZEenNMUmdkV0x6Qm5jV3RFeENPb0ctUWZILXVJM0J5bEVPU19SZ1RsYUtjVGxEQTlvaXJvT2ZBMVZ3V3lJd2JmRDVOc2tiQXRtUXNEOEU2YUI4bVJkTFZyS0N1LXRJVHl4Z3JVaDZ2aXFoMHlIYzBzMzN1MVZKR2xfYXJ3YWpaVC1WZEhQaGlpVDF3?oc=5",
+      "date": "2026-12-13T02:31:17+08:00"
     }
   ],
-  "updatedAt": "2026-12-12T23:04:00.349115+08:00"
+  "updatedAt": "2026-12-13T12:38:46.690876+08:00"
 }

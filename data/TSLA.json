@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 388.28,
-      "high": 399.54,
-      "low": 380.66,
-      "date": "2026-06-11",
-      "close": 399.15,
-      "volume": 45324300,
-      "rsi": 46.28,
-      "ma5": 395.474,
-      "ma20": 417.587,
-      "ma60": 394.0278
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 399.49,
       "high": 406.68,
       "low": 386.76,
@@ -1712,6 +1699,16 @@
   ],
   "news": [
     {
+      "title": "Tesla Cybercab 開始出現在買家應用程式中，交付時間臨近 - Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15Xy1sQTFyWUpwVHJjb053Ujk1R2E0WlRtc1diY1docUNXbUo5TURiUGxQRGdoM29UUHRlY3M3SXFpX1JkNWlNZjc1S1BaS1VWUWVmVjBkV0I?oc=5",
+      "date": "2026-12-12T23:36:47+08:00"
+    },
+    {
+      "title": "馬斯克面臨的更大難題，比合併案破局還棘手｜Decoder with Nilay Patel - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xSGVQRDhVUDNlZFk2cFpKZnBlQTlwT0tOaFp6ZUFtSC1wYmhjVnFSYWRrZW50dmVoWWdVQld2eE5FX0hONHhGQ3pHX0VhQzhrNDIyQ3dQazAxb0MwbEM0UHgtTQ?oc=5",
+      "date": "2026-12-12T22:43:48+08:00"
+    },
+    {
       "title": "Tesla 把記憶體砍掉三分之一，美光為什麼還預期能繼續漲價？-下午先生 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjNU4zTHJNMV9Jbjdndm1od3AyOGNCYnZxUkUyaTVhRGw5dFVrakE3dTVRT0R4SmdGMDlCV1BkOWdzTjFoT1pxTU5pczhGNTFsQTM3LUVNeFR2VjdyQWtVdTlZVFRXNzU4dXBNZkhlbmpoZEdHX2hINGZjVQ?oc=5",
       "date": "2026-12-12T19:24:20+08:00"
@@ -1722,20 +1719,10 @@
       "date": "2026-12-12T18:09:01+08:00"
     },
     {
-      "title": "美光搶先送車用記憶體樣品，AI 汽車會是下一個大訂單嗎？-下午先生 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnV0RZd0c3MUZUSGZQZjZpRTlkaUx1SzAtb0d4UHNWLVNaNm1veXBUNzN4S2UzVklJMmt1YjZzeTVRa0luVFpzZldJQlByRm42SUs5TXhteEhWZmVfYkhVSkctNWVMMnlhclFKUG1SMGhMMUNxLUxDSjF0TQ?oc=5",
-      "date": "2026-12-12T15:39:11+08:00"
-    },
-    {
-      "title": "Tesla Cybercab 即將交付，相關文件透露車主須知細則 - Techritual",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03eld1S1JxR0NjZlE0ZFprQkQ1M0pKeWVWRXdkWURyaE56UU83OUI0dS1CRW44b1FscXRQcktrd21DRmpKSFRFTFdVOU5LaDhaLTU0cnpLYXU?oc=5",
-      "date": "2026-12-12T09:32:00+08:00"
-    },
-    {
-      "title": "SpaceX合併破局後又遇Autopilot死亡訴訟，Tesla股價暴跌10.4% - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iRGZjTTR5VXFUamRyOEhVTEFRdjF2WEhQRDlrdEVRQjVrZjk4NzZyYTVtcmVIbl9EMWtYN2ZIM3pjUEpwM0NqX1dKX0lxTzVYY3A0M24xQzBkSU82WG8zUTVuaXVZS21HOF9kd3BVRUZxRExfQWJheFln?oc=5",
-      "date": "2026-12-12T09:25:00+08:00"
+      "title": "Elon Musk 駁斥 Tesla 與 SpaceX 合併傳聞，稱之為「假新聞」 - Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mX082NzJ0THNyQUk2RkpHMlVLNXZ1UUljcjhGQnNzb0VCYXdmdUFPanJjTm5mN1V1ZHI3amJRT0ZPRDNEUURtVlQ0LUplRE9wTl9QNWZ0cEk?oc=5",
+      "date": "2026-12-12T16:25:43+08:00"
     }
   ],
-  "updatedAt": "2026-12-12T20:22:47.105413+08:00"
+  "updatedAt": "2026-12-13T12:39:49.153610+08:00"
 }

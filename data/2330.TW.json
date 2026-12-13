@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-11",
-      "close": 2250.0,
-      "volume": 34790220,
-      "rsi": 47.85,
-      "ma5": 2294.0,
-      "ma20": 2296.25,
-      "ma60": 2121.0833
-    },
-    {
       "date": "2026-06-12",
       "close": 2310.0,
       "volume": 21560608,
@@ -1181,30 +1172,30 @@
   ],
   "news": [
     {
-      "title": "萊爾富「福袋、羊年發財卡」12/9開賣， 抽台積電股票1張、台積電股票10股、3C福袋同步開賣！ - Cosmopolitan",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmpybHVETEtYMFZYQW9rVFA3MVp2bWdWczVtLVJfU2dVQ1ZNRWVVYjgyNTVDeVhSMG5vWGNrZFpRWkt2aVFuMHNDc1FBOGowamxoMzU5MkJTb05JNEExUVRLa2hYeEFqWEcwX2tQRk1pN21yQkZ6MURLc1N0RExDTg?oc=5",
-      "date": "2026-12-12T22:31:34+08:00"
+      "title": "台積電11月營收史上第二高 AI需求外溢成熟製程 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNRmdIckgyZUg4MnZkSC1tSnJBSHdMVF82bTZGNUs0OHFKcDRsd2szdlFKX0c0S2hCZ0NvN0xvNXZQZGlBS0RTMXFWN3NUOHJRSWMtSnFCc3g4dlZmZ1UtNEVkYmhPVk5OdDJEd2N0Vk80RTVRa3JjYzBPV3ZkVjBMN0Jwbk5jVUN6eFZnS2hHNDc4Vk5QRlV4V0Z0TmFFYmZzbC1idEdTTjFHdVhpZ3dRQUNKS2k1dFNjdVhtOHk0VmNiaXp5UEgtMEZiSm1NVk5Yd0NieWxVbmEwSGlVd3k0aDc4WXJfLTNKRE83dTVGYmxJMml3UUtsNUllbEQxcVBycFhNY0c3UnJheFpDZjU2d2ZaVHZhMEU2dVRkSjlwNllMU1pNdlBQS0RrMGotQzRrZlJlSVlBUmotbjZLcHc?oc=5",
+      "date": "2026-12-13T11:55:39+08:00"
     },
     {
-      "title": "台積電除息只有開心一天，隔天大跌100元害我又損失慘重！ 那麼，我有趁低點加碼台積電嗎？台股止跌了嗎？ 2027 投資佈局攻略｜線上直播課 名額有限，#報名才可收看> https://shifuclass.com/5UZUO 完課即可獲得《2027 台股投資指南》 @頭號粉絲 - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi9wZBVV95cUxOaFdTczFucnRhVHYzYTk0ajNfWWQ1TENFM3czMDR3OHRoN1V3N0VDS3ZrdjF4ZW5DcjlLSWpNRUUxTjNnTjhVb0tzRkRWX0MxNmpDNjkwOGwweDd5X0Z3aDNyV2Y4N2RsTEtrZnUxV0hFcVQ3RktxS1lvUmIya2I0NVdjZ2MyeEhLQmRVU3BqZk5IWVhPNmkxSjloWVdrNzhDam0zdGVtbTZEekRPMUV6TmdFMUJJZ0s0a29wVDFObWtDSmgySkxidF92OGdseWRIQTRGVkZ0SmtDTjFRa2R4THpHTGtic2lUQ0NWLUw2YVdNMERhMWRoZjh3UlJsallJOGpBN3JlMHNrVWZHemxDRS1UVFBwXzduWmdQbUNlR042MlJwdlR4Nk0xNVhoY1RIcVVnVUxXNzg0RDNRQnZKOXF6UHZZVkRMcWh3VFZBWWJVZkdGU3RCRW1DTHVGSXMwcWEwMGFUNEVxb0x3RDFLOWVLT1dnbUUzZVJLcGRFRHJSUlNjdzhKMVFEaFdFVW1EUFV6X0ZFc0l5UW9zQldycGxERV9salllbmhUSVFXWlJTQnlZVjhUUVI0R1VaTE8zTmd5ZjFFUXFoemViVldzaW5LNzFsaXlNc3F4dWJ5LW1IMklPU2hYczlNdnc3VjlsaGEySmlxWmNjcDZfLThnMFRpVE5hMjVTbDYydDUtTGZiMThXN0JpSmk4OXA3V2h2d1AwdlVYcFlXLXpnVEk1c08tV2JpNHBaYzVnZWVjRXFpa2dKX091cFI2QW9ZVzkxUFJsMUZnTmFxV3ZRZ2ZzU1dmUDdWb3oxYng3RzltZG5LOU1EckhiOHVlUVA5aU5USk95T28xQ1ItUTMyVGgtXy1paGtNWnBvaXNjU2laeC04WVhlU05fdWJXRW1OQ0U0VjVRbzE3S2VETFNXQWtQZlM2VENKYVpKVWItcFBLT2k1ZkJrUHBWQjJta0l0YjFPWFZ1eUFjR1V3UU1QNm5KUF82dnpQb0VGOU42bERlT29LVEVxcV9BMkkzMklLSHJfbF9tV1Q4R0lBR2JIMURsVk45TVEyZWlpNDBIMU95OGZGX0lVeXdEV2dSRWJZaHdGUkpSTVRUTnZzUHpvT0IycEttOTlzdGtZNGVtclo0c2FhRUdoZks4Z3c2Z0NDZms2TzdGU05WVQ?oc=5",
-      "date": "2026-12-12T21:51:37+08:00"
+      "title": "中芯會變成「中國版台積電」？矢板明夫直言還太早 但1跡象要注意：大客戶開始給晶片生產機會 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxOaWxvM1YwU2lhSlhneWEtVERPUlppSDRhR1ZsQzkybkVaZkJ2blVtS2dVeUdZNjVyR3M2OHYxZU05SXoxVk8taVA2bnBtdHZYZXgtMWo2ZkhsUDRMMjB6b2ZRWVJpUnRreG0wdXo2Mi1DaHdfUkhOSV9ia2dXS0dSclR0c1NCbTg4N1hZZFI2dE5lRExuUkFpQm9CWEpqNGQxX2dYT2pWcHZjZURETGhneVpscXFqVUdkR1p1VFBRYkFfbDBuZHBfbU42NHRNREoyOWlWUU9CSnRJcEhxcDJtbTJUY0hwYzk3RmtDZWFZVEltTUFzMnA3SHhsbGRzRkdzYlFHbXpCY1RMaHNqeGtxdERLOFR1VmFqYVI5ZXB1alJwSGszQlg5cmVZQ3ZqSVNxdHpkcXU3WV9uVUR2WGJ2eHJzY1RxdGxtR3VrencxU2JORXdvNUVVYzFGQ2lnLUl1aXpHSENqcFBkMUNkcGpiSWFsU28yOTM2S01YYmc4eHlJeGFBZWZLeUxKTjdmVmRCSTJIUnVvZ2NTd1BWSlg1ZnRHMV9kdlNwMzZtUk1HSXhzMTN5WGpxc2pzX192cGtkZ0JZTU12WXZ3SGY0ekdrMkptNThXZU15cjhYQ2ZIMVh6UUQxaE96M2ZHaHowRVBBUGJlcDVEVFZEbWY1TFQ1bl9fZ2MtWjR4US1qcThhdWg0RHhMVHRJRFFQRk9LT01QVGNkanlaamNlQQ?oc=5",
+      "date": "2026-12-13T11:28:35+08:00"
     },
     {
-      "title": "台積電除息只有開心一天，隔天大跌100元害我又損失慘重！ 那麼，我有趁低點加碼台積電嗎？台股止跌了嗎？ @頭號粉絲 - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxPaEFiTFFxdVJqY0NvVkZBVklfQ3hnZF9uU1lQU0lGdllvdlBicnhhUTgzSnJ6czlERzAxaVJCNVZLcmY3NjNHMk9ONVM5ZU9oYjh5N1BVSHJaSTI3cHBkMW9VQTlDcER5c25iYlFTbXpDMHBWNWQ5VnN3VkZ1UEdfVWRpaEFSZEhSazdnUUNEY2lKNnl2ZWhMcExnYnRjQXdSMkVNMzdOZF8xSDVLSWJHdEExVUpMTldfVVE5MUlOY0JOTTYxV2ZxYUh5TGYzcjRkdTRCNVZ0Vy1za1JPQXgxV2EtQzdfLTJfWWZiMTkxNnIzeDBVQ09yTnFXZWtiZHNSZXBCYzVvZWFGYmVjUHgxWE9NS1NzLVpwSG5HSHJGa3VrU0h3bXVpTXRjQS1JNDB3RjJRYkZHVFg3WS1RUXZuQk5vaExySDctOHFaSHVDa3FaZnZBel9CVVVuZUJJYlZCVzNibC1VUEk0dllLakdxVDIzUHZwRnNteC1OUVZva2V4QVRWX25Yc25MdkUzSW5XNzMyNWJpWnJobkpyYldpNFQza1dhb3p3YUtTcTNQY2IxRXpjRUVhZW8tMkkwbHFBSjcxWklpeEVVR2hhRHN5VVFvNGIxbWN5LU1CaE5iRTIydGJFV3d4UkZKMEhkdDZCUFdhN1ZjVTVfdmlqcWlRS3BZNDZ6RFVhYkZCa3VSaGFtTHR1X0dLUkxPaTM0UE95NEZqMlpSbDA1Qi1EZzVlSnRIWVQxbkxnWWQ4LUJkSXpwSE95WlBzVEdpc0YtcEJzc3lGSmd1VXlfbzNReUJKOTkzT0xwS0NKV1hQcUtiLXIwYmhQdmdVamtOOHN4ZHZYQkl1M1lJU29nSGdzTmdoY3ZCNmlOeGZ0ZWZJ?oc=5",
-      "date": "2026-12-12T21:51:37+08:00"
+      "title": "先進製程新品放量、成熟製程漲價生效 前十大晶圓代工Q3產值季增13.9% - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VbUlFYi1ncGZtNVZuUkVfY3Y5NFVtUUJWXzVaak1kUWJDbzRVRjBFbTZSQmtDMnBiRXF4TzV0ekhjYllJTktjWFllakh5TVZSZ3fSAVBBVV95cUxNZkdwM1U4akVRdF80b0tFa3drTXRNTmd3MDY1WDMtRW5MQ185MEJhWXhoMVgzQTEteWw5MXlRT3I0QjZqRGgwVm5zVzJDcUVWaw?oc=5",
+      "date": "2026-12-13T11:02:00+08:00"
     },
     {
-      "title": "2330 台積電 - 🔥台股暴跌2065點後終於等來了一點好消息- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nOXhldHhkY3JhSXRyOXQtdHhJUUxXWXMzR0hfOVNvSVAwRk1MVVBtUmtDNFVzemstSDZuQkt3NF9TWmtFanI3dWtCTml6YmdRQ2hoandBZ3I?oc=5",
-      "date": "2026-12-12T21:38:51+08:00"
+      "title": "台股跌不停手癢想進場！他分批買0050、台積電 釣出兩派投資人論戰：個股先不要 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQWHZqZV84RThGc3EzVUI2MUxsZGw2QkFPc3ZKaVBQRXU5SkE4TWdzcXJyZUhtZFNSQUFnWmVqX2xYSXBqOVBKenhkeHc3NVZTcm5MZTlaRGgtcDBFUHFieHZiZHd1RlNzaVBFV09icTNhd1NLNlJJRFV6VDZFWThLUGJqUGZiNmVjdXdFWTNhYVZYM3NIVUR6cWIyNVB6b1NuaWs3RWJzZ0dRemc0TVZ3cW5pcFJnTnYxaGRDeDZ2dDAzaE1LVDdYTlF0aFBpR3RhYXhPM1RPV0ZJSUIxNGlBMHdKQjJPMk1DQUlrSFVVeDEyQ09iU1hOSmRBZWkwYTYyQUJsQ2FqZlhJeTNvdUVuX3FhSExvN3lDdXRkNjNqQmJRb19qUFVTNGJvSE1PRGdSQ0JIX2ZWZ3hnUm5FemdxYlJTM2VCYm9ZT1dtZmlUeGJfTFFwYVZ4eC1WREhoWDVYTDh0YW5FUkpwUlAxTTFneGFUU2x3MzJKWG0xNGpZRnVVUlhoNEFBVnROVy1taVR4clVBX0xxaGZ6aWJqRW9ITEJSY1R6azRVMXRFMURPTnV6cEE3cVFuUjF1cFhnUnhqMmFkeTJaVmRjZnJHZ1hMWElNWXl6dmQ0cWc?oc=5",
+      "date": "2026-12-13T10:54:06+08:00"
     },
     {
-      "title": "全球主義死了，台積電的成本秘密、往那裡走？95歲張忠謀給了答案| 生活 - 鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YUXRyUjlZV1hBQUpXSDhvc2xfOWkyNHRSVDU2M19kcHpWMHdWRXhKcG1WTC05ekVDbERHaUxaWktTbDJrZ2JHcw?oc=5",
-      "date": "2026-12-12T21:00:00+08:00"
+      "title": "FPAT理事長林知延專訪》林知延：AI賦能 台灣金融業能當全球「中後台護國神山」 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPMHNVM0xzQmNuQ0FVbUVQeE5xOURXQi1uY1hOQ2l4VUlNMUdwNDB0enoxSlAtTE5UaUEzZGxnTVJoaUpjczFibW1LLWxqSUtxcUU0RzFlZ1pfRUpQQk1r0gFkQVVfeXFMTURGQWpHdHJHdjJzS085Z01NS3VHY25aaXBRWE5wclBZRkwwODk5U1psQThaN0pWa1U3a3NPS0lzTmItRElUQWhzcnh6eDlrUmxvLW1mT0hSSGhRUk85RjBjM0VtUQ?oc=5",
+      "date": "2026-12-13T10:50:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-12T23:03:58.517874+08:00"
+  "updatedAt": "2026-12-13T12:38:44.269556+08:00"
 }
