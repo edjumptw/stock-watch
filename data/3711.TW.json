@@ -45,19 +45,10 @@
   ],
   "history": [
     {
-      "date": "2026-06-12",
-      "close": 590.0,
-      "volume": 22530387,
-      "rsi": 56.18,
-      "ma5": 556.4,
-      "ma20": 569.9,
-      "ma60": 482.5667
-    },
-    {
       "date": "2026-06-15",
       "close": 590.0,
       "volume": 21686237,
-      "rsi": 56.18,
+      "rsi": 56.19,
       "ma5": 566.4,
       "ma20": 573.9,
       "ma60": 486.4417
@@ -66,7 +57,7 @@
       "date": "2026-06-16",
       "close": 592.0,
       "volume": 15031670,
-      "rsi": 56.5,
+      "rsi": 56.51,
       "ma5": 571.0,
       "ma20": 579.9,
       "ma60": 490.525
@@ -93,7 +84,7 @@
       "date": "2026-06-22",
       "close": 674.0,
       "volume": 34148594,
-      "rsi": 68.14,
+      "rsi": 68.15,
       "ma5": 612.8,
       "ma20": 596.65,
       "ma60": 505.125
@@ -138,7 +129,7 @@
       "date": "2026-06-29",
       "close": 627.0,
       "volume": 17306319,
-      "rsi": 57.15,
+      "rsi": 57.16,
       "ma5": 643.0,
       "ma20": 602.0,
       "ma60": 529.6
@@ -1172,30 +1163,30 @@
   ],
   "news": [
     {
-      "title": "財經焦點／張虔生豪砸692億買9塊地 日月光狂建22座新廠搶AI財 | 鏡週刊 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GNmhtOVpCS2tRN3h0eFB4NGdGWFlNeXNxV2dWbjVtLTNKaC16YkJnVU5xUjdRWHlQNV9ybW9ndWxBUTduZDgyR2tPbWR6MWdrTG9jUV93?oc=5",
-      "date": "2026-12-13T06:48:16+08:00"
+      "title": "封測族群漲跌互見！日月光大漲3%領漲「指標三雄」、欣銓跌逾3% 多檔晶圓測試股走弱 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5LTRwZFNpbDJyQkJBaDdOQ2p0U0ZkazlMQ3V1TDg3QnlJS0NabHgyemI0LW5WcXpTY3pfRXFrVEtFRWdaNzB3VDZidw?oc=5",
+      "date": "2026-12-14T11:40:00+08:00"
     },
     {
-      "title": "解析台灣封測大廠（如日月光投控、矽品）以及本土濕製程與點膠設備材料商 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQTDdLUTNvLTJFSWhTcmg3djBJaUIzWGFpczdfSFhXUHFnRThOQ1J0NU5lU0dST0pwNmMtUnhGdXJFSFNQVm4wOWtkSEdSVVJIaGRpejctS2ZUNjZ3Nnh5bGZyd1NFTkY2c1FYUVduSVJjQmtILXpWM2laektTNzk2QUx1MTVjUkVDZGZXQWZCd09tc1lSeU96VzROZGhkNUhvaEhXYzNGVGkyeUxtTWlsTHhsemVQQi1YYXpEUlRPRkRDeWtvdWVuVWdwUnprY291ajRaUEY0WHg4WnRMbGFUamxrbUJsanZBckNpcjRrMW5yOG9jcnA4X1lMQ1NNUVliVENtbFpYYk1DandOU1BsRUY2ZjRLanRjNTR3RTVPNTdodWNhcG9pd1pTM3RYMllLaHV2NEJWVFNsRnZaZkdNQzdVRWZ1Q3J6VXoybnRSU2pkc0Z5SGRnY1pCZlFGNW0ySExKY1QzaENOY0FTZ3FXa0tfLVNjSExpU3J6UEk4cUJ4MVg3bzhYUFRYRzhzTmRRNHFmVWJBUHpMejhjSG1IY0RTRThMeS1VWHd4NzJnSUNPQThDcG9ZUUVZeDV5TUFOX3dpNjZKVWhHWEE?oc=5",
-      "date": "2026-12-13T04:22:31+08:00"
+      "title": "焦點股》日月光投控：大漲超過6％ 力拚重返年線之上 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CM1plWHBVZDgxQ1A3dVBva29XOVRmYk1XZTMyalRDTjVjLUZ0RFQwbjViT2F5VTRnR3NrVGhxemhzTXZ1QUo3NjdXbGVrM3dWTldBS0E2bVRNTnJLQkxJ0gFkQVVfeXFMTllHVUp3WFo4WThtSEhmaTdvTC1FOF8yQjJiRG1aUUZVOHpSNVV1YXlJXzVJMmtwNHhfUm5mRE9wYVA2ZzRNUGU3Q2dxbVhBMDhtSGU5c1BzZHZ1NzlPdWt2dnJhQg?oc=5",
+      "date": "2026-12-14T10:58:10+08:00"
     },
     {
-      "title": "日月光11月營收950億年增61.6%！「首破900億」連5月新高 - TEEPR 亮新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBd05GeGtfZDVPOW0zOVdvRlVLVWFsQVdpUmxsX1JZRG83ZUF2MXhwdm42UzFhUGgwek9fLWI5bUpUTHZhcHprcHJYNWdZQktGQTNNNU93RXNRUDJhWE9ScXlvZWxaT3NteUtIQkNIaw?oc=5",
-      "date": "2026-12-12T14:16:13+08:00"
+      "title": "日月光投控ADR上週五收31.20美元，下跌0.06%，折合台幣每股約516.29元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV05pYlp1WHpNZkJjd3UwMURrb1MtTWFqR3ZOcWNCZ0pETnVZbG9sTGpVc2NfU0pmcXQ5QjNLcVdVYldLRFU1SG5PVzhsTGRiZHM0SzZ5VlRTbS10Yl9BdTh2eHNYa3BWOU5WYXdqeUp1MHNRTGs4MGx4elRZektiNENudlNfN0FS?oc=5",
+      "date": "2026-12-14T08:15:00+08:00"
     },
     {
-      "title": "台積電ADR溢價近9% 輝達漲1.6% - 短新聞SHOTNEWS",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSNW9WWWJDQTdYMlFlWDV6aVd0MF9rN29oM2gzWC1VSW5tRkY5VHJTVXUtMVgtTXdXaE9odFJROFlIMl9xOGc0NW1LaHBIdU9wZk95ZA?oc=5",
-      "date": "2026-12-12T07:30:00+08:00"
+      "title": "ASIC、CPU、1.6T光通動能噴發！法人點讚「半導體6檔」EPS、目標價曝光台積電、聯電、日月光都中了 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kRklUUmpZUWI4VFpyNnQ5UHJzQUVXbXhiQ0J2eEpUNWFHZVhtdjdGd2drSG9wdjJlWlNZNEcyemtITWc3ci1tOHZfUQ?oc=5",
+      "date": "2026-12-14T07:40:00+08:00"
     },
     {
-      "title": "3711 日月光投控- 12/12,台指夜期+700紅盤下周一會大漲- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hTllXRzdibmJhWFgtampSZEdINnBQQUtQVmlocTNicUcwQVR0dzF1a3JCWGppVzF4eHdXd1NWOTZUYnkyTWhBVWtVQ1Y0Q1VTaVhsLVVFQ3Y?oc=5",
-      "date": "2026-12-11T18:20:20+08:00"
+      "title": "AI夯日月光、京元電子權證靚- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aQWlhcDBfOW44eVJ3eGpESUhpR2RJSXh1bnpTbUUtWDNBSU5SOVIzdk4tUXk0VkVnLVBrS09XM1RDd1pzelVNTjFnaHNpNjYtd2lKZlFuRHdfUHBUZUVn?oc=5",
+      "date": "2026-12-14T03:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-13T12:38:46.001610+08:00"
+  "updatedAt": "2026-12-14T11:51:01.554205+08:00"
 }

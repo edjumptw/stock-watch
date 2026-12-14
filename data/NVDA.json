@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 204.86,
-      "high": 207.07,
-      "low": 203.44,
-      "date": "2026-06-12",
-      "close": 205.19,
-      "volume": 112001800,
-      "rsi": 45.24,
-      "ma5": 205.462,
-      "ma20": 214.6205,
-      "ma60": 201.3407
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 208.92,
       "high": 212.71,
       "low": 208.34,
@@ -1699,30 +1686,30 @@
   ],
   "news": [
     {
-      "title": "分析｜輝達Vera Rubin「只租不賣」扛折舊風險 華爾街看營收前景反應兩極 - 知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ad2NLMGdCTlZaNW1hTWJ4Wk5TbExHRTVtNUlOR2pZMzBXR2RDMWZwVG40bEw2UFFIQWpoTU1JWUpEZk9UZU1vZkhwdXlfZlhuSXRaSV9WVDZ0ODNpa3Z3aU9GYU1RTnNsT1BhT0VjOA?oc=5",
-      "date": "2026-12-13T11:20:00+08:00"
+      "title": "《分析》Nvidia擬以租代售AI芯片，硬件貶值風險轉由自身承擔 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TbXM2emJ2bDlEOXFWbGotak5mSi1JUDdyMFlEUmRSVTF5YW90SmZoVGhOMlk2ckdMcVZtdlFPX1Z1c0RrdGlMakZJeHZsR091Q1h6eHE4UV9ic0pZb2oxNXYyY1R4UTUwWUlxUjlCWjBkQWhtMVo0?oc=5",
+      "date": "2026-12-14T11:48:21+08:00"
     },
     {
-      "title": "黃仁勳與川普關係密切 商務部調查Nvidia晶片走私案傳受阻 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zM0Y1ZVliSzdPbHlRZm5HNkpEanB4aWxwaWZsX1hFN0xfVGFJWnl1Sm1ObzZXUlBGNE8zZUNNYVRlNUloTmxCdHRwcWZ5MHhHSC1pOW92aHNrYUwzSkxaRUdPYXR1NmUyaV83Q0txaE9YdElJWHlURmd6aUxWYmvSAWdBVV95cUxOSzBSY2d5UFIwTFdsUXVGX21sc3RRVjZ4NFRVd1BMeGloMmlaQmozeG0zV1R4M3JxVXJKS3pkaW16LTFsRGV2VktPZDhNeXVMa2pkdFdTeUJ3MEVpNlBDY3dRblVJalNZ?oc=5",
-      "date": "2026-12-13T10:32:58+08:00"
+      "title": "輝達改租營收短空長多？Neocloud 融資壓力有望緩 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3l2aFBhdVJaTW80OVJHMUVObWxubE5hb3JkQ1BEVmxHaXI4RXc2TnlFZ2pOT2dJeEdqeUN3djBNS0YyTDBoc004dC1SUXljUE1zRmdySGhqYUJhSGV4X0JseDE2NkJsQnYtVG04enZwUVlrM3l0TlFVQWw2Sld5b213aWpzX2VxODBObWM5cnBONW1Yb2E3OUFYbHBKZ0pBV25mQTY3SmU5Mmpq?oc=5",
+      "date": "2026-12-14T11:44:34+08:00"
     },
     {
-      "title": "NVIDIA｜美媒：特朗普政府起內訌 商務部長斥財長應為晶片輸華負責 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNa05Ob2VTZXA4cDhtalQtZzNTNTZ4UGlUTmxTYTlZcE1qUkV0anJYMlZscHpaZHQ4R0VEOXRHb0NEaVlzT2lXcHhSTTZKcWpVVW8xTngzZVhPUExYTTk5UzUwdEYtSm5DVDQyWVJvQXRWelhRbTRBQnI4WUZFR0Rad0lxTGt6TThZakZ6R0RmX2ViX2xSVkpnRDMxS0JxNFBCbVFjd09YV1hkNnhGN3VOeDFnN0Fnc2JFWEc1VUZXZm1fbGtRQnRISjEya1hDVzNhRW1veDRjeU9aWHNLVVJMNEU5MjVQVGhhb2FJX3V2X25zcjBsLUFjeWV0SF9MZmdja2xZa3dGUVRmNU82YkJvNWRzX2ZRNnNacV9JRzRmaXo1azA2RDFqSk1fOUMxV1otQ2pabGpUdFdKSGlxaFFVZmZ5WHl3Y1NRd1BESkFCWlk5Um9sbmpXelFEdDhEVXRZRzVLMXpGam9rOGxuWUhvdEt1aEV1NU9FekFQcTBCQ3p5cE5RUERZZWlKc2U3TGhBdE9jUA?oc=5",
-      "date": "2026-12-13T08:55:38+08:00"
+      "title": "NVIDIA 改成租而不賣，台灣伺服器供應鏈要擔心嗎？-韭菜叔叔 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbi1hczRRN2Y4bjJZN1R4RGVYWWt3bVF3WVZpZDFmOFFkbno5aWNZUVlUcnhJcFlpQkFVY25MVjFkdDZKOVBwTlBRSFAxSUJQeGhMcDNvYngtRVBMeDVyaERobTdqOXBVOFE4T2tLaG9xNGI5YzRTYzR1ZUhfR3A4N25naw?oc=5",
+      "date": "2026-12-14T10:04:43+08:00"
     },
     {
-      "title": "輝達GB300機櫃現蹤上海？黃仁勳才說不可能 郭正亮爆內幕：緊張到不穿皮衣了 | 許恩祐 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43SkxEa3N5ck5kdFdmUTUtekdoOTg3Wm1iTjkxOWp3dDc5OTJ4eFVMcWVGdmJWdk41VjY4U3AtY3ZoVy1IcDRYMzNaOGJRZw?oc=5",
-      "date": "2026-12-13T08:40:00+08:00"
+      "title": "全新AI迷你PC配備128GB RAM NVIDIA算力高達2070 TFLOPS - GameApps.hk",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2pxb3p3a2RUd01va19MNlh1N3pHN1NTQlUzMFVTTjlRb2pzem9vMF9zbmNpT2JhWDhjR3A5QTc5ZWJtU1I5bkVIRzFjNnZsRWRwQVA1ck5fSmdLSGpiVm9iNUt2QkI4dFVvbjREV3N4bGNraTM3WVlsRlhhU2Z2MzlYaFpacjY2emJWWW93UDdYQQ?oc=5",
+      "date": "2026-12-14T09:05:30+08:00"
     },
     {
-      "title": "NVIDIA Nemotron 3.5 Lightning SoloSpec 與基礎模型對比 - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMFExWkJUWnVYY3R0YlNxSENqc3VGTnZTVGlKOVZEenNMUmdkV0x6Qm5jV3RFeENPb0ctUWZILXVJM0J5bEVPU19SZ1RsYUtjVGxEQTlvaXJvT2ZBMVZ3V3lJd2JmRDVOc2tiQXRtUXNEOEU2YUI4bVJkTFZyS0N1LXRJVHl4Z3JVaDZ2aXFoMHlIYzBzMzN1MVZKR2xfYXJ3YWpaVC1WZEhQaGlpVDF3?oc=5",
-      "date": "2026-12-13T02:31:17+08:00"
+      "title": "百度意外曝光 768 節點 B30Z 叢集，外界推算為約 6,144 顆非法取得 B300 - 硬是要學",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDbmZKYzVyNE9vU3gyRWhDa0VBR29QS1R1NEk2RWxjQjBXSkxueERGMml3NlZXcVVnSDBFWENVRjc2dVpSZHpteXdBTzRra3NVN1dJMW9NeGpJYldGZWRxZ2hvXzdVOFFKVlVvSW1MUEJTRHlxQlpzcUIzTQ?oc=5",
+      "date": "2026-12-14T09:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-13T12:38:46.690876+08:00"
+  "updatedAt": "2026-12-14T11:51:02.097709+08:00"
 }

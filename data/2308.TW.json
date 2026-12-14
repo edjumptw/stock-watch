@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-12",
-      "close": 2215.0,
-      "volume": 9226158,
-      "rsi": 49.8,
-      "ma5": 2249.0,
-      "ma20": 2258.75,
-      "ma60": 1977.1667
-    },
-    {
       "date": "2026-06-15",
       "close": 2210.0,
       "volume": 8753968,
@@ -138,7 +129,7 @@
       "date": "2026-06-29",
       "close": 1905.0,
       "volume": 15526992,
-      "rsi": 38.07,
+      "rsi": 38.08,
       "ma5": 1955.0,
       "ma20": 2193.75,
       "ma60": 2077.3333
@@ -1172,30 +1163,30 @@
   ],
   "news": [
     {
-      "title": "接刀接到滿手血？國巨、勤誠、台達電股價對折再對折「散戶淚揭半山腰進場慘況」專家急曝低檔保命術：這1檔還有撐- 上市櫃 - 旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DZEozaV9fSHlUVDhpU2JQc0tBOW5ybWlEQXkwMVc3dzRwQjdoc1B1a2tDSWRfdjFYTEhrY2J5V3NENjVRSTg4aU5rdWVNMWFSY0Vjd29Rc0ppdVh5MUt0aWxMT2hIb3c2NVE?oc=5",
-      "date": "2026-12-13T10:38:18+08:00"
+      "title": "〈台股開盤〉台積電、聯發科走揚穩軍心 大盤走勢勁揚900點 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wQ3RpbUlwaG9aZlgxb3pDX0Y5UnU4czhrY01sb3NodWU4QVR3YXJQVXFPU1I1blZtQTU5ZkFxdV9zSWxDUS1tOEtjYmo4Q0k?oc=5",
+      "date": "2026-12-14T09:28:44+08:00"
     },
     {
-      "title": "股價猛崩63.05%！「這AI電源龍頭」2,585元下墜955元是為何？ 分析師給答案了：過度樂觀仍能關注 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrUURsTFlfLV9VTnJfZmQ2blpQcW43SHZzTEhpS01WZndOMzFjcTZ3dGUtU1lxSkh0YmtvOUc2aDZvZ3pWQlR1d2dPTQ?oc=5",
-      "date": "2026-12-13T10:18:00+08:00"
+      "title": "國家隊護盤慘套百億？ 達人一算嗨了：現在買比政府還便宜 - 東森電視",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jSEJfRjgxS25jV3Vic3B2d3JKODN4QVJoeldMOHB6WURnalh6T1dDdnVad1ItenpWSWJMQU5BZkJ4VGJYQ2ViVm1FVThwVlo2dkkyOHV3?oc=5",
+      "date": "2026-12-14T09:16:00+08:00"
     },
     {
-      "title": "AI 從缺算力變缺電！黃仁勳提 AI 工廠最快 14 天部署，台達為何提醒供電至少提前 3 年規畫？ - 未來商務",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5laTRhYktVS29Ja2Vaakg2a002dVZoLVBxVHM3WXZXMlFNVU1xaWVwdDVkYkVxRXM5cklhNEVZSGRKT2FVLVlrRlpXSmM3azFvMGY3Mg?oc=5",
-      "date": "2026-12-13T09:00:00+08:00"
+      "title": "台股大反攻近千點！ 台積電、台達電雙雙飆逾3.5% - 知新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvQ3N1QUFqZ0s5V3VqYTd2VUFSMGxMN0hrVDhFOXRvMjh4ZDIyc3F3TnZlTHdqUVNmaDZXTDlWRmtzaDF1TkdmbTFyOUw4SEgtazlvWHZIb1ZoRUtsLWNNYkUtSWlzSS04WDBNcGNsbw?oc=5",
+      "date": "2026-12-14T09:12:00+08:00"
     },
     {
-      "title": "2308 台達電 - 美伊戰爭，油價大漲，美國國債40兆美元，美國9月cpi 3.... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14NVVZU0hPOTVJdHlYMmpBYkVBMDRaNHRHbWxnWkdzbHZrekRwQ201MEJXQmJWdUYyVEt4cnFIcnMyZUNVQU8wYk51STl1eGdWR0VyNGEwYWs?oc=5",
-      "date": "2026-12-12T18:55:30+08:00"
+      "title": "亞馬遜自研晶片營收目標1000億鎂，Trainium供不應求、緯穎與台達電卡位商機 - 加密城市CryptoCity",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEdzh6dkYzUHhLakJCQTUyOUxFSmpLMGpTUlRQNDdXVE5VYlpWSW0xWnhYUms0MU1jVC00a2lvWWNhdTBjbjBXSkdqOVR0Tjc1a1V3bFVhcGNtODFEWlhNWHJDWENSQnY1dzhieGlKcGtYakY2ckRWdw?oc=5",
+      "date": "2026-12-14T09:09:36+08:00"
     },
     {
-      "title": "【即時新聞】台達電獲三大法人逾15億資金逢低加碼，AI長期需求支撐！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWExcmdQUWdzN3JzTEljMUpibmVuVWlUTUo0b3FLWUZvZVg4aF9VYzFYNGQxdFRUWTFSVE9GMVp5WDN0a1VTamJHVk1JakZ5eE9kb09nMk1KTEsxQVNtTzJtUGo4Z0FSUElxRTBvaUhKam5zR2VEdThaSTdnSXZ4LTFGTjd5eE84alMxbHktQ1A?oc=5",
-      "date": "2026-12-11T21:56:25+08:00"
+      "title": "大漲快1000點 台積電、聯發科、台達電、鴻海、廣達今天能追嗎? - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CaFdXcjN2VTZiQnh2OTI3SGNlM29PZnNxU3haUWN0Qll2dWF2bDRMSWstYS0wOW42ZGpwaTJQNDc2eHF0Vll0dURXNUhkLXc?oc=5",
+      "date": "2026-12-14T08:47:19+08:00"
     }
   ],
-  "updatedAt": "2026-12-13T12:38:43.454647+08:00"
+  "updatedAt": "2026-12-14T11:50:59.526044+08:00"
 }

@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-12",
-      "close": 217.0,
-      "volume": 16911551,
-      "rsi": 50.68,
-      "ma5": 216.2,
-      "ma20": 223.95,
-      "ma60": 187.9417
-    },
-    {
       "date": "2026-06-15",
       "close": 207.5,
       "volume": 42009443,
@@ -1172,14 +1163,19 @@
   ],
   "news": [
     {
-      "title": "《一週投信買超12-4》光寶科(1843)、中租KY(1792)、高息低(1702) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlB4OWdTcEplbHozRUg5WHVhc281RHZtTDlqZm1mTWJsdV9yeWlOZVFOc2VCLTh2Nk9OaVpkQ3NWUjFtUkJEbkNGaXI0TFRFMGE3bENBY0lpTVlGdk9ESXUwa0VMOUgybU13cGZkaUdiRjBYRXZSSzZwLVlmRUUtYUVmenBjX3Jx?oc=5",
-      "date": "2026-12-13T09:01:00+08:00"
+      "title": "《一週外資買超39-23》光寶科(334)、生 達(333)、台灣AI(333) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQblB1SWhYQmd5RmxtSFdZazVYVnJSd2g0VndUSG9kSVMwS0NyV2JZemlfZnM0Y0xHeThYSl9JZ253aFFYeU9BRjV6TmZpZTZ4NVpPb2lLaVpna2VIUTU3c295LWxlalNabVF5QU8zbFdZTGZnakF1dWZfZmlSUzlHaVYyalJxVGFR?oc=5",
+      "date": "2026-12-14T07:42:00+08:00"
     },
     {
-      "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
-      "date": "2026-12-11T17:00:00+08:00"
+      "title": "《投信賣超5-5》矽力KY(353)、奇鋐(279)、光寶科(199) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEMzVUU5dWNZRkdOeWlwaTBtRHVKa3F5RldsOGhrbzFudjNGVFJ6MGZ5MnFrQmJYNllpX3c0bXRCZ3hMbHFFaTlqenRia0lYd1dkcWVMV3ZoLVZCaDlvT2dCcUc3Nko0QXVVa2g5dDNzdU5acFVESnVjMTV4ZTV0SkNIYjhfMTFi?oc=5",
+      "date": "2026-12-14T07:34:00+08:00"
+    },
+    {
+      "title": "八大公股掃貨「16檔績優生」、外資也寵「這3檔」！緯創、光寶科…11月營收年月雙增+前11月營收年增 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hOHNpOEFwcGY4RkRKYjRSb0EtR2l3TFJpMGY3dktvS3B3LUdzVmhTN0U3OUhfaFY2WmlXTHFlaXp3VUhJZkZXVnVOdw?oc=5",
+      "date": "2026-12-13T21:16:00+08:00"
     },
     {
       "title": "SpaceX、亞馬遜訂單同步爆發！「電源大廠」11月改寫同期新高 訂單能見度直達2028年 - Yahoo股市",
@@ -1187,15 +1183,10 @@
       "date": "2026-12-10T20:15:00+08:00"
     },
     {
-      "title": "比台達電更猛！「這檔AI電源大廠」營收暴增54％ 雲端業務狂飆近130％ - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oTGJQb2stY2RRYTRrV2FZZ1o4V1F3cm5faU1uSnRIY1V6R0w5YzhQVkpXVklCSDVkTHk1MG1mSUJPQlNUZ3Zuai14QQ?oc=5",
-      "date": "2026-12-10T13:00:00+08:00"
-    },
-    {
-      "title": "大摩估光寶科Q4營收衝600億，明年聚焦800V電源 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWkczdDAwb3Y0MnlRODdreVBuTWxNemNwZ1p4LXJPZFRyMlcxV0R2VWh0N1JFYXBvRlVzU1BSSlcyVl9Ib1VxdUNUYnpRbG5Wam5LLTRuUXlQQi1RSVR1c25mM0V6amZqWXBmOE9VZmsxZ2FvLXNvRjZiVnVqdFlVQXRFN3pHTjRmRmRnc0Qtdk1FNmJsRmVFWVBNNkJhQWo3NjJiUGJnb0Q4c3llb3FNUGlqTzNLaWs2aEEtUnZpQ1YxU0ZFUDFqTGFibEpXS0xzT3RmM0VGRm9BUkdJMDhIT0VycUhBVU13TzhyYXhvdW5mekNjSElHNWJNMG1VQzZ5R010bmltMnlOdGI5bUpSY1hFbjZvSEVGdmRhOHpNZl9Odmc3Nnc2bw?oc=5",
-      "date": "2026-12-10T12:31:34+08:00"
+      "title": "AI撐腰！光寶科11月營收220億元、年增54％ - 財訊",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fV1d6ME9QUHhPTVhFLUVydnNCWFVxNGFfdzQtQjVjb0YwYXdfXy0zRGtJcm5UWGp0RnM1SUVMU0otX2JGNHZpelJqQmNqVmJsTVNvM1RhYldiRFNXelpJbFpZZm03VEhxVVR3cGxWZDFqRzB0YjZmdVY0cw?oc=5",
+      "date": "2026-12-09T18:08:47+08:00"
     }
   ],
-  "updatedAt": "2026-12-13T12:38:45.123847+08:00"
+  "updatedAt": "2026-12-14T11:51:00.775057+08:00"
 }

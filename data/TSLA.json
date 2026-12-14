@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 399.49,
-      "high": 406.68,
-      "low": 386.76,
-      "date": "2026-06-12",
-      "close": 406.43,
-      "volume": 63514500,
-      "rsi": 48.88,
-      "ma5": 398.56,
-      "ma20": 415.7435,
-      "ma60": 394.2553
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 412.37,
       "high": 416.0,
       "low": 407.1,
@@ -1699,30 +1686,30 @@
   ],
   "news": [
     {
-      "title": "Tesla Cybercab 開始出現在買家應用程式中，交付時間臨近 - Techritual",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15Xy1sQTFyWUpwVHJjb053Ujk1R2E0WlRtc1diY1docUNXbUo5TURiUGxQRGdoM29UUHRlY3M3SXFpX1JkNWlNZjc1S1BaS1VWUWVmVjBkV0I?oc=5",
-      "date": "2026-12-12T23:36:47+08:00"
+      "title": "八鄉蓮花地Tesla遭紅Van撞落坑 3人輕傷 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVC1kMVE5Z2Znc3Q2d2RrcjdiMElIWTBrcjBOZk9IS1FWZFM5Nk50d2R2VHdZT2ZSbDdjMUNEM2tQNDBhWHdhNEN1bU9VRHFMVXg0QUF5NzFyWklnbWxWeXNhVElfNk9Zd05LbFFpeFBnOFAzLXhPRFV1T2cya016U0NzTHBRTllQUjNkSnByM0pPOUxja21fdlVWYzdidWRjSXRaV3MxNndJX1hHRFBWMXEzXy0zaXNlZWZxTmhVamZxV0hneTV2cUtRcE5uejRxX2NKYmJ2dEp4cWFjRWVsdFl3LWJHdUl1QU1nQlc5ZGc4a3BXSlVFM19GZmpSLWc4cDVhR0hB?oc=5",
+      "date": "2026-12-14T11:23:13+08:00"
     },
     {
-      "title": "馬斯克面臨的更大難題，比合併案破局還棘手｜Decoder with Nilay Patel - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xSGVQRDhVUDNlZFk2cFpKZnBlQTlwT0tOaFp6ZUFtSC1wYmhjVnFSYWRrZW50dmVoWWdVQld2eE5FX0hONHhGQ3pHX0VhQzhrNDIyQ3dQazAxb0MwbEM0UHgtTQ?oc=5",
-      "date": "2026-12-12T22:43:48+08:00"
+      "title": "SpaceX與特斯拉合併告吹，馬斯克鐵桿粉絲深感背叛 - 华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOMVd5ZXhWZnhERHdaWTJMYmZIX09QRUw3Z1pOQmo3WXkyZDNrWjFUY1pqTGFreHhDR1pJeXRRMU95M1lxc1lqT2ZPdzNBVWxXMWFKZnQ5cGJYZW00X25HRXg1RjI3NVd3OUI5QmtrZlA2T2liTDR6OW1XeEk3U1RzN2l0QzcwdG1fS2UzSVBaUHpGMVFUbUYzLWJjM20yU0l3QjlOTUNseUNJZFNzRHRDTXVGNENtWnVEY09iaFdjZ2JLLTV1ekZ3OG0wVkdSZXVra2ZUaWM0WGtRRHJsSDNCWDhyY19xNVFDVXZ1NFBIMk9GNW9jS0dtUDdqaG91eTc3UTFtejVNdlZaOUl3QklBeG82T201NmZvRVJhbHRaZ1YtNC1OdWdnRFdNSE1qRFpUZHp3RE52dzlkNTQ?oc=5",
+      "date": "2026-12-14T10:09:46+08:00"
     },
     {
-      "title": "Tesla 把記憶體砍掉三分之一，美光為什麼還預期能繼續漲價？-下午先生 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjNU4zTHJNMV9Jbjdndm1od3AyOGNCYnZxUkUyaTVhRGw5dFVrakE3dTVRT0R4SmdGMDlCV1BkOWdzTjFoT1pxTU5pczhGNTFsQTM3LUVNeFR2VjdyQWtVdTlZVFRXNzU4dXBNZkhlbmpoZEdHX2hINGZjVQ?oc=5",
-      "date": "2026-12-12T19:24:20+08:00"
+      "title": "林口中古車買賣從愛玩車開始 轉職投入車業 重視車況說明與交易信任 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ckRCUWoxcjZPM2U0SlVsWkxvakl5YnkyUi1PdVVUX2tYSWw3N2xvazg5SURpckpOdzFsVE15andQWVZFdTVaYTM5Ukl6SG1GR0E?oc=5",
+      "date": "2026-12-14T09:50:50+08:00"
     },
     {
-      "title": "我試用了Rivian挑戰特斯拉全自動駕駛的系統 我會選特斯拉但Rivian的進展令人印象深刻 - Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92eXh1c01UTGlqNTlnVFhSVkxOb3BFR2ZFYnpLYUctTEE3MTU3SzlnQlhxVWU1Skd0SXllNzBKaXZsWTEzRmptR2dJUl9HUGs1Q1R1bDV3aw?oc=5",
-      "date": "2026-12-12T18:09:01+08:00"
+      "title": "八鄉兩車相撞釀3傷 Tesla捱撞墮1米水坑 - on.cc東網",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmhuVnJPVWxJX1ZUYjlIX0FDYVFBUXZHRjBEbU93Y1dBYkpTVTRUUEZfVnB1V3k5Y3EwTkZLQl9nYklad0dHbGNfUzBXSF8zTUExYjgxX1RYUVJQMkdXakszTlhMZ2FnMGxwTkhkWFR0ZTJkQTlNV0xMQlpxVzA4MGhCTkVKOEhBenZv?oc=5",
+      "date": "2026-12-14T09:34:31+08:00"
     },
     {
-      "title": "Elon Musk 駁斥 Tesla 與 SpaceX 合併傳聞，稱之為「假新聞」 - Techritual",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mX082NzJ0THNyQUk2RkpHMlVLNXZ1UUljcjhGQnNzb0VCYXdmdUFPanJjTm5mN1V1ZHI3amJRT0ZPRDNEUURtVlQ0LUplRE9wTl9QNWZ0cEk?oc=5",
-      "date": "2026-12-12T16:25:43+08:00"
+      "title": "史上最大合併案告吹，特斯拉、SpaceX 破局原因是這三個 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlJZSVhuTlVSUmQzaEw4dEFROGFqRlByd20xdXh1YVZVTkx0YVdjb1JSWkhKZFN4NlNlZDBVc2U2TTRRVkdjUkthaUozY3hDbThkRFdwU0YyaG9INkVZWDJqc055ZzREWHFDcl9SWWlqN3IxanJldnI2ZC0yUVR3V08yYWpSaXFTWDVhYXZINzEwR2pJSml2dFNscGNiUQ?oc=5",
+      "date": "2026-12-14T07:50:46+08:00"
     }
   ],
-  "updatedAt": "2026-12-13T12:39:49.153610+08:00"
+  "updatedAt": "2026-12-14T11:51:04.453434+08:00"
 }
