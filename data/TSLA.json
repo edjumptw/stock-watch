@@ -9,7 +9,7 @@
   "close": 362.57000732421875,
   "change": 13.4,
   "changePct": 3.8377,
-  "volume": 44043600,
+  "volume": 44125600,
   "bias": "中性",
   "performance20": -7.09,
   "volumeRatio": 1.25,
@@ -37,7 +37,7 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.2515
+    "volumeRatio": 1.2538
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.09%。",
@@ -1690,7 +1690,7 @@
       "low": 349.03,
       "date": "2026-12-14",
       "close": 362.57,
-      "volume": 44043600,
+      "volume": 44125600,
       "rsi": 43.97,
       "ma5": 354.666,
       "ma20": 382.686,
@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "Michael Burry撑港股 「血流成河時買入」 重倉京東 視小米為中國版蘋果+Tesla|香港經濟日報 - 香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTnFOaFVfQ0NCYWtkaWVQaHFJdERidHRVOUpqQUFnUWg0ZXgxMWZ1dExldTdqUF9HSm1wd0FuNkRUYU42SjUyVlVNQmgyTW5mamZMOEJkVEQ0S2Z2ZDF0TDFmSXZ4ZWUxNzJBckNNN1hYcFMtRTFqcnFPbUdDT1VkeHJoOWgtb0I3dFptV1M1YjYxNFVPc0xkb1FTTElPYkdjWi1DLVF3STZyQm0xQUFBYlZINnpoWlBMTlZTcmRpREVCR0dyamY2cG5teUNrTTVFM2lqQ2dFdF9xQUt0MFRpZnIxTjZVMndVeDE0bUhyZmE3ZW44VHVrRGFWd3pNeTVDdnZzUUZtMA?oc=5",
-      "date": "2026-12-16T00:30:00+08:00"
+      "title": "Elon Musk 表示購車將成為選擇，Tesla 董事會已為此作出規劃 - Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FSDdnaG0zTFpDVEt6YVZSVGxyS2Uwc09Gd1Q0MUpxRXRRdWQ3ZjB0b0pkWmprZ0xsV1l4bDg3NkxRcmQ1Rkd3OHZJRmFoNTlWUC1xOVg5anU?oc=5",
+      "date": "2026-12-16T03:26:46+08:00"
     },
     {
-      "title": "美股異動｜特斯拉升超4%，FSD在歐洲迎來關鍵監管突破 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BT0VHcXJJRHZDekgtWEFFdHR1T3VsNF8xSjl2emhfZG1jTnhmdjZCOTZ6Y1RaSGdKc2NYU2hsR2ljMk5Cc2I2cVktNjFMTHc3MVZ4SDNzem01YjdFRXhFN1V2S3lsRlp4QXc?oc=5",
-      "date": "2026-12-15T22:49:29+08:00"
+      "title": "【即時新聞】特斯拉(TSLA)輔助駕駛軟體獲歐盟全面放行，訂閱商機迎來大爆發，股價大漲逾3%！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZEdaUkdlWEI1My01d2xoeUljSG53WURpcHIxVGpDeE5QWUVjN2p4T1czTU5rZkhDQkZVRHptOEV6YUlMbzRDb05UcGdLQjFNZmdZc0lTT1NmTTJpNG1zejdxZ2x2ek9mTmdoSDhhSzViOEwyYWE0Tm5fcEp1eXFPUDRVcjhFTGV5N3FaUTVDUGU?oc=5",
+      "date": "2026-12-16T03:00:51+08:00"
     },
     {
-      "title": "美股異動｜特斯拉漲超4%，FSD在歐洲迎來關鍵監管突破 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1ZvdzhtbzJfNUhKYndsTWZxY0F6T05UbDhmTThCT2hjcnZLeElfV0k1cFhXYzdOY3R5RXRHajhyS3Z0QWtrdjM1eE1aeEJtcmhVQUNYN3FxNHZSSVJkeWRtdnVTa001TlVDZFZfd1FReDQ1QUlWenNPSU11TGtmbm1LNDNodU0talVZR2FGb1ExVXd0RjQ3RWZMSTZNWnlF?oc=5",
-      "date": "2026-12-15T22:49:00+08:00"
+      "title": "特斯拉輔助駕駛獲歐盟27國放行，FSD更名並收緊超速上限 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aOVZOa0ptcTJubUp6c05OX1A2eGVXdEI2UXpEYXA0WGlieEVpdUE5azAybTRRY1lFN0NrWFFXRFdwQ3VOc0JRUDFTZUpXSkVsY3R6bnRGRHFSdkQ3UzlXR2NjaVVkc1JxZGlfM0ctNUd6RUpzejVJa1FR?oc=5",
+      "date": "2026-12-16T02:16:00+08:00"
     },
     {
-      "title": "Tesla Inc(TSLA)股票12月15日開盤上漲3.96%：關鍵驅動因素揭曉 - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa1k1cC1nUjUwM3ZLZEsxOTFQRE5wVnU4dkt2aUEyNFEzU1hTZmJUdWpqUFRFazRPMUg5TTREd0E2bjEyQlZ0NkRnamRINmtBZzk5aUxkYll5ckVVd01kUi1LMG52RjgxZnZZUmNvZ3BsQnlWTDAzMzV3TW4xV092VkxMTjNxeGdwb2tXeFhXblRZS3F6V2c?oc=5",
-      "date": "2026-12-15T22:48:30+08:00"
+      "title": "歐盟批准 Tesla 輔助駕駛系統：公司可望拓展歐洲新市場 - Root-Nation.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2h1eE9ha05Od0J2TzY1aFg1X0FZNHc0X3FESXdTYTF3WkJrTTRUaUtNQjRPRXlvZ0EyXzZBbm4tVWJqdkNKRHdmbFdGMl9oTXp2SWJCRWpqWFVHbHpHcXM4QXNKVVBGTEZQYnBLNFdPcHYzbDE3ZkZpelZydjJDWW1KX1o5dWhNcGtlMkFJUV9OYTQ0clJGUk1rVHI?oc=5",
+      "date": "2026-12-16T02:00:29+08:00"
     },
     {
-      "title": "美股開市｜PPI升幅放緩 Nvidia批准亞馬遜遲找數 Tesla歐洲傳喜訊 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPdTVSNHpQOGs4TzgtSHB2aV9QaUtLNFEtTnZVYkpMajdZYldzcnlobjJHbjlfRmF2ZF9xNFgxeW5KQ1cwaDFxTHJQOEFRajBRbm1VM01jTHNVYnZyTTM0Ql82ODI5T0JZMUNnN0s2REpOSm5SUDEwYWZHRzhpQThtZkF3ZGhfbTl2OE5VcFpvWEZBNmllWmhIemQwdmJfaXpPeXlvdWdCYjM2OGZWYzg2YlJha2tfRk9jTGE1MENVY1V5dVZLVGdSOWVDUFFPTTJqcWF1WXNxX0l4djBSWHlxa1MyS1M0T2RKd1JSTl9UXzhxZzJMRGxRVjhOZGpJdm5qdjhhSWVwcTdTZ1ZZZWViWFdoNkptU1ZtaWpLdUZJUjY4b2xMUmVYY21EekxDWXFFVHBKd1dSejF3cjVUWFMySEVHQXd5UzN0Mnh6eXMwejNVSzBKRERRSHdIU2JMcnVTX3RSYUNQMkc1YUtIWVE?oc=5",
-      "date": "2026-12-15T22:44:14+08:00"
+      "title": "特斯拉輔助駕駛系統獲歐盟放行 - 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcUVGaFdhczJkRjZEQkpQZnpMX3NacmZsUUE1QXZmUTRvRUZNNEtueWttOFR1N3I3X1paRElaQ3RmT2NRUmVIQjlTUUlQVWd3aDZXSnFPckkxU1J3ZEh5eElVSjQyX0JzZUhFYWJqdmFqRkxKN2ZvcUhya0FpNlF5TzdMN1NNbGk1WE9UZnhXT19PcmZQbEtoeUo4Mm1qWUgyaXo5dG5lUFlhcEJUcnhhQ0ZWbWl4Ym1UTEk0N0FadXdmOUlfNTc0SXYzUlRXeEM5SFN0LXRDRmktV2ZEY01SenVUX3V6Y2d2R2V5RVpXb3NNbml5ZEJ1M2RRQkpYS19yanNLNkEzQQ?oc=5",
+      "date": "2026-12-16T01:02:07+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T00:53:28.272652+08:00"
+  "updatedAt": "2026-12-16T03:51:20.357230+08:00"
 }
