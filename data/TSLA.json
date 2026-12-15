@@ -4,22 +4,22 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-11",
-  "dateTaipei": "2026-12-12T05:00:00+08:00",
-  "close": 349.1700134277344,
-  "change": 1.3,
-  "changePct": 0.3737,
-  "volume": 31165600,
+  "date": "2026-12-14",
+  "dateTaipei": "2026-12-15T05:00:00+08:00",
+  "close": 362.57000732421875,
+  "change": 13.4,
+  "changePct": 3.8377,
+  "volume": 44043600,
   "bias": "中性",
-  "performance20": -12.15,
-  "volumeRatio": 0.89,
+  "performance20": -7.09,
+  "volumeRatio": 1.25,
   "recommendation": {
-    "date": "2026-12-11",
-    "action": "觀望",
-    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
+    "date": "2026-12-14",
+    "action": "減碼",
+    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
     "reasons": [
-      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
-      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
+      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
+      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
     ],
     "support": [
       {
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 379.4883,
+        "price": 379.46,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 384.0685,
+        "price": 382.686,
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.8882
+    "volumeRatio": 1.2515
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -12.15%。",
-    "本日成交量為前 20 日均量的 0.89 倍，量能接近平常。",
-    "RSI(14) 為 38.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.09%。",
+    "本日成交量為前 20 日均量的 1.25 倍，交易較熱絡。",
+    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1677,17 +1677,30 @@
       "low": 343.6,
       "date": "2026-12-11",
       "close": 349.17,
-      "volume": 31165600,
+      "volume": 31249500,
       "rsi": 38.61,
       "ma5": 355.776,
       "ma20": 384.0685,
       "ma60": 379.4883
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 357.1,
+      "high": 370.58,
+      "low": 349.03,
+      "date": "2026-12-14",
+      "close": 362.57,
+      "volume": 44043600,
+      "rsi": 43.97,
+      "ma5": 354.666,
+      "ma20": 382.686,
+      "ma60": 379.46
     }
   ],
   "news": [
     {
-      "title": "特斯拉官網傳開放中國FSD訂閱 週一盤中大漲逾5% - 商傳媒 - SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOOGZFVzRXWDQ4eHc2WWdUSG5PT0dJU0RRbi1wVmhndzkzaFZQeTludlR5V1pUSVhlelVSZXVJVXYycWJKT2w2aGhZN0VUelNWMTVQY3N5QU5lY2JnMDlSbzFZM1MwTWgyWFc4eHN4Rkg4cHJLYnFObXVmLTJHMW9Eakw1a2hJREZyaTc1cEVSU2lScUlmZ09XeFI5QkllekdtYjkxV2ZsdTR0QVpWYk1tOUM5OUpQc2xQdGQ4Nl8tVnBpalhMYjI4di1pYnVuLURuR01SWVdvc203Z0dNSWdJejl4aG14dVppZWktYVI0QjZQbDVaOTc4cnRHd002VExsOFlzdE5qaUszX2d0OTN3by1QX3BJazlMT0dkZUtYdnk2Zkl5M3ljVlBoS1E2QjM2dTJWUFJlT0Zhb1I5MVF3U2cwZlBZNGM0eTh3ZUFtTXU?oc=5",
+      "title": "特斯拉官網傳開放中國FSD訂閱 週一盤中大漲逾5% - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNVcwU3BaSW1iZV9fLXNmQUlkVFd0UkNhb19WRjdFZXJUWGF6U3hHZDVnTTExOEx1cFp4RkhNb1RhdmtkUzRQYjZEQlNiS1hYYm5zemRDanQ2TUNtdlR2S3E0WURjQnJKWGtkbUtWcnBmNFpCZWlFYTRiNG5TTklnUEZsV1FTODRldnMzSA?oc=5",
       "date": "2026-12-15T06:57:09+08:00"
     },
     {
@@ -1711,5 +1724,5 @@
       "date": "2026-12-15T03:45:01+08:00"
     }
   ],
-  "updatedAt": "2026-12-15T09:24:33.397125+08:00"
+  "updatedAt": "2026-12-15T10:35:37.023520+08:00"
 }

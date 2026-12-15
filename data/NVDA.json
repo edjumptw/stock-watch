@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-11",
-  "dateTaipei": "2026-12-12T05:00:00+08:00",
-  "close": 127.52999877929688,
-  "change": 1.96,
-  "changePct": 1.5609,
-  "volume": 272607300,
+  "date": "2026-12-14",
+  "dateTaipei": "2026-12-15T05:00:00+08:00",
+  "close": 123.62000274658203,
+  "change": -3.91,
+  "changePct": -3.0659,
+  "volume": 211739500,
   "bias": "偏弱",
-  "performance20": -23.26,
-  "volumeRatio": 0.74,
+  "performance20": -24.09,
+  "volumeRatio": 0.62,
   "recommendation": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -23,13 +23,13 @@
     ],
     "support": [
       {
-        "price": 125.53,
+        "price": 123.62,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 145.7055,
+        "price": 143.744,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7447
+    "volumeRatio": 0.6185
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -23.26%。",
-    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
-    "RSI(14) 為 32.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -24.09%。",
+    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
+    "RSI(14) 為 31.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1677,39 +1677,52 @@
       "low": 123.88,
       "date": "2026-12-11",
       "close": 127.53,
-      "volume": 272607300,
+      "volume": 273610100,
       "rsi": 32.6,
       "ma5": 129.33,
       "ma20": 145.7055,
       "ma60": 191.8473
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 127.31,
+      "high": 129.67,
+      "low": 123.54,
+      "date": "2026-12-14",
+      "close": 123.62,
+      "volume": 211739500,
+      "rsi": 31.08,
+      "ma5": 127.88,
+      "ma20": 143.744,
+      "ma60": 190.2032
     }
   ],
   "news": [
     {
-      "title": "輝達轉型晶片只租不賣，對產業及市場生態有多少影響與衝擊？ - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTJ6c09oaHpEekZ4bGJmbEtlU2tBdmNVd05JQjBsWlZlSmdGSmNxcWxZcXJaVF85aHMwTm1SeGxYanlManVDc0p1bTd0TlNCZkdqN0xOOG8tZkxMbmhaU0ROQ3JjRHdqeEJ4b2Y5N1Frdm1TcDBVOXplc0p0T0tHUjB0MGJ6ZUUzdDltbFNXVG1JVUVsS3RGSnR4TDdnSWw4VU1ZMlRkOGE?oc=5",
-      "date": "2026-12-15T09:03:29+08:00"
+      "title": "輝達股價關鍵一戰！美商務部長17日作證 黃仁勳說法面臨檢驗 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94YUpkWHpjejM1WVFGUUhPaGwyU3NSWGJNMUxFUjJTLVBad2xBRjF3WEdob0xremJ0OTJibUp1WDV1NUg5MDY3dmtNRlAzZUxsM2fSAVBBVV95cUxOMzJxRE94MjZ4d2cwc3ZRSjNmM0l6dTltOHBXbDlFUTk1dnItZkFKX1B5U2h1VlJYRWZTYkJROUFJeEtGbG1QYnotZEJmaW8tbQ?oc=5",
+      "date": "2026-12-15T10:18:00+08:00"
     },
     {
-      "title": "超車輝達？華爾街點名美光有望奪今年標普500獲利成長王寶座 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnQjJ1Nm5YRXVRSEFFV04wSXF4bEh4NDZ2ZTdYQnkzX3liX1YwVmVWMXIwaHFNRkpob1FKNTRjbEhRMU4xUGlBNEJJU1lKV29hcFJwdktzR0ZfVXhNbDNN0gFkQVVfeXFMTUM1LTM1YU82UDJaQ1psMWdkN0lwdjBYaV9UN2pIenBsS3dfREU4SWFtV1ZzLUVRN3dJUERGLVZXNUtiY2xTd0hwak95SVU0a1RmUkp2dVgtTmgycnVtLWNReW5ENg?oc=5",
-      "date": "2026-12-15T08:28:28+08:00"
+      "title": "華郵：美參議員擬要求商務部長，撤銷輝達對中出口許可 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFNlSGNVVzdRSDN6bGRDR2x1NXF3Sl9uM09kSFl1U19sbjJUMjJCUHZnY0t0RWdCc3FaWWlzekMxZzZ6Z3JCZG1Va1JNSzJXbW12TU42Vk1EVjFzSmRMeEcyQ2o5TjdFVUFnTG5Qc1hxZXc4UF9QbGZiQ0p2V0VBMnBqc3NGanFyc1dGZWt4Qm1TeGRiTmFlVzdoX0NsRFM4YlpjbA?oc=5",
+      "date": "2026-12-15T10:10:50+08:00"
     },
     {
-      "title": "AI投資信心動搖，Nvidia目標價接連下修，市值跌破3兆美元 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iQ3NjcW1iUFlqdlN0SjlWNEtSc0NpbXlUR1g1bk1NTzhfSDZEWFZJQ1RrVE9iTlNQWFNlT1F2T1BnU2NlYWkxVFl3WFpNUEFJaTJjdW5zNXN0UlQ4TDlfYVcxV0N3S1JBNDRvRkhNMnA5WTdYb3M5SkR3?oc=5",
-      "date": "2026-12-15T08:25:00+08:00"
+      "title": "DeepSeek採用Nvidia(NVDA.US)及華為晶片 升級DeepSeek V4.1 Flash系列模型 - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUHdrOEtTdjYwX1FDMlN4NGhkQTNjQXYtYzNiRGk2OExuZVE2VDZGc2M3OGYtVnpuWEhtZlcwa2ZiWm5LRXFnbFB3YUZ0WjlXUXhPUUF4R2otM0ZvdWFTS0VpUjM2MUp6U0M5VXVXVzhvQVI4Sks0Y0o1bzljRy1nUEdzT2JITEVMMGVr?oc=5",
+      "date": "2026-12-15T09:55:00+08:00"
     },
     {
-      "title": "DIGITIMES：NVIDIA「整機租賃」衝擊AI鏈，華碩、技嘉恐首當其衝 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlFJTkp2djdHWWpIdmo0UzlCZFdGN0hrNVA0NjZrb2lCUWN4YjV1T09BeEJzd2F0YmVmQmF6VU1NQ2pfMnFRTURncjM0aF9iVldkOEZscnVjVmRjaExkRzJ6Yk1PaXBFdDRHNDFTUTUwY0FnQTdPZTY2U0NoZmVIdTBVS3BjalJ4?oc=5",
-      "date": "2026-12-15T08:00:00+08:00"
+      "title": "白宮如何說動Nvidia的10名董事？紐時首披露黃仁勳復職關鍵電話 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wV2hvSTJYNmR3RWtQbEFnS0hrZWtnMENGUng5ckhTeHlSUmlPQWI2MlpUY0pJZ3FJeHE1dzlLWWRobm8wNnA1bkVSUi03dkRxU3RmX1BSWDlVa0RWNHhUajZ30gFnQVVfeXFMTWdua1NHeV9RdWtQSUEtRHBmeDhXSE9LWXRnQW1uTEFxTUNJcUlhanpUUmhPVTRueUVXTzU0WS1fNkdvanhSVjdpcTNVRE9IcEZ4ZXUycnNYX3RvS19uNHI1ak9wdmM0VQ?oc=5",
+      "date": "2026-12-15T09:38:45+08:00"
     },
     {
-      "title": "美股三大指數跌1% 費半重挫3% Nvidia與AI相關類股領跌大盤 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rbUVGTjlDT05Yb0NBQ2tTaG5TcFZ4Rm5QN0RNOTdLMDh3Vk1xeExkdEllblY5Nmc1OTRFVEJzMC1uZzR4cnJHdXA5NlJ0RnhDWnVqUlJhOTdhM0tLa01sYXNR0gFnQVVfeXFMUEVNRlJIenhZbzZ5VVBHeFh5S1VVVWpfTThwRE94OU9TMXo4S1JHQ2pmcWkya2VqcHR0alM3cjRjYkFJMjdCVmJ3cXhGLWJvaGhvTkJObmRUN2xpby1JUTZLWU5XRFByQQ?oc=5",
-      "date": "2026-12-15T07:33:08+08:00"
+      "title": "GIGABYTE、MSI 與 Palit 會「再」推 NVIDIA GeForce RTX 3070 Ti 8GB 顯示卡 - BenchLife.info",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDZRN05lYllaaFh2SzRzdlJFTzdUQVRidExXQTlqSmZDZkdEWVFHRlVSY0wwZ1ZqWC1IYWowVE5zMnhrbVV1OUhqWDVaTHptakVyYlNiRzFMNk5YeVpkY2lJQWNqOXRRTXRjVjJEczR6RlZZVThNUjh3QWd3VmtYWHNWWHNPbm42VVRYZWZfVUlPcnFGOE0ydg?oc=5",
+      "date": "2026-12-15T09:34:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-15T09:24:30.653726+08:00"
+  "updatedAt": "2026-12-15T10:34:34.955284+08:00"
 }
