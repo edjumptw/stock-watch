@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-11",
-  "dateTaipei": "2026-12-11T00:00:00+08:00",
-  "close": 196.5,
-  "change": -14.5,
-  "changePct": -6.872,
-  "volume": 10604166,
+  "date": "2026-12-14",
+  "dateTaipei": "2026-12-14T00:00:00+08:00",
+  "close": 194.0,
+  "change": -2.5,
+  "changePct": -1.2723,
+  "volume": 12681182,
   "bias": "中性",
-  "performance20": -15.12,
-  "volumeRatio": 0.62,
+  "performance20": -8.92,
+  "volumeRatio": 0.74,
   "recommendation": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 204.2,
+        "price": 203.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6165
+    "volumeRatio": 0.7444
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -15.12%。",
-    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
-    "RSI(14) 為 42.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.92%。",
+    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
+    "RSI(14) 為 41.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1159,34 +1159,43 @@
       "ma5": 206.3,
       "ma20": 204.2,
       "ma60": 243.375
+    },
+    {
+      "date": "2026-12-14",
+      "close": 194.0,
+      "volume": 12681182,
+      "rsi": 41.54,
+      "ma5": 203.9,
+      "ma20": 203.25,
+      "ma60": 242.0417
     }
   ],
   "news": [
     {
-      "title": "《一週外資買超39-23》光寶科(334)、生 達(333)、台灣AI(333) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQblB1SWhYQmd5RmxtSFdZazVYVnJSd2g0VndUSG9kSVMwS0NyV2JZemlfZnM0Y0xHeThYSl9JZ253aFFYeU9BRjV6TmZpZTZ4NVpPb2lLaVpna2VIUTU3c295LWxlalNabVF5QU8zbFdZTGZnakF1dWZfZmlSUzlHaVYyalJxVGFR?oc=5",
-      "date": "2026-12-14T07:42:00+08:00"
+      "title": "《自營商買超52-41》康 舒(97)、光寶科(284)、瑞 儀(29) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFdQS2FSc2VqZm1VbjdiNFFmUENkRk1GY2NITlV0dHlyS201dUJ3clRVQzZtTVBaWGpUdnJFVXVGX2hVdy1UbC1CdDFHVXJWb2swckp1cDJUT3pYbnZheXVFZWhCNmc5VGo3UDREb2JRVlRXVk1nN2NQaWZiQk0wMlVQYzY1Ym5n?oc=5",
+      "date": "2026-12-15T07:36:00+08:00"
     },
     {
-      "title": "《投信賣超5-5》矽力KY(353)、奇鋐(279)、光寶科(199) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEMzVUU5dWNZRkdOeWlwaTBtRHVKa3F5RldsOGhrbzFudjNGVFJ6MGZ5MnFrQmJYNllpX3c0bXRCZ3hMbHFFaTlqenRia0lYd1dkcWVMV3ZoLVZCaDlvT2dCcUc3Nko0QXVVa2g5dDNzdU5acFVESnVjMTV4ZTV0SkNIYjhfMTFi?oc=5",
-      "date": "2026-12-14T07:34:00+08:00"
+      "title": "仲琦出售仲琦科技(越南)100%股權予光寶科，獲利估約2760萬美元 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkdraGd2dGVQeW1hSWdlNzF5eElVeEY0T29UbUV0Y2tzRnlka0lmOUdGNGExZzlzb0VENWpXc1lWYldBcEpZRVFtV3M3NjFLWldxVDhFQ050OXN4eEFyXy0zcDQ3cGJWemQwQ285Vkh6RmxkSHpMbXNkZFhoZEc2VnRNZEl5amdsck5aU0I3MUZpQQ?oc=5",
+      "date": "2026-12-15T07:21:03+08:00"
     },
     {
-      "title": "八大公股掃貨「16檔績優生」、外資也寵「這3檔」！緯創、光寶科…11月營收年月雙增+前11月營收年增 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hOHNpOEFwcGY4RkRKYjRSb0EtR2l3TFJpMGY3dktvS3B3LUdzVmhTN0U3OUhfaFY2WmlXTHFlaXp3VUhJZkZXVnVOdw?oc=5",
-      "date": "2026-12-13T21:16:00+08:00"
+      "title": "【即時新聞】光寶科擴大全球產能佈局，斥資逾15.8億併仲琦越南廠！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkNUazNXT2V1Q1puTWc5cExic3hiSjBzb2NTNy15bWlfb3N1QVlORUp6djhITmdYUzhUS0RKajNkUENuc1J0RklqMk9VLXhUSlBoVkRkYndTeG9McGxZVEstS2ZyR2ZMZWZpd1RJUmpoT09POFdrVm1GdEVpUlFYd3VpY1ZmTDZVWFlySFdUSlM?oc=5",
+      "date": "2026-12-15T06:02:10+08:00"
     },
     {
-      "title": "SpaceX、亞馬遜訂單同步爆發！「電源大廠」11月改寫同期新高 訂單能見度直達2028年 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQcjdWS0NGMUdrVk9TOVRGUmRiYTRVRXNOSHFBOVhVNVF4VDZNbk5tV1d2a3hKbXlxdElqdzdaOXo1YThEeVhTbEFZTVBNbThta1VlVVR0cnBaWUpLUld5SDE3b0syQURiM3JQRGJDdk1DcVVYaWdPR2tzVmZvQ0Nua0FlWnUwRS12ajhVbW0wSGZiVGtFeWxwek5vU0R1WDlYcjNxNkV6OUp2b29MQ3lIck9pUWdPRzZjWklSUDlGdlAxek1PUFNQRTREZlNoSVVYS0pfZi1QWFprM3RjZHJjMVVfcTNFcFpKOVlvV3d3YXJHTEhQNDl1NG5ER2R1SUVjQklrMnUtdzVScHpWc1FBeHJleGY5ZmlTYmhqa0J0MGU0UGFObnUtaThURHQ1LUtnbTNVaDk5b0N4THBpVTJpRFZWT1JtRkZjdjVESzRsalJSemdHa2tWVW9MTUhDTXZ3Yzg5b0RzM3JKNmllaVB1V3piVUVJVWZRaFFMbldqdTM5SUFETFNfX3o0M0poZmhJYXdQa2ZPMWpuUFY0OE9jeWRLN2h3aEFYQTdfbE9MMDRWMWdSZW9HM0pUREloejBW?oc=5",
-      "date": "2026-12-10T20:15:00+08:00"
+      "title": "搶BBU大餅 光寶科加碼擴產 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0MVl2WHJySk1leTVVRnFDQzZJcDlCalVUYmxvNEpnRzVHVTAxOWhTeGpvMDZGMDBQYUdoU19GT2pjc0pCVUxsZEVRdTdmNGdQMTNLTWpwNWpXdk9qZFlDcy0zRktnVlFLNVFB?oc=5",
+      "date": "2026-12-15T04:10:00+08:00"
     },
     {
-      "title": "AI撐腰！光寶科11月營收220億元、年增54％ - 財訊",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fV1d6ME9QUHhPTVhFLUVydnNCWFVxNGFfdzQtQjVjb0YwYXdfXy0zRGtJcm5UWGp0RnM1SUVMU0otX2JGNHZpelJqQmNqVmJsTVNvM1RhYldiRFNXelpJbFpZZm03VEhxVVR3cGxWZDFqRzB0YjZmdVY0cw?oc=5",
-      "date": "2026-12-09T18:08:47+08:00"
+      "title": "搶BBU大餅光寶科加碼擴產- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8waFNsby1UWDFSZzlSRHl6b3FkS1RFSUxRZ0gtcnZIU0FDc3RMZ0YtTllrVWlHaEdGZzY2ZF9PSlhfNDROdEM2c0pSX1hMNmZrSHBNdFd1T0xsWk0yTTFB?oc=5",
+      "date": "2026-12-15T03:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-14T11:51:00.775057+08:00"
+  "updatedAt": "2026-12-15T09:24:28.736164+08:00"
 }

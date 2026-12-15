@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-11",
-  "dateTaipei": "2026-12-11T00:00:00+08:00",
-  "close": 331.0,
-  "change": -36.5,
-  "changePct": -9.932,
-  "volume": 20924255,
-  "bias": "中性",
-  "performance20": -19.46,
-  "volumeRatio": 0.48,
+  "date": "2026-12-14",
+  "dateTaipei": "2026-12-14T00:00:00+08:00",
+  "close": 324.0,
+  "change": -7.0,
+  "changePct": -2.1148,
+  "volume": 22463540,
+  "bias": "偏弱",
+  "performance20": -13.37,
+  "volumeRatio": 0.53,
   "recommendation": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 351.975,
+        "price": 349.475,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.4847
+    "volumeRatio": 0.53
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -19.46%。",
-    "本日成交量為前 20 日均量的 0.48 倍，量能較平淡。",
-    "RSI(14) 為 39.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -13.37%。",
+    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
+    "RSI(14) 為 37.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1159,34 +1159,43 @@
       "ma5": 354.6,
       "ma20": 351.975,
       "ma60": 471.775
+    },
+    {
+      "date": "2026-12-14",
+      "close": 324.0,
+      "volume": 22463540,
+      "rsi": 37.92,
+      "ma5": 347.3,
+      "ma20": 349.475,
+      "ma60": 468.225
     }
   ],
   "news": [
     {
-      "title": "2327 國巨* - 看法一致見紅就是空- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WZXlVM1FLQTgtWGEzYk5VYThXZV9GSjY3ZXQ0R0V5N2Mxb2xvc2VHZEZDbngyRm9sSnZzQVljQWhQMVRlaGxsYS1LTnZCU3kzb3JRNWNMdkI?oc=5",
-      "date": "2026-12-14T10:37:52+08:00"
+      "title": "2327 國巨* - 2026-12-11星期五，巨與中藥堂的距離22 臺股不給力... - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DQ3JiazBRdEpWREkxWHpCRkVqbGI3OGdaa3dHQkRNNXpIV1V3Qks1QXlCTDBWZHRndG1pNG9xZ0tMWXloWFVWRW82bVQ1ZDVKMFE4UVRyRE0?oc=5",
+      "date": "2026-12-15T04:57:56+08:00"
     },
     {
-      "title": "下一個國巨？欣興一年狂飆20倍後崩到6字頭 專家揭「無敵星星」失效關鍵 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPc1lObnhLVDJGRExYekhCSW9UZEdPLWlZSWthZW5aaWY4SXdJS05Cb2Iwc2FrSWMxQkZUTEFSZ2pORGpuRUJfcmw2Y0dGT2xLYVFvZnowR2FTekpST0FQTW5qRW5GVl9RTXlJanZDUFJCcmlHVVY5MFk5aVV4S05hUjZmM0pfYzlEYW1YSEdzUlo0TGhOdTdlSlJLNUlxN2lIZWMxMy1yeHdJYUlCRGY4bWJ0YmNFU0c3c1JmU2owd3lzU0g3TUU1a0lvTEl2R3AySlN3V1c3Mko3aWE5Ri1yZm1hQUt4cXR2UHh0RkZ3VDJ0TmhuRklib0IyMktBSzY2SGZaVktuVF9HaUJ6UzVtbHlIc3pGcmhJdzdsZmRicC1COEVDbFA5TmVPbzlRbExuM0k4QXRYMWdERkk0?oc=5",
-      "date": "2026-12-14T10:28:31+08:00"
+      "title": "00981A跌落神壇！專家不解「連經理人也被迷惑」 竟死抱這檔腰斬股 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpZlU4dmVZdHYyODd1YmdHcy15UnYwMDFfU184ekR3dUdZRHJtSm42c3VnUmVfN2lMZTZuTThybE5uY3FLUHlBMTVWOA?oc=5",
+      "date": "2026-12-14T18:53:20+08:00"
     },
     {
-      "title": "國巨股價跌停收331元，31週股東增逾45萬人，為何不能都算「套牢散戶」？ - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9INkJENFpvNExqMFREak92cHJIY3RBMl9vM1lpeU1pU3ZMRzd6dlRJX1Zvb2hMRUtiUFlCQUFqZzhnUzg4OUt1d3FpelpsUlZHYlE?oc=5",
-      "date": "2026-12-14T08:00:00+08:00"
+      "title": "2327 國巨* - 國巨要回到100了 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90UFZSOGc4SFd4QmNXSFlKY3p1THZVUndTRlFSWm8zRE5VQ1RRdXBHRG9XdzVkbFVHenZiSXppUkpnUVB0a0liU3lwU3lWSVRMaE1tbkp6eTg?oc=5",
+      "date": "2026-12-14T17:13:04+08:00"
     },
     {
-      "title": "國巨股價 - maygoddejia.com.tw",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHWFBwRElsZmhjV3MyVlRKWHdMdVc4Y21tQUtTTTlqaF9pc2ZRLWkweVBXcmpOMzVkRkRqSVNHZUhwanAxenpUQjZOMGR0MnRldWdXQUV4QmdsU2tNR3QwVGhLR3otb0NQbTMzbzNzQVZ2SkQxclk4?oc=5",
-      "date": "2026-12-14T08:00:00+08:00"
+      "title": "《自營商買超52-49》工 信(20)、國巨*(176)、凌 陽(11) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd1lsN19MdGh3dFlqRS1Xdm8yYWlYX3g5TmFrYzlUS2R3OU8xSUlpc3c2cm02LVFOczI0LVBvWmxaNTBhX0c3U1RGRVZNLWt0SF9sZkw1ZVhIRVdlN1FpNGlaZ0tMc21LaUFLeEZPYVMwd0JoTmpZb3k1UE41cldTMFItUzdjbDJT?oc=5",
+      "date": "2026-12-14T16:31:00+08:00"
     },
     {
-      "title": "《一週投信賣超10-6》國巨*(742)、台勝科(714)、瑞軒(671) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZi1oY212amlZbTNmd0FlWkE0Z0lCaEdjVktfTTdoNDdNSXVsZUpwV2FBOHAweHdpcFhUMER1R0NJVDlaejFZT1dXOFpnb2pXVUMwend0VzdSMU1Nb21fRnNYTEVWdEE1X0d5LWZaNXdRRk1EZVJFT0JrajdtLTNLeDRjQkpxU1E4?oc=5",
-      "date": "2026-12-14T07:42:00+08:00"
+      "title": "3037 欣興- 下一個國巨？欣興一年狂飆20倍後崩到6字頭....... - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaWM0b3hXaWRnMWdKQy1pVXFfeHMtd3JmVVhzU3NNczEzWkZWOXU0S3lnczE2emoydWtIM1I0UFQtNm9LNS1wQ05ISFVSaDZtUW5xYldxREw?oc=5",
+      "date": "2026-12-14T16:18:46+08:00"
     }
   ],
-  "updatedAt": "2026-12-14T11:50:58.877854+08:00"
+  "updatedAt": "2026-12-15T09:24:26.160973+08:00"
 }

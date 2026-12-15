@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-11",
-  "dateTaipei": "2026-12-11T00:00:00+08:00",
-  "close": 490.0,
-  "change": -46.0,
-  "changePct": -8.5821,
-  "volume": 18389178,
+  "date": "2026-12-14",
+  "dateTaipei": "2026-12-14T00:00:00+08:00",
+  "close": 504.0,
+  "change": 14.0,
+  "changePct": 2.8571,
+  "volume": 16915736,
   "bias": "偏弱",
-  "performance20": -18.06,
-  "volumeRatio": 0.79,
+  "performance20": -8.36,
+  "volumeRatio": 0.72,
   "recommendation": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 530.1,
+        "price": 527.8,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7858
+    "volumeRatio": 0.725
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -18.06%。",
-    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
-    "RSI(14) 為 39.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -8.36%。",
+    "本日成交量為前 20 日均量的 0.72 倍，量能較平淡。",
+    "RSI(14) 為 42.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1159,34 +1159,43 @@
       "ma5": 526.6,
       "ma20": 530.1,
       "ma60": 619.4833
+    },
+    {
+      "date": "2026-12-14",
+      "close": 504.0,
+      "volume": 16915736,
+      "rsi": 42.02,
+      "ma5": 519.0,
+      "ma20": 527.8,
+      "ma60": 618.0167
     }
   ],
   "news": [
     {
-      "title": "封測族群漲跌互見！日月光大漲3%領漲「指標三雄」、欣銓跌逾3% 多檔晶圓測試股走弱 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5LTRwZFNpbDJyQkJBaDdOQ2p0U0ZkazlMQ3V1TDg3QnlJS0NabHgyemI0LW5WcXpTY3pfRXFrVEtFRWdaNzB3VDZidw?oc=5",
-      "date": "2026-12-14T11:40:00+08:00"
+      "title": "日月光投控ADR週一收30.02美元，大跌3.78%，折合台幣每股約495.93元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUVJdGp4RklKR1FFcFNCNmxTVTZBa2x4SjlDdnpGYjZfdzZ0R1lUekdYazFrNERiWUZjaWxMZndwN2g2RkwxZE9CRmd4czF2RmJ3V2lpRlJVRkxPQU00WVJ4aTA2YWtTeGNoM000T05hRHhOeDQ2YVRVZjBXTlZhMUpfOEN1Z253?oc=5",
+      "date": "2026-12-15T08:15:00+08:00"
     },
     {
-      "title": "焦點股》日月光投控：大漲超過6％ 力拚重返年線之上 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CM1plWHBVZDgxQ1A3dVBva29XOVRmYk1XZTMyalRDTjVjLUZ0RFQwbjViT2F5VTRnR3NrVGhxemhzTXZ1QUo3NjdXbGVrM3dWTldBS0E2bVRNTnJLQkxJ0gFkQVVfeXFMTllHVUp3WFo4WThtSEhmaTdvTC1FOF8yQjJiRG1aUUZVOHpSNVV1YXlJXzVJMmtwNHhfUm5mRE9wYVA2ZzRNUGU3Q2dxbVhBMDhtSGU5c1BzZHZ1NzlPdWt2dnJhQg?oc=5",
-      "date": "2026-12-14T10:58:10+08:00"
+      "title": "【即時新聞】日月光投控擴大高雄先進封裝布局，租南科1.7萬坪土地月營收創歷史新高！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDFoSUdseUhoZWcwb2FGWERNZEhGS2ctTS1MQmJyOGFKbHRYdEV0bHY2X3E3bmNjYnZidVN0alU2LXcwR081MDBZbmFBRk9Vb1ZNNG5VZnBqYTVLZ2dxY29BNmYwS3lXanVqeVV2Q1NGSEFyTExhQld0QnRGOTVJRm5GZk9BSWZQd0lmWHlXTDk?oc=5",
+      "date": "2026-12-15T06:13:14+08:00"
     },
     {
-      "title": "日月光投控ADR上週五收31.20美元，下跌0.06%，折合台幣每股約516.29元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV05pYlp1WHpNZkJjd3UwMURrb1MtTWFqR3ZOcWNCZ0pETnVZbG9sTGpVc2NfU0pmcXQ5QjNLcVdVYldLRFU1SG5PVzhsTGRiZHM0SzZ5VlRTbS10Yl9BdTh2eHNYa3BWOU5WYXdqeUp1MHNRTGs4MGx4elRZektiNENudlNfN0FS?oc=5",
-      "date": "2026-12-14T08:15:00+08:00"
+      "title": "產能塞爆到後年！「這2檔」大啖輝達、博通商機 目標價衝900元 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mS1VMTERoelBlX0xfRXAzc1d4NmFYYjV0eXdPX19mMDBWcUlDdG5SY3gtd3VndzNRcWpjNTZLOEY2OUs0MTI3WHFiVQ?oc=5",
+      "date": "2026-12-15T02:34:53+08:00"
     },
     {
-      "title": "ASIC、CPU、1.6T光通動能噴發！法人點讚「半導體6檔」EPS、目標價曝光台積電、聯電、日月光都中了 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kRklUUmpZUWI4VFpyNnQ5UHJzQUVXbXhiQ0J2eEpUNWFHZVhtdjdGd2drSG9wdjJlWlNZNEcyemtITWc3ci1tOHZfUQ?oc=5",
-      "date": "2026-12-14T07:40:00+08:00"
+      "title": "日月光擴大高雄布局 租下南科近1.7萬坪土地20年 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubUxTb3NmeFFXTVZHQWM1WHNiczdHWHJuV3FkLVlSNnc5cTJwNTd5d2VFTmt6Y3k0b1hFY0swazhMQTZMMl80LWVKNWZ1UERtUW1qcXJXTlRwUdIBX0FVX3lxTE5FVlM4VG5IdlJIblFTWFZxTmxLVW1fdUZiMHRKWWhuQ1ZKYklId1JsX0dBWDI3SE5HMTVLdkdDUVBJd1E4bDVsenhIVVdmX0dDcnJESWdDdHNfOTF4MUdr?oc=5",
+      "date": "2026-12-14T23:43:26+08:00"
     },
     {
-      "title": "AI夯日月光、京元電子權證靚- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aQWlhcDBfOW44eVJ3eGpESUhpR2RJSXh1bnpTbUUtWDNBSU5SOVIzdk4tUXk0VkVnLVBrS09XM1RDd1pzelVNTjFnaHNpNjYtd2lKZlFuRHdfUHBUZUVn?oc=5",
-      "date": "2026-12-14T03:00:00+08:00"
+      "title": "3711 日月光投控- 12/14主動式ETF籌碼日報（金流版） - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ualRqQmJFUWhMbkE4YlQ3X05feGJta2NUcGlQQlU3UHYxRnBlRy1RR3A4dzBBb2M5M1QyekxhV21GSm1FODJGYkFoLW5xeU05MjNyb1d3c0g?oc=5",
+      "date": "2026-12-14T19:33:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-14T11:51:01.554205+08:00"
+  "updatedAt": "2026-12-15T09:24:29.747663+08:00"
 }
