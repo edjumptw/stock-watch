@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-14",
-  "dateTaipei": "2026-12-14T00:00:00+08:00",
-  "close": 940.0,
-  "change": -15.0,
-  "changePct": -1.5707,
-  "volume": 12409285,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 919.0,
+  "change": -21.0,
+  "changePct": -2.234,
+  "volume": 14955138,
   "bias": "偏弱",
-  "performance20": -16.07,
-  "volumeRatio": 0.65,
+  "performance20": -12.89,
+  "volumeRatio": 0.8,
   "recommendation": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1070.75,
+        "price": 1063.95,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6509
+    "volumeRatio": 0.7996
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -16.07%。",
-    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
-    "RSI(14) 為 34.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -12.89%。",
+    "本日成交量為前 20 日均量的 0.80 倍，量能較平淡。",
+    "RSI(14) 為 33.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,9 +1168,28 @@
       "ma5": 1011.0,
       "ma20": 1070.75,
       "ma60": 1426.75
+    },
+    {
+      "date": "2026-12-15",
+      "close": 919.0,
+      "volume": 14955138,
+      "rsi": 33.24,
+      "ma5": 979.8,
+      "ma20": 1063.95,
+      "ma60": 1413.5667
     }
   ],
   "news": [
+    {
+      "title": "股災求生／台股力守36,000點！蔡明翰透露35,000點已加碼3檔股 下次出手等這點位 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sMVpYejRXdHBKLUVVR0RBa0ZXeUZuc2R6dGlBbHpoRXpNai1wazA2alZEbnJ1akJIeUd0Yl9hSW9PSzJJc0NRNDY0dWhLTVBvTjlqbXlsODNWSmFPNVdILXY1TERXdw?oc=5",
+      "date": "2026-12-15T14:59:00+08:00"
+    },
+    {
+      "title": "輝達推模組化貨櫃資料中心 部署時間砍至14天助攻台廠供應鏈 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOREhPUnVzOWNmTGNTZXpMcnB0LWp6SUVNNDhHYnJrUng3NzV4ZXhGMTQ4Zk1FNW92WTFuSUJ5N3lKdDZnU043djM1c1dRSXhaX3g3SWtNc3pHdDE4YlYzMXpJcExQOUItSDJVLVprTmFpT2RXS2o4TzIzNjd0RkdfajkzVVZKNE51Tl9SNlJGQ29TVU1LUmtxb0pmMUxqbW9BVTl0dWFEMjkxV2RWQnRHMlBHMmtSNnowWXpVUFZ3cmpiSlBDNGR3aTcwb2ZPYXJqOGJha0g3ZHNpWTFFdl9ZUTNFX19QckVDQmpsNmtyd3VqRFdnU1pPZGdqbVBGTHRJME5qTkZTSGhHQURoUDRBNDZZd3JjaDltTHlFMDRXYzBxbnphWVR4Ql9sRF9Wekl5LWo5Vk5UbjhTMTI4cTduaEhNM2RjVFg5NGZFNllOLW9LOU55Zi14ekxzWEEyY0dCMGhpVjMzMjVkeExVWXNqeVl5WFpIZVBManZVaXdOOVNMQmZtdnZPUnV5V0pRbzUtU211cWxiWnVMUEJmZTNybnZn?oc=5",
+      "date": "2026-12-15T14:36:19+08:00"
+    },
     {
       "title": "台達電從2115元跌到900元！AI電源股估值大洗牌 抄底族再遇考驗 - 聚財網",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGSTFSQjhvaHJrQ1pOUk9wM3FEODFQSXpOWWk0RUh6YlVVY0VJdDBWbm5Tdk95MFRSTHdCWDJhS0dJdThTVHhWNldqMzA?oc=5",
@@ -1185,17 +1204,7 @@
       "title": "2308 台達電- 《台達電》12/14 誰在倒貨？【富邦】賣超1,521 張居冠 - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mNkN2VG1IS3BYU0NfMHZla0ZGWHBtM3pQWlBzS010cEhERlBVMnNLRFdidXlqU3VmME55MVZOdUl2bTIySVZ6UFBCWEppaHZUZUFzVENMdEI?oc=5",
       "date": "2026-12-15T03:45:55+08:00"
-    },
-    {
-      "title": "台達電鎖定次世代IA 攜手施耐德電機簽合作協議 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOR3FjOVJmRFZNWFdZWDNucW1XTUpfOHhjWWtwdUk4Q1kzZjNVSXF2YlFRbUZlVjF6QnVTcDBHZnNZS1R0anpockZBY0twVTMwZUJJNUpqbXhQUUEydXhN0gFkQVVfeXFMTnEzcXFHRVFwTS1qb2VIVHZURnVsWDlSYy01YWYtVk15SnZZWWw0ZXF3MFNRYnZMdmV5S3FKMllZamp6QmZ4dWsxX3F6ZEpKMHQ5Z1AzaG9vcklyUzB6U05keHFrNw?oc=5",
-      "date": "2026-12-14T21:21:26+08:00"
-    },
-    {
-      "title": "2330 台積電 - 台達電後幾周將回測800 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1OE4yUkt6VWN6d19EdUVHMmZQMnU0Ylktd0EwcWRRWVBCRGIzakh3ZzJXYWUtYWVxeF9keENlUV9pMGJ5ekVPUnYxcW12UkNtQ2I1bWVqLTQ?oc=5",
-      "date": "2026-12-14T19:38:55+08:00"
     }
   ],
-  "updatedAt": "2026-12-15T11:39:46.014463+08:00"
+  "updatedAt": "2026-12-15T15:05:35.698770+08:00"
 }

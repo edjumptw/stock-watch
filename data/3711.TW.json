@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-14",
-  "dateTaipei": "2026-12-14T00:00:00+08:00",
-  "close": 504.0,
-  "change": 14.0,
-  "changePct": 2.8571,
-  "volume": 16915736,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 482.5,
+  "change": -21.5,
+  "changePct": -4.2659,
+  "volume": 15338453,
   "bias": "偏弱",
-  "performance20": -8.36,
-  "volumeRatio": 0.72,
+  "performance20": -7.21,
+  "volumeRatio": 0.66,
   "recommendation": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 527.8,
+        "price": 525.925,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.725
+    "volumeRatio": 0.6625
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -8.36%。",
-    "本日成交量為前 20 日均量的 0.72 倍，量能較平淡。",
-    "RSI(14) 為 42.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.21%。",
+    "本日成交量為前 20 日均量的 0.66 倍，量能較平淡。",
+    "RSI(14) 為 39.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,13 +1168,22 @@
       "ma5": 519.0,
       "ma20": 527.8,
       "ma60": 618.0167
+    },
+    {
+      "date": "2026-12-15",
+      "close": 482.5,
+      "volume": 15338453,
+      "rsi": 39.24,
+      "ma5": 507.9,
+      "ma20": 525.925,
+      "ma60": 615.975
     }
   ],
   "news": [
     {
       "title": "日月光投控擴產腳步不停 再租南科高雄園區土地 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzRuQl9rRndpSFBnRkNqZ3g5a2tOTXhXR0YyMlJMZndKcDZzV0QxWXZUdGowZzVGYm5tekxnQUlabEZyZzI3RTd6dnpvOGwzSU9Xd25yQU02SFBRalF2XzRWSTM5NTlQR0ZfSXd2Y2NzbXBLUFFvaVNGT0dJbnNBaXMtSWFNN053T2w0Y2ZxZk5ZZw?oc=5",
-      "date": "2026-12-15T10:20:34+08:00"
+      "date": "2026-12-15T10:22:02+08:00"
     },
     {
       "title": "日月光投控ADR週一收30.02美元，大跌3.78%，折合台幣每股約495.93元 - 富聯網",
@@ -1187,15 +1196,15 @@
       "date": "2026-12-15T06:13:14+08:00"
     },
     {
-      "title": "產能塞爆到後年！「這2檔」大啖輝達、博通商機 目標價衝900元 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mS1VMTERoelBlX0xfRXAzc1d4NmFYYjV0eXdPX19mMDBWcUlDdG5SY3gtd3VndzNRcWpjNTZLOEY2OUs0MTI3WHFiVQ?oc=5",
-      "date": "2026-12-15T02:34:53+08:00"
-    },
-    {
       "title": "日月光擴大高雄布局 租下南科近1.7萬坪土地20年 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBubUxTb3NmeFFXTVZHQWM1WHNiczdHWHJuV3FkLVlSNnc5cTJwNTd5d2VFTmt6Y3k0b1hFY0swazhMQTZMMl80LWVKNWZ1UERtUW1qcXJXTlRwUdIBX0FVX3lxTE5FVlM4VG5IdlJIblFTWFZxTmxLVW1fdUZiMHRKWWhuQ1ZKYklId1JsX0dBWDI3SE5HMTVLdkdDUVBJd1E4bDVsenhIVVdmX0dDcnJESWdDdHNfOTF4MUdr?oc=5",
       "date": "2026-12-14T23:43:26+08:00"
+    },
+    {
+      "title": "3711 日月光投控- 12/14主動式ETF籌碼日報（金流版） - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ualRqQmJFUWhMbkE4YlQ3X05feGJta2NUcGlQQlU3UHYxRnBlRy1RR3A4dzBBb2M5M1QyekxhV21GSm1FODJGYkFoLW5xeU05MjNyb1d3c0g?oc=5",
+      "date": "2026-12-14T19:33:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-15T10:34:34.351357+08:00"
+  "updatedAt": "2026-12-15T15:05:37.426868+08:00"
 }
