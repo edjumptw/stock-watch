@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:04:55.700030+08:00",
+  "updatedAt": "2026-12-16T00:53:32.957241+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3577,9 +3577,9 @@
       ],
       "news": [
         {
-          "title": "【即時新聞】台積電股價驚險死守2000元大關，11月營收年增63.5％創歷年同期新高 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iVkhaYnRjRW93TFJsQU82cjNQV3phZnlsMXVCb29QbkVkdmFYcENya3FDeG5NSEttSVU4d1NOWkJVcXRCT0ZLWVpEMGp5V0ctZ01oN1JLT2w0aEhVVHB4UGdCOGpwdDA?oc=5",
-          "date": "2026-12-15T23:07:29+08:00"
+          "title": "台積電效應加軌道經濟！楠梓都會公園特區賺城市升級紅利| 綜合 | 要聞 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmT0hrQ1d3R1ZOZTUxVFktS25IbktzTDFkLUZHaXplWERFenRLMGxzdE1fUlNOQzZ2cTJQN1Z6Z1ZFOUJzR25BT29wcHdGN0hy?oc=5",
+          "date": "2026-12-16T00:00:00+08:00"
         },
         {
           "title": "快訊／甲骨文領軍科技股回彈！費半強漲2％、台積電ADR翻紅 台指期夜盤站上36000大關 - Yahoo股市",
@@ -3602,7 +3602,7 @@
           "date": "2026-12-15T22:33:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-16T00:04:46.685972+08:00"
+      "updatedAt": "2026-12-16T00:53:23.453787+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7707,6 +7707,11 @@
       ],
       "news": [
         {
+          "title": "SWI Compute 選定 GIGABYTE 為旗下採用NVIDIA 加速技術的歐洲AI 雲端平台的主要OEM 合作夥伴 - Yahoo 財經",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWml0Yk5wdWtXRXBhd280Y1JYejd0dWZVRmlESE9HN2Rhb3A1eWFYYVdlbmJMRjNGSzU5UE1QX1RXckJnSWFyQ3VNdTJ2UTY5M0FoazYwb2xpYmtjaUxLTHlrcGdjZHV3RXc0a0U0S2FDcmwwZGJYM0c4Q0UtZ3pDWEp0UDRObTdybjdoX0ZrWG5ZNGxjX3Y1NnQ1blZBRkotejF0T1dkcnhXb2NUWHBVYlVzNHRVcHZPSll5R18teXRjWEFTdnRJdnp4RHkzTGM?oc=5",
+          "date": "2026-12-16T00:43:00+08:00"
+        },
+        {
           "title": "美股開市｜PPI升幅放緩 Nvidia批准亞馬遜遲找數 Tesla歐洲傳喜訊 - 星島頭條",
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPdTVSNHpQOGs4TzgtSHB2aV9QaUtLNFEtTnZVYkpMajdZYldzcnlobjJHbjlfRmF2ZF9xNFgxeW5KQ1cwaDFxTHJQOEFRajBRbm1VM01jTHNVYnZyTTM0Ql82ODI5T0JZMUNnN0s2REpOSm5SUDEwYWZHRzhpQThtZkF3ZGhfbTl2OE5VcFpvWEZBNmllWmhIemQwdmJfaXpPeXlvdWdCYjM2OGZWYzg2YlJha2tfRk9jTGE1MENVY1V5dVZLVGdSOWVDUFFPTTJqcWF1WXNxX0l4djBSWHlxa1MyS1M0T2RKd1JSTl9UXzhxZzJMRGxRVjhOZGpJdm5qdjhhSWVwcTdTZ1ZZZWViWFdoNkptU1ZtaWpLdUZJUjY4b2xMUmVYY21EekxDWXFFVHBKd1dSejF3cjVUWFMySEVHQXd5UzN0Mnh6eXMwejNVSzBKRERRSHdIU2JMcnVTX3RSYUNQMkc1YUtIWVE?oc=5",
           "date": "2026-12-15T22:44:14+08:00"
@@ -7725,14 +7730,9 @@
           "title": "我12月最想買的AI股是這家極便宜的基建供應商而且不是美光或Nvidia - Yahoo 財經",
           "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPRXBqUi1JYXg5YmdvdnNRSnZlby1lcEMwelU1dGlGeS03WGtwU3ZfZEk3b1BNQjJ1eXVWZi1qRF9Wa05WeTJabEIzaXRISUVLWUUtSDIzVzJlVDJFSURMYUR3Q0FtRFYzTDZXSlRHR01Zd3E1Sl9QRkY5VW1JZnJ2NlJwU2lxTVN2Qm9SNFhnSVJaSWFKWjNNWmxpX3dNWGhlMFgtVDlwWTJRc1QyMnNiTkxKcFN5ekVSVDBBSE5pNmpZS2g0RGxOMmRra2hxUk1SbmRydTE0X3pJMnRFU2FhNnJMbUtPMzliU1l4c0J5akhwYUJLUVpVYWhWakw2aWVhWjRsSVprMy1BSzVfNzl5RkVHR1phQVFQTDB6dEg2U29tYXplUFZZRlhBaGwyM2dycWZaNnN0QzNzZG9SMEFONmdjeU5zdnhMVnBsYV9xOHVqOFFqTzdrRi04b2J2empNU3BQbDU2M2M3bnhJdDAwMTkyRzhVNFpMMmZYT2dwMmpPdTFuUU5aRnlTYzVVMEVRWDM2TC0yWnVVRFNqLWlkRjdEaw?oc=5",
           "date": "2026-12-15T21:35:00+08:00"
-        },
-        {
-          "title": "彭博揭阿里高管持股企業 與Nvidia晶片走私案相關企業有往來 - 世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CV0RyWUxvZnBUMUhObGFTWDU5dlNqeG0xUXZCUUthN0EtNUVEM0hFMS0yeWQxeW5yQmJfYVNzdVNfU0hSR0xGLWlLd2dYbzFYZXpUYWRCd284VHNwNDl6UXJR0gFnQVVfeXFMTkRaaW9BdS0tODdRSV9PRVlmMTlLSEFmQ0JtMlc0QUtleDNXSUdKN2lnRlVUVFJUbktNeXkxcHc0dEdodWJSR3JBNng1ZHJ6WjR5dFQzbE5DNEQ2c2I4ZmczSFpxa21pMA?oc=5",
-          "date": "2026-12-15T19:10:14+08:00"
         }
       ],
-      "updatedAt": "2026-12-15T23:44:45.022045+08:00"
+      "updatedAt": "2026-12-16T00:53:25.562537+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9435,6 +9435,11 @@
       ],
       "news": [
         {
+          "title": "Michael Burry撑港股 「血流成河時買入」 重倉京東 視小米為中國版蘋果+Tesla|香港經濟日報 - 香港經濟日報HKET",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTnFOaFVfQ0NCYWtkaWVQaHFJdERidHRVOUpqQUFnUWg0ZXgxMWZ1dExldTdqUF9HSm1wd0FuNkRUYU42SjUyVlVNQmgyTW5mamZMOEJkVEQ0S2Z2ZDF0TDFmSXZ4ZWUxNzJBckNNN1hYcFMtRTFqcnFPbUdDT1VkeHJoOWgtb0I3dFptV1M1YjYxNFVPc0xkb1FTTElPYkdjWi1DLVF3STZyQm0xQUFBYlZINnpoWlBMTlZTcmRpREVCR0dyamY2cG5teUNrTTVFM2lqQ2dFdF9xQUt0MFRpZnIxTjZVMndVeDE0bUhyZmE3ZW44VHVrRGFWd3pNeTVDdnZzUUZtMA?oc=5",
+          "date": "2026-12-16T00:30:00+08:00"
+        },
+        {
           "title": "美股異動｜特斯拉升超4%，FSD在歐洲迎來關鍵監管突破 - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BT0VHcXJJRHZDekgtWEFFdHR1T3VsNF8xSjl2emhfZG1jTnhmdjZCOTZ6Y1RaSGdKc2NYU2hsR2ljMk5Cc2I2cVktNjFMTHc3MVZ4SDNzem01YjdFRXhFN1V2S3lsRlp4QXc?oc=5",
           "date": "2026-12-15T22:49:29+08:00"
@@ -9453,14 +9458,9 @@
           "title": "美股開市｜PPI升幅放緩 Nvidia批准亞馬遜遲找數 Tesla歐洲傳喜訊 - 星島頭條",
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPdTVSNHpQOGs4TzgtSHB2aV9QaUtLNFEtTnZVYkpMajdZYldzcnlobjJHbjlfRmF2ZF9xNFgxeW5KQ1cwaDFxTHJQOEFRajBRbm1VM01jTHNVYnZyTTM0Ql82ODI5T0JZMUNnN0s2REpOSm5SUDEwYWZHRzhpQThtZkF3ZGhfbTl2OE5VcFpvWEZBNmllWmhIemQwdmJfaXpPeXlvdWdCYjM2OGZWYzg2YlJha2tfRk9jTGE1MENVY1V5dVZLVGdSOWVDUFFPTTJqcWF1WXNxX0l4djBSWHlxa1MyS1M0T2RKd1JSTl9UXzhxZzJMRGxRVjhOZGpJdm5qdjhhSWVwcTdTZ1ZZZWViWFdoNkptU1ZtaWpLdUZJUjY4b2xMUmVYY21EekxDWXFFVHBKd1dSejF3cjVUWFMySEVHQXd5UzN0Mnh6eXMwejNVSzBKRERRSHdIU2JMcnVTX3RSYUNQMkc1YUtIWVE?oc=5",
           "date": "2026-12-15T22:44:14+08:00"
-        },
-        {
-          "title": "實德環球(00487)附屬出售1.3萬股Tesla股份 作者 智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WRV81MWZSOEM4QWNmczMyX3dsMXZmVVBQZHZWYXM2cTlIbzVTZzlFU0p0SGlNTkd4enc3NElUUDZKR1VseXJ4UGo5Skw2ZG1Jd2FwcnhYdGhuVVI0eEQ3cS1wMFRKLTZPQVBPVGxvSWM?oc=5",
-          "date": "2026-12-15T21:18:06+08:00"
         }
       ],
-      "updatedAt": "2026-12-15T23:44:48.810634+08:00"
+      "updatedAt": "2026-12-16T00:53:28.272652+08:00"
     }
   ]
 }
