@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-15T00:00:00+08:00",
-  "close": 330.0,
-  "change": 6.0,
-  "changePct": 1.8519,
-  "volume": 33202469,
+  "date": "2026-12-14",
+  "dateTaipei": "2026-12-14T00:00:00+08:00",
+  "close": 324.0,
+  "change": -7.0,
+  "changePct": -2.1148,
+  "volume": 22463540,
   "bias": "偏弱",
-  "performance20": -8.59,
-  "volumeRatio": 0.8,
+  "performance20": -13.37,
+  "volumeRatio": 0.53,
   "recommendation": {
-    "date": "2026-12-15",
+    "date": "2026-12-14",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 347.925,
+        "price": 349.475,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8003
+    "volumeRatio": 0.53
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -8.59%。",
-    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
-    "RSI(14) 為 39.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -13.37%。",
+    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
+    "RSI(14) 為 37.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,15 +1168,6 @@
       "ma5": 347.3,
       "ma20": 349.475,
       "ma60": 468.225
-    },
-    {
-      "date": "2026-12-15",
-      "close": 330.0,
-      "volume": 33202469,
-      "rsi": 39.46,
-      "ma5": 341.7,
-      "ma20": 347.925,
-      "ma60": 464.7917
     }
   ],
   "news": [
@@ -1184,6 +1175,11 @@
       "title": "11月營收續創新高！「被動元件廠」今日逆風走揚漲1.85% 三大法人斥資近7億元敲進2141張 - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZNmpUc19LQW4yTjV2c3gtX0NXcFl6LUkwMEF6dDFZaFIxejFXV054ejR2ZEZKUVhjZlZmSmlrMGtCN1plbFVaOGhvUQ?oc=5",
       "date": "2026-12-15T21:00:00+08:00"
+    },
+    {
+      "title": "利空淬煉底部、AI概念股探底、資安軍工撐盤、國巨、立端、佳能⊕ | 陳學進的貼文 - 鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xZW5MV0J3SFhoMmlGWXNmX0EtdG8xRjFsTV80YllBRzJFUXp1MjRkN3FUMHpQWVdtRVZ6YkZLUks3NTJidUo3NQ?oc=5",
+      "date": "2026-12-15T17:07:02+08:00"
     },
     {
       "title": "楠梓園區9大企業聯合徵才！日月光、國巨等大廠釋出291職缺 - 蕃新聞",
@@ -1199,12 +1195,7 @@
       "title": "TWA00 加權指數- 台股重挫逾900點！國巨營收連9個月創新高，能否走出獨立行情- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYZzZ0X0ZkbmVrUWIwaEpfTnRnUzNpWjZnUTFRUzNtb0ZmRE80dmhERVNhbVZZUUxGM1NiUTJidHNkTnktWUtGMUhuQlZTRnVrWmozN1ZEME0?oc=5",
       "date": "2026-12-15T14:16:59+08:00"
-    },
-    {
-      "title": "【13:24 即時新聞】國巨*(2327)逆勢走強，高階被動元件需求成盤中焦點 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGFfMWJmZ0pBRHBMV215bUlneFlMVjFLSWFoa1ZiYlhHMnJPZ3hHdl8xOFdLalkzWi1QME85T01SLTFvZXRIYXU1b0NCY1RfTXBiNllBMVNfWldXVVpxbVVXajRZMUd0elFXUnZna0F2U1JFVFBYOUdodF9yekpCc25pNzJjQzZkY0xNaHJ3?oc=5",
-      "date": "2026-12-15T13:24:48+08:00"
     }
   ],
-  "updatedAt": "2026-12-15T23:44:39.621773+08:00"
+  "updatedAt": "2026-12-16T00:04:45.218775+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-15T00:00:00+08:00",
-  "close": 2000.0,
-  "change": -50.0,
-  "changePct": -2.439,
-  "volume": 35017869,
+  "date": "2026-12-14",
+  "dateTaipei": "2026-12-14T00:00:00+08:00",
+  "close": 2050.0,
+  "change": 40.0,
+  "changePct": 1.99,
+  "volume": 26770209,
   "bias": "偏弱",
-  "performance20": -7.83,
-  "volumeRatio": 0.87,
+  "performance20": -7.45,
+  "volumeRatio": 0.65,
   "recommendation": {
-    "date": "2026-12-15",
+    "date": "2026-12-14",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 2150.75,
+        "price": 2159.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8677
+    "volumeRatio": 0.6492
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.83%。",
-    "本日成交量為前 20 日均量的 0.87 倍，量能接近平常。",
-    "RSI(14) 為 35.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.45%。",
+    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
+    "RSI(14) 為 38.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,18 +1168,14 @@
       "ma5": 2084.0,
       "ma20": 2159.25,
       "ma60": 2328.5
-    },
-    {
-      "date": "2026-12-15",
-      "close": 2000.0,
-      "volume": 35017869,
-      "rsi": 35.58,
-      "ma5": 2058.0,
-      "ma20": 2150.75,
-      "ma60": 2322.1667
     }
   ],
   "news": [
+    {
+      "title": "【即時新聞】台積電股價驚險死守2000元大關，11月營收年增63.5％創歷年同期新高 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iVkhaYnRjRW93TFJsQU82cjNQV3phZnlsMXVCb29QbkVkdmFYcENya3FDeG5NSEttSVU4d1NOWkJVcXRCT0ZLWVpEMGp5V0ctZ01oN1JLT2w0aEhVVHB4UGdCOGpwdDA?oc=5",
+      "date": "2026-12-15T23:07:29+08:00"
+    },
     {
       "title": "快訊／甲骨文領軍科技股回彈！費半強漲2％、台積電ADR翻紅 台指期夜盤站上36000大關 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOaEJORUE0azlPNDNFX1luODg1Tk1JMXZ0N1E1LTNQQUNNTHZKOU9pb1FlR2ZNOGhSYnJTLUNROS1YbHpOUmZ2MmxWYmpPWFMwbUdTTGw2Z1gzS1d1cURDS3V2T2pwOFNVQmZsWkFvcDk4ZnA2emVXMlhhNFVrQmpWSVR6N2NYWW9kSlpBQjdsbXd2bW94VWRZTnFXZm5FNms3UjFyVGF0S3lsTkZsLWUzaVVCMFI0b1R5cXhFbzZSSG9BN2h4SXBFaFZ4djBqMHVvSXpBZ3pmSnJtVk91VW5sWU9IVUNRcXR6clA2X1hyLUxsUnRVVWJ6bVF0R2hVMkdSYkEtVlNSazRJNWxSZ2JvMnllai05QU1Edll1Vl9UM0tWd0VCeDhEQV9SaEdlUXNWMHhuNTZjRVJDT2FrYW43MkQybWZzWEo4YUNXQ2RNajNYTXRLNElsa1N1c3pxUmlpWkdpTl8zWm45dEdQZTF2NUUxWVYybWd5OWc2UC1KT2lSZ3o1S21BdG9UWjI3Nm1tOGJzM0loSXNuelVBVUJpaU5nVVhkWHBJQ24tUFFGYjl0RWRfTXNTUW9RZE9pdHFrM3pqc0Rhcm4wamRhcWJsM3VyRG0?oc=5",
@@ -1199,12 +1195,7 @@
       "title": "遭控美國廠涉性別歧視集體訴訟 台積電：不評論 - 鏡週刊Mirror Media",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kTFpDZ0EzbnFrSWFDOE90cVI3RXd4bi1INHhfVDhIcnZ6bVlETXlvTVpZcG8tQ1I2OXc3RmxKRUpiS3lHOW5LOWE4MlhMQmx0MEFtWDc2WVI0aVQtT2hkZWlCTnFtdw?oc=5",
       "date": "2026-12-15T22:33:00+08:00"
-    },
-    {
-      "title": "台積電美國廠爆性別歧視！主管遭控開會秀比基尼照 官方回應了 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yRXFOXzdhb3lvUm8wazQ5YWszbEM0aFRHaHdNNlFMMHlNTXR6SE9RNExXMUNib2toZndYVnhCQjZRaEtZdGR0OXJ6eDNiNnhIbmc?oc=5",
-      "date": "2026-12-15T22:13:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-15T23:44:41.989860+08:00"
+  "updatedAt": "2026-12-16T00:04:46.685972+08:00"
 }
