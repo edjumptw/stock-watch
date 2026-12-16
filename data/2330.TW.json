@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-15T00:00:00+08:00",
-  "close": 2000.0,
-  "change": -50.0,
-  "changePct": -2.439,
-  "volume": 32329637,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-16T00:00:00+08:00",
+  "close": 2020.0,
+  "change": 20.0,
+  "changePct": 1.0,
+  "volume": 39453681,
   "bias": "偏弱",
-  "performance20": -7.83,
-  "volumeRatio": 0.8,
+  "performance20": -7.13,
+  "volumeRatio": 1.01,
   "recommendation": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 2150.75,
+        "price": 2143.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8011
+    "volumeRatio": 1.0056
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.83%。",
-    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
-    "RSI(14) 為 35.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.13%。",
+    "本日成交量為前 20 日均量的 1.01 倍，量能接近平常。",
+    "RSI(14) 為 37.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 2058.0,
       "ma20": 2150.75,
       "ma60": 2322.1667
+    },
+    {
+      "date": "2026-12-16",
+      "close": 2020.0,
+      "volume": 39453681,
+      "rsi": 37.54,
+      "ma5": 2038.0,
+      "ma20": 2143.0,
+      "ma60": 2315.4167
     }
   ],
   "news": [
     {
-      "title": "尾盤國安基金再砸「百億元」大單？台積電站穩2000元 分析師解答 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQQ3k0R1RLTmVFR2Z6Rkw4N3R5TlBwRzFkZnpFT1VmelNIZWxaR1luOEx2WEFZSFBlbkNlMEFhVXppdFZqVEk2dnlkaU5fMm1iSDhFRkl2dXZjNVJ6ZFBNWDB6Rk9hdmN4RUdrOEZ5amZwSng4WTZYV3Z1RWFoRlZscG5nX1RnQ0F5THBKZXg3SXJKajJySVUwV2MwXzFMaEQtU2JZUDhuSU1BNFR0dnF2OUNKTG52V3JFT1dZVjNLR1dYWkt5dGVEQ1BSWHNONUV4eDBSd0tIaHpvdmNpemQyc2UwM1JRaU96d1lyUHU0dUpEcVFITmlJRXA3SVhMNVZCTGRtUmVkdktucTJyNld3N1pXZ0FfOFhvSm5jYkpLZER0a1pRQWt4NFg2UDVQMXpzWldzbmtqUHdRRDM0SE1BbllKamRoZl83cXE0U0V4dF9FRDlkZ2lwT0pCeDBQVlJkZU5YOUhpRkEzelJrTDIzUGhHaFVWZmdxeFAxdUc5cWtJWnZGX0dTdnUtQWZHS2pQdHlRZnFYOFNKZmhJZTQzQXZrMndBdw?oc=5",
-      "date": "2026-12-16T13:55:35+08:00"
+      "title": "高盛：台積電技術護城河穩固，維持買入評級 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mSks4RUc2elZ0ZjdDWXgzeElDel9tZ0J4UDhzLUJJZFF2REhBVmRDUlg5c0plZDdVNm1LVUtKazF3d1d2N25TWW5iYUZBYThzY0p6M3dETzVzTzRZUTkwYUNrVHhrRnpxanc?oc=5",
+      "date": "2026-12-16T17:24:12+08:00"
     },
     {
-      "title": "目標價調高至3500元、樂觀情況上看5000元！高盛持續喊買台積電 理由曝光 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQRDZoanpzVzNaX1pkaE5ET1ZaM1JtS2psdkkwWGlDeVBiRFUxcnhjdGgtUnItbXkweWQ5WGN1bVk5bm9sZTdVdVpvODY0cHk3V3pWbXJUd2lRTm50VzRsSVcxVGNNUkNGR1RDTWdwcjlLanEwWHhjU25iS21mQ3BBZm5jVFQyYmxNalRnWEJIVEo0Q2NlYndIZnd4YTZEeTlwLW8xTV84aG9yMy15Z2RVMEJOV1Jfb3ZUZDNoMm1NTGNuVG1nSE8zTURCeGYwc1lBZXlHRDgwMGduamEzMHNSVlg1LXpCcktVTnRLcEoxMTJpc0Z0Zm5xY21FdU9USWFNZWRLaG1CUm5uU1M1M1RhLTVhcklVcVd4U3UybDlreUZwbnA1UVFkTW9fVng1aGI3TmpnOEE5b29nR1BCSURDMFJBdXRrMVZWblpJTnlQaDI3UFJ2SDFEM2dMdkZFQzRFdGgwWWl6U0FQV3lTNUFfSjlFZkZ6TW9WSVg2UlVqQ3lrQzUxd2J6Vy1OcXQwOTlxcVlnWnctcms3Um1VN2U5dVQ1R3NMMFNQZTFxZEF3?oc=5",
-      "date": "2026-12-16T13:48:45+08:00"
+      "title": "美股異動｜台積電盤前升逾2% 估值有吸引力 高盛上調目標價 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4td3lGQ1QtWlRKb3cxZmdKMGlEb2RCcjBTSWpXSzlKbi1TMWZURmhiR0N4aDJ0VHg1NzNhVHU4MGpkU1FQc2Y2X3VyUWpBV1NodkJ6S0NySG5jeVY1bDdLdE1ibkR5cmdLM2c?oc=5",
+      "date": "2026-12-16T17:10:47+08:00"
     },
     {
-      "title": "台股大洗三溫暖！台積電重返2000元救全場 五大電子權值股全數收紅 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOZ19wRGQzTzlqcmRCZHZsVWZ2YmlObzhRME9oVU1PUHAwendDY1RuWWFuUU1CRVUwUThPSnRFZ2pzMVRkMnhCNkxuQVVfcTQ0WElCd1pIYXAxQlVJcjJ2aW04Ry1CWHlWQWNHRFBKSDhuSWhIUURYLTFVbDdlSGVlWVA2U0RPT2NOc3JkbC0xcDFfd244UjhhUHQwaGxhbmoxNVhvOHdBR3VzdXI3V2dMTVZwMHB2MmFJdHJpMzg1RmF5WjJBU1BPS0l2dGdJcHFDVGQ0ckVDdTd4akZ4aDFKZVlEWjdxQ1FPX0piUmNkaHhfa1FUdmZyaUVvY1pOY1ViUDZyVzhZdDlZdG5EVkFuV1lvZ3N1bjkxU2ViUW1XMk8wWkYwU1d4bWZZbFFxbzdGQmJsSXVGSk8yVDZCelJWWTRZOEVLdXczSHN2UHRBMThDb2JxMHRzdW1JS2VYU2pXZDB1cExvQmxoZy0tTU5TTWp0TkhCbDBMdE1mM01saTZHWVNxeGNxb09ESEFUbm9FX1RPVlo0eWxJUmN5UzNfc0hlSXVwVFk?oc=5",
-      "date": "2026-12-16T13:48:45+08:00"
+      "title": "台積電投資226億美元 在美德州建半導體新廠 - 大紀元新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iWG9CMHRyN2pwdnNfZ21qalFGMVJ3ZWEyYzVUNFMzTDZORVgxM29zNFlhVDVvY1U2QkkzWkVhVFhWVVQyaWk5MmxQVTZaSWxmbm9lMFlyVFlqMW92b3EwQTZn0gFnQVVfeXFMTWJQSnVlaloxckRKRkhqdkFlSXBqM2I0YjZCVmZRRFJDWG5QanhpR0ZVZ3BSdG4xblZ6RXBscU1URGpGRTZzZ3JUMkE3NE1UOEZDY0M4Yzk2endzQ0ZEM0F0d3M2b1g0UQ?oc=5",
+      "date": "2026-12-16T16:43:00+08:00"
     },
     {
-      "title": "【即時新聞】台積電跌破2000元大關！市值急縮1.84兆元，外資賣超逾42萬張 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXhzYm9ITTRHamY4NXNMakRxTmhGYUVvbkxxOC1uX3ZoWlN6V1VNdFJIcjlBZklSQ3I4dmtUc2tkVXdnQzRDSWE1c3lYRWtNTy1lbFBNWmVDNEtJdXV0RVdKaHdOb200Y1Q5dm95dHhjX1JNalJmOXlWNzQ0R052VlNnZzFiTE10R0VZdmdWWUQ?oc=5",
-      "date": "2026-12-16T12:59:41+08:00"
+      "title": "【Follow法人】外資仍賣超逾3000張台積電！反手敲進友達群創 鴻海也被掃貨破萬張 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNMkNTY1M4alk3YUc4cDZsb1NNYUpJQnV0aWQxSjJhbUJ3ZWwwRUxBR1RhZHkwTFh6Rm51cWY4MkVuTTBuTE9zTm03UGhBNUNnMUN6Z0FjZTYtVmJkZF9PTjB0RXZ2S0RPX2twanpaaWVvQXZyRXNZR0V1b21YTHhkeFNDZzI4eWU0SV9XOWFNcTBBUXdvb0pYMFVWSW9FWnk0QWszMThMTDZaRXdBdUxZemtnU3B1M3dCZmFnZGFzSjRlVlR4b0VUTHlITVZwc2VMc1NkQ25PU1Y3dWxwLUl6aDVpTVJxVG5ZOXpXYWViT3ZmOVJ4OUVWeUxDX2RSeDI0V1ZlS0tVSEkwdllxZ3M1eTNyNTJuYXhJQlRiYWlUd3Myc3k5TTZBeHZOclpzb3JsR2hrLWVfUnNJbVNZdGVJSEV3YVNPenp1SVpDY0F1N3dRREFVQVEwUGJQR0N3ZjZEbnp6aTBzUkR3SEtMNFJhNVdfbW52NEx5V0VsUlFyWDJFeXk5OFJSbEZLUnI1emt2SkxUcVlTajZReDlwSldRaGZMZmpLb2pCTUJlS1B3NklhTUdydEo1N2tuc1N4Q1RCMTlJMFhMSnM2aWpYUk5NV25rM0Y1RllvTzAxanBlQzdBcEVxRy1ycnV3?oc=5",
+      "date": "2026-12-16T16:38:53+08:00"
     },
     {
-      "title": "【即時新聞】台積電(TSM)斥資226億美元建德州新廠，獲2.6億補貼！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNk80S0x3VUlMeldOdjdtRnh4UWRtVFY1clFNb1N4M194MVlhcVVQTHV1VTZJcXZ2cWtuQ2NIM3BzSXR4REdkZURNYWFHMVZIbUVsZE1Wbmlxa2ZjdUVpbHNhQ09pTHpnUDVZejl4dlg2UDQzQzBzMVFfWmJoX213cVItUE12UEhoQmJtM29yMnQ?oc=5",
-      "date": "2026-12-16T12:59:37+08:00"
+      "title": "台股盤中反彈超過2000點，台積電領軍終場上漲764點-財經焦點情報站 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2tuZHd0STBrckRWSTlMRmRCUVNaUEtVa2VTS1draHRMVUxvQnZKWmZHVGVRZUM4RDY0bTdMMmFqMFRzMjVXdHhGN0Y5VzhIWVJrNnhwWjB2cFJBZmI4WTJZYmI2dzlnTl9vTFZwVTVLZ1JhS2RvWEhxaFVXNmtBMmlR?oc=5",
+      "date": "2026-12-16T16:20:24+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T13:59:47.299759+08:00"
+  "updatedAt": "2026-12-16T17:38:35.828557+08:00"
 }

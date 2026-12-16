@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-15T00:00:00+08:00",
-  "close": 186.0,
-  "change": -8.0,
-  "changePct": -4.1237,
-  "volume": 8501715,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-16T00:00:00+08:00",
+  "close": 194.5,
+  "change": 8.5,
+  "changePct": 4.5699,
+  "volume": 14406062,
   "bias": "偏弱",
-  "performance20": -10.14,
-  "volumeRatio": 0.51,
+  "performance20": -6.49,
+  "volumeRatio": 0.88,
   "recommendation": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 202.2,
+        "price": 201.525,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5089
+    "volumeRatio": 0.8839
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -10.14%。",
-    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
-    "RSI(14) 為 38.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -6.49%。",
+    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
+    "RSI(14) 為 43.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,13 +1177,27 @@
       "ma5": 199.1,
       "ma20": 202.2,
       "ma60": 240.525
+    },
+    {
+      "date": "2026-12-16",
+      "close": 194.5,
+      "volume": 14406062,
+      "rsi": 43.07,
+      "ma5": 196.4,
+      "ma20": 201.525,
+      "ma60": 239.1333
     }
   ],
   "news": [
     {
       "title": "繼台達電後光寶科也中招！同家法人大砍目標價近2成 明年AI營收估少147億 揭電源雙雄3大隱憂 - 旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMjNPbEdUWFVlTGhTR2tjcGZCdERtMkZMQlhoeEtWV3JzeGN1Tzd5VEIyTTRHeTlxQm9IWWtEbmRtOWN2NjJfNy1ORHVGMGJNeXYzaTA2QkIwQjY5RG9maGtWQ2tsSnZjY0E?oc=5",
-      "date": "2026-12-16T13:48:45+08:00"
+      "date": "2026-12-16T13:49:24+08:00"
+    },
+    {
+      "title": "AI缺電成新戰場！台達電、光寶科、高力、宏致齊亮燈 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82NWc3QmtnZE1yOVlpRXd0blY1c25iV3dFcEkwVGNIZFlNalZIazNPQzk3UEVoYUlHYk1iU0RDQ3BXbFZuN1cxclRhR28?oc=5",
+      "date": "2026-12-16T11:55:47+08:00"
     },
     {
       "title": "擴大越南布局版圖！「電源巨頭」砸近16億併仲琦子公司 今兩檔股價演兩樣情 - FTNN 新聞網",
@@ -1196,15 +1210,10 @@
       "date": "2026-12-15T09:52:16+08:00"
     },
     {
-      "title": "仲琦出售仲琦科技(越南)100%股權予光寶科，獲利估約2760萬美元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkdraGd2dGVQeW1hSWdlNzF5eElVeEY0T29UbUV0Y2tzRnlka0lmOUdGNGExZzlzb0VENWpXc1lWYldBcEpZRVFtV3M3NjFLWldxVDhFQ050OXN4eEFyXy0zcDQ3cGJWemQwQ285Vkh6RmxkSHpMbXNkZFhoZEc2VnRNZEl5amdsck5aU0I3MUZpQQ?oc=5",
-      "date": "2026-12-15T07:21:51+08:00"
-    },
-    {
-      "title": "搶BBU大餅 光寶科加碼擴產 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0MVl2WHJySk1leTVVRnFDQzZJcDlCalVUYmxvNEpnRzVHVTAxOWhTeGpvMDZGMDBQYUdoU19GT2pjc0pCVUxsZEVRdTdmNGdQMTNLTWpwNWpXdk9qZFlDcy0zRktnVlFLNVFB?oc=5",
-      "date": "2026-12-15T04:10:00+08:00"
+      "title": "仲琦出售越南廠股權給光寶科 估處分利益9.1億元、全面聚焦品牌 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54bXJSeWdfbGhOWjhhdU0xbHJqUHcxUjFxNE9sdUs4Wk1neF85UnFMbzBjWnFoWlJJQ3VZUnNPRE53NXZIQmY5VjZKeXZrSmwtaEg0VGlyQmNDbzJaQ1I4WWotcVlfQzlCbUFHUnpMS1JIb0JSWnVyWXpR?oc=5",
+      "date": "2026-12-15T09:25:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T13:59:47.958199+08:00"
+  "updatedAt": "2026-12-16T17:38:36.590190+08:00"
 }

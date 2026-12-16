@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-15T00:00:00+08:00",
-  "close": 330.0,
-  "change": 6.0,
-  "changePct": 1.8519,
-  "volume": 32847000,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-16T00:00:00+08:00",
+  "close": 336.5,
+  "change": 6.5,
+  "changePct": 1.9697,
+  "volume": 45075577,
   "bias": "偏弱",
-  "performance20": -8.59,
-  "volumeRatio": 0.79,
+  "performance20": -4.4,
+  "volumeRatio": 1.12,
   "recommendation": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 347.925,
+        "price": 347.15,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7917
+    "volumeRatio": 1.1179
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -8.59%。",
-    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
-    "RSI(14) 為 39.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -4.40%。",
+    "本日成交量為前 20 日均量的 1.12 倍，量能接近平常。",
+    "RSI(14) 為 41.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 341.7,
       "ma20": 347.925,
       "ma60": 464.7917
+    },
+    {
+      "date": "2026-12-16",
+      "close": 336.5,
+      "volume": 45075577,
+      "rsi": 41.17,
+      "ma5": 337.8,
+      "ma20": 347.15,
+      "ma60": 461.5833
     }
   ],
   "news": [
     {
-      "title": "被動元件三雄吹反攻號角 族群全面噴漲 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZMWl4bVg1LTBqemRJRV9laEtqVlJydFVMcTh1OTl6RlQwUmdFT1dZUmtxQktGLU1uVkFEWnVna2t4dmotLTZPZ0pqVjRZXzBMM3BBVHZNY3RFMHQ2?oc=5",
-      "date": "2026-12-16T12:11:00+08:00"
+      "title": "止跌契機浮現、發財機會降臨、鎖定被錯殺的成長飆股、國巨、智邦、世芯⊕、啟碁⊕ - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ISHdabHpiNUtIZks0OVdpeUZkdmJRSFQ4aUU4UjN6WHhONzdoS3pTMTNvSGJ3UjhYdERIaFQySE9WSUkxSHNUcUZkdW5sUUU?oc=5",
+      "date": "2026-12-16T17:07:28+08:00"
     },
     {
-      "title": "國巨、華新科漲勢曇花一現為什麼？資深分析師剖析大盤潛在趨勢：大盤還沒棄守、「1類股」逢低布局笑到最後 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SNWtGSkJaX1QxR1pVcnlYdnJrMVVTQnB2SGRXOWtzazVCNi15bXZmN1VHMjlFM0RsNTNMQVpKdE1Od0VJU3lLY2lWQQ?oc=5",
-      "date": "2026-12-16T12:00:00+08:00"
+      "title": "《自營商買超46-30》國巨*(1076)、佳世達(72)、新光鋼(12) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZHFJZmF1a0FCckVuSlczV054Vjl6aU9XSmltQU5tZ1FDSGpQQ1JKUEtVZUQ5TVJGU1NqU0lib29DM1ZHNTh4QzhfSFUyZkt6UGRJNWZ4NWFUWUMxc0lDRk5UaW1aQXFDa25LM3J1MTJkZGVFemxscVFnV2xOYzBLZktlNVJkVmhV?oc=5",
+      "date": "2026-12-16T16:36:00+08:00"
     },
     {
-      "title": "被動元件誰能笑到最後？台股崩千點迎神反轉 國巨*、華新科、禾伸堂跌幅收斂…分析師這樣說 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOdEtoMTFtZEFVaEJJNzJHZlNHZGxRVG5vRzhfQzRCTnZPWWRwb0xnOG5nZDg2WGpVc2tVTHNKNm00MENLYnRqcHdoMXNuSnRKT1FEOVU4eEpsbUdJcTZwR3JTM3Zza2lMMkl3aE5IN282a1ZVT1VzZkVFaFM3Y2lwbk04bjd2Wm9HQlg0enhnZWVGMUMyejlMMzE1cWVweDBiQ0hERGthSHFVamRpaFh2djJzcEhXVzJnLXRJQzBsRXVnZ0NhRFNLNlgzVDVQclpYYVhMT09tYU4tMWJOajB4NHZyTG5mWjlrdUpZd2hHVkJmZkZ0RjBfSVhqVkhJS0p2ZWJsQmpNTGl4dDdPUWRraFZmNGd5blJCb1FSVmhKTGNqT0tQMnFjcktTdDRSWUtIR0dLdDEtNGs2dUxTTGt5VDZzWTczMXNNLUdtR01pdmdVZGlNdEkzcmZQQ0tHMXpTLUJDYTNJUXFUb0c0TjNYTGY5RjJoWkpHQ2JmQlZBelNBN3JDamtmdnNOdDU4clRCME5XcUlaZzVBZjYwRHNMbEQ3cTN2U3FhWmlLcm1Jck5wSXZIdnI3aWt2akFkVG1JdDd5R1FUb1lDZzYwWGg2Tm56YnI?oc=5",
-      "date": "2026-12-16T11:51:14+08:00"
+      "title": "《投信賣超6-2》京元電(5152)、致伸(4224)、國巨*(4184) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSVFHQWxUWU5UVTRvdzdFdnFhTnQyVlM3WENJMG1FdFdSOGhubXFyN0lwTl9hV1ZhcDNCYzYtN3lYU2VxS0pJdlJkb0xmUUxfZ2dJNEpFdTRBRXNsMEp2R3NBUmNvQU9fRjdYenprSkFVMEs0TnZFMkgzdzFTdUNGR0xmSl8xeEh4?oc=5",
+      "date": "2026-12-16T15:51:00+08:00"
     },
     {
-      "title": "2327 國巨* - 惡意放空台股的那群幕後黑手撤了 沒理由再跌 月底前就會破40... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fYkZQenVBLWFMT29FT2ZlMXkyUjd3ekNycVB0X0h2R0daU2hUcXVwQmw3T25WSFl5TFhpSk5Ea3l6ZE5Va1VSRU5uaXJEN09hSHhNOVV3YXc?oc=5",
-      "date": "2026-12-16T11:43:37+08:00"
+      "title": "00685L 群益臺灣加權正2 - 台股新低V轉有量，原油期貨新低，國巨V轉，黃金區間整理- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiT2V1MFNzazVBN0xxaUc4U2pURGdsU0NsbC1qRXF2bllTdWpDZGtjS3VwOHlRREs0UC04NHZzRERXSHRUNHhvQUJFYjVXd2tCWUJlUmFaajM?oc=5",
+      "date": "2026-12-16T15:31:47+08:00"
     },
     {
-      "title": "被動元件族群又成重災區！禾伸堂逼近跌停 國巨等數十檔下挫 - TVBS",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1faFFSRWtwc0s5UlpFS2tiaGpTaWhHeEFOM3Y2Qk0xSmVYV042cnQ4U2hfUml5RS12YlZSNzVNbFdTdzlwRWVoYVEyS28zSk0?oc=5",
-      "date": "2026-12-16T11:08:00+08:00"
+      "title": "加碼宏齊、欣興 新倉國巨 - 台灣好新聞",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3lJaS1jTVJqXzVwLUZEd1ppN2FPT055eGdOZE1uMnpLa1MybjdlOGx3UVdRMXJsQjZhVGd1cU9rNGNZMkx2UnBNb05rMHJxMEViV3Jic1pCT0ROeDhrdm4tRld2bTE3SHNGVDJaWFJ3ajM3VGxoVjRtVEJDYkpKYU1ldDJXT3dnZDI4M1VkcUhhaVFGeDBoZTlvcmNCUW5jdWFKZWljcTdhZ2VJTkFzQVBLemQzTzZFMC15Q3FrYnNVRWk2LXlkcWg2RldFMEY1MFBGN3A1NA?oc=5",
+      "date": "2026-12-16T15:03:43+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T13:59:45.129025+08:00"
+  "updatedAt": "2026-12-16T17:38:34.197582+08:00"
 }

@@ -3,22 +3,22 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-15T00:00:00+08:00",
-  "close": 482.5,
-  "change": -21.5,
-  "changePct": -4.2659,
-  "volume": 14899380,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-16T00:00:00+08:00",
+  "close": 492.0,
+  "change": 9.5,
+  "changePct": 1.9689,
+  "volume": 27250394,
   "bias": "偏弱",
-  "performance20": -7.21,
-  "volumeRatio": 0.64,
+  "performance20": -10.22,
+  "volumeRatio": 1.21,
   "recommendation": {
-    "date": "2026-12-15",
-    "action": "觀望",
-    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
+    "date": "2026-12-16",
+    "action": "減碼",
+    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
     "reasons": [
-      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
-      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
+      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
+      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
     ],
     "support": [
       {
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 525.925,
+        "price": 523.125,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6435
+    "volumeRatio": 1.2115
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.21%。",
-    "本日成交量為前 20 日均量的 0.64 倍，量能較平淡。",
-    "RSI(14) 為 39.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -10.22%。",
+    "本日成交量為前 20 日均量的 1.21 倍，交易較熱絡。",
+    "RSI(14) 為 41.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,9 +1177,28 @@
       "ma5": 507.9,
       "ma20": 525.925,
       "ma60": 615.975
+    },
+    {
+      "date": "2026-12-16",
+      "close": 492.0,
+      "volume": 27250394,
+      "rsi": 41.09,
+      "ma5": 500.9,
+      "ma20": 523.125,
+      "ma60": 613.9417
     }
   ],
   "news": [
+    {
+      "title": "日月光投控：矽品精密工業10/2~12/16取得營業用機器設備13批，計約10.51億元 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVFN3Vnc1bHJ5RlJXT3dWckpzRHFtVDJ2WnZYSzVveEtVYk1EcTNEd2pZdS1kWXpnYm1nZnJ5RlMzcE9IbzlfWmtNOTJWQkg1S25la1NGRk5RY2syNFJyNlVYeVBoRlc1V3JIekQ2Z1RBNVlTRWk3MHp6RnM4VjVmTWpRUkIzMFVJMm1WM2JxMFBQNXk4dENaRXBGRng?oc=5",
+      "date": "2026-12-16T17:33:43+08:00"
+    },
+    {
+      "title": "矽品公布106億元設備採購 愛德萬占九成 - 優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pQmJ6ajJPRlE3VnJSYmM0cXk0X3h3b1RFZkpxV29GSkxfSkhleHYwbjVBUmZrMVo2NGJEVXBLTWtZQXFMZHhLYTVITUVjZEtxeElobjBn?oc=5",
+      "date": "2026-12-16T17:24:00+08:00"
+    },
     {
       "title": "日月光投控：矽品精密工業9/25~12/15取得廠務工程，計約19.26億元 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNDRmb1drTU8zQTUxRkJTdnl3ak4weEV2QmxoRXR6VllxdVd2R0t2UHBpdDhJT3loVVdsYjhUU05HbHlVWWtXeEFrUnR2bHVFZGdXSm5jYUNzNzVZWFlkMThmekJtLW4yazAzVVoyTjNxYmhlRDlmcHE2cHJkZWNIVEl1dVpTU0xTMTByUk5JRzRDUQ?oc=5",
@@ -1194,17 +1213,7 @@
       "title": "日月光投控ADR週二收28.81美元，大跌4.03%，折合台幣每股約477.06元 - 富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTFdGMTExbmNPWWZFcHFYTElNMXh2akZhTGtfSmZvZ2Z0SUExbEl5ZlhhMHZQYkxSb2VzNVBxVGk2SUZnaGVDZ0pacGRzdHlyaVliUEhjQVdvS0pSNDl4cEt6MEFGV0JNRmFaRng1OEQzVFlpODlrZkJJOE13ME5JMVZWS0hGSVIw?oc=5",
       "date": "2026-12-16T08:15:00+08:00"
-    },
-    {
-      "title": "日月光投控：矽品精密工業7/29~12/15向竑騰取得營業用機器設備，計約10億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmFrMmpxVmRSMm9NcEZjTjc3VkR3aWFZQlBudTJVT0QxZlBzQldnd2ZlcFNjZTR0T1I0eFZ0NkV4N09yVnh5R1daak9neUw5cU5HYVRNTzFuU2h4WTB2XzQ2aEhmTmFROWZ2MzA3anYwVGl3UzR0OGpiVVU4RWFuOFFrT0RheVFObnlBWThUSTU0Zw?oc=5",
-      "date": "2026-12-15T22:29:35+08:00"
-    },
-    {
-      "title": "3711 日月光投控- 連聲音都量縮了，還差一點點。 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9McWJpUnhIQ3FiOG5fMmo2NnM1SEZIYlpZZGhYT2ZQVXllQVk3Q0xxSFNGZGZ4VUVoNThBLTNGdnIxUnF1eGh3UzJ6Ny16Sk1NTWhMSHF0OVA?oc=5",
-      "date": "2026-12-15T21:10:51+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T13:00:28.766963+08:00"
+  "updatedAt": "2026-12-16T17:38:37.203050+08:00"
 }
