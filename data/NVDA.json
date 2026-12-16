@@ -9,10 +9,10 @@
   "close": 119.22000122070312,
   "change": -4.4,
   "changePct": -3.5593,
-  "volume": 297959200,
+  "volume": 303972000,
   "bias": "偏弱",
   "performance20": -23.65,
-  "volumeRatio": 0.89,
+  "volumeRatio": 0.91,
   "recommendation": {
     "date": "2026-12-15",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8902
+    "volumeRatio": 0.9081
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -23.65%。",
-    "本日成交量為前 20 日均量的 0.89 倍，量能接近平常。",
+    "本日成交量為前 20 日均量的 0.91 倍，量能接近平常。",
     "RSI(14) 為 29.4。RSI 低於 30，留意弱勢延續，低檔不等於止跌。"
   ],
   "history": [
@@ -1690,7 +1690,7 @@
       "low": 119.11,
       "date": "2026-12-15",
       "close": 119.22,
-      "volume": 297959200,
+      "volume": 303972000,
       "rsi": 29.42,
       "ma5": 125.752,
       "ma20": 141.898,
@@ -1698,6 +1698,11 @@
     }
   ],
   "news": [
+    {
+      "title": "【03:13 即時新聞】Cerebras Systems(CBRS) 暴漲15%／AI基礎設施熱度回溫、NVIDIA 合作題材帶動買盤回補 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTZRQXhkUW1YdGpFdThQcFdnUVVMeFR5a2ROSlI2RUhxTW8wRVR5akNIXzVuS1pWVThnRDZsN2kxMEtxaWFveXM4VEtiTlFfa1RMcmswT0VBejV5al9fallhVDdxc1FFQzhfY1k3cy0wY1o0bElNaVFJdWEzYlRDWTJ5THpvckhwb2RGTkhn?oc=5",
+      "date": "2026-12-17T03:13:15+08:00"
+    },
     {
       "title": "黃仁勳將以特邀嘉賓身分出席 CES 2027，闡述輝達業務與技術布局 - TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR08wZmFLN2R6bjlWTWhLMU0tTlVTZkNaUWlBYWZWRUdNR3lWa1pEQTNxZS1OR3BEMmhkYmx5OWtpY3R4d2pFUlpDQnI1TTV4ejhmQ1R4aU43OWdMN0tSamdVWmdJZ3JrUmtiRzRDUXU4eGFhSk9hUlRJOHlKbkZLc3JxLU9BZ1ZjcXQzMkh1Y2c4V1hsNkhYU1M4VTZ1OXoySmM1eHRWc3pRdUpEczJhWnlQcnhSMThqSk5FNW1rNmRIMUcydUhkZnNyYVlHS1FkQVh5a0JxYkM?oc=5",
@@ -1717,12 +1722,7 @@
       "title": "紐約州總檢察長據報正調查Nvidia 行政總裁黃仁勳婚外情事件 - 巴士的報",
       "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPWklIa3hhWU9tV3pDMkI4QjBFRW5DbVVYTFVGMjBQc1M3Snl6UnZlZ29mVTJVTDlWRjJTUjVreDV3aGM4SVN0em1jb3B6ck4wZUJzcm9Oa1NtYWo5ZzlCZk00Wl9ZLUpBOUs2b19DWXBJV0dVQlVyc0dLMXMzRVpVV0VKY3YxX3F4Nmt6ZHJ0YnVpSHpNenBxaWF4cU9CM25XX003OXNyZnlqM2FFSnozQXZ3WWJ5WmptYVNsS0o0VExINDZVQzhXME05V1VYcmpkd3pobXRWSFYwY0RQOEFzVzlPbFhsbmlUd2M5T3FqTW9XWTQ1UUhPdlU2N2F4TEFFWlY3b2ZqNjAwbmxwNVV0UGY1cUJRT3JxMFBMTXRUNGJRUlZ3SEU5Um5NY0sxVHR0NTFjOUgyRjREeVdRakJGQ0V3NjhkVjhCVkZXdnVYMkN4Y2dEOHVPLTVFTENYY0x1bWJvaW9BcllGdw?oc=5",
       "date": "2026-12-17T01:28:14+08:00"
-    },
-    {
-      "title": "商務部獨厚Nvidia幫忙開綠燈卻拖延其他公司出口審批 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44QTk2NE1MRHp5WXduMVlsV2JwSlRlVXdRb3V3TTBXY000OWUteDJqc2ZCOHUwWWtvSzNBaW9PbTdIOTQyd3o2bGhuQUtyV0lnNUtFUTd1VHNjOEh0Z2hhTlVn0gFnQVVfeXFMTnp5LXl0dHQ0RHNYSVdwMnVkQVBNNHdCMDlqczQ0NG93NTEteFBZZHAtbDBYNUpmcVUzNVprdjFZR0lGcmVwUFZxM3NhYzdwemlTbGdIS1FDS1IySjhCOVdNeloteXNJWQ?oc=5",
-      "date": "2026-12-17T01:03:38+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T02:59:02.674189+08:00"
+  "updatedAt": "2026-12-17T03:40:12.603193+08:00"
 }

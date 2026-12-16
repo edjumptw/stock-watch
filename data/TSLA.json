@@ -9,7 +9,7 @@
   "close": 366.17999267578125,
   "change": 3.61,
   "changePct": 0.9957,
-  "volume": 31033800,
+  "volume": 31219600,
   "bias": "中性",
   "performance20": -3.57,
   "volumeRatio": 0.87,
@@ -37,7 +37,7 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.8674
+    "volumeRatio": 0.8725
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -3.57%。",
@@ -1690,7 +1690,7 @@
       "low": 365.65,
       "date": "2026-12-15",
       "close": 366.18,
-      "volume": 31033800,
+      "volume": 31219600,
       "rsi": 45.36,
       "ma5": 354.962,
       "ma20": 382.008,
@@ -1709,11 +1709,6 @@
       "date": "2026-12-17T00:40:02+08:00"
     },
     {
-      "title": "Dan Ives指Tesla投資者現在必須單獨判斷這隻股票 方法在此 - HK MoneyClub",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQNTlPb1U1OUpVU1E0Nkd6OGUwbEJoNFdLeUpYQmhWNTd2X0R6MUlnQUFyMFdxM2xfUFRNMlFjMnpqVklKQjNRSVZvWVBjLW9wRXVOdTFQRzJMTUhtTk80WkNFQ1dlOFNvc3FMTFpPYTF1QnlnaUpTbGR6U0VEdjQ2RGtxSjE5dWVfZzFlWUl3XzFybDZyTE9VVTZaWDZIOUlXZkhtY1FvOXd0RVdNamVGRExrY1RwWUlHOTRGXzN5aTZLMVR0dnpuZFA1R2N2d0pnNC1rRzJlS2t3RnJLZmwxMjFDZnlEb19GNHUySk1LRVJuNmtlNnVISTVWZmdSb0dqc2xBTzR3Y2NPQkJIVjJPd3EwWTFJdDBtYmxHeWlwbG5XSkJaZjRvUHFEdUdTeFZScDgzR01hR1QtMVZtYzZWTlNIYTd4cGRkY0d5MmlVZThFMk0t?oc=5",
-      "date": "2026-12-16T20:38:50+08:00"
-    },
-    {
       "title": "《美股主題週報》軟體定義自駕—RIVN、MU、TSLA - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3ZIX1d4OVQzUERWTXo1anZBcF9xcHZVbHhuVEpqZ1ExUGVkdGFnNXU0UU1HUmhPdi1Kb3NaVE5NWV9TQTlWczFQOUk5ZGxTZFN6RVNzaHdmVmxfS3hOa09VTnJ0aGItWm9hdUxBZXZNSGV6VmNxX2Vzc3lUTEJKcktWOWFMUk82bmwwU0JZVXc5UQ?oc=5",
       "date": "2026-12-16T19:02:50+08:00"
@@ -1722,7 +1717,12 @@
       "title": "別再談火箭 特斯拉的下一個重大押注已經在車道上 - Business Insider Taiwan",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10elpleGtUVVBkampsRklIakRia3NPVGdzOUQ1cmJ1a3F4aXVadWgtQjdIYWl6a1AwX2xCVThQaUxqVzIxOEd1Sm4wR0s4SlFUVXJTOUl6RQ?oc=5",
       "date": "2026-12-16T18:50:01+08:00"
+    },
+    {
+      "title": "馬斯克於社交媒體「放風」：Optimus機械人料明年進駐充電站，清潔Cybercab車廂以節省後勤費！Tesla兩大王牌業務合流？ - BusinessFocus",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUG02WkpsMUdJYnVRaHl1OTRLSUhaZ3YzR3JvcFI0TjJ6VThLWEozbjhKTW1IV3A1alNFRTdzYk9QbFZoR3R1SGtxSzdacWJ5UDY2ZG1WZkMySUFOTlZMdlE0Z0pvWUkwX1FCWW91MTNIQWFWWTVYMTkwUG1vQWZvUTVLMlUwcHJJQVBxTzFiNUZqOFNSbkVEQURpV0VhUExDSkVJSTRZNVZCYU0zNzNOODFyYVhOOHN0Uy1zYVRPRXV0SVFfZ3lJeV9Ca1BVRjZHTjhVdVJneE1tQ0pHSXozLWJ5dHNJcHZFeUFGVmdLX3h6c0tuWGhSUEppcC1GZ2Y1YW9GaWl3?oc=5",
+      "date": "2026-12-16T18:41:46+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T02:59:05.337699+08:00"
+  "updatedAt": "2026-12-17T03:40:15.288719+08:00"
 }
