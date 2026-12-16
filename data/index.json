@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:36:32.951903+08:00",
+  "updatedAt": "2026-12-16T10:57:39.874661+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -2394,6 +2394,11 @@
       ],
       "news": [
         {
+          "title": "2308 台達電- 毛利與獲利回升- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52Uk5rZy1ZOUs2b2ljdnlhcWV3RmstUjZYZ2lMcDlqUzlpRjhVS1Y5dGxkYjEwaVhWcTM1Tlc5NmVRV1hOUTdkaTU3MGVXcDVCTXZSUk9NaUI?oc=5",
+          "date": "2026-12-16T10:11:39+08:00"
+        },
+        {
           "title": "比台達電成長更猛！「這檔AI大廠」營收年增49％ 前11月狂破10兆元 - FTNN 新聞網",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwa3RtbVRWaVNaTE5maUhGUWNPX2o0X251M2ZhMzBYMEFZZlhYQ0V2Y1JXb21OcTVhR2tXcG5GdEx0TVdZY2lCVF95RQ?oc=5",
           "date": "2026-12-16T10:00:00+08:00"
@@ -2409,17 +2414,12 @@
           "date": "2026-12-16T09:01:25+08:00"
         },
         {
-          "title": "台達電、廣達 加碼在美投資 - 中時新聞網",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtemltNF9RV1dmd0N6MGFfUGYxUjRMM1VaNlV3QmU3MTh3SjI1SkZWb0FiTU1uSE9LV1lWYV8ySmwwR1ludnQ3b1g2Sk5oZmE5YkZVQURPMXR2d0JqNzZfNGtXbE51S2x2eHZB?oc=5",
-          "date": "2026-12-16T04:10:00+08:00"
-        },
-        {
-          "title": "台達電、鴻海 營收亮眼 - 中時新聞網",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QSzJrTWV0YlM3QW52dFNhNzJucGF1ajNHeHExRWl0ZHBmOGdkUE1DenJZOG12YUpLaUxCV3lJRVBlN1pEamF6QUVqTW1pTVhhR0NndGRRR3pNRzlZNUhkSm16ZnBBdnhJTzFJ?oc=5",
-          "date": "2026-12-16T04:10:00+08:00"
+          "title": "《外資買超20-4》台達電(1329)、填息30(1298)、台灣強(1275) - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVy10ZnRJdDFXeHMtWE10MXFTTVJOSl9jTGxpT014dUpWYV9ndVRlczFOdjhUM0VnSC1GN0JaSmc2ZDFDM180OGd2UUtyMThBWmhFcHVjTjJEaTFJTXNzUWh0YW1NYU5rY0p5V1ROeUJBOV9hN2wxSDRYR2c5S2swajNLdHR6N0lu?oc=5",
+          "date": "2026-12-16T07:35:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-16T10:36:23.457372+08:00"
+      "updatedAt": "2026-12-16T10:57:29.726268+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3604,32 +3604,32 @@
       ],
       "news": [
         {
+          "title": "高盛喊買台積電：目標價調高至3,500元 樂觀情境上看5,000元 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tM0xqeUFyV2tpczJ4WkFOYXNWY3U0OGd1bkVvb3doLVJuVjNVVS1zTndiT0RpOEhjZTMyZnNHaUtQRV8xal8wcS1sMzRMOUda?oc=5",
+          "date": "2026-12-16T10:51:19+08:00"
+        },
+        {
+          "title": "【即時新聞】輝達暫停向中國出貨對台積電與台股大跌的最新影響，外資狂砍！ - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORnRlUjFaTTZRYUkzQzl0SWtuS2J3Q3FLeWhGa1phUG9pY2RYMmNZZ1pjR3lpcVBhcnFaVHpzTmxNcTR4UmpyUmFzRFZVWDF6enNTNTQ1blRSMTFwcmtGLVpqM2tLeW8tNDVHaTI1dzRGei1HV25kbjM4RGM0VmJ0dzRfR3FOb05OSDFzS3F3UXo?oc=5",
+          "date": "2026-12-16T10:48:50+08:00"
+        },
+        {
+          "title": "拍板了！台積電重大宣布 - 東森新聞",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wbzVraXBsYm5FSVVmdWZVbDVmSk9jdk9iQUwxNXNwWk94SVVYRnlINVZVMnV2eTFqN290QngtWDlTdWQ5aVk5blhtTGNVNnM2OXBmR0FoVQ?oc=5",
+          "date": "2026-12-16T10:39:00+08:00"
+        },
+        {
+          "title": "台積電美國廠旁千萬宅 2類買家出手「連銀行都不用找」 - ETtoday房產雲",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXeFZZNGVvNEl1MzB5Z1ZfcVVzWW5iX0dmUHBKSkVkbEQzOXUyNE80UXJteG5VOVlIaVVmZjc4NHR4NlJiQ2VHN004XzNjSDjSAU5BVV95cUxPYUxKZURUTjczSEw4cHltWFliTGMzNUJZNktfLVhKS1VqLTNyMU5Td250allVS3dCc3daa202WUNWZlloa1MtWjZERDhrQ1E?oc=5",
+          "date": "2026-12-16T10:37:00+08:00"
+        },
+        {
           "title": "確定了！台積電砸226億美元進軍德州！獲州政府逾2.6億美元補助 首階段創逾2千職缺 - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxQajgwSUZQNE40SWtlTEF0QURxdVZoLWQzZWZPd2xSMXQ2UDI1R2thYkJWZ1hpcnlmSXhIdVNpc2d0dXh2bzlhOUxpMzc1N2hTN1RZcVNGMjlrVGk4emF1dFBHWXY2WlpOLU1nNEk0UHR3V0l6UU5sc1VaaVlnYWhyaUpxT1NyTkxwUm4yYWEtaTJXZC1uU1cwdlM2bm1Nb2tzamlBYjQ2WXFLNGpSS1pzblNiRG9COTlyM1puVkdVal9wQ1dpNjhDQ2J0MjhJSlhFMnA2UnMxR1FiMk0xWEFac2owYXFJVGpVQVA3WGlVM3hzM3pzdWtESUliWnVYUjFaWXo5VHhKSDlDLUVqX0wxUEpJb1p0aW4zN1ZtQ1gwZjM3emt5WDlzUFJpTFVPREoxZHdFTTZCVUpTd21uaUNPT1VfNXJiQVhOM3JVc1hYMXpMUWFJcE9NUGZZX1ltczV1TktZWHN2dXhQWmdYZi1FRnVMbWlmWVYtOGhLaEVzend3SWVXdk4zd21MSkVYOVZMektPOHZIY1ZOTmRUNnZrcWZEYWJab1BZY2RFcmk1Q0E5VkJfSVpoOExESXlpM2VZSnVPN2hLckVDZzJaSEcxdVB4aGlKOEw2UDN0S1NKUUZnLTVldXZ2Nw?oc=5",
-          "date": "2026-12-16T10:30:41+08:00"
-        },
-        {
-          "title": "德州州長宣布：台積電選定布拉索斯郡設新半導體園區 投資226億美元 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPbldQNVBnLTZaeFBwblJLcks1eFhrUGNIZWR0THVXRWtGbGZRb08xNFdWMVRiRTdvbmE5ZndwcEoxem82MEZObTIzcHhPSFpZUDEyR0FGcU5qRnVIYlJuYlVKQkNsdU1hcXNodWNCanZ1UUt0ZWtaNkdqZXVOekJsUGhuMzg2MEF1cWZ1UW83QVRNR19IOV9MMXZBMEluSFNkV0JrYTFMWHduVXRNaXlLLWNyZV9vcnFsS3luVGVtYUZBd0p1dk1pajhDQ3R2bDhFdDd2dEVDRGVNZXdGcDVBUXc4MExDR1Z2Y1hxZkhva053ZVdORmxhS0NRM0czVXJNRzNCQS1GQkxYRmFreGE3NjM0c1ZQeWJxaDR2b1o2ZDljTDVOcmRBcnRjZTAwcXVvR2xsN3NqMHZvNGlDTXV0MjU2WXJWQVRYa3BFOXR6dGlfOUFZZGtVRURGaXdkb0RFVEVNMDQ0aVFMZkJnc0psNWMtNktCWXhmdWlwa3J6VDBKSTFmRUtNOWhsQ0UtbDRLVXFaUEppQ0xwckJSeUkxSjFVTjJqdm1IRlE?oc=5",
-          "date": "2026-12-16T10:26:43+08:00"
-        },
-        {
-          "title": "神山被擠下去了！台積電跌出全球市值十強 博通成功超車 - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOVkRyQWE1UENkOVhHMkx4cUMzeXlrSlNKS0RacnVqMDMzWmluSndIT0dYd25GdTZGTlNSb0ZfTUN5RE52aW1tYUNpOUVXMUwzbGVQblhac1R6RTI3TmpxUWlYWHBHYVloTU5PWVIxUl9mTk1fYUFyaVdjSWhmTWowVnRra1lGejhMblBEdlphTmdhb2pJTUdINS1XQmIzbkVhQ0hhYTFHMUdJTXp0bHBQdTVWUVpfamcyVXNOTjh3dEtvZGQ2ZlZkMXo2QWlQWWduMExLWEdVWXZqYjBWUllZR2c3NVVSbGFibFdOZThQTWtPeGpVUUlHTEl4N2IzVXdGZmRFbVo5aHhhTW5Ia3hqNGphYVpYcmxLa1dMaW4tckhxdVFsbVlZRFBoYzBTOXFTVTZUeTQ4ZVI1T0hyUHd1YUlaOHE1MnFna2RDVTBtczdiQ2NtbXdIVTJueUYtTjQ4NFphemhyZEVWZWpvRm53R2sxUEsxTnMyTkxfOVZEXzYyWUFkX0FpQw?oc=5",
-          "date": "2026-12-16T10:26:15+08:00"
-        },
-        {
-          "title": "【即時新聞】台積電股價回測2000元，外資狂砍9500張能守住？ - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRSdks1YjVRUlZkWnpnZGRWNTdfY0F0dGRjb2FEYTIxNGpwWC00WUJHdGM4TE4xSW1CZjNKUGN1Rm83ZXJSZGVSYW5jblZQak1Bak0zV2x0RmZQdU02M1ZyZTZqWFR1T3pMRVFicU5VNm02WVY5ajMtb0JpWEw1VFpmV3NObUFhOTFaTDZ3VlY?oc=5",
-          "date": "2026-12-16T10:23:13+08:00"
-        },
-        {
-          "title": "台積電拍板赴德州興建半導體園區，投資226億美元規畫導入2奈米-財經焦點情報站 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWxra2JTTVdCcTExdHZYcDVPTE9JT3l6RWd1bzktOU5Oc0hYSFRkNzVkbkFHblpmSHVpaFVERDI4ZFI5R194VDhUSVhsUlVlaTZ2Q1l5S3lXQWlqOUxqVGxjckZCOW1iVUZuc0VRZTdrWVlfTHR4ek5zTGxiNkljYzFn?oc=5",
-          "date": "2026-12-16T10:20:15+08:00"
+          "date": "2026-12-16T10:32:10+08:00"
         }
       ],
-      "updatedAt": "2026-12-16T10:36:24.034680+08:00"
+      "updatedAt": "2026-12-16T10:57:30.306331+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -4814,6 +4814,11 @@
       ],
       "news": [
         {
+          "title": "《外資賣超24-8》新唐(817)、麗臺(813)、光寶科(806) - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWdoMlNzU0VhNHlWX2lBY3lPcDZCYjZsQTM2YlhxUk1pTjlMdVZWY1VSVHRmNERpNm1iU0x0MEFKZEN3YVdrMTZzUHptN2pTZEFMQ0Y0UTV3bjRuOHlmd1BCaFl3cmtjZHRSejBVeGpvWVlIT0tJSGpLSG15ZEhjdk1xZ1A4RTJx?oc=5",
+          "date": "2026-12-16T07:34:00+08:00"
+        },
+        {
           "title": "擴大越南布局版圖！「電源巨頭」砸近16億併仲琦子公司 今兩檔股價演兩樣情 - FTNN 新聞網",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50SjI0M1Flc0Y5cGlYd3JpN3ZEYzBGVTl6OG1LbDJiUVJzc2Ffa3p6eFdGM0xVVnJ4Y0JnQVF6Z21ZX0wtQkJ5cG4zdw?oc=5",
           "date": "2026-12-15T17:05:00+08:00"
@@ -4829,17 +4834,12 @@
           "date": "2026-12-15T09:25:00+08:00"
         },
         {
-          "title": "仲琦出售仲琦科技(越南)100%股權予光寶科，獲利估約2760萬美元 - 台視全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkdraGd2dGVQeW1hSWdlNzF5eElVeEY0T29UbUV0Y2tzRnlka0lmOUdGNGExZzlzb0VENWpXc1lWYldBcEpZRVFtV3M3NjFLWldxVDhFQ050OXN4eEFyXy0zcDQ3cGJWemQwQ285Vkh6RmxkSHpMbXNkZFhoZEc2VnRNZEl5amdsck5aU0I3MUZpQQ?oc=5",
-          "date": "2026-12-15T07:21:51+08:00"
-        },
-        {
-          "title": "【即時新聞】光寶科擴大全球產能佈局，斥資逾15.8億併仲琦越南廠！ - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkNUazNXT2V1Q1puTWc5cExic3hiSjBzb2NTNy15bWlfb3N1QVlORUp6djhITmdYUzhUS0RKajNkUENuc1J0RklqMk9VLXhUSlBoVkRkYndTeG9McGxZVEstS2ZyR2ZMZWZpd1RJUmpoT09POFdrVm1GdEVpUlFYd3VpY1ZmTDZVWFlySFdUSlM?oc=5",
-          "date": "2026-12-15T06:02:10+08:00"
+          "title": "《通網股》仲琦賣越廠予光寶科 專注品牌經營 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdzIzYXFFRnYwWHIxNTB4cG5NYXI4YWFnMEMxd1pjTlhtektXeUY4NDVqVEpRRTNGZ3dxQldodm5pSDVfb1Uwa3BfUHI5RXlLNXFPQVZWSXQwTDFRTVlWQkRwN1FnTXlhVUc3c0hSb3gxYWRKNXNCLVVHbjNyN1YyT1BJMlF4SGxD?oc=5",
+          "date": "2026-12-15T07:58:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-16T10:13:38.138949+08:00"
+      "updatedAt": "2026-12-16T10:57:31.045357+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -7765,6 +7765,11 @@
       ],
       "news": [
         {
+          "title": "顯卡先放一邊 傳 NVIDIA 改推新一代 Android 電視盒 - ETtoday新聞雲",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QOEdGQWg0WXZiRVFvU3J0R0R5aEtoTEQ5QWJRMThZSXhrZUJFclo3blBLdEhXd1JXQWFOUHBVWUFGRWFUc0xXZGUyRUV5NWpyT1ZDZjVwVGZGSjFMZmfSAUtBVV95cUxNaXFNNzgtY1lMejNxME1LQkRwUE16QlZKS2NtRnFBdEJDREVtMG1qVjNxRzcwbzdKdVZjQmg5T3c1Z1dOOGV5OVY0VXM?oc=5",
+          "date": "2026-12-16T10:47:00+08:00"
+        },
+        {
           "title": "NVIDIA 推首個開放權重決策模型 Nemotron 3.5 Decision - Techapple.com",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94WTlOdnV4VnRvR2tXTnBBS1p4WlU1elpSREFLdElJVmU5Z1EtUkdMa1pIVFRNMFM4NklCY0pvQk56YnJlUE1xZUMtN2g?oc=5",
           "date": "2026-12-16T10:30:00+08:00"
@@ -7783,14 +7788,9 @@
           "title": "加州警方在兩輛失竊貨車中起回總值逾2億美元Nvidia(NVDA.US)晶片 - AAstocks",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcUlQdGhfdXpReFJ4ZlRUQXFSa3JjU0RZT0FfdnI1UkNDOUp1cV8tRnVsck5aS0pPNm5TZHYyYy00YktTdjlBZVJrZE1oRUNLaWdYTDdFNUctanhTZWdwVjlhclZsWU5IQUxIdFJycldXTk12WnZQNU1uS1VKeXlBQnYxelJYZnpRWDVN?oc=5",
           "date": "2026-12-16T10:21:00+08:00"
-        },
-        {
-          "title": "NVIDIA cuPhoton：GPU 加速科學資料處理 - NVIDIA",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVjJGamZwLTU4WEZ1bi1vNlAyckdMcnQ5WUpsUlEtbGpQZXlQMWEyUzNxZlNZQnh4aG1mUS1scTZXaW16REpaNWVyUmFPR3c2V2dBSjhrZnFlSVpOUWFtWEpJMTdqZGZ2SXdWcDZDREhhUmdxcFN3V0pOYjItQ29zdG1vNm1pMU0?oc=5",
-          "date": "2026-12-16T10:19:28+08:00"
         }
       ],
-      "updatedAt": "2026-12-16T10:36:25.790468+08:00"
+      "updatedAt": "2026-12-16T10:57:32.400099+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9506,6 +9506,11 @@
       ],
       "news": [
         {
+          "title": "特斯拉輔助駕駛獲歐盟27國核准放行 更名妥協改設速限 - 蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hMEJmc0tDVWFWN2wwQ0dKRW5lTENnZUZmdmFfeGNGTWZiMnF4a3UtWEpoS0czemJUX1RjN1hZM2JCM08xenZmVUtDVHZnRkZpaWc?oc=5",
+          "date": "2026-12-16T10:34:18+08:00"
+        },
+        {
           "title": "特斯拉車主等到了？FSD歐盟認證擴大至27國 台灣最快明年第一季開放 - 鏡週刊Mirror Media",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SbG5ZT09iWUJBcWtNWFNnVVB4bHdZaUo4Y0tDbFhhWUJPQzBvbG1zOWR5aG9qV3Rrc2xVTUt6U2dGb1BHN0tHYlVuaXJYdTlyWTJaOWlhN0NpUFE?oc=5",
           "date": "2026-12-16T10:29:00+08:00"
@@ -9524,14 +9529,9 @@
           "title": "Tesla(TSLA.US)輔助駕駛系統獲准在全歐盟內使用財經新聞Financial News - AAstocks",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdjBYbzBySlVnWlc4VXU4MVVuTk42T2ljbEs4cmZ4RTdoeDBqNDRPQ09HQk1YaVVjLWxmX0JlRVEyRzIxb094NklFd3hwNkZJQ0lvbXpoODhWMi13YmJqWTU3Y2VLSVlBYXRXbzZpZU85LW1sYU1ZMGNvNEllNjUwNXl3a0hYQQ?oc=5",
           "date": "2026-12-16T08:45:00+08:00"
-        },
-        {
-          "title": "Tesla(TSLA.US)輔助駕駛系統獲准在全歐盟內使用 - AAstocks",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORzZ2YXFldkhOSlowSl9GaF83LXZkVUZZSkRmUWZOazdEUVNraUZOVTI3N05FUzJqMF9xVlZtS1VRMVRaZEJ1M3lpTjh1UkVVQUg0V2pFckk0QnZud1RVdlFwMWtSLWowOEJILUVJWDlndHFoRl8ySkN6T0xRbXBPekZ4WGVlaWhEc0hwVnMzMHRnZ3lROTRDTFFBcjFlbXFCckE?oc=5",
-          "date": "2026-12-16T08:45:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-16T10:36:29.518099+08:00"
+      "updatedAt": "2026-12-16T10:57:36.698319+08:00"
     }
   ]
 }
