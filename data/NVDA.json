@@ -1712,6 +1712,16 @@
   ],
   "news": [
     {
+      "title": "NVIDIA RTX 3070 Ti將在亞洲限量供貨，爆料稱其晶片來自一批客戶早前放棄的訂單而非重啟產線 - Cool3c",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6V2NUdGM2VGR5YXl0aWxfenkzc09JakZTMHlfWHJ3cXYyU3V1Wndid1BfdC1Vd19TNVUyT2Q1V2RaLWdfQmk0cUs4UkdsZw?oc=5",
+      "date": "2026-12-16T12:23:00+08:00"
+    },
+    {
+      "title": "利通電子董事長邵樹偉辭職 涉轉運Nvidia伺服器遭美起訴 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPMV9pTnFBU1FRdWI3bUNudDBHeWpqUms1Q0Z2dXF0cmJvdTFwbndxVXRVSU8xMFVqZ3BPQURFVzNHRnpudWwySUpwN2NrNEdTSEozeGpRbjNLR3FXQm01UjdtMjZ6UVYwa05SM3B3RVcwWDZlNjNkcjFaQnNad3lfN25ySkJjd1JvMnAzU3RwcXAxVk0xdlFxWV9BSGhxaVRpU0x0MWR5TGxSbkhtUzAySmpjWDFQZGs5dm12SHJCZl9XR3lLRWpzNC1KcXBVc014UkxsblVnSTNReDJnUzBsWVVIUEYxQlZzR1dkS2oybmxPVlVQRFdtTkhPUjktY0ZqQVZiSG9iWlZWa3pkQzVEY1RXelNZSHlkbmJCTjJWZ1VpQS1ibEs2clhFYkhzdW9uYnFKcHcwMEU4Qk5ndUZoUDhxbTZKalFSd0ZJNHBCQkl5Zk9lUTRZQzF1S2d1VHZ5YlkzakswUEVhNjA4WXVpbG9kUQ?oc=5",
+      "date": "2026-12-16T11:54:41+08:00"
+    },
+    {
       "title": "Nvidia推出專攻AI代理決策的開源模型，約85億參數、可商用 - BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIMkNOTTR3aHBqQ2ZBbWxLYXduNkxfRlBYakIybzlFaVpHQzF5V2F4NzFhTE1zT2pZRGhMNnNFVGpMTl9OTVZsS3RvaWF1Y2laZ1pQWThDeTVSWlFnSkF3ZGhCRURCaGwwbXZDZ21MOEdLVG1rV0hhVXl3?oc=5",
       "date": "2026-12-16T11:35:00+08:00"
@@ -1723,19 +1733,9 @@
     },
     {
       "title": "涉NVIDIA晶片走私案遭美國起訴 利通電子董事長邵樹偉辭去所有職務 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50UHlVaklLSXllcGZ6RjVSQ2VIRWhoZ2F6OWEzOFE4VXNFaEswNjNxTzBnczhDSnU2ZmxVeXAyS3dvS0N0XzJOeDVtRVh5S0p4dVVEenpGdHFNaVc1UlpvY1N2ZVduTUFmdTNJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlJWckNXeDdTMUowZUNzWl81YWZSM3M3YjBrR2xlNmNYd1dZTGg0Vmo0b1BJRFJEb0Q3cjA4eWhDa3EybFlVcGxWSHR2dnJUZzZjeDBPTTM5WmVwQnlZb0JHWlBKdHJFYVFyVWQ2bVI1U3BSTjZiY0pXZzBYNXRjN0NLak5XNTVScVZ2YWxLcktiQlVTMVJF?oc=5",
       "date": "2026-12-16T11:21:00+08:00"
-    },
-    {
-      "title": "特朗普稱Nvidia風波已損害美國經濟 警告對黃仁勳太差 「或迫使他為中國效力」 - singtao.ca",
-      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOdGJqX2QtRmlpblQzT00ySVNhMWU4S2p5b0xSbVBOVzFNdWtYSVROd1JVQU1HTlQwVXR0NUpwWHNJSlNGM0RMNnpDaExVOFVQWnFlYmQxY2pkdXp6OEhCQjJkYnpFX1VJdGI4cTc0N0l2M01wNnpQTjJWOFZQNmIwNWx0bTU0NWlPMEhaVUswNTkyS3ZMU3F5bW1aOUlEMzdGeTNOUk02a1NPQ2xQdmoyb1pFeGFFSmJkLXQxUTBrMzlUb0o2dXBQaGtMellEMHdYQ0FHME5SZExJTHFRcFBmNkZ5ckxhc2NibldGNTZLNEZ2LVYzM1ZET203dE9id2xPWVRWN29TcHNEVTd4U1JOMXlJM0E3dkpxQzU2ejN2dGZJYmhMZnh3ak1seDdHZGFsaEhVb21PSzI4azlPZkZVUDVDazZNVjJkN2xFdnM4cVBDU1dtUm45RmJHV3BjWWxuMVJMSS1vVkwyM0I1aTdNcHJWMVFIZ2JFSlVsS0xCMHRyR3VXbEpXaE95WFFtaEhyUUJQS1F1RDJacklSN015N1htVFd0M19VS3VWOGxoVVR6c29RMTRQb3BDOVFzWVRvRmRjYzVVWUZvQ21wcTJrT0hNMWlZc2stUklSczVjUkRtX0xTdU40TkZzUHFrT0nSAYoBQVVfeXFMUFJfR1dMMkQ1Z0xHMWQ1Qmx3UkxnN2FPMl8xSFlMU21CREgyRlNtUDUzYVFPUlgxcUV5Wi1Dc3JhNmt5aE9XQktaUWFCend6aXBEeVFtM0Y5TVpGcEhqdzg1M3dYTWhVNEdoM2hGeXptZ1hIT0xtX0tmTzROcDdTZkNMcWhZbXRxbGlR?oc=5",
-      "date": "2026-12-16T11:15:35+08:00"
-    },
-    {
-      "title": "你可能也唸錯！NVIDIA 官方公布正確唸法 多年爭論終於有答案 - 自由電子報3C科技",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wSm1CcGprQTZJOWtfdXlFZEFNWWlpRTNNVHZ3UHlFTXpRQzRZdjE5UGdrTzRkbWhSelk2YWVGX01jVlczTWxV0gFMQVVfeXFMT0dMLURuRzQyU1FtTjhUdWFQRi1SVi0wendmVl82cDZ3TXg5OWNoaTJ4akZrWWZFZ2traGpGbmN5YUE3SlJrMWlZM3lrcA?oc=5",
-      "date": "2026-12-16T11:10:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T11:47:06.190927+08:00"
+  "updatedAt": "2026-12-16T12:33:15.417879+08:00"
 }
