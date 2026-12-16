@@ -3,18 +3,18 @@
   "name": "NVIDIA",
   "query": "NVIDIA",
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "date": "2026-12-14",
-  "dateTaipei": "2026-12-15T05:00:00+08:00",
-  "close": 123.62000274658203,
-  "change": -3.91,
-  "changePct": -3.0659,
-  "volume": 213261600,
+  "source": "Nasdaq",
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-16T05:00:00+08:00",
+  "close": 119.22,
+  "change": -4.4,
+  "changePct": -3.5593,
+  "volume": 304348400,
   "bias": "偏弱",
-  "performance20": -24.09,
-  "volumeRatio": 0.62,
+  "performance20": -23.65,
+  "volumeRatio": 0.91,
   "recommendation": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -23,13 +23,13 @@
     ],
     "support": [
       {
-        "price": 123.62,
+        "price": 119.22,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 143.744,
+        "price": 141.898,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6229
+    "volumeRatio": 0.9093
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -24.09%。",
-    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
-    "RSI(14) 為 31.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -23.65%。",
+    "本日成交量為前 20 日均量的 0.91 倍，量能接近平常。",
+    "RSI(14) 為 29.4。RSI 低於 30，留意弱勢延續，低檔不等於止跌。"
   ],
   "history": [
     {
@@ -1695,34 +1695,47 @@
       "ma5": 127.88,
       "ma20": 143.744,
       "ma60": 190.2032
+    },
+    {
+      "source": "Nasdaq",
+      "open": 123.14,
+      "high": 123.565,
+      "low": 119.11,
+      "date": "2026-12-15",
+      "close": 119.22,
+      "volume": 304348400,
+      "rsi": 29.42,
+      "ma5": 125.752,
+      "ma20": 141.898,
+      "ma60": 188.4005
     }
   ],
   "news": [
     {
-      "title": "Cerebras股價暴衝9％反彈至111美元，NVIDIA合作能否救回被打趴的估值？ - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GV1NKV0pzUlZlaVZIWXNZdExzSmlXY0tSeGVKWUZjZDJBdUxyVG5scEsyRjZTQ1JXQ3Y4aE05SjVodl9BaS1ybjJwX3JxLW9tMmRUUHliSy1sSXgzWVdnQU1nQUpSNk0?oc=5",
-      "date": "2026-12-16T03:17:29+08:00"
+      "title": "Nvidia晶片輸中國誰負責？盧特尼克律師：財政部主導商務部執行 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVWDdnVDl3QnlsVGZkbXBhWldBNHNyUEYtckdVVkNrR3V5MzdKWHF4MnRVU1VTaENXRVhBakt4ZWV1TUNvdjlBeEVzV2R0eGtZWlBQdnRMSUJoMU9DS1FUU0RR0gFnQVVfeXFMUEVfVlFtYnVMVjlGWGhaS2gxQXV1U2g4dDVYR0dzd25IQVRmVFBKaEZYNFJwbTYzNFBFMHFJODlfVW5fY3ZIVHJzM3ZDUm1MVzYtUndJcjV1cERIdTM4Tk92ZFgzSUgzQQ?oc=5",
+      "date": "2026-12-16T10:02:55+08:00"
     },
     {
-      "title": "調查：解放軍持續採購英偉達晶片 涉核武與AI軍事項目 - RFI",
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxObGlDSjhPUjVZek53Y3liWVZTSHRlUXN5UU9KZGtkWVpXRTZPR2JyQk1pazc3dHhJSmpCVHpUa2xha2dGNGtOeGkyQ1JIYzUtYnJOdm5jUklDNTRzZnJwU3RoczNCTDNzcHJJT09tb1JQOEZHMWMybThtdi1Pc0RvWUFpalM1cXlTRXl1MHV3amhnMzdZT18wVFEzd2l6U2xXNzlndU03d3hjN1RzTnlzbDVZc3dZbHR5X2k5MElVYk5XRHBPVXMxSGZ4Zzd1eTZyYVc0aF96d0VsY0NEbU53N1N4VmVTMjZURm9UcU0tRmlOR2V5T1VzbllTb21yQWlWZzloVC04MzJNNmtqcVRuTF9PMlppRUJBc2ZVeEtfTEp2SXJTMUlJcVNwcVU0NHdEMGpSRGhrTW9wcEpZOHVSdlJoUWlvU2dmdVhvRjhWbnRwMXphaWZXRTF6VHo3WVY3TXlFRTdLSU1SOFlj?oc=5",
-      "date": "2026-12-16T02:22:30+08:00"
+      "title": "輝達陷醜聞長尾效應，分析：恐長期拖累股價 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQXJnd2NYVGMzano5WjhUWmh2YVdNTHRWOTFtNThzdk5iVkZFdnhLMHhkTEtoSkpESE13UEdmOFNRaWJ3Y3l6V1l3aHpJS001V0ZrTGQ3Y2U0bXRFUTJieVZoZEtLYnViYVh1dVBaVVZ1OC1jTm9QQ3NiSWNiWVY1OTMzMVJ6LUgzbFhJWWw1SkpRWXYycU1Lcm40QTRZQ2xCV2o3MjJoUkl3eGgwdWJVRUpKSXJ6MG4yRUtXeENGeWd3V1JNM3o2YXlETE8?oc=5",
+      "date": "2026-12-16T09:42:37+08:00"
     },
     {
-      "title": "評析：晶片禁令關不住 從華為手機反撲看NVIDIA地緣政治學 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjY2RzQWswSzJDdVFGc1lNbEtOTXJ4MnJxRHpObExDRnpTSzdwWnFsT1lib2stM0lDQkU2Z2h5ZkktUDZiaHA3dGdybjVxcTlRTE1Qck5yR0FjZFp0OWJoOFpiYjdSZnRPQjFn?oc=5",
-      "date": "2026-12-16T02:10:00+08:00"
+      "title": "Nvidia發布開放權重決策模型Nemotron 3.5 Decision - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JZXJXMmtMbnhFUFRhbDNrZFVaclRaaGFCTWZLM05GX2otSmU3eGRCZzJ4YUJMclJfdFZKZW9ocFk3NEphUTV4Wks0cldSZw?oc=5",
+      "date": "2026-12-16T09:40:36+08:00"
     },
     {
-      "title": "白宮未禁NVIDIA先煞車 中國AI訓練缺口華為百萬顆也難補上？ - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWR2R1M0SXpnaldMR2RpLXV5ZEt6clJWN3NXWkQ0UE5OOWZ1X1g0WE4zU1l3NEY0M1FCcVRtMmV2NW1OYjJ1VU40UTF3ZWxaaGVheVEzQzNleUtMdHNPZElKaDJpRlYxdG9oZm42dE5INmdoSGxFclZEMHBqOWN1Nl9JcENCUS1PbUd1czJhcUQtRFVUM0doaXdDRkhBQjFkaWcw?oc=5",
-      "date": "2026-12-16T02:02:00+08:00"
+      "title": "涉轉運輝達晶片遭美起訴，邵樹偉辭利通電子董座 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNEZ5c1NYTEJVMlYyS3BaZ1V3YkFfaktnWmV6akd1Z2ZCRWd2dHNsRFdjdXZIYkF4VGZoaTJTYjk0QXFDWFdET1BySjA5UkRIWnpUWHFQUTlWTVk3NFQ1OEF5WkhROEdrdWF3ZHNrMlNaMDluM1N1UGN0d1pfUVhpTXNBR2tGZHFtUkVaSUp0UWZ4T2ZoNEFqaXNqRQ?oc=5",
+      "date": "2026-12-16T09:22:02+08:00"
     },
     {
-      "title": "Nvidia暴跌近2％觸及2026新低，市值自10月消失近半、投資人恐慌加劇 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aeEJwQWhqblppZFJiUVEzVGNXb0lSR3V0S3VSY055X2xwcVJCZGEtT3VoQ2ZaV0dPMkJDdlNmN0l2eVdIb1E2cWNQNzFPV0doMWFEME5TdWtYY2NuQk9XZ08yWlg1LU0?oc=5",
-      "date": "2026-12-16T01:38:44+08:00"
+      "title": "川普說Nvidia傷害美國經濟 再談挺黃仁勳回鍋 不想拖垮美股 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KU0Y4cHk2Y0dXMndGc0QyOEtXYVJMMV9FeV9rUjJLclBCMVRkakV6LXJGSTAzQWNpSlVIcThGb0p1c0VRRnRpX25peDBtaFN2ZGhrRmFBaXJScW9ZVTZVYUp30gFnQVVfeXFMUGRyaURsSV9fc2x5V2tGblFOMEJPOG9Nd3kzb2Vfckc2WEljQU5kdVJaOWd6bFlQaHNtQ2RiR2d5c1Nfa3Z1OUxlQzdkQXc4YWpFZ3JiazZRZXNNaUNQb0ZDZEg5ajliSQ?oc=5",
+      "date": "2026-12-16T08:51:44+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T03:50:16.073977+08:00"
+  "updatedAt": "2026-12-16T10:13:39.540868+08:00"
 }

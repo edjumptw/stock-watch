@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-14",
-  "dateTaipei": "2026-12-14T00:00:00+08:00",
-  "close": 2050.0,
-  "change": 40.0,
-  "changePct": 1.99,
-  "volume": 26770209,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 2000.0,
+  "change": -50.0,
+  "changePct": -2.439,
+  "volume": 32329637,
   "bias": "偏弱",
-  "performance20": -7.45,
-  "volumeRatio": 0.65,
+  "performance20": -7.83,
+  "volumeRatio": 0.8,
   "recommendation": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 2159.25,
+        "price": 2150.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6492
+    "volumeRatio": 0.8011
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.45%。",
-    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
-    "RSI(14) 為 38.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.83%。",
+    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
+    "RSI(14) 為 35.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -201,7 +201,7 @@
       "date": "2026-07-09",
       "close": 2415.0,
       "volume": 27134789,
-      "rsi": 52.6,
+      "rsi": 52.61,
       "ma5": 2445.0,
       "ma20": 2411.25,
       "ma60": 2293.9167
@@ -1168,34 +1168,43 @@
       "ma5": 2084.0,
       "ma20": 2159.25,
       "ma60": 2328.5
+    },
+    {
+      "date": "2026-12-15",
+      "close": 2000.0,
+      "volume": 32329637,
+      "rsi": 35.58,
+      "ma5": 2058.0,
+      "ma20": 2150.75,
+      "ma60": 2322.1667
     }
   ],
   "news": [
     {
-      "title": "逢低布局散戶搶撿台積電、ETF零股- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ra3U4bkY5ZGpzWlU2MnpnZnZMR3hWUlhDYllFcjhVWEJnY2taYUFlZFBEMW1oQVhtel9Td1Z2SFJIVUxXX3ZBMnlwUHNBY2dVbHd0T0Zpd1YxY2hoSVdV?oc=5",
-      "date": "2026-12-16T03:00:00+08:00"
+      "title": "台積電拍板赴美設廠 龔明鑫保證：最先進製程、最大產能會全留台灣 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPVUVNRG1xdmZhUXBBN2FOLUdLWjRicUhfTURmNUxKNl9vT0Z3c2xNX21qRlBsZkdXR0ZXTWpvem5aVkNybVgzWXUyWGpweU5xaGdhWm90YmN2bDg2X3dXT1k1eXV0bjFjMkhLcXlfYmhqejdWcnlESEZIdWFOY3ZfTFg4aWNqbUZ3eTZkV1hlaHlsYVZPMWU3VWhaaTZ1azZoQTNNdERlZzJoQXNBV2xCai1SQUtxYlpXdDR4Q3pLOWdEdG5fb0EyREhQSW1MOElNNFNRYUZqSG54dTZIRlh0bHlPdUROdHpFSDJSTVFuNWl3ajU2S0JHbHpaZjRMLTVJc2VKaGV6d2psblhNWTc1c1ZTbVAwVk9rNGZNdVVfUS1WQllVaWgzT1c2UjE5VnJmMzBhalVndHV6SDVrWkJtVGJxVzlERmFKR05NbUQ3RlR5Z25UTnVPaEU2Z3B0UDVRdDRHOVJTWWhWa1Z4WmFPWERTZ2ZaQUptVTB0MG1BeVlCNmJ3blR6MXVaWWJWRGxhUU81QXpjZmNVNGdiWXBvTUZKckpZRk1ERDdHUXM0Yk5xaGN3VlVXcnJZQ1VLLW5uVnNLWA?oc=5",
+      "date": "2026-12-16T10:12:39+08:00"
     },
     {
-      "title": "台積電股價滑落閃見1字頭 收盤驚險守住2,000元大關 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wLXNSNWNpQUxTQlRMTm5KMU8yMkktcFhndzAxTGk4eW16NkpDejlURElXMmY4TnEwOUozR1Vxa1FMcG8tZC1CX3NXd1lELUwwR19rOXFjeEFHQdIBX0FVX3lxTE1zOUZialdmdnNqd2Q1VWNaYjBlUHlwOFl4X2F1NlRxR2dDcGVjYlJTak44alk5RkZ5NThQOXE1V0VXa3J5UHNxU0VoMEM2M3c4NUwwajAtNDhpXzNjczhR?oc=5",
-      "date": "2026-12-16T02:46:57+08:00"
+      "title": "台積電（2330）選定德州布拉索斯郡設廠，規劃投資 226 億美元 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81MXVxOHJkS3dxb0ZoeEc0ZHpNZkh6dU9OSEdRdlRuWUtxdldobU9sYm1yRGNCM1Z6QWVkSGVNbGg0RjlZanZURHJRVS12NzZQX1k2SkpaQzJzVFhibjR3S1lWUVBRQQ?oc=5",
+      "date": "2026-12-16T10:10:17+08:00"
     },
     {
-      "title": "2330 台積電 - 合規商品也不賣！輝達AI 晶片銷陸踩煞車牽動台灣供應鏈- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EOHZvTTZ3dExPRnAzdXdZLXF2RDVqMkJDbDV6NUU1YkRCRGUtTFJsZUlhcHkzOGZoV05BcjNVOFRkMEZrdFJsOHJIWkF2eFBRb29lczdwcHg?oc=5",
-      "date": "2026-12-16T02:40:53+08:00"
+      "title": "魏哲家宣布台積電落腳德州經長：最先進製程一定留台灣| 產經 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Tb2ctRFZqMTJfc2pYNkZUbmZ6REFycDdQYnlHeGZGWWw0ZXVkX1VIWnlrR2lic1IxMVZMWklYbDhQU2tma2F1TGJtZ0c2NDI2RHhabXp6bkVudGM3aUE?oc=5",
+      "date": "2026-12-16T10:00:00+08:00"
     },
     {
-      "title": "2330 台積電 - 15-Dec.-2026 當日個股 – 三大法人合計賣超... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RUEVHdFh5blh3eWktNE5uekVJaVlQdld1WnlvallQQUp4aFN1Zmt1cGYwU3o2WmJmaHg2ZHJMbHhMZUR3T3IzQjMySHlabmY4TjF1M1BROXI?oc=5",
-      "date": "2026-12-16T00:45:40+08:00"
+      "title": "2330 台積電 - 美股拖累亞股台股再殺千點失守3萬5、台積也跌破二千- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12bkRoalAweEkzdk9MV1BvQ25US0lQS0FERm1TNzhFaUZ0aFNVSDIyWmU3bDRfbHE1YTBNOHFDN2plNi1LaEEyZERPMmZjMHRyWUdaSE5aM2c?oc=5",
+      "date": "2026-12-16T09:59:50+08:00"
     },
     {
-      "title": "台積電效應加軌道經濟！楠梓都會公園特區賺城市升級紅利| 綜合 | 要聞 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmT0hrQ1d3R1ZOZTUxVFktS25IbktzTDFkLUZHaXplWERFenRLMGxzdE1fUlNOQzZ2cTJQN1Z6Z1ZFOUJzR25BT29wcHdGN0hy?oc=5",
-      "date": "2026-12-16T00:00:00+08:00"
+      "title": "台積電赴德州惹議 龔明鑫保證：1.6與1.4奈米根留台灣 2030年前不變 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2YjloNnBqZHhaQVVQS1JVdWFXR1lwT0JLNEhybmFNT24tZU45dkx5MDNRb1FlelJuWFZkSTBpTFpFOHNIUDB0VDJ0dGZ3SlE?oc=5",
+      "date": "2026-12-16T09:58:15+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T03:50:14.383657+08:00"
+  "updatedAt": "2026-12-16T10:13:37.463816+08:00"
 }

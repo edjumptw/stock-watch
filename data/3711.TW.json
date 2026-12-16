@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-14",
-  "dateTaipei": "2026-12-14T00:00:00+08:00",
-  "close": 504.0,
-  "change": 14.0,
-  "changePct": 2.8571,
-  "volume": 16915736,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 482.5,
+  "change": -21.5,
+  "changePct": -4.2659,
+  "volume": 14899380,
   "bias": "偏弱",
-  "performance20": -8.36,
-  "volumeRatio": 0.72,
+  "performance20": -7.21,
+  "volumeRatio": 0.64,
   "recommendation": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 527.8,
+        "price": 525.925,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.725
+    "volumeRatio": 0.6435
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -8.36%。",
-    "本日成交量為前 20 日均量的 0.72 倍，量能較平淡。",
-    "RSI(14) 為 42.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.21%。",
+    "本日成交量為前 20 日均量的 0.64 倍，量能較平淡。",
+    "RSI(14) 為 39.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -147,7 +147,7 @@
       "date": "2026-07-01",
       "close": 703.0,
       "volume": 20757598,
-      "rsi": 68.0,
+      "rsi": 68.01,
       "ma5": 656.6,
       "ma20": 611.6,
       "ma60": 540.6167
@@ -363,7 +363,7 @@
       "date": "2026-08-05",
       "close": 593.0,
       "volume": 32119332,
-      "rsi": 48.41,
+      "rsi": 48.42,
       "ma5": 569.6,
       "ma20": 612.45,
       "ma60": 604.1
@@ -1168,9 +1168,23 @@
       "ma5": 519.0,
       "ma20": 527.8,
       "ma60": 618.0167
+    },
+    {
+      "date": "2026-12-15",
+      "close": 482.5,
+      "volume": 14899380,
+      "rsi": 39.24,
+      "ma5": 507.9,
+      "ma20": 525.925,
+      "ma60": 615.975
     }
   ],
   "news": [
+    {
+      "title": "日月光投控ADR週二收28.81美元，大跌4.03%，折合台幣每股約477.06元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjhmUlZBVEo0RFI0Zm43QmJtUTVGZWx5NmpUTERSMDRQdE9hN00xUDFPRmlKc2FobzlON3pLUlhVVENOc1JnNlp2cEUweDJHNllpWkNHMW1rVUFEZngxYWkyaEpxNnVGdHNOdTU5RG5DLVlkYjVuZDlLbHJOZ1FIbHFlQVNySWJW?oc=5",
+      "date": "2026-12-16T08:15:00+08:00"
+    },
     {
       "title": "日月光投控：矽品精密工業7/29~12/15向竑騰取得營業用機器設備，計約10億元 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmFrMmpxVmRSMm9NcEZjTjc3VkR3aWFZQlBudTJVT0QxZlBzQldnd2ZlcFNjZTR0T1I0eFZ0NkV4N09yVnh5R1daak9neUw5cU5HYVRNTzFuU2h4WTB2XzQ2aEhmTmFROWZ2MzA3anYwVGl3UzR0OGpiVVU4RWFuOFFrT0RheVFObnlBWThUSTU0Zw?oc=5",
@@ -1182,20 +1196,15 @@
       "date": "2026-12-15T21:10:51+08:00"
     },
     {
-      "title": "日月光投控擴產腳步不停 再租南科高雄園區土地 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzRuQl9rRndpSFBnRkNqZ3g5a2tOTXhXR0YyMlJMZndKcDZzV0QxWXZUdGowZzVGYm5tekxnQUlabEZyZzI3RTd6dnpvOGwzSU9Xd25yQU02SFBRalF2XzRWSTM5NTlQR0ZfSXd2Y2NzbXBLUFFvaVNGT0dJbnNBaXMtSWFNN053T2w0Y2ZxZk5ZZw?oc=5",
-      "date": "2026-12-15T10:22:02+08:00"
+      "title": "《日月光投控》三大法人賣超 1,791 張，AI 盤中同步發出轉弱訊號 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95TEZDTDF6QVV6bXFKVEFoclhEbEh1Y25DWFdmalBvSzMzZ3FXcXNJODZfWXNGQkU1UzF5azAxTk5zbzdJSzgwa0ZVbHpGbzhTeFJyQVBKSUs?oc=5",
+      "date": "2026-12-15T20:45:05+08:00"
     },
     {
-      "title": "日月光投控ADR週一收30.02美元，大跌3.78%，折合台幣每股約495.93元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUVJdGp4RklKR1FFcFNCNmxTVTZBa2x4SjlDdnpGYjZfdzZ0R1lUekdYazFrNERiWUZjaWxMZndwN2g2RkwxZE9CRmd4czF2RmJ3V2lpRlJVRkxPQU00WVJ4aTA2YWtTeGNoM000T05hRHhOeDQ2YVRVZjBXTlZhMUpfOEN1Z253?oc=5",
-      "date": "2026-12-15T08:15:00+08:00"
-    },
-    {
-      "title": "台積電ADR溢價縮至4% 輝達跌3% - 短新聞SHOTNEWS",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQVGtVX1pST0p1dVZOLVV2VUxrbFpJckw4NzBaQm84c05kQjFvQ3ZrYXFPVHVac210Tm8zN2N6SjFFQW1fZ1RUa285SVBlbzZPR3p0Xw?oc=5",
-      "date": "2026-12-15T07:30:00+08:00"
+      "title": "兩個月內三次擴廠！日月光投控砸3.1億準備搶單 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4aUZCbi1PTld2RVhJUUhsclU4SnU5MElzV0ZKeWdqRU1sM3U1TGlqOVBYOEJ3MGZqRktqWmtsb05HNEtlLXJ3dTJPSzJNRlFLRHY1Q0tpaGI?oc=5",
+      "date": "2026-12-15T18:01:53+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T03:50:15.589366+08:00"
+  "updatedAt": "2026-12-16T10:13:38.788417+08:00"
 }

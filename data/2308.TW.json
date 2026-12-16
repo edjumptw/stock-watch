@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-14",
-  "dateTaipei": "2026-12-14T00:00:00+08:00",
-  "close": 940.0,
-  "change": -15.0,
-  "changePct": -1.5707,
-  "volume": 12409285,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 919.0,
+  "change": -21.0,
+  "changePct": -2.234,
+  "volume": 14507601,
   "bias": "偏弱",
-  "performance20": -16.07,
-  "volumeRatio": 0.65,
+  "performance20": -12.89,
+  "volumeRatio": 0.78,
   "recommendation": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1070.75,
+        "price": 1063.95,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6509
+    "volumeRatio": 0.7756
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -16.07%。",
-    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
-    "RSI(14) 為 34.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -12.89%。",
+    "本日成交量為前 20 日均量的 0.78 倍，量能較平淡。",
+    "RSI(14) 為 33.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -147,7 +147,7 @@
       "date": "2026-07-01",
       "close": 1990.0,
       "volume": 7908636,
-      "rsi": 43.45,
+      "rsi": 43.46,
       "ma5": 1927.0,
       "ma20": 2151.75,
       "ma60": 2094.5833
@@ -1168,34 +1168,43 @@
       "ma5": 1011.0,
       "ma20": 1070.75,
       "ma60": 1426.75
+    },
+    {
+      "date": "2026-12-15",
+      "close": 919.0,
+      "volume": 14507601,
+      "rsi": 33.24,
+      "ma5": 979.8,
+      "ma20": 1063.95,
+      "ma60": 1413.5667
     }
   ],
   "news": [
     {
-      "title": "台達電、廣達加碼在美投資- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEZHJ1Qks3OU1sTFVsTlAzV0NPakxoOHBlMjI0Nk1CTE8xcGdjanBNVDFpT1NUOGQ1aXExbzhlMl84TjAzVGE4eVBtSGNYQVRNTk1hUHFhUExHR3ZXREJR?oc=5",
-      "date": "2026-12-16T03:00:00+08:00"
+      "title": "比台達電成長更猛！「這檔AI大廠」營收年增49％ 前11月狂破10兆元 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwa3RtbVRWaVNaTE5maUhGUWNPX2o0X251M2ZhMzBYMEFZZlhYQ0V2Y1JXb21OcTVhR2tXcG5GdEx0TVdZY2lCVF95RQ?oc=5",
+      "date": "2026-12-16T10:00:00+08:00"
     },
     {
-      "title": "台達電、鴻海營收亮眼- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TckJIcy1DNDZFNXlNaEdiX3R0VW5SQm9PSGV2dWN2aHE5cC1KWXFtNWhVeFBkVzI1Y2lCVTRSbGI4Rkdiek9RMXFmUHk5OGRwSlNhTEl6VG83YjdnX0pj?oc=5",
-      "date": "2026-12-16T03:00:00+08:00"
+      "title": "台積電刷8個月新低！權值4哥齊走跌 台股殺1200點 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50eExHVU5ZOFo5ZFdxeHVBbHVsZ3p5c1h0eFpBTkxLTmVwX2k5UXlvdmtSYk9nYkRLV2xkZjZJeGZjM2NqQlJ2bk5iMGw3SnRiUFHSAVBBVV95cUxOcEp0ZnVIY2hXV3JiWGNJazY0N0tYcWJKcFJ4V2xIWFJZUDg1ZzdfSmxxVTBNZlU0UTd4VEhZUFJ2U1hIdVlLZ3VVcmtRc2RmZw?oc=5",
+      "date": "2026-12-16T09:50:00+08:00"
     },
     {
-      "title": "2308 台達電- 【即時新聞】台達電五大權值股齊挫跌2.23%！受大盤拖累收在919元 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PY3JFcjZFQ2lHa1dLVVlHZzNWYXJaMEotUXRKcGtQMy1OVEpEek1pVEVGZ2hVcU1fT3FUb0x6cU1iYV91TGJ1OG9TbjcxQ2twcFpSOFZNc1I?oc=5",
-      "date": "2026-12-15T21:57:52+08:00"
+      "title": "台股殺紅眼崩千點！慘破前波低點 聯發科、台達電跌4％ - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ReEl3M193cmNzd1ZIbHV0TmxLVVh4Z2NVM195SENQQ01ZSmlCVFJJY1plN0dHZEtUbXNRd3FIeVA2OFBFTXZxSFJaal8zRV9iNkg4UW5iNnhuTmJRZWwybm1Db3N5aUpSSFpHcTlR?oc=5",
+      "date": "2026-12-16T09:01:25+08:00"
     },
     {
-      "title": "【即時新聞】台達電五大權值股齊挫跌2.23%！受大盤拖累收在919元 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUEJuaVRMS2xoUmx0S0sxcnU0cG5iRzd0RnJVdVVhLVJHMy1UTXZhM1Bab1dPZTVlU05ZalVBYjdyZi1ONzZFMnNjcm93dHRLZlJQR0Zrc05rM2VzZ2dmOXp1Y2Q5am9tSDVIc253dmdpcF9HSHFvRkRjc0pKQUI5Q0lEel9lWEhyZzFBUzZvdzA?oc=5",
-      "date": "2026-12-15T21:57:50+08:00"
+      "title": "《外資買超20-4》台達電(1329)、填息30(1298)、台灣強(1275) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVy10ZnRJdDFXeHMtWE10MXFTTVJOSl9jTGxpT014dUpWYV9ndVRlczFOdjhUM0VnSC1GN0JaSmc2ZDFDM180OGd2UUtyMThBWmhFcHVjTjJEaTFJTXNzUWh0YW1NYU5rY0p5V1ROeUJBOV9hN2wxSDRYR2c5S2swajNLdHR6N0lu?oc=5",
+      "date": "2026-12-16T07:35:00+08:00"
     },
     {
-      "title": "【即時新聞】台達電受台股重挫926點波及，投信賣壓沉重股價下探919元 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2xRdmZRZFh5LW0zQlF1ZTBwRlVqTzhfS0xOcDlwRzJLaUMzaE9XdGtyaVhFck9hV0w5bG52dU84bWdOcnlobnprbE4teUdOdDFndFJsSlJVajVCRnQ0MUZVdHUwb25wNHVlcEFuTVBnSklrY2pMa2lUSUFWYkk0UUhYZEltTlNGQXd6UjFPcl8?oc=5",
-      "date": "2026-12-15T17:56:27+08:00"
+      "title": "台達電、鴻海 營收亮眼 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QSzJrTWV0YlM3QW52dFNhNzJucGF1ajNHeHExRWl0ZHBmOGdkUE1DenJZOG12YUpLaUxCV3lJRVBlN1pEamF6QUVqTW1pTVhhR0NndGRRR3pNRzlZNUhkSm16ZnBBdnhJTzFJ?oc=5",
+      "date": "2026-12-16T04:10:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T03:50:13.649099+08:00"
+  "updatedAt": "2026-12-16T10:13:36.927979+08:00"
 }

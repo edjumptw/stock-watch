@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-14",
-  "dateTaipei": "2026-12-14T00:00:00+08:00",
-  "close": 324.0,
-  "change": -7.0,
-  "changePct": -2.1148,
-  "volume": 22463540,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 330.0,
+  "change": 6.0,
+  "changePct": 1.8519,
+  "volume": 32847000,
   "bias": "偏弱",
-  "performance20": -13.37,
-  "volumeRatio": 0.53,
+  "performance20": -8.59,
+  "volumeRatio": 0.79,
   "recommendation": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 349.475,
+        "price": 347.925,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.53
+    "volumeRatio": 0.7917
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -13.37%。",
-    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
-    "RSI(14) 為 37.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -8.59%。",
+    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
+    "RSI(14) 為 39.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -120,7 +120,7 @@
       "date": "2026-06-26",
       "close": 1015.0,
       "volume": 52009610,
-      "rsi": 65.17,
+      "rsi": 65.18,
       "ma5": 1055.0,
       "ma20": 901.4,
       "ma60": 561.9083
@@ -255,7 +255,7 @@
       "date": "2026-07-20",
       "close": 630.0,
       "volume": 30769263,
-      "rsi": 31.08,
+      "rsi": 31.09,
       "ma5": 736.2,
       "ma20": 944.65,
       "ma60": 716.0083
@@ -1168,9 +1168,33 @@
       "ma5": 347.3,
       "ma20": 349.475,
       "ma60": 468.225
+    },
+    {
+      "date": "2026-12-15",
+      "close": 330.0,
+      "volume": 32847000,
+      "rsi": 39.46,
+      "ma5": 341.7,
+      "ma20": 347.925,
+      "ma60": 464.7917
     }
   ],
   "news": [
+    {
+      "title": "《電零組》國巨、華新科明年出貨動能續強 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNzF0YlNfbnR3TE5mVFNCZzVOVndmLURhSmNDVzJRRVhvdlJQcXJ3YXhodU9lWUJPWDRiZUFoUzhEeXNVNU40c1V6cml3UmQyQWZxRkhrd2UxQ3JOMW53WnNqQmV3cXFveXBzdlNQLVUxREZIU2pUcFBTTHFlQ2Y1Z0M1cldpeHhM?oc=5",
+      "date": "2026-12-16T08:05:00+08:00"
+    },
+    {
+      "title": "《自營商買超36-36》國巨*(58)、王道銀(11)、台 玻(228) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGVwMnRoblgwdG5BYTZreXJEaGJVTUo3VDROamJ6WlJLNFBBN2JuZHVyUkMxcVZ3M0loaWRTRUt6RzlPRVJpZHFXeVJhQkZhemdXdXhQblRNQi0zb3RyNkJIV0dYWjB6azloRmRpQUJiX0U3QVViR3N4N0p3bHFKenQ5WVZ6Zzdj?oc=5",
+      "date": "2026-12-16T07:34:00+08:00"
+    },
+    {
+      "title": "國巨、華新科 明年出貨動能續強 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Kby15LVlhajE3N1MtYlNQbmkzTjdEaC1xbWxlOENId05zYWxaMTFhQnRoMmlSaGxzZUFxUkNaR0xxdWR5N1F6dlBMQTZiVU9MNmdXQjVvU2FJOGhud2RaUHJieFBLSmFscDIw?oc=5",
+      "date": "2026-12-16T04:10:00+08:00"
+    },
     {
       "title": "11月營收續創新高！「被動元件廠」今日逆風走揚漲1.85% 三大法人斥資近7億元敲進2141張 - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZNmpUc19LQW4yTjV2c3gtX0NXcFl6LUkwMEF6dDFZaFIxejFXV054ejR2ZEZKUVhjZlZmSmlrMGtCN1plbFVaOGhvUQ?oc=5",
@@ -1180,22 +1204,7 @@
       "title": "利空淬煉底部、AI概念股探底、資安軍工撐盤、國巨、立端、佳能⊕ - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tQUg2eXk3akp4NGF5MUxKeXJ1Rm10aVZTenU0U2NDWXNicUx6a1FfNmFwTlFzOHZYWTNWR29ONWZIRFI3b0I2akFpTQ?oc=5",
       "date": "2026-12-15T17:24:59+08:00"
-    },
-    {
-      "title": "楠梓園區9大企業聯合徵才！日月光、國巨等大廠釋出291職缺 - 焦點時報",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16aEFVbGxiRVFFU1lGTU84WGZQVDhZZmhDam9UYm9lMFdDZnhkdWc3VmNjT0ttZmNZQUFQOXBvc2JMMmlrWjlDNlNWR1o4MWstdmdOX1BuRQ?oc=5",
-      "date": "2026-12-15T15:22:43+08:00"
-    },
-    {
-      "title": "《價值型投資最新產業研究報告》國巨 (2327-TW)、華新科(2492-TW) AI高規電容仍緊，缺貨延伸到部分通用品 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oUjMza1V5RGxtRXJEaW9McUNWQ1J6WE5DdEMwY3RPc3ZnVzNnLUdkRjlucjhwXzlJcmxkVUgtQmYtV0d0dlhVU2gxc0ZmLTA?oc=5",
-      "date": "2026-12-15T15:05:42+08:00"
-    },
-    {
-      "title": "2468 華經- 🥰籌碼火熱股華經世紀國巨/跌大量台玻南亞富喬敬鵬定穎華通- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JU1Y3TklIalllX3BrcTBGNmVLY2VwSk5iamQxSlpYcEduN3lGMjlheGxGMWZodGtrWnlfbnV3QkhvbkoyR1FyQTlVaEZOUWxPMUNHX2RnSXc?oc=5",
-      "date": "2026-12-15T14:18:42+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T03:50:12.867971+08:00"
+  "updatedAt": "2026-12-16T10:13:36.218941+08:00"
 }

@@ -3,23 +3,23 @@
   "name": "特斯拉",
   "query": "Tesla",
   "currency": "USD",
-  "source": "Yahoo Finance",
-  "date": "2026-12-14",
-  "dateTaipei": "2026-12-15T05:00:00+08:00",
-  "close": 362.57000732421875,
-  "change": 13.4,
-  "changePct": 3.8377,
-  "volume": 44125600,
+  "source": "Nasdaq",
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-16T05:00:00+08:00",
+  "close": 366.18,
+  "change": 3.61,
+  "changePct": 0.9957,
+  "volume": 31232050,
   "bias": "中性",
-  "performance20": -7.09,
-  "volumeRatio": 1.25,
+  "performance20": -3.57,
+  "volumeRatio": 0.87,
   "recommendation": {
-    "date": "2026-12-14",
-    "action": "減碼",
-    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
+    "date": "2026-12-15",
+    "action": "觀望",
+    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
-      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
-      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
+      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
+      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
     ],
     "support": [
       {
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 379.46,
+        "price": 379.308,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 382.686,
+        "price": 382.008,
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.2538
+    "volumeRatio": 0.8729
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -7.09%。",
-    "本日成交量為前 20 日均量的 1.25 倍，交易較熱絡。",
-    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -3.57%。",
+    "本日成交量為前 20 日均量的 0.87 倍，量能接近平常。",
+    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -144,7 +144,7 @@
       "date": "2026-06-25",
       "close": 375.12,
       "volume": 30138800,
-      "rsi": 38.94,
+      "rsi": 38.93,
       "ma5": 387.56,
       "ma20": 404.6725,
       "ma60": 396.9667
@@ -1695,34 +1695,47 @@
       "ma5": 354.666,
       "ma20": 382.686,
       "ma60": 379.46
+    },
+    {
+      "source": "Nasdaq",
+      "open": 375.69,
+      "high": 379.02,
+      "low": 365.65,
+      "date": "2026-12-15",
+      "close": 366.18,
+      "volume": 31232050,
+      "rsi": 45.36,
+      "ma5": 354.962,
+      "ma20": 382.008,
+      "ma60": 379.308
     }
   ],
   "news": [
     {
-      "title": "Elon Musk 表示購車將成為選擇，Tesla 董事會已為此作出規劃 - Techritual",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FSDdnaG0zTFpDVEt6YVZSVGxyS2Uwc09Gd1Q0MUpxRXRRdWQ3ZjB0b0pkWmprZ0xsV1l4bDg3NkxRcmQ1Rkd3OHZJRmFoNTlWUC1xOVg5anU?oc=5",
-      "date": "2026-12-16T03:26:46+08:00"
+      "title": "Tesla FSD 歐盟27國表決通過 改名輔助駕駛月費99歐元 - CARLINK鏈車網",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CVGFpbVFQdjM5dkltT2FqVno2TDFEWGhPTTAyVE5mdGdteVEzdGc3YXFEajh5SWtZSkxYdFl2aDVLQ1RSYXRUMEUxcWpFY3hBeU0zR3hfRF82eXV5aFE?oc=5",
+      "date": "2026-12-16T09:25:45+08:00"
     },
     {
-      "title": "【即時新聞】特斯拉(TSLA)輔助駕駛軟體獲歐盟全面放行，訂閱商機迎來大爆發，股價大漲逾3%！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZEdaUkdlWEI1My01d2xoeUljSG53WURpcHIxVGpDeE5QWUVjN2p4T1czTU5rZkhDQkZVRHptOEV6YUlMbzRDb05UcGdLQjFNZmdZc0lTT1NmTTJpNG1zejdxZ2x2ek9mTmdoSDhhSzViOEwyYWE0Tm5fcEp1eXFPUDRVcjhFTGV5N3FaUTVDUGU?oc=5",
-      "date": "2026-12-16T03:00:51+08:00"
+      "title": "Tesla CEOElon Musk 宣佈 Optimus 人形機器人將於明年在私人充電站清潔 Cybercab - TechRitual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiRmdOV2twd25BbFJZX1JyaE16R1VpTkF4a3I3U1Y4X216TzlSYnU4Tk5vVDBucUl6MGVQOTROMkt3eUtUbU5sSGZlSVZzTU5XcU9ZZkZvc0g?oc=5",
+      "date": "2026-12-16T08:45:50+08:00"
     },
     {
-      "title": "特斯拉輔助駕駛獲歐盟27國放行，FSD更名並收緊超速上限 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aOVZOa0ptcTJubUp6c05OX1A2eGVXdEI2UXpEYXA0WGlieEVpdUE5azAybTRRY1lFN0NrWFFXRFdwQ3VOc0JRUDFTZUpXSkVsY3R6bnRGRHFSdkQ3UzlXR2NjaVVkc1JxZGlfM0ctNUd6RUpzejVJa1FR?oc=5",
-      "date": "2026-12-16T02:16:00+08:00"
+      "title": "Tesla(TSLA.US)輔助駕駛系統獲准在全歐盟內使用財經新聞Financial News - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdjBYbzBySlVnWlc4VXU4MVVuTk42T2ljbEs4cmZ4RTdoeDBqNDRPQ09HQk1YaVVjLWxmX0JlRVEyRzIxb094NklFd3hwNkZJQ0lvbXpoODhWMi13YmJqWTU3Y2VLSVlBYXRXbzZpZU85LW1sYU1ZMGNvNEllNjUwNXl3a0hYQQ?oc=5",
+      "date": "2026-12-16T08:45:00+08:00"
     },
     {
-      "title": "歐盟批准 Tesla 輔助駕駛系統：公司可望拓展歐洲新市場 - Root-Nation.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2h1eE9ha05Od0J2TzY1aFg1X0FZNHc0X3FESXdTYTF3WkJrTTRUaUtNQjRPRXlvZ0EyXzZBbm4tVWJqdkNKRHdmbFdGMl9oTXp2SWJCRWpqWFVHbHpHcXM4QXNKVVBGTEZQYnBLNFdPcHYzbDE3ZkZpelZydjJDWW1KX1o5dWhNcGtlMkFJUV9OYTQ0clJGUk1rVHI?oc=5",
-      "date": "2026-12-16T02:00:29+08:00"
+      "title": "Tesla(TSLA.US)輔助駕駛系統獲准在全歐盟內使用 - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORzZ2YXFldkhOSlowSl9GaF83LXZkVUZZSkRmUWZOazdEUVNraUZOVTI3N05FUzJqMF9xVlZtS1VRMVRaZEJ1M3lpTjh1UkVVQUg0V2pFckk0QnZud1RVdlFwMWtSLWowOEJILUVJWDlndHFoRl8ySkN6T0xRbXBPekZ4WGVlaWhEc0hwVnMzMHRnZ3lROTRDTFFBcjFlbXFCckE?oc=5",
+      "date": "2026-12-16T08:45:00+08:00"
     },
     {
-      "title": "特斯拉輔助駕駛系統獲歐盟放行 - 信報網站",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcUVGaFdhczJkRjZEQkpQZnpMX3NacmZsUUE1QXZmUTRvRUZNNEtueWttOFR1N3I3X1paRElaQ3RmT2NRUmVIQjlTUUlQVWd3aDZXSnFPckkxU1J3ZEh5eElVSjQyX0JzZUhFYWJqdmFqRkxKN2ZvcUhya0FpNlF5TzdMN1NNbGk1WE9UZnhXT19PcmZQbEtoeUo4Mm1qWUgyaXo5dG5lUFlhcEJUcnhhQ0ZWbWl4Ym1UTEk0N0FadXdmOUlfNTc0SXYzUlRXeEM5SFN0LXRDRmktV2ZEY01SenVUX3V6Y2d2R2V5RVpXb3NNbml5ZEJ1M2RRQkpYS19yanNLNkEzQQ?oc=5",
-      "date": "2026-12-16T01:02:07+08:00"
+      "title": "特斯拉輔助駕駛歐盟27國過關！月費99歐元可脫手開！ - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsb2ZocWFSNi1XR2pOa3g4Q0dZSkh6dHdiV19VQTItR0lRQzRqN2FvMnQ0cjZHV3VYMXhqazJqa3M3ckVPQnR6VWFuZlc?oc=5",
+      "date": "2026-12-16T07:25:48+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T03:51:20.357230+08:00"
+  "updatedAt": "2026-12-16T10:13:43.830164+08:00"
 }

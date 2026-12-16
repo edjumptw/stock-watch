@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-14",
-  "dateTaipei": "2026-12-14T00:00:00+08:00",
-  "close": 194.0,
-  "change": -2.5,
-  "changePct": -1.2723,
-  "volume": 12681182,
-  "bias": "中性",
-  "performance20": -8.92,
-  "volumeRatio": 0.74,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 186.0,
+  "change": -8.0,
+  "changePct": -4.1237,
+  "volume": 8501715,
+  "bias": "偏弱",
+  "performance20": -10.14,
+  "volumeRatio": 0.51,
   "recommendation": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 203.25,
+        "price": 202.2,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7444
+    "volumeRatio": 0.5089
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.92%。",
-    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
-    "RSI(14) 為 41.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -10.14%。",
+    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
+    "RSI(14) 為 38.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,6 +1168,15 @@
       "ma5": 203.9,
       "ma20": 203.25,
       "ma60": 242.0417
+    },
+    {
+      "date": "2026-12-15",
+      "close": 186.0,
+      "volume": 8501715,
+      "rsi": 38.86,
+      "ma5": 199.1,
+      "ma20": 202.2,
+      "ma60": 240.525
     }
   ],
   "news": [
@@ -1175,11 +1184,6 @@
       "title": "擴大越南布局版圖！「電源巨頭」砸近16億併仲琦子公司 今兩檔股價演兩樣情 - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50SjI0M1Flc0Y5cGlYd3JpN3ZEYzBGVTl6OG1LbDJiUVJzc2Ffa3p6eFdGM0xVVnJ4Y0JnQVF6Z21ZX0wtQkJ5cG4zdw?oc=5",
       "date": "2026-12-15T17:05:00+08:00"
-    },
-    {
-      "title": "光寶科加碼高雄廠 6.8 億元投資，擴大全球 AI 電源產能 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fSExGX2hEeWUwY3VJbjJzd3hTQWFvcUdRV012V1A3MnpCVkpuQ0RwNG1KNnoxczl0dUgtMVZwaUNEZjEzdW0xVy1YSmZpYmsxRWhzQ1prd08?oc=5",
-      "date": "2026-12-15T14:07:09+08:00"
     },
     {
       "title": "光寶科（2301）擬以最高 4,800 萬美元收購仲琦越南子公司 - 口袋證券",
@@ -1192,10 +1196,15 @@
       "date": "2026-12-15T09:25:00+08:00"
     },
     {
-      "title": "《通網股》仲琦賣越廠予光寶科 專注品牌經營 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdzIzYXFFRnYwWHIxNTB4cG5NYXI4YWFnMEMxd1pjTlhtektXeUY4NDVqVEpRRTNGZ3dxQldodm5pSDVfb1Uwa3BfUHI5RXlLNXFPQVZWSXQwTDFRTVlWQkRwN1FnTXlhVUc3c0hSb3gxYWRKNXNCLVVHbjNyN1YyT1BJMlF4SGxD?oc=5",
-      "date": "2026-12-15T07:58:00+08:00"
+      "title": "仲琦出售仲琦科技(越南)100%股權予光寶科，獲利估約2760萬美元 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkdraGd2dGVQeW1hSWdlNzF5eElVeEY0T29UbUV0Y2tzRnlka0lmOUdGNGExZzlzb0VENWpXc1lWYldBcEpZRVFtV3M3NjFLWldxVDhFQ050OXN4eEFyXy0zcDQ3cGJWemQwQ285Vkh6RmxkSHpMbXNkZFhoZEc2VnRNZEl5amdsck5aU0I3MUZpQQ?oc=5",
+      "date": "2026-12-15T07:21:51+08:00"
+    },
+    {
+      "title": "【即時新聞】光寶科擴大全球產能佈局，斥資逾15.8億併仲琦越南廠！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkNUazNXT2V1Q1puTWc5cExic3hiSjBzb2NTNy15bWlfb3N1QVlORUp6djhITmdYUzhUS0RKajNkUENuc1J0RklqMk9VLXhUSlBoVkRkYndTeG9McGxZVEstS2ZyR2ZMZWZpd1RJUmpoT09POFdrVm1GdEVpUlFYd3VpY1ZmTDZVWFlySFdUSlM?oc=5",
+      "date": "2026-12-15T06:02:10+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T00:04:47.569545+08:00"
+  "updatedAt": "2026-12-16T10:13:38.138949+08:00"
 }
