@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-16T00:00:00+08:00",
-  "close": 336.5,
-  "change": 6.5,
-  "changePct": 1.9697,
-  "volume": 45075577,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 330.0,
+  "change": 6.0,
+  "changePct": 1.8519,
+  "volume": 32847000,
   "bias": "偏弱",
-  "performance20": -4.4,
-  "volumeRatio": 1.12,
+  "performance20": -8.59,
+  "volumeRatio": 0.79,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 347.15,
+        "price": 347.925,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,23 +36,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.1179
+    "volumeRatio": 0.7917
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -4.40%。",
-    "本日成交量為前 20 日均量的 1.12 倍，量能接近平常。",
-    "RSI(14) 為 41.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -8.59%。",
+    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
+    "RSI(14) 為 39.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-15",
-      "close": 940.0,
-      "volume": 39733400,
-      "rsi": 79.07,
-      "ma5": 856.4,
-      "ma20": 737.6,
-      "ma60": 458.5833
-    },
     {
       "date": "2026-06-16",
       "close": 950.0,
@@ -1177,23 +1168,9 @@
       "ma5": 341.7,
       "ma20": 347.925,
       "ma60": 464.7917
-    },
-    {
-      "date": "2026-12-16",
-      "close": 336.5,
-      "volume": 45075577,
-      "rsi": 41.17,
-      "ma5": 337.8,
-      "ma20": 347.15,
-      "ma60": 461.5833
     }
   ],
   "news": [
-    {
-      "title": "1303 南亞 - 🥰週四資通南亞華通定穎國巨啟碁穩懋敬鵬臻鼎盟立事欣科晶豪科- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrX05yZS1FWGZ5RlVpaUxCX2RobW9IRDZXM3c5MXdWVnhHUnNMWGh3U2ZwOWNfVTlQTXVhdk1tWjlsTWVoc2JXcjVEdkpBcmFDaUR0VklERDc?oc=5",
-      "date": "2026-12-16T18:35:15+08:00"
-    },
     {
       "title": "止跌契機浮現、發財機會降臨、鎖定被錯殺的成長飆股、國巨、智邦、世芯⊕、啟碁⊕ - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ISHdabHpiNUtIZks0OVdpeUZkdmJRSFQ4aUU4UjN6WHhONzdoS3pTMTNvSGJ3UjhYdERIaFQySE9WSUkxSHNUcUZkdW5sUUU?oc=5",
@@ -1213,7 +1190,12 @@
       "title": "00685L 群益臺灣加權正2 - 台股新低V轉有量，原油期貨新低，國巨V轉，黃金區間整理- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiT2V1MFNzazVBN0xxaUc4U2pURGdsU0NsbC1qRXF2bllTdWpDZGtjS3VwOHlRREs0UC04NHZzRERXSHRUNHhvQUJFYjVXd2tCWUJlUmFaajM?oc=5",
       "date": "2026-12-16T15:31:47+08:00"
+    },
+    {
+      "title": "加碼宏齊、欣興 新倉國巨 - 台灣好新聞",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3lJaS1jTVJqXzVwLUZEd1ppN2FPT055eGdOZE1uMnpLa1MybjdlOGx3UVdRMXJsQjZhVGd1cU9rNGNZMkx2UnBNb05rMHJxMEViV3Jic1pCT0ROeDhrdm4tRld2bTE3SHNGVDJaWFJ3ajM3VGxoVjRtVEJDYkpKYU1ldDJXT3dnZDI4M1VkcUhhaVFGeDBoZTlvcmNCUW5jdWFKZWljcTdhZ2VJTkFzQVBLemQzTzZFMC15Q3FrYnNVRWk2LXlkcWg2RldFMEY1MFBGN3A1NA?oc=5",
+      "date": "2026-12-16T15:03:43+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T19:55:13.002720+08:00"
+  "updatedAt": "2026-12-17T01:03:40.681768+08:00"
 }

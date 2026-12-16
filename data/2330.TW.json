@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-16T00:00:00+08:00",
-  "close": 2020.0,
-  "change": 20.0,
-  "changePct": 1.0,
-  "volume": 39453681,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 2000.0,
+  "change": -50.0,
+  "changePct": -2.439,
+  "volume": 32329637,
   "bias": "偏弱",
-  "performance20": -7.13,
-  "volumeRatio": 1.01,
+  "performance20": -7.83,
+  "volumeRatio": 0.8,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 2143.0,
+        "price": 2150.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,23 +36,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.0056
+    "volumeRatio": 0.8011
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.13%。",
-    "本日成交量為前 20 日均量的 1.01 倍，量能接近平常。",
-    "RSI(14) 為 37.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.83%。",
+    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
+    "RSI(14) 為 35.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-15",
-      "close": 2375.0,
-      "volume": 25573718,
-      "rsi": 59.91,
-      "ma5": 2299.0,
-      "ma20": 2305.25,
-      "ma60": 2136.25
-    },
     {
       "date": "2026-06-16",
       "close": 2400.0,
@@ -1177,43 +1168,34 @@
       "ma5": 2058.0,
       "ma20": 2150.75,
       "ma60": 2322.1667
-    },
-    {
-      "date": "2026-12-16",
-      "close": 2020.0,
-      "volume": 39453681,
-      "rsi": 37.54,
-      "ma5": 2038.0,
-      "ma20": 2143.0,
-      "ma60": 2315.4167
     }
   ],
   "news": [
     {
-      "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00919 群益台灣精選高息、00406A 主動中信台灣收益、0056 元大高股息、2330 台積電 (1216)｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxPWU5BWk1UcWs3QWFlM0NuNzlkWDFtaHhNWVpVRFhSbnBfT0gxaGhsR054WE1CNUx1RjNyN0pJaUtVWjZzTThDcWhyNWNTQzRoLVh2NXpmbjIzM1Rwc2Z0Z0JHcm42dkp3WE1vd1JjNElaZ3I1ck56aTQwUTNrdVduajI1bVpzeWNvZ0ZOYlN4SEFfMGRXM3F0QmluZW9DVUItN09SdmYyU05qS3EzSVRaQVpLLUQ0MTRuVVZxVk1IM2c5UFlWRWIyTGpwbEgzYkFuRTN3eWE5bE96NEN4VlZNNFpnbWFZS1NBMDJPbUE2Rkt1X0owNjdwenVCbmhWYTBzU1UwbFdnYVRJVDlETUl6Ri1wdEZnQ2k0NTAwSzhIWVRCVmJQRWxZMmVXdExzSHdsR1BYTjRvdWkxNHdWWUk5LURjRkRYMV83TnR3TlQzQXZaWnk5ejc1QzBBWDhRdGJQTFdJdmlkTEVsWXFWckdWTV9JNVhQWEVVV0daa1hIbHlNcm00UkttOHg2THlzVG96bl9LWXA2UmxoNjlFUTl0Qnk3VTVBY2Q3YmMxOTg5dlVlRGJXN3dwbGJIaHhZV0dCdF81alpUNUNHSlNGRVpLNGVoS1B2QVVvSV9zSS1VNkdMZWxKaktQOGxIV0RHU1lzUnV6MEVUZnlDajVnaEZubHpqd0xlcjNyMHlLbElqMkM1ZWl6UXgwbWRwQWlqczVxTmtLNVI0eEZ1UGpfdFlXZVdnaHViVzZfMWw4QkdlOExBS1JpRjVScXVLaUhFR25Za3hXRWFoQWM2TVg2anZ2TUplTE1KV0VNSUY2ajJPYl9tV0tpekV5M19nNTI3SGdfOG1udzkyd3g2MmlPelZOTmJheXdiQTlzeUIzUjJYVHcxc1FtMEE?oc=5",
-      "date": "2026-12-16T19:16:04+08:00"
+      "title": "快訊／台積電ADR飆漲5.4%！美股四大指數開高、輝達強漲3.8% 台指期夜盤一度衝上37500點 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxONURCaDJZa1RQejZMY2dEVmFLZzJDUW5TTWVycmc5WXRIcnFJY3plM3hoSG85OXFCeUtWNXBhSjljZ2ZrZlpxT1FSY2hMVHhTMzItdklpaGd2X1RkbXBNazFTUk9XU2Nla1M3c0k5VmtlNThWWFpkWEJ6TTc0VUFGemQzYU5oS1otSVlSLW9wZ0k1ZExpalFSYXpiUEpUaFVsWjFYeXFYcVBrRW1lR3M2ZHNQN0Z2SzM4dndhNW02NTlvNXV4czQ2N3Ayai1qZGlqWVR2TjRXak82RktkVGtJSzR6dkx6V1Y2NUtSX1lJZGpFMVotVy1vMUtqY0RIOTN5bVVIZTJmck9HaUJjcUpnLXZXUVlxV0NoWFNTTFk2dDdLQzJEUXFWRFlfM096ckNlY2dXRW53MHVaTDRjdUp1LVpscl84bXc2Y0FNMA?oc=5",
+      "date": "2026-12-16T22:59:00+08:00"
     },
     {
-      "title": "台積電對鳳凰城房價影響有多大？專家曝超狂漲幅 吸金逾10億美元 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mQ0NReUNMNVFsYlNBa1VRdTJRUV9OUWdXV1o1Nk1Fc2dNd0FWQTA2SWE0OEQ3MHNtNHBhQVBTcUtlSEs0bkt0SkdLODVfX3ZLWXktU2U2enZMRG5WcGM4?oc=5",
-      "date": "2026-12-16T18:30:30+08:00"
+      "title": "台積電砸518億美元擴張美日版圖 推升前11月整體對外投資爆增93.84% - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYeXpqaklPOVFmRE1jNVdvX0xzbWFrMFU0ekF6aWdRQUdaTG9STEpsY1NNNG1XZXRDUjI2QmRPOWFxd1RldDVYZ2tUcWVqeGM?oc=5",
+      "date": "2026-12-16T22:04:22+08:00"
     },
     {
-      "title": "台積電發重訊！亞利桑那廠董事改選 4席名單出爐 - 東森新聞",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GblUxblFjazl1M0JESFRUbjV4QnNsQlFIMm1WLUNQVTdoeFFjTVRSZWI5aFdYRnZSRnhBNUppUE14ZlEyenBuTERMbWQ5RlplZHJCLTR3bw?oc=5",
-      "date": "2026-12-16T18:27:00+08:00"
+      "title": "【台股盤中】台積電跌破2千！台股一度殺逾1200點、摜破35K 盤中跌幅收斂| 金融 - 非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZTlBQQTVKNG9ZRzVicFdPZ1hjRVFQY2ZUYkJiSG9VMm9fNlBORVdQeklJUjRtRXA5Z1I0Ui1yRjRXbjFncG5sYVNnancwaERlYm9ISFdZNk14MzdEbkVr?oc=5",
+      "date": "2026-12-16T22:00:29+08:00"
     },
     {
-      "title": "台積電買進、輝達先別追！外媒曝2027投資攻略 示警「這檔」要避開 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuU1NfT3dTWmN5WkJvN2hRdEVVMXE4QnZkVTVNZnBYRTdNRWI0cHFCVktONzQtblQ1RThudG9YWnZDc3M3eWpIbm9jbDc?oc=5",
-      "date": "2026-12-16T18:16:44+08:00"
+      "title": "台積電鳳凰城新廠動土 科技新貴、醫生族群湧現帶動房市發燒 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JOVNQeU9UVVR4MkhRMzg1RHh6LVEzS0oyQTlyQmtjbGp5X0F4NmFnQXA1MW82eUt3QzljdkwxWC03cVhmaUVVS3BoRnlzdUFB0gFWQVVfeXFMT1JZVHNrTzJKYzNCSG02NG5WUmhUQ0Jady1FMmlCMVhKanEtMUdiQnN3b2o2ZUtrbG1yTU5Za01GT0FhYk0zcTB5cUFtcWN2clNxQVhXOGc?oc=5",
+      "date": "2026-12-16T21:59:54+08:00"
     },
     {
-      "title": "馬年百大熱門股出爐！台積電連霸「登山客」狂增、面板雙虎大躍進 永豐金證券曝3變化 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56RXA1b2ZnOXdHcFhyMUlTM2Yxd3R3cUhMT2Z6UzFLS1ZHT1dFcE51c2x4akNfVy1EYjVxckd5ODFPVFhPWnpCMGZjTQ?oc=5",
-      "date": "2026-12-16T18:15:00+08:00"
+      "title": "台積電晚間發重訊！亞利桑那廠董事改選 4席全數不動 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQam1mTFU3NmdGSVVNOE92Qk8zdUcyQ3pzUUhmcmJNU3l5MXhCSkRXODRlRG9mel9KZUF6MF9NdXlPTHF6U2REaU9vRC1PVnBlaVFzbldRTnBibHpjekZWajNQUHdnclkyTjVaaE00bGJZUTU4RnFQNmxRNnZ3bE9rVjRrSS1abTlhMS11WDRpNmdaSnNXLTlqaWxGM3h0VlZqaFVKNFVHSVo0U0lDVW1tVnlfR3Z5emxEU012c3NhTVVYRG81NlpfbUVQQkFhQmdJOEV3UlFFN091Sm5wNGMyODZZR2ZOTW8wSVN1eng4eXk3eGxPbDl4dmx0dk0wam85UWNtcVNyZGdwQ0pvVnVDWXNRRlJLNHl1RkZxZHlsUU9mTGRzekdHNXpfSl8zTWN2U1YzcEtacDA2VGxJOGd4UDBmaWVxZ2pNZ3lCal9jZkpnYVNDSW9oY2o3RFZYd1k?oc=5",
+      "date": "2026-12-16T21:17:35+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T19:55:14.969509+08:00"
+  "updatedAt": "2026-12-17T01:03:42.825157+08:00"
 }

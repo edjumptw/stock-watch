@@ -3,16 +3,16 @@
   "name": "NVIDIA",
   "query": "NVIDIA",
   "currency": "USD",
-  "source": "Nasdaq",
+  "source": "Yahoo Finance",
   "date": "2026-12-15",
   "dateTaipei": "2026-12-16T05:00:00+08:00",
-  "close": 119.22,
+  "close": 119.22000122070312,
   "change": -4.4,
   "changePct": -3.5593,
-  "volume": 304348400,
+  "volume": 297959200,
   "bias": "偏弱",
   "performance20": -23.65,
-  "volumeRatio": 0.91,
+  "volumeRatio": 0.89,
   "recommendation": {
     "date": "2026-12-15",
     "action": "觀望",
@@ -37,27 +37,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9093
+    "volumeRatio": 0.8902
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -23.65%。",
-    "本日成交量為前 20 日均量的 0.91 倍，量能接近平常。",
+    "本日成交量為前 20 日均量的 0.89 倍，量能接近平常。",
     "RSI(14) 為 29.4。RSI 低於 30，留意弱勢延續，低檔不等於止跌。"
   ],
   "history": [
-    {
-      "source": "Yahoo Finance",
-      "open": 208.92,
-      "high": 212.71,
-      "low": 208.34,
-      "date": "2026-06-15",
-      "close": 212.45,
-      "volume": 149936700,
-      "rsi": 51.29,
-      "ma5": 206.224,
-      "ma20": 213.977,
-      "ma60": 201.9055
-    },
     {
       "source": "Yahoo Finance",
       "open": 211.18,
@@ -1697,13 +1684,13 @@
       "ma60": 190.2032
     },
     {
-      "source": "Nasdaq",
+      "source": "Yahoo Finance",
       "open": 123.14,
-      "high": 123.565,
+      "high": 123.57,
       "low": 119.11,
       "date": "2026-12-15",
       "close": 119.22,
-      "volume": 304348400,
+      "volume": 297959200,
       "rsi": 29.42,
       "ma5": 125.752,
       "ma20": 141.898,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "中美晶片風雲--美國國會對輝達（NVIDIA）執行長黃仁勳的高壓追責與立法收緊，已與川普政府的「AI 全球領先戰略」產生顯著的路線衝突與權力制衡。 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPNlEzWEE4MXRMZE9jUzhNVHJaYXRoMGVZVWlPbGwxWElWSG10RTJMM0hUUmNxVzY3T0liRXlaMkFxcmRHeUxjejVhVzByNWVSR1VfM2RGa3pYb1BERFNTREN5a3lMQWRNZnh0eWdUTUJ1cFlVVU16Mkg5bDZaUjdsNXF3U3c3NUdlNmx1dWxrUWpIZHprM05aTnFaTExORWhxU0JLMFhFS2VyVFVVNEFsOWJYRGlYaWxSby1Qdl9GYjZacEpxeXZyWmxZZllvZ19RVUtYMDg1QU5TaDJtUHdmZGtKMWVGWHE4TFlaX0lqeVVGbGxyM0hsVm1nSnhPaUpiVTMtaEdfMUp5SmFVSGVmZVNpSkhYcFJpZXB1MkpPcnRSdmhJNTBDZFpDbUlpVWhxYlNvV0hySUJPRmU4dVNrMzhKLUpVODhrUkFjZFNGZFdlREtLc0hGcTdndXQxYldsYkxoa1MyaHFBOWllN1lTaXpFSjZaOWVvb1ljUUt2VlpCZnJRNVRSMXlFSUlodFdPZFVzdUNpZ3FZSHh0aDFNMy1RbEVQRjU1QzF0bmJ6ZEtiVERRRlFTMl9kVmdTRWtUbDJQMmN0VF82NEExTVh3Nk1UN0xjNGdoOFplVjdmVkN6dUNuUkdTZTdlUzU2Z0ZWeWxtNzAyTlZOcURtSFo1bGg2cXJUNjcwTE00WmVSUXE?oc=5",
-      "date": "2026-12-16T18:41:43+08:00"
+      "title": "NVIDIA Reportedly Pauses Shipments of Compliant AI Chips to China Amid Congressional Scrutiny and Transshipment Probes - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5T2dxOW9NNzFOTmpSVUY5Y2ZkWjB2VVRUdWpVQTFvTHVldFdZZDYzLVozbzFxT0ZacVVBcFN1VHJlZmtMWVl6LXNyeFpMZWdGSk9nUUtiTUV4Tm9GTFhWOGZjbWFwWVdkeVd1WGVqZ1J1dTJqTl9ZOEVR?oc=5",
+      "date": "2026-12-17T01:02:23+08:00"
     },
     {
-      "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTzVKbDdBTUttTUo3QXVxek1VbUpZNVJaV3RfaDNERFZrakpnUWlRdE1ZSzVzQ0k2bDZhZmtSSHVQeW1GR1hpa3oxeFJxejR5anh5X0tBLVNiY1FyUFl2a0JmZ21HMHRmMF9mTFlyU1lvWktQNUFTU3ZUQk0wenZ1bzZaQ1AtRnM3?oc=5",
-      "date": "2026-12-16T18:07:05+08:00"
+      "title": "AI Agents Reach a \"Decision Model\" Milestone as Google and NVIDIA Simultaneously Launch New Models - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVVVjR3J4WjFDQS1vLXNIWFE1QjJxaC1QMFRFMkZNdHRIUldJUjNqQ1A0aGR6X3V3X2RYRlhoMzVQLTZ2SEY1b0hYeWhVa1lLcXNyMjlOLUh6bjF3Sjg4LW95R1Q4NWxKN21ycm9rWEhGM1hqMVE?oc=5",
+      "date": "2026-12-17T01:02:14+08:00"
     },
     {
-      "title": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQy1kMGhhb01DSmR6OUxXd1YzYVZHWS1Rbzk0TTBIWHBfZzZnalRLaFl3LVNmT3o3RGUtS1lGckFPLXJkR2JrVnNtZVFzMkJ4ZWdxSW5yOGR2LVV5SllsVm9KdFR0Tm9TTTdrbURLd0JwUklISVdMTHh4bUNKRTB1V1NSRmhaOV92MEpaS2thMmJIYkdZWXBxTnJCYw?oc=5",
-      "date": "2026-12-16T17:47:05+08:00"
+      "title": "NVIDIA推出首款開放式決策模型 Nemotron 3.5 Decision提升AI代理執行效率 - Zeek玩家誌",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pVENELVptT19IdWI5V0dnWGFZd2xQZHp4a0UyZjZJRkJrV1VJdU5xSTFQYUI1TW1sSkNPSE02endPbjlNdGtRZVVmRjZKb3huYWc?oc=5",
+      "date": "2026-12-16T23:18:21+08:00"
     },
     {
-      "title": "NVIDIA 首款決策模型 Nemotron 3.5 Decision 登場：快速、精準雙模式，AI 代理小型判斷更省 - TechOrange 科技報橘",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMnJHNnpFZkpDOGpmVXNRa3lWN3dyZUo5T0kxc0ZyQ1dnNVIyUHJCaWtTSnp2RkZ1bldSOGNIV3IwUVl0VDdYc3NabnhtVDBNZ0lTeTlMOWZ3VTNfcE1XWFhQRC1FdWhBSFVZZXFCZ09ZdTJKc1R1eW1LdXdIOW5DcnlB?oc=5",
-      "date": "2026-12-16T16:58:24+08:00"
+      "title": "Metasploit NVIDIA garak 整合：MSF 中 190 多個探測器 - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWtlT0NwVGE3UVZZeG1nblkyUi1RVFM3c3FiVGZlLXRrcERnZElTOVdYbmFrdmhpeVJmYjhjVElPV3JaT1pFR0JfUUE2MVZsWTdfZ1NJQXAzYU02c3NEVFhEVDJDWDJWMXJPZFU0d0hrd3A4enk2SkJuZUxXOWVDT3ByYnBrNE03OXZ5UjZOVEVCUExCc05BWWR3Vl9VbkU?oc=5",
+      "date": "2026-12-16T22:43:37+08:00"
     },
     {
-      "title": "歐盟法院支持Nvidia反對歐盟對AI初創公司展開反壟斷審查 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PVXM3S3ZiVXQxMFJBNnBjYmo4dUNqVUJoU2U2cjVqYUthb0FOR2syV25wNk5tbjFyY1pWb2xUakJZd2tSZm9KUnJxVnZ2MkI4Qzl0bHpEVjhDRThNbENQR2NyVzZmT0hGd2pqNzFTY1FVS2YtanFV?oc=5",
-      "date": "2026-12-16T16:51:46+08:00"
+      "title": "美股開市｜Nvidia領軍 晶片股集體反彈 Anthropic解禁無礙升勢 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQa0hwTmpGWlFKanFCMkh2TVk0Rk9EYTlXYjhGZ2dGeHl5ZFZXbkVoaGtKaThXRFJITVBOSE5vOF9sZVF0RWxzYmRZUG5tQVBuWkliZmtqSnZSY3ltSmdYZHNGMnQtU21VakpSSjVQSV9aeUJGOUh2My1WRnM2emw2VXoxbTM4VzktNndqNG9sUVRkTGVtQnBLc0NkZ1I0SnNpdjBVYzdCa0NZbEhSUXF0dDluRXd1Nlk2aEMybUVRTDlQcEUxRDk3T1hodXA1cDFkUnhLb2pGVXlFaFBQTkNSa3hYa3hzUVRnQjFwMHltUTFiTExCcUh5Ql9ObXlwN0FxVGY4UERYTHk1VWdXUHE2R1NObUdjeTRmemJsY255NEF4Y0J1TzRQSmJlc0JtTkhxX2xsczJnbG54UllaM2d6a3cxTVQ4SVgyOEVWSVg1LVpyM2EyYjQw?oc=5",
+      "date": "2026-12-16T22:41:28+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T19:55:17.485786+08:00"
+  "updatedAt": "2026-12-17T01:03:44.981271+08:00"
 }

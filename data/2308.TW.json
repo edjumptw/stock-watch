@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-16T00:00:00+08:00",
-  "close": 971.0,
-  "change": 52.0,
-  "changePct": 5.6583,
-  "volume": 20946475,
-  "bias": "中性",
-  "performance20": -8.4,
-  "volumeRatio": 1.15,
+  "date": "2026-12-15",
+  "dateTaipei": "2026-12-15T00:00:00+08:00",
+  "close": 919.0,
+  "change": -21.0,
+  "changePct": -2.234,
+  "volume": 14507601,
+  "bias": "偏弱",
+  "performance20": -12.89,
+  "volumeRatio": 0.78,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-15",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1059.5,
+        "price": 1063.95,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,23 +36,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.1467
+    "volumeRatio": 0.7756
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.40%。",
-    "本日成交量為前 20 日均量的 1.15 倍，量能接近平常。",
-    "RSI(14) 為 38.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -12.89%。",
+    "本日成交量為前 20 日均量的 0.78 倍，量能較平淡。",
+    "RSI(14) 為 33.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-15",
-      "close": 2210.0,
-      "volume": 8753968,
-      "rsi": 49.57,
-      "ma5": 2240.0,
-      "ma20": 2268.25,
-      "ma60": 1989.5833
-    },
     {
       "date": "2026-06-16",
       "close": 2230.0,
@@ -1177,18 +1168,19 @@
       "ma5": 979.8,
       "ma20": 1063.95,
       "ma60": 1413.5667
-    },
-    {
-      "date": "2026-12-16",
-      "close": 971.0,
-      "volume": 20946475,
-      "rsi": 38.32,
-      "ma5": 966.0,
-      "ma20": 1059.5,
-      "ma60": 1401.6667
     }
   ],
   "news": [
+    {
+      "title": "2308 台達電- 《台達電》三大法人買超631 張，AI 盤中同步發出起漲訊號- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ydWpuSHlod01JbE45QXdvU0hKVXctZW8ta0tCMUEwRHBNVmM0Q1htU3VCLTVxbWcxYnVIOVdDYkgxTHIxYmhna2JDSzFuVUNkdHZxMnFpNTU?oc=5",
+      "date": "2026-12-16T23:15:58+08:00"
+    },
+    {
+      "title": "2308 台達電- 《台達電》12/16 誰在倒貨？【凱基】賣超2,319 張居冠 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MV3NBSHhzdHFlY3ltSmJNNmNLWVlKYUJJa0hvdTJPWlhMU3pWSTJhLWFvejl2djdNQ3pscnVIcG05Znd6Tkc0Tm5wZVl4U29kQVppNmh2TnE?oc=5",
+      "date": "2026-12-16T21:45:33+08:00"
+    },
     {
       "title": "台達電海內外擴張 擬取得台中龍井不動產使用權 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8weXVra2Flb2J5TGpCNkpkcDdjZVhNU0dLOWNjRzRWajBKX0tmdmtlMVAwNk9fa2ltbHBuOFdZa1dmemwtS1AxdXFCbm1WTWZSTkRYbzc4RHJZZ9IBX0FVX3lxTE5UYl9NUXhFbklQODRzLVJURzVLX0xLcFRscjdNZVhpSGR5Z2lsX01xNmFMeHktSXZ1WTN0bVpJTTByQ08xcVNwazB1WjJxXzhPdmZQN2o5aG9PMUN0SzFz?oc=5",
@@ -1203,17 +1195,7 @@
       "title": "今年才開始玩台股！他買0050、台達電「5檔全套牢」賠逾21萬 最慘部位狂虧30％ - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSHM2M3ZiWkd6LUxPOTdvelZweVNuOF9ZNGdOT3RCSU9fU1gtUnJsYWhWNllvVXFrX0hIMHlCM3NmSW5rYVo3YjZPMDRwamIya19YcUJ6aGtxellVem9iMXRuaXMyblZKUmtyVjQ5VE5NdVI4TDdYR3BKR2xQXzBGLUh6U3dFYnlKZmVHa2MwT2pVR0lvMG1jZlBlazFLZklVV1VMa3A2SEZtQkZkRVM4bnhLU2NWbkVUQnlsMl81bUZaZWFPWGNvT0N1am1ITXNSNjNkeHJvdHpGWWQ2dzFiTlpQZnNNRXYzTDJiWkxqNkdaUWpCTEtkalNMMlFUWERXaVhKOTFaZnZoQlc4MnpRSDk0Vkl3VDN6MlBRNTJFVnpfb0ZleTVqdDJySUdQSnV1alFTM2V5UGdMel9XbGRrM0Q3XzRMVFV3Z21PWUs3UG1vZ0lXeGlqTTBB?oc=5",
       "date": "2026-12-16T15:15:55+08:00"
-    },
-    {
-      "title": "國安基金駕到，台股破底翻V拉逾2000點！台積電台達電…呂仁傑喊它真是甜甜價，為何明年上半年先綁一隻手？ - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOelBrWUFwbktUUk1mc3ZhTk96Y2x2UXNkZHZ0TVgwdE02bER2bmw3eW1RXzY4amNyY0tIS0RydllRcGNKUEQzZjJwTnBGVGFYek5kd0trRFlzTnBoVVhEYW5FQjJGLVhnQjMtdXhZU21md2twRUJwZnZacWdxVTRxYQ?oc=5",
-      "date": "2026-12-16T15:05:00+08:00"
-    },
-    {
-      "title": "【即時新聞】台達電盤中由黑翻紅，股價一度衝達980元展現強勢反彈力道！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa01MVFFEdFd1dXhIVjJ0YlpIa3hkTnc0Vm16NXBvM0hpOGh6aWMzUTlnY2tEUjZKNVg0QjUyRzZTREZrZk0yVEFpMVdmajR1b0FUNGNEazhJdGExMVotYzBQbFZYNmFaZkxYOXhVZnljRmpkS1M5MUlBVmJMU1pzNlhNVFRsNGhUMkhaZ3lUMkY?oc=5",
-      "date": "2026-12-16T14:58:49+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T17:38:35.202483+08:00"
+  "updatedAt": "2026-12-17T01:03:41.978752+08:00"
 }

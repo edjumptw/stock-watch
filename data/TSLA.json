@@ -3,13 +3,13 @@
   "name": "特斯拉",
   "query": "Tesla",
   "currency": "USD",
-  "source": "Nasdaq",
+  "source": "Yahoo Finance",
   "date": "2026-12-15",
   "dateTaipei": "2026-12-16T05:00:00+08:00",
-  "close": 366.18,
+  "close": 366.17999267578125,
   "change": 3.61,
   "changePct": 0.9957,
-  "volume": 31232050,
+  "volume": 31033800,
   "bias": "中性",
   "performance20": -3.57,
   "volumeRatio": 0.87,
@@ -37,7 +37,7 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.8729
+    "volumeRatio": 0.8674
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -3.57%。",
@@ -45,19 +45,6 @@
     "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "source": "Yahoo Finance",
-      "open": 412.37,
-      "high": 416.0,
-      "low": 407.1,
-      "date": "2026-06-15",
-      "close": 411.15,
-      "volume": 45620500,
-      "rsi": 50.55,
-      "ma5": 399.0,
-      "ma20": 415.189,
-      "ma60": 394.7695
-    },
     {
       "source": "Yahoo Finance",
       "open": 404.11,
@@ -1697,13 +1684,13 @@
       "ma60": 379.46
     },
     {
-      "source": "Nasdaq",
+      "source": "Yahoo Finance",
       "open": 375.69,
       "high": 379.02,
       "low": 365.65,
       "date": "2026-12-15",
       "close": 366.18,
-      "volume": 31232050,
+      "volume": 31033800,
       "rsi": 45.36,
       "ma5": 354.962,
       "ma20": 382.008,
@@ -1711,6 +1698,11 @@
     }
   ],
   "news": [
+    {
+      "title": "Dan Ives指Tesla投資者現在必須單獨判斷這隻股票 方法在此 - Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNZkVzbDEtUGNpRWZtQjB6blViTnN2T1dPQVFsMWNWSHVNTUdhX2N1WXdxSmdXQlJNVHlrUkJOM0tjeHcycGtiUXRTa3NFRDdnQ05rSHdRSkdVNzlNZ3RGUE1GaVlveDRJeVI1dUFUeEh2Vnh3TzM4ejA2Ym9MVkFfdEhlZV9OcUhXREVvWXFjMWdjcFBVc3V6QmszTHkzY29qOGQ2eUdZN1dLTzNnVEpveTF2ZEhkS19ySWlzODdCakJIWFdmVDVhTW05TXhhNk11bmJkVnVSSFh6cERMd2poeXRmVmlIYXVyMHUzdXJieDhtRUlTYnBqUXgxVVZIQWVZeFIzMFNCMHRUc0FKcHJzSG56YWRGaUFIMlB1REpVUTd3Z0NXQW1ubUo4bXlfeFB4QWtIemhzX0FkZmVlMDhTMU1mMzBhbk0tZ3hBVEsxWDYwbEVSZmxSY3UwSXprU3Rw?oc=5",
+      "date": "2026-12-16T20:35:00+08:00"
+    },
     {
       "title": "《美股主題週報》軟體定義自駕—RIVN、MU、TSLA - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3ZIX1d4OVQzUERWTXo1anZBcF9xcHZVbHhuVEpqZ1ExUGVkdGFnNXU0UU1HUmhPdi1Kb3NaVE5NWV9TQTlWczFQOUk5ZGxTZFN6RVNzaHdmVmxfS3hOa09VTnJ0aGItWm9hdUxBZXZNSGV6VmNxX2Vzc3lUTEJKcktWOWFMUk82bmwwU0JZVXc5UQ?oc=5",
@@ -1722,14 +1714,9 @@
       "date": "2026-12-16T18:50:01+08:00"
     },
     {
-      "title": "特斯拉車主等到了？FSD歐盟認證擴大至27國 台灣最快明年第一季開放 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlV1JNV29JRUpqVldwUTFpWGhnNmtrdjRlTWJqUVBYWVNMSjBVQThWTjNXWkRTUWxiRk1nakFLT3c4N2NmX2txWG51TQ?oc=5",
-      "date": "2026-12-16T18:41:15+08:00"
-    },
-    {
       "title": "馬斯克於社交媒體「放風」：Optimus機械人料明年進駐充電站，清潔Cybercab車廂以節省後勤費！Tesla兩大王牌業務合流？ - BusinessFocus",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUG02WkpsMUdJYnVRaHl1OTRLSUhaZ3YzR3JvcFI0TjJ6VThLWEozbjhKTW1IV3A1alNFRTdzYk9QbFZoR3R1SGtxSzdacWJ5UDY2ZG1WZkMySUFOTlZMdlE0Z0pvWUkwX1FCWW91MTNIQWFWWTVYMTkwUG1vQWZvUTVLMlUwcHJJQVBxTzFiNUZqOFNSbkVEQURpV0VhUExDSkVJSTRZNVZCYU0zNzNOODFyYVhOOHN0Uy1zYVRPRXV0SVFfZ3lJeV9Ca1BVRjZHTjhVdVJneE1tQ0pHSXozLWJ5dHNJcHZFeUFGVmdLX3h6c0tuWGhSUEppcC1GZ2Y1YW9GaWl3?oc=5",
-      "date": "2026-12-16T18:26:59+08:00"
+      "date": "2026-12-16T18:41:46+08:00"
     },
     {
       "title": "Tesla搶先在Mercedes-Benz與BMW之前，獲得歐盟核准於境內推出歐版FSD - U-CAR新聞",
@@ -1737,5 +1724,5 @@
       "date": "2026-12-16T18:22:55+08:00"
     }
   ],
-  "updatedAt": "2026-12-16T19:55:20.219542+08:00"
+  "updatedAt": "2026-12-17T01:03:47.880818+08:00"
 }
