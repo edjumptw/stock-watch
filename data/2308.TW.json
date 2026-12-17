@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-16T00:00:00+08:00",
-  "close": 971.0,
-  "change": 52.0,
-  "changePct": 5.6583,
-  "volume": 20255514,
+  "date": "2026-12-17",
+  "dateTaipei": "2026-12-17T00:00:00+08:00",
+  "close": 1035.0,
+  "change": 64.0,
+  "changePct": 6.5911,
+  "volume": 12732208,
   "bias": "中性",
-  "performance20": -8.4,
-  "volumeRatio": 1.11,
+  "performance20": 3.5,
+  "volumeRatio": 0.7,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1059.5,
+        "price": 1061.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.1088
+    "volumeRatio": 0.6965
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.40%。",
-    "本日成交量為前 20 日均量的 1.11 倍，量能接近平常。",
-    "RSI(14) 為 38.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +3.50%。",
+    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
+    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 966.0,
       "ma20": 1059.5,
       "ma60": 1401.6667
+    },
+    {
+      "date": "2026-12-17",
+      "close": 1035.0,
+      "volume": 12732208,
+      "rsi": 43.97,
+      "ma5": 964.0,
+      "ma20": 1061.25,
+      "ma60": 1390.0
     }
   ],
   "news": [
     {
-      "title": "台達電強漲6%重返千金股「該追嗎」？分析師曝關鍵：短線客要再等等 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxQSU0zbFdhM3NKWG1YWU1DdHkwRUlFSHJXRmc4a3pUa19wRFd6Wnc1RndtWlJIemt1Y2xrbTR3bVp4d2Q1LV9HTlFuZVJGQlhLMDl0TWJ5ajFPaTYxcWRkRlZEazZPQ2VSVF9OZHoxeHRHeVJZcDRNODY2cmZsSWd1T1pjQ25YcjE2MGRSb0pocjJrMV9DTS1kUlNqYzN5WFNqN2N3Y0ttdzZNeWVFNUtmWmxRRVZCbTNPMExJOGtUMHc2T0RRdnBZTFFfZjBvTlUtUG5XMkxwQmR2OXBUQm5mSEdZT1YzTS04b2FsUDVSN2lfcnNQLVVqVXBiaHZqbFk2MGNRR29wZVJPMnZNVG91eHk5Tk5JRlZIWi00X2tIZDNJX3NmbEQyZ1VOMlJGQVVEVUdiVzlvaV9oRGFFd1hKamUtSS15OG82Mm9tVVFQcWJKYXp2SG82aTFxWFl3bEFRRVVEdXcwcGQxVGtrYjVCMmZpaDh4NTlBNHZNS0h4YUg0dVhMTzJEQW82bGY1X1pXc2Y5SGd4eU84QmdfMmdXUXJXZ3ZPUnluOXJWMV9jb0Y5RG5vQWlfZ2l0cFJLT1l1cFpYcg?oc=5",
-      "date": "2026-12-17T10:55:59+08:00"
+      "title": "台積電領軍台股大漲1400點 收復3萬8關卡 - 美麗島電子報",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yMU5IdnhFMC1rZnhkUHREa3R2Wmx2Smd3U245bnF1bEdRUGVKZ2h4bnIwZzB6S0dtUlNjLVctbDFZN2FNTnlTaXhrQVZWMUJpcUFyUnZRMGM5MVBCd2VmMmtJaUs0aEoxc1ltY3ptb2FDQm8taGxIcXJR?oc=5",
+      "date": "2026-12-17T14:18:15+08:00"
     },
     {
-      "title": "1張賺116.5萬！股王信驊率9檔高價股亮燈 台達電、致茂歸隊 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1NnVEelRxbjBBNmRwdm1qTm9FUTNITy1aUkZROUk5aFZKQ3F1RGt2Z3lwU1hsTEZfY1dQYjdrSktiNTMzeFFLN19DU3Q5ZXo4VWfSAVBBVV95cUxPWFJuRzJCSHFDaVhzeFZIaFBya05JLW9BcjFiNGVkUEppZVd2REljRWpBanBTOHg3ZXdCUGhnSVNFZmFmc3BvNGNpSmNLMkdsdA?oc=5",
-      "date": "2026-12-17T10:53:00+08:00"
+      "title": "快訊／一度狂飆1500點、台股終場守住3萬8！台積電大漲70元、台達電噴6.59％ - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOeldxWlBRblZIc3lzWllubEJSUlIwTE85QUZfX05iOGRYUkFXM3pmdTNMSlBhLWhqVFNXeEd1WGNRQnF4N09fYmxGTDhFVW12OE9XVU1yVTF6bl8yVldrR1JFc2RQWTFRZzFKWldGOVN5Qk9uMDlmYkphd285REsyQ3RqNHJDaHpDTlBOZy1aelJKNGlPZzJRMFlBX0RFdmJxUW5sNGo1VVhZaUdtM041UGE1OWJwSGlHU0liTmdWQ3VBQ3NucHRiQzZVQm1RZTRBRGduWF9fOS1WdDRaV3BBSVh5UzhNUi1aMy0xS2k2SDVmQkxkRXBFcGROOGJ2VGxaSEVQYnZLUjQ3YzNsZ2lyMV9lcHdXajBSZjUyUUZzbFlLbl84MFc1QU5ackNmZDJaZ3M2dVhmMVNfMEtTNHJIUEctWXdQdmJSbFZJZlhzU1NtamtQX2Y4YWI4eE1CZHdrVEhYNEFCM3c5VkJlbUhZdXdqcTY0YXgtYlYzeXFnd1A?oc=5",
+      "date": "2026-12-17T13:58:45+08:00"
     },
     {
-      "title": "千金股滿血復活！股王信驊領8檔直奔漲停 台達電大漲逾5%重返千元俱樂部 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNMlk5RWgzU3lfXzVxV3dEaC1hV3BzNHRiLUo2VFBGNFV1NFZUczlFSzd2QjFmUnltUmhJaVZGc092ck52TVZ6MF9hLUJ6OFBlZkdyUjNGeFlVaWVFcW03XzNicWdPWUZJUkNPVF9PWmlmaHlMMFBsVklqZkh1ZWJQd3JVdlFwQXUzVjFLUlB4YkxOY2doUEVCM3lPYURNd0RzdkNTY1FjSmxGczlkeXprSVRZOVp0a3FZbkJfWWdNZl9KZ0pxakFjNG5oaW5pMEVNZThBbDVCSFlVcENiTldFb1pQdWg4RHR6SXdMRWhhMmFiUTF6SVY2bGl6TExvYUxJaEM4bFZIQnhNWU1zaUtjSGh2Z2R3ZUtuWGptUExrSl8yNVBfaDA4VHhuQU5KUWxrR2s3R1JyVTA0c3RwNVNNa19rd2lTM2pJcFlfTjdJd3lGVi1rdGdJZXM3ajVldnY4OHFlSFd4NWpwYkl1RFFSN1liYllHYTBHcjFndzl2SVNFamtOZkZzWElwd3ZUdVFISEhGS3ZHRlVYb0tCc0hySHlXOWN1TS1QU3J0R0tUM2JLUVZzdlZZWlBqRS1tOWMwcnh4Y3pCSGk1NklHWVp3cTBCMA?oc=5",
-      "date": "2026-12-17T10:22:57+08:00"
+      "title": "多頭回歸！股王信驊衝漲停台達電、致茂重返千金股- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PZTcwQ3BaRUdYTjk1Q1pySEpTWmZoa1g1VENqdVoyTi1yUnZmemFRZi1CT05iLTNDQmpPcWtvaUdLZWlXWTlUQWhHek5HYlhKUnFWUmd4c21najR1c29qbW9VczlKV1dIT2c?oc=5",
+      "date": "2026-12-17T13:57:43+08:00"
     },
     {
-      "title": "台股開盤》大盤強彈千點站上38K！投信外資對作股新底部契機 - Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93YVl6dGhrNVRLSmlPUEVQakRCWk5ZQWZ0TGttT01CWVQxYU1hZk1fTlNvckhvQXFvRDVqM1dYN0c3c3FQZ01IZ3hHYWxEeFR4Mzl1UXB5elJpS28?oc=5",
-      "date": "2026-12-17T09:49:17+08:00"
+      "title": "東南亞製造業迎美資料中心建設潮彭博商周點名台達電、鴻海沾光| 全球財經| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16YTJzRllySTlERTdnRXZwelV4VlkwUVBVLU5mbFhDSlpIWnYyN3VoY1dHWV9aWjVHbnItX2FwRV9rR2lhbDYtTTZUVjZPczJQ?oc=5",
+      "date": "2026-12-17T13:51:58+08:00"
     },
     {
-      "title": "台股破底翻後誰最有戲？法人點名12檔強勢股台達電、聯發科入列- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TY2xkVmtvMlZXcUphR0w2YnJ4RFUtRk9lV3hQcGZ5bmJOcEZGT3RGU2I2WnR4clFTQ3ItUnRPR2o1UElscmVYU2lkSE5WaVd2YjgzaEM2a19MXzNTV1Iw?oc=5",
-      "date": "2026-12-17T03:00:00+08:00"
+      "title": "台股暴漲1500點帶飛！信驊亮燈飆1165元衝1.28萬 「這兩巨頭」風光回歸千金股 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DT0pQYW15OXh0djljOVpfUUVaYllESGF4WWZnN044ZkZsN3NmN2dsOFJUdFZvbWtCNWJVZW5EQ2M0a19oSTAwN25IOA?oc=5",
+      "date": "2026-12-17T13:12:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T11:21:34.555154+08:00"
+  "updatedAt": "2026-12-17T14:32:40.770160+08:00"
 }

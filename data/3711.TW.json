@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-16T00:00:00+08:00",
-  "close": 492.0,
-  "change": 9.5,
-  "changePct": 1.9689,
-  "volume": 26718362,
-  "bias": "偏弱",
-  "performance20": -10.22,
-  "volumeRatio": 1.19,
+  "date": "2026-12-17",
+  "dateTaipei": "2026-12-17T00:00:00+08:00",
+  "close": 534.0,
+  "change": 42.0,
+  "changePct": 8.5366,
+  "volume": 18409861,
+  "bias": "中性",
+  "performance20": 5.95,
+  "volumeRatio": 0.82,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 524.625,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 457.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 523.125,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 588.0,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 612.2083,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.1878
+    "volumeRatio": 0.8237
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -10.22%。",
-    "本日成交量為前 20 日均量的 1.19 倍，量能接近平常。",
-    "RSI(14) 為 41.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +5.95%。",
+    "本日成交量為前 20 日均量的 0.82 倍，量能接近平常。",
+    "RSI(14) 為 48.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,9 +1181,23 @@
       "ma5": 500.9,
       "ma20": 523.125,
       "ma60": 613.9417
+    },
+    {
+      "date": "2026-12-17",
+      "close": 534.0,
+      "volume": 18409861,
+      "rsi": 48.56,
+      "ma5": 500.5,
+      "ma20": 524.625,
+      "ma60": 612.2083
     }
   ],
   "news": [
+    {
+      "title": "AI資本支出龐大卻沒錢！法人試算台積電EPS「最慘下修16%」 1情況仍點做防禦股…聯發科、日月光也被喊 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfcDNBQVY3V1Y2ZHFwRDZrdHBXX3NJS3VKQ0tKdjVZakZtakx4SVJSZ0YwbkpaQ2h6VkRLLXJmQmVNQllWVDNBMHhtdw?oc=5",
+      "date": "2026-12-17T13:50:00+08:00"
+    },
     {
       "title": "3711 日月光投控 - 會漲停嗎？📈畢竟悶太久了🤣🤣 - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxMDhjbFV1S0NwcHQzczM2bHpKbDFhZXNWY0w5MzdEaEltdkhBb0RzTHlfd19HaFhBa1E1eGFfLTNpU252Ymh2dlc1c1hYRkhPcU9YbXl6REM?oc=5",
@@ -1191,20 +1209,15 @@
       "date": "2026-12-16T17:37:36+08:00"
     },
     {
-      "title": "日月光投控（3711）國泰買群益倒－熱門話題｜股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81WTBkdEEwUDBMa0k2WEY1X2hEUGZMVUtrS1Z0b2hWY21PZ1FVWWEyaXI4akNBdndJcVZ5V2RpcmhxamJhdmxuWHY2N2xhNGhVa0sxSzd6dm5PSXFiNGhUNDkyeHp5eERwYUxYVzRXZmUyUjVVd3l1V0ZKNWY?oc=5",
-      "date": "2026-12-16T17:28:30+08:00"
-    },
-    {
       "title": "3711 日月光投控- 拼AI拼漲停- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Yc0o5MXozRHpzWVFCX1diWlBGZ0I1SFliYkxSNXVqRDc2TEZkM25aTUw4Y3FwRkNhM0FMS1l6eERFMkdIdV84S2FQa0hwT2J6Q1FlYzJ5NlM?oc=5",
       "date": "2026-12-16T15:28:22+08:00"
     },
     {
-      "title": "日月光投控：矽品精密工業9/25~12/15取得廠務工程，計約19.26億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONFJGRTFyRUxpTzRha01Fa21nb0dOYWVabUxpNVE3SFhWU1ZXTDl6M1RGcEc1VFZ5SWNpMm91UUlkYUlsUmh2YXlFWDh1TGdsQVVnYXBUWndzM1RaWU83S3RXSUFlNmlLSHd3TkJCb0NCai1FSDJPS1RNei1wZE9mTUtPWlBMaVNBUHR1eE1fOE9uTzdzYmptUDlfNWs?oc=5",
-      "date": "2026-12-16T11:20:34+08:00"
+      "title": "地下室電梯終於往上！日月光投控大漲逾8% 半導體權值股全面反攻 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05alNtSVdjMG1GXzlwZUFYaEcwZmM5XzRnVHVEcWJVck5FZTRVRDJhLVlOYjBqY0Nta3lYUG9kOGE0S0hpTkx4TVgwV1g?oc=5",
+      "date": "2026-12-16T11:23:43+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T11:21:36.644433+08:00"
+  "updatedAt": "2026-12-17T14:32:42.526951+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-16T00:00:00+08:00",
-  "close": 2020.0,
-  "change": 20.0,
-  "changePct": 1.0,
-  "volume": 36167031,
-  "bias": "偏弱",
-  "performance20": -7.13,
-  "volumeRatio": 0.92,
+  "date": "2026-12-17",
+  "dateTaipei": "2026-12-17T00:00:00+08:00",
+  "close": 2090.0,
+  "change": 70.0,
+  "changePct": 3.4653,
+  "volume": 31998911,
+  "bias": "中性",
+  "performance20": -0.48,
+  "volumeRatio": 0.82,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2143.0,
+        "price": 2142.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2315.0,
-        "source": "近 20 日最高收盤價"
+        "price": 2309.25,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9219
+    "volumeRatio": 0.8222
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.13%。",
-    "本日成交量為前 20 日均量的 0.92 倍，量能接近平常。",
-    "RSI(14) 為 37.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -0.48%。",
+    "本日成交量為前 20 日均量的 0.82 倍，量能接近平常。",
+    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 2038.0,
       "ma20": 2143.0,
       "ma60": 2315.4167
+    },
+    {
+      "date": "2026-12-17",
+      "close": 2090.0,
+      "volume": 31998911,
+      "rsi": 43.97,
+      "ma5": 2034.0,
+      "ma20": 2142.5,
+      "ma60": 2309.25
     }
   ],
   "news": [
     {
-      "title": "震憾！傳SpaceX攜博通創自研晶片委託台積電 馬斯克「2字」否認 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EU2hMOFVyN1Q2aERtd2dTMS1uaUVNY1ZBTnFBejNRcllpcEV2T2hKVEpMSWRaYV92UzQ2bXdwX0Z5VXB4X1JOLW9Pbw?oc=5",
-      "date": "2026-12-17T11:14:49+08:00"
+      "title": "台積電德州設廠供應鏈跟著動？化學業者：較亞利桑那州更具建廠優勢| 科技產業| 產經 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDSzBpV2ozbDFkTTRBaXMwN0JrRm1wSEs0ZmhBei1Qdy1KU0pNbkZpYkd2ekM0eWNzNTNXYlFMdWs5QnUyVnZMLXE2MEJGUGxW?oc=5",
+      "date": "2026-12-17T14:22:26+08:00"
     },
     {
-      "title": "「不是真的」！馬斯克否認SpaceX攜手博通開發AI晶片、找台積電代工| 全球財經| 全球 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92QmlmYmZFb3VvcGFoREJNTkN2WGVDVmpaRmZ4QW5QdEJvN3kyYU9RLWZFUGNNX25NRTZ2WGNaalhMUUI5ck4tckoxaGZEbkFa?oc=5",
-      "date": "2026-12-17T11:07:44+08:00"
+      "title": "台積電領軍台股大漲1400點 收復3萬8關卡 - 美麗島電子報",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yMU5IdnhFMC1rZnhkUHREa3R2Wmx2Smd3U245bnF1bEdRUGVKZ2h4bnIwZzB6S0dtUlNjLVctbDFZN2FNTnlTaXhrQVZWMUJpcUFyUnZRMGM5MVBCd2VmMmtJaUs0aEoxc1ltY3ptb2FDQm8taGxIcXJR?oc=5",
+      "date": "2026-12-17T14:18:15+08:00"
     },
     {
-      "title": "台積電前進德州專家：Terafab與三星、英特爾將漸行漸遠| 產經 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xSWFFNk5Hemd0RFVaUndocVY0MExST29VRXlEek9nUmpjN0RMbjd5VkE3dXhFdllYN0tMMEJfRFRZaGVoLW1BT1ZyN1lrMHNyZUlrSGM4OWVaQzMyblE?oc=5",
-      "date": "2026-12-17T11:06:00+08:00"
+      "title": "收復3萬8大關！台股終場狂飆1400點 台積電漲70元、收2090元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOUXJzLVpJcnFFN3czd0NRRkdkNFpIeGVLajV2OTFEc0FYOWVWYnFjdUM0T3lmWC0xNlZLZXpwdlpQdlU5ZWZtMXV0S2NSLV9udllaRUl3enFrZHhvaC1LVm1jdVg5VFV5SEtlelZnQ0tBaFIxV3lnWnZ2SHFNUXlDSG1iR2t5Y3FTWG5HWG1XcjBaQkNIcFUwdVFlbWJ2bm9paVBzazF2NnFhdklfTjI1TFJsZndzbVZOdGZQRE9ZN05pQlU1Tk4tSzYxOVZOZmVIajZpTUNRekJDdmQxMXdCZnB6X01OSW5ERU5ENEM3OXQtUGNuVWp2bXgtTjl2MkRDcDFCQW9RRFdSbzF4QXpIejVRdTNBcTJYTHVFU3p0RUtoMXkwaldSLWktQUlwcTdZTkNLTDlyUVd4a0M2UGxkT0tGM2YxWVB0UWctZGZVUkkxSVk?oc=5",
+      "date": "2026-12-17T14:07:47+08:00"
     },
     {
-      "title": "高盛看好台積電「目標價3500」樂觀情況上看5000元 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQZUF5aUJZT2FpZlNuaTYxUHdqcHhvOGNRdlRGaUFwRFhZaGJuUUFxaUlia1pCaXI3aWxIUVFRcUg4WlowbTFIZUY4UXpXR1BHcGN0M2hBeE5INFNla1I0WXBGLU9nXzV2M1o5WDdvMnppdFpKbjBGUDN6SUhhRTBaT29iMkRwZ2xEdi1NTjJva0tRQ2h0WTV1aU1lZnBwWnNOYlVjeXg0d29Sa0RrWU5aeXBCZXRvRWwtUTBtV1lJRzR1QkMxNGQwZTJ2WTY2QVNxYTJtbTRuQV9DeGV5M2FMRTB0UGFuM3dNR09HN29iMXNMZnY2Y1V1bzROTi1KaVgxcFpyX0pvM0lBdmxXaFVZOUJxbjJmUGNEZXNmamI4MmllVkdabllwOWFkc0UyM0tKYnhxLQ?oc=5",
-      "date": "2026-12-17T10:59:48+08:00"
+      "title": "台積電砸 226 億美元前進德州 獲逾 2.6 億補助建新晶圓廠 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPVlZVN1hTbjFXZmluWUFrcC1fVTZQeEVYX25PU0p6NUVaa0ZlWTR5SVkwY1pPTmRXR1VENWN2di1BWU43aHE4eWJGWDN3b0lOaFpwWDZtUmg4WFYxczA0aVo0UnQteUt2b0JMOGd2aGZtRzA4X1NoN3NNcm5FYXIyU2hnT0VtWDdreF9wWGpZV09ZUGFmQkpMUVhKSUpqYlRDekcydE9uamkxWlktbzBiRUUwOFlDUlRwQUQ1LTh6SjlVVUE1VHFFdURFRzBvZkxxQm5HNUtjck5ySkVQaVR0SXViYTVRMnJhQnRWM3VCYUVCOHJmZ2w2M3A0cWhBUlR4NjZkTGI2Zk1nRi1pMUpyVERWaGxoRmFMOHhuRDNHV3NzRU9yQ0d3VXZEek95cHVqQS1fdzZTVzVYeTNseGdsTGtud1VoeFhaU3BwUU1Dd0xPcURuYUlqaDQ0bUVYUG9GSXZKbzJRd1JOMXgxY25BSzg1VFNkZUdLejR3?oc=5",
+      "date": "2026-12-17T14:06:18+08:00"
     },
     {
-      "title": "【即時新聞】鎖定2奈米先進製程需求！台積電(TSM)斥資226億美元擴建德州新廠 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVR3Y0lyZ3dyU0pQT0d5SUEwcFRBRWVNUWJNNmNFeVc0UzJkNVJwWENhelN5YTd3VzN0bVJ3cXV1aDJibXBXdGFvekpCOUhRWHBfRTJHeFFZb1lMaUhHank0djd4UzFfRklSSGdaNnZPQi1qNTc5WWRKVElKSGxPUllhM0ZIeUQ2cGN2cWdxNlY?oc=5",
-      "date": "2026-12-17T10:59:20+08:00"
+      "title": "〈台股盤後〉台積電領軍科技股上攻 大漲1400點站回3萬8關卡及5日線 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtalBtUVNSNVdYQlp5dzhBeFlNeGptbHEycE9TSm10V0RhLVdwSWYwOU1ZNnZ0ejNjR0NDa1B5WkhibW00Mm9LNzd3andpSHM?oc=5",
+      "date": "2026-12-17T14:03:33+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T11:21:35.277844+08:00"
+  "updatedAt": "2026-12-17T14:32:41.348442+08:00"
 }
