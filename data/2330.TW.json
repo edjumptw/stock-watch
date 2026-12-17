@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-17T00:00:00+08:00",
-  "close": 2090.0,
-  "change": 70.0,
-  "changePct": 3.4653,
-  "volume": 31998911,
-  "bias": "中性",
-  "performance20": -0.48,
-  "volumeRatio": 0.82,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-16T00:00:00+08:00",
+  "close": 2020.0,
+  "change": 20.0,
+  "changePct": 1.0,
+  "volume": 36167031,
+  "bias": "偏弱",
+  "performance20": -7.13,
+  "volumeRatio": 0.92,
   "recommendation": {
-    "date": "2026-12-17",
+    "date": "2026-12-16",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,31 +28,22 @@
     ],
     "resistance": [
       {
-        "price": 2142.5,
+        "price": 2143.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2309.25,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 2315.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8222
+    "volumeRatio": 0.9219
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -0.48%。",
-    "本日成交量為前 20 日均量的 0.82 倍，量能接近平常。",
-    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.13%。",
+    "本日成交量為前 20 日均量的 0.92 倍，量能接近平常。",
+    "RSI(14) 為 37.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-16",
-      "close": 2400.0,
-      "volume": 29594351,
-      "rsi": 61.87,
-      "ma5": 2318.0,
-      "ma20": 2315.0,
-      "ma60": 2145.4167
-    },
     {
       "date": "2026-06-17",
       "close": 2385.0,
@@ -1177,43 +1168,34 @@
       "ma5": 2038.0,
       "ma20": 2143.0,
       "ma60": 2315.4167
-    },
-    {
-      "date": "2026-12-17",
-      "close": 2090.0,
-      "volume": 31998911,
-      "rsi": 43.97,
-      "ma5": 2034.0,
-      "ma20": 2142.5,
-      "ma60": 2309.25
     }
   ],
   "news": [
     {
-      "title": "台積電因中國供應風險高 盧特尼克：黃樂將被起訴 - 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GTC02cjY5cjJfNm80ak9XZHZZb3hVZGUwaFQ4c2hsby1oLVhBUERxS05Ea3pjN01WZzRUb1ZGTmpPWVEwQzd4SXlaTTZ3RHVFVWc?oc=5",
+      "title": "台積電2029年股價多少？外媒估目標價450美元 但「這一情況」恐跌回300美元 | 蕭宥宸 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ub25oWkI5c08tZkFvd1lMaTdNYUxHcGlMVFhVWU5fTy1lNlA1bmNOMjkzc3Q3WU1zZDFhTGI3VFdrbGx5eTlzN2RpQjRIZw?oc=5",
+      "date": "2026-12-17T23:40:00+08:00"
+    },
+    {
+      "title": "盧特尼克國會作證點名台積電！背後原因全曝光 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEdWVtb24yMUFiYUd6cGV4M1pVdzVxUy1PNEtJS1BXQjFjNFVmQVJ4cmpxTjZsREpMamN0MEZXWU1UMVJMTnpsbi1WZGtfV1pkZzlOdTdLNWsza2J5TkxF0gFkQVVfeXFMTXJPbGQxLVZPaEpRTnhvdTNlVGJ1Z0t4M1oyWS1OTXN6THhuNUh1ckl0dEV4SDUwd2pTdXVtVWF3TFFGZkNNcS1ma2VsejhEWnRJczBfckJYX1dUc3VMa1cxUjhUTg?oc=5",
+      "date": "2026-12-17T23:28:34+08:00"
+    },
+    {
+      "title": "盤中速報 - 台積電ADR(TSM-US)大漲5.01%，報350.11美元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKVEFMcXZVQ003eXdWRmpKQWsyQnd4NTR0Rk9vMVFMOExFdHR5S1NhNGloNEYwdTVmdEJGTzlDQUdoamV6dEhVamswRmxzbXlzVWRqZDNuUDJ0VHdxckVmQldNQl8?oc=5",
+      "date": "2026-12-17T23:05:56+08:00"
+    },
+    {
+      "title": "台積電因中國供應風險高 盧特尼克：黃樂將被起訴 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPN0MxTEw0T3lyWmNXaDAtTnMxNXJMbUVNZmFUVldsSU1KT0VNQmVGdkVsYWRuOUJydjFncEtTVHliZ0J3Nkt6VjQySUs0Zk1tb3BnLTliTVN0T2tzWHBpQUg1a1lUYW1ZRjhOSzdvYUh2X2pqNjByZ0R1eXYwWUY1Z1BZck1nR2xhX0ZXYklxdEVub3I0UGdLOHl3NGFYMW1YNjhzcDhEMzZ3S2R4NTRVc0FHZ21mejlGZ2ZXdC1vRVBjWjNrOXJxcHN5M0xGWndybm9jUXBqaWlUZDdia1pFUC1NalRuTXAyaWdycGNpcFFDMHBXRHpPWUh2OUlHUHRwRGpvQjFoQVBPZXAtRFhNQU5tWFJpX1VjVnh2QlhEYkNyZ1lIS2w0UlBUUGVuT2UxN0RYTWNIc0ZhUFdmOG1aRXAtdUpfRnJtYjdQQ1llOGpzQQ?oc=5",
       "date": "2026-12-17T23:01:00+08:00"
     },
     {
-      "title": "台積電宣布投資約226億美元於德州布拉索斯郡建2nm製程晶圓廠，新聞稿未見NVIDIA引言引關注 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxQaGNrb1p1b25KUzl4SVZ0S1RuRVk5Mk00MVVKNmdvTGNiS1RYM196NEN3cnRDNmViWDFJZGdmZEpDRHVMOUszS2JHU0d6NXU4dVRwaDBsSGs3Skh3N09CUWhsOUZ3UWNXc0ZEZmVwdW51V3RoSUluc1htbEY2Nk9jczZMZ2lvU2ZrRG1KUzlfNmRJMHpLNXhVMlNMbG1SR1IwMmJJSDBMelJPcGU1bDlTYXd2cTRDbm9Pb19mMUltVEh2dGtSNkJ5ZURBbnlvN1Rkdm1wcDl3YldnNFlpcEdWTGdYc2FmcXo5cThKMzB6b0xaZm9pdllUNzdtanpYeWtTTjA5Yk5YX1hVY0pmdDZucnczZ1JjSW56VGZEMlhpSG1aQ3B2UUp6Z0UxYTd3MW1jWWpLNlI3WkR1djBFOTMzcm9LS1l5QkM2SFRMTTlKSUZuaVRBaDNOc294cFhzUkFCcEp1bTNHcGQ3YzhvTkZkTUFneUI3STBuNTRwVWd5M3cyUFpTMEZUQjJVN1ZpTExXNWFDVUJZYVZNSUxaaWp0TUVnYklUTGZtR1R6LUoteWJwVm5rMHNTd2ZQZi10Q3dCVnMxZDNDTkRISm93WWV5SDI2NVlHTXlHZy0wbElOeHRqSGdONDluYVhpakd1ZUx0VHN6ZzV5d29YMjQzVWtnSUNyYWZJYll1bFE4X0RrNEhsT0U?oc=5",
-      "date": "2026-12-17T22:12:54+08:00"
-    },
-    {
-      "title": "台積電兩大技術升級！晶背供電、混合鍵合帶旺CMP耗材商機 | 個人理財 | 理財 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aQWk1NjZrNnpGRmY1SHpScVAwQ25Pby00azZNdlJTQUdxbzhYYk5zTDJpU3BWLTM4eXhBT2xqQ1BEZzRFZGx2dURNZFdIc2pPWGNaWDRlUXVhN2c?oc=5",
-      "date": "2026-12-17T22:11:32+08:00"
-    },
-    {
-      "title": "第三代半導體掀洗牌潮 台積電傳退場矽基氮化鎵代工 - 商傳媒 - SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQd2dEV1JIbEtfMFJUNTg1LXR3UHhhbDcyOGNYVnpxR1ZEUnMwZGVqYzU5WU44R0NwVWRNTUdSUkFzY0pfRXpBcTJES2dSOV9GNW9GUnVpZUpkZV81UXdkcTdQN08xU1JkamRFaDRTdF9uRUJzOVRTQUI4Y3dMbVVBZS04X2RXeFBHa18yNHFWMWJpMGo1enpJYkRNLW5mM3JLdjdlYThiWGc1VzFMc3hrQ0ljWHFSaWhKbTlYLWJyNGpNOUxqYVRhdy14R1ZFWGVsdXVqUXZZTzZMd250YTRUcHdLUlJCdXdkZlpHYzBBTWx2U3VuYTZyNnB3bTFLNXNKSm5xMEZLbnFrVjRvcUtfdTRlTHZIRDlyNFdYT0FGOTVXLTNTY1d4NzhfeWk4bTdfRkJNdWpWRHpyR1JMOWkxTHFZeEx1b0ZDM2haVHhqTFNLTi1Pa2xDQ25mRWVTY2lLemx4ZGpiVlBKNlhTNXptQUVRN0dONTFWZ21v?oc=5",
-      "date": "2026-12-17T21:32:35+08:00"
-    },
-    {
-      "title": "台灣未列美豁免名單！台積電晶背供電及製程受衝擊？經部說話了 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94SGRaQVlFOFhCMkpsdi1iWHV1UXBQNHNzRzc0dVl2WndfbE1CMXVLTW1WbXc2M3RVVHdMMnZZVHB5UWZxbmpHQUdaSDR3U1E?oc=5",
-      "date": "2026-12-17T20:20:50+08:00"
+      "title": "盧特尼克聽證會扯台積電：我們保護晶片安全 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPWFdsSGJSZ24xbzd6b3pDcnR2R05Tai1qcFJ2OTlMSzNXUDBZWjA0WjlmRVB0MG81cFc3ZE9fT0d3dXhoUzhZRVJuY2ZSbjRZZVVpUWpUWVlRRU9ZblM1Wkh2a1Z5VHpRZXNMMWp0MFJyV2Z4ak1NQ1FMQUVaUUVJRnM1b2pPSmFmUWpGd2pud2VXMDQzLUJrNlhfVkFZN091Q0I4MVhoQm8wa2Fyd2hjalVkYkEteE1SY1dEOVdZa3J6NmhQN2NoZXdzRFk1WERLaXpsUWlvN21xUXZPTUhXMFRjMzRUOHR2T0NZSnlsLTZYQ1c0N05YZWpoRDVsWmdyVzNtT241cWU5bklKbFpUa2pvdDVmSkIzVGpNU0JhZndkM2g0NWw5UmJwNzBUWDNUcXJWanBTZms?oc=5",
+      "date": "2026-12-17T22:48:36+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T23:10:46.669815+08:00"
+  "updatedAt": "2026-12-18T00:04:51.175700+08:00"
 }

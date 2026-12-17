@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-17T00:00:00+08:00",
-  "close": 351.0,
-  "change": 14.5,
-  "changePct": 4.3091,
-  "volume": 46218056,
-  "bias": "中性",
-  "performance20": 8.84,
-  "volumeRatio": 1.16,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-16T00:00:00+08:00",
+  "close": 336.5,
+  "change": 6.5,
+  "changePct": 1.9697,
+  "volume": 44426848,
+  "bias": "偏弱",
+  "performance20": -4.4,
+  "volumeRatio": 1.1,
   "recommendation": {
-    "date": "2026-12-17",
+    "date": "2026-12-16",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,41 +22,28 @@
     ],
     "support": [
       {
-        "price": 348.575,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 296.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 399.5,
-        "source": "近 20 日最高收盤價"
+        "price": 347.15,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 458.2667,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 399.5,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.1626
+    "volumeRatio": 1.1018
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +8.84%。",
-    "本日成交量為前 20 日均量的 1.16 倍，量能接近平常。",
-    "RSI(14) 為 44.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -4.40%。",
+    "本日成交量為前 20 日均量的 1.10 倍，量能接近平常。",
+    "RSI(14) 為 41.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-16",
-      "close": 950.0,
-      "volume": 77130141,
-      "rsi": 79.54,
-      "ma5": 881.2,
-      "ma20": 760.25,
-      "ma60": 469.8333
-    },
     {
       "date": "2026-06-17",
       "close": 984.0,
@@ -1181,21 +1168,12 @@
       "ma5": 337.8,
       "ma20": 347.15,
       "ma60": 461.5833
-    },
-    {
-      "date": "2026-12-17",
-      "close": 351.0,
-      "volume": 46218056,
-      "rsi": 44.89,
-      "ma5": 334.5,
-      "ma20": 348.575,
-      "ma60": 458.2667
     }
   ],
   "news": [
     {
-      "title": "被動元件漲價看懂數字 MLCC單一品項最高漲93% 國巨11月營收年增47% - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LUFFRM3MyNjNUSkFibnJQcWJpa0xiUEFRREdrSU1lVnYyWFdBLVZ1a3pMZzJ5S3A1akxoTkljYUhtbTMycjZtLWg1bnYzcXZibWc?oc=5",
+      "title": "被動元件漲價看懂數字 MLCC單一品項最高漲93% 國巨11月營收年增47% - 報新聞 Mega News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1doV0lzaE9vdTlwbWlTNDhMUUVJTks5YWJRNWJ3LXRwZFFSc0ZQMGc4VlNOMThNSlhFVDRhUFc2WHBZZkduTGFKenkwenNxOHhGMTFsUVdGejl6dVIxRnI5MzBGcnBhVnVHXzZ4cEYxcWFxUnFKZVBZcGN1azQ1RnNwR1pfMmt2QWs0b1JtcVRqRTg3T0VOZncyeG1EMUhUUmVrU0lUX0ZxNHJ6?oc=5",
       "date": "2026-12-17T21:17:51+08:00"
     },
     {
@@ -1219,5 +1197,5 @@
       "date": "2026-12-17T15:06:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T22:23:09.067471+08:00"
+  "updatedAt": "2026-12-18T00:04:49.804742+08:00"
 }

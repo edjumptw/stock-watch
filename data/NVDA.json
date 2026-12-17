@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 211.18,
-      "high": 211.49,
-      "low": 207.29,
-      "date": "2026-06-16",
-      "close": 207.41,
-      "volume": 125694100,
-      "rsi": 47.38,
-      "ma5": 206.068,
-      "ma20": 213.2315,
-      "ma60": 202.484
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 208.53,
       "high": 209.21,
       "low": 203.08,
@@ -1712,9 +1699,14 @@
   ],
   "news": [
     {
-      "title": "NVIDIA輝達晶片案｜美商務部長：黃樂將「很快」被起訴 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOMU9GbFJuUFBaSkRDVE1tTmY2aXdoQ25uWm1KcGI0UGFBVDEtck9nTno3U2R4MXBnVGZWcFB2NEg2VHNZYmJSbTBTU0drYlhjRUlablZySmN4a09Ea0RNZTY5UHowdmFvUkRtWE1QNUpxelNmMFh2Nm9zLUdCeGhBb09hVzU2VDZfUXdrQWRnVGVCa3pVSDEzc2Q2cTVvRnhIUWRTaFZVZE9fX3drNUFUTXl5QVA5RHlyTDg1MWZvMHppWGVkNHh3c05laWdoMVNhNzFKZUpiVkRrZWQ1YWdLazU1WjJiTDVZbURfSF9pMGM5cDFVWFpUVVphemtpbWhiajgxZ1RNZy1MNDFaRXpRdkFQenctNkM2TEZKRGZQY0JISW1aYjZiMUV4TC10Q3l5ZUVlZG80VnBmUWtQOHM5YUhUalp1b2tZYWZIdVlWQmNrM09PMEpn?oc=5",
-      "date": "2026-12-17T23:00:24+08:00"
+      "title": "美股早盤／晶片股帶領大盤勁揚 Nvidia漲逾8% - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90QW5lTTh5ckhBcmJ1ckJtRjRBaG5TeGNkUjlBSnBTNmtxUFdDQmxQTEgycWl1Y2hQUlowNkl3SGs1RkdYQjFfckE3THQ5YVNjQ0RyMk9GM3JfVlRSa1JLaEx30gFnQVVfeXFMTzVhSnpWcnF2ZGx0c2dHc1ZsSnMyaXViSjV3c0FzQ2pOdG1vY25hOG9laGJwRHlMb0k5NElwUmc1bVlLRDZQNFJwZ28tcnl4b0dXdEs3YVh2dG55Qm9kLUR6QkxZbXdPcw?oc=5",
+      "date": "2026-12-17T23:45:28+08:00"
+    },
+    {
+      "title": "富國銀行維持NVIDIA「加碼」評等，目標價從250美元調降至200美元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BSHFfS3lQSTcyZVpFWVo5ZjZPMlpSeWY0STNzQUF4bWdvV0k0T1pDa0FGMThBOXlWeWFiRzRBMWNUWTRCaFJjd2wxMjBtMmFRM1psZWdhSzdIOUhReUtVa1plZ3ZDQU82cWFwcQ?oc=5",
+      "date": "2026-12-17T23:27:22+08:00"
     },
     {
       "title": "What Will It Take to Revive Nvidia Shares? - Moomoo",
@@ -1730,12 +1722,7 @@
       "title": "NVIDIA（NVDA）股票盘中涨幅达7.24%，现报131.97美元 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ncUsyRlRMMklxV3ZIRGMxU1JMSElfZmxtWDllX3BwTm81b1dKUjNqcmRZZk9WOWlkVHVBcWVHQVNIOWQ1dS1qOERLb0tLS2lLQ001QVk0LXBYRmFQWko2anduY0RzQQ?oc=5",
       "date": "2026-12-17T22:30:37+08:00"
-    },
-    {
-      "title": "【22:30 即時新聞】Coherent(COHR) 飆漲5% 受惠 Nvidia 光學投資與AI光通訊題材發酵 - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVTVOeGdENHdvTTNVOGtwcVNwblFaY0w2dFVMck9yUTFWUW50Zzl6SzhEVE1YUzhUV0h0VWhMR0tKZmR6ejd2a05MREdYUHlOZFpkcWNoVEM0eWw5endJTmVtTWFxbGlJR0N1M3hEcm52enlXZTZJZlNib1ZHa0psbnQtTmdZNlJILU0wVGZGYXIteURR?oc=5",
-      "date": "2026-12-17T22:30:26+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T23:10:50.006686+08:00"
+  "updatedAt": "2026-12-18T00:04:53.017759+08:00"
 }
