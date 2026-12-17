@@ -4,17 +4,17 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-16T05:00:00+08:00",
-  "close": 366.17999267578125,
-  "change": 3.61,
-  "changePct": 0.9957,
-  "volume": 31219600,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-17T05:00:00+08:00",
+  "close": 363.55999755859375,
+  "change": -2.62,
+  "changePct": -0.7155,
+  "volume": 27234200,
   "bias": "中性",
-  "performance20": -3.57,
-  "volumeRatio": 0.87,
+  "performance20": -4.35,
+  "volumeRatio": 0.76,
   "recommendation": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 379.308,
+        "price": 379.0523,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 382.008,
+        "price": 381.1805,
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.8725
+    "volumeRatio": 0.7601
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -3.57%。",
-    "本日成交量為前 20 日均量的 0.87 倍，量能接近平常。",
-    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -4.35%。",
+    "本日成交量為前 20 日均量的 0.76 倍，量能較平淡。",
+    "RSI(14) 為 44.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1695,9 +1695,27 @@
       "ma5": 354.962,
       "ma20": 382.008,
       "ma60": 379.308
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 371.49,
+      "high": 371.63,
+      "low": 358.93,
+      "date": "2026-12-16",
+      "close": 363.56,
+      "volume": 27234200,
+      "rsi": 44.5,
+      "ma5": 357.87,
+      "ma20": 381.1805,
+      "ma60": 379.0523
     }
   ],
   "news": [
+    {
+      "title": "Tesla馬斯克唱淡燃油車 未來駕駛如騎馬用揭蓋手機 撐自動駕駛 - 香港01",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNcWVfSUhMVko5bEp5WU5lSVZTU09jek12aFNCWmU2aGlRNDIyV05PZlNNa1JZeFlfdGdiVUp2QWFMeHd0RU5XMGFyWU02SUpQYTlsOEhVLS1PTmRRZE9CeGFDd01ZcGVhNEtpTDRiYjhNZnpVWnNaTHRhalJydmdpY0UyT2tIR3dlY1dlV3FDekNydE5hZlpkY2ZNYUlMTmROLWQtR1c3dlBVdkxzMzlHRnJLZ3BxU2F5RDhkLTU5Z1I2eU00TjNzRGRWamQ0OW00c2Z2RUF0R01hVnJ0Wmg4alI4WFRVZ2VnakFfSEhSODhWQ1FSbWY4Z1E0b2R6YTZOM3Nac2VvaS11blZEbVd5N04xQlFDV3M3S1haSl9kNDEtM3ZSelFoRENNbWhtdHN0eGxLV1gwdzh2ZURCTTVMSkpaNHZkZk0wMHhlRDN6eWkxZ3puaEQyRDNXd2dVdE9QdTF6akV1LUFUa0d5SjdXaUNVWDIxcnk4YWEyekZ6dm5MS3RjUzF4SzgyZDlQaFZHY1ZRVV9hV01zdloyTGtQN2xpRUppUHhQZGR3?oc=5",
+      "date": "2026-12-17T10:00:08+08:00"
+    },
     {
       "title": "Cybercab 撞護欄，特斯拉暫停部分區域服務 - TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wVXN6ckpESzZYSnpnd0RlempuQ2Rtb3hKTUw2TkNGVFdqd3Etd3VBMjYtT3RocEw3SzJkcUZkbjVNYWFJN21qQklYbmpaR3hmdWJsejdEZlJHVUU5YXpSS25RdFUwNlBRYTd0REtfbllzQ1lB?oc=5",
@@ -1714,15 +1732,10 @@
       "date": "2026-12-17T05:30:00+08:00"
     },
     {
-      "title": "歐盟放行、中國陷持久戰 Tesla輔助駕駛冰火兩重天 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uOFMwZ290TW1PelZVOXZKa3N2VjJrXy1OMVRzWXJzWGxXaEx6MUU4b0xDXzZGTjZpd0lBTl9jMlBxMy1sSmFEUlo1b24?oc=5",
-      "date": "2026-12-17T04:45:14+08:00"
-    },
-    {
       "title": "Tesla Model 3 規格 - www.carnews.com",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wQ1ZrckJIYkhHUVFGc3ZJZWpzZGl3eVFmTllybGhDY19Fc3djenc0OWVLUC1LT2dWdE50Y3o4bVZLcVVjYXctTzFzaC1scGFXWjNaTg?oc=5",
       "date": "2026-12-17T02:05:10+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T09:55:58.444025+08:00"
+  "updatedAt": "2026-12-17T10:33:54.647466+08:00"
 }

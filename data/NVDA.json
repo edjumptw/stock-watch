@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-16T05:00:00+08:00",
-  "close": 119.22000122070312,
-  "change": -4.4,
-  "changePct": -3.5593,
-  "volume": 303972000,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-17T05:00:00+08:00",
+  "close": 123.27999877929688,
+  "change": 4.06,
+  "changePct": 3.4055,
+  "volume": 309337100,
   "bias": "偏弱",
-  "performance20": -23.65,
-  "volumeRatio": 0.91,
+  "performance20": -20.7,
+  "volumeRatio": 0.93,
   "recommendation": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,7 +29,7 @@
     ],
     "resistance": [
       {
-        "price": 141.898,
+        "price": 140.289,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9081
+    "volumeRatio": 0.9283
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -23.65%。",
-    "本日成交量為前 20 日均量的 0.91 倍，量能接近平常。",
-    "RSI(14) 為 29.4。RSI 低於 30，留意弱勢延續，低檔不等於止跌。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -20.70%。",
+    "本日成交量為前 20 日均量的 0.93 倍，量能接近平常。",
+    "RSI(14) 為 33.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1695,34 +1695,47 @@
       "ma5": 125.752,
       "ma20": 141.898,
       "ma60": 188.4005
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 121.57,
+      "high": 124.44,
+      "low": 118.25,
+      "date": "2026-12-16",
+      "close": 123.28,
+      "volume": 309337100,
+      "rsi": 32.98,
+      "ma5": 123.844,
+      "ma20": 140.289,
+      "ma60": 186.6407
     }
   ],
   "news": [
     {
+      "title": "NVIDIA 推出 Nemotron 3.5 Decision 決策模型！單次判斷僅18 毫秒，大幅加速AI Agent 執行與資安把關 - T客邦",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRXR5WjRlV1FlWnF0NnFfNTROSG1YZGdfdElXeFJST01tZ2tiNEVrZ01jdWtyVkRGb3l0NnpsWE94MWNCV2tVNnNkNlNfWlRDcVY0NXczSngzb3V2OFJNZTExdVNSYkhhd3hLVU9RZmpGMk9qUkNiT2ZMdUg1YmxjTEY4a3cxeTVt?oc=5",
+      "date": "2026-12-17T10:30:00+08:00"
+    },
+    {
+      "title": "NVIDIA 5,000億美元融資計畫首案浮現 Anthropic傳籌資170億美元買晶片 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONDloYzIwV2Jka0tNTkhKWmJlbm13NUs2WkFlLTZuVHIxdnZMcVo1R05uNEdoX0sxQ1NUUmVXUTFpaW41UFoyVzFpWXRFNWlFa0ZRakJrLXh4bUJUdGx1eFFoLU1FZEVOTHpNQ1BjV00zbGpqXy1sbE1tVW1VQmtTSW1VSmtZOGVqTTh4TWpsblo0MlByTzBQQg?oc=5",
+      "date": "2026-12-17T10:21:00+08:00"
+    },
+    {
+      "title": "黃仁勳婚外情對象Nvidia女副總裁仍休假 另名高層接手部分職責 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ydnNoVGZDQUhCSlVCbzQ2alcxRUp3TkxuWWdzcDlXR2xYOWhhVFN6bWJhRWIzQzd2WUUxR2xGS0FkTjNSRHkzOUxjSm8zQ01VSEVNYWxGQkV1ekZMUENwUnRR0gFnQVVfeXFMT1JfWjV5T1gxMmlZS25aeHdjMnNVUFJKaHN0RVZjTDJ4cE9Na3duRGlaVzdIT0xKVDNEZndVNHVqSE1PZVVENEtPZjQtQ2UxczRmVU5mS2xlRHdpNnZ5ZHFMSTdnakhHWQ?oc=5",
+      "date": "2026-12-17T10:17:41+08:00"
+    },
+    {
+      "title": "美參議員追查輝達晶片是否流入中國，台灣等 10 國列入調查 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXo0VDM4U0lBTVAtUEpZSllLS1lXRmxJbEVjS2JJN2w4NExKZGNSeWw0RW8xYXBQc0RyeG1FaHd3OEdPZmVWQXRfeVdQSGhJREFHRVN3b1FzdndSUXFpTTZpaDR6Sjh0TXAtbnhHVDFSLVdBNVkxYWVYcmxrLWdENUJCMklnQ0V2?oc=5",
+      "date": "2026-12-17T10:15:00+08:00"
+    },
+    {
       "title": "NV-ReaSyn-142M-v3：NVIDIA 低調推出的 142.9M 化學模型發布 - OrcaRouter",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUMjc0b1FzUUxFbmpSa0JnTlN3ZkMtMkhjbm9wMmt2QXFGaEZiUVN2SmtuUUo2YjFtaVY4YmlaYi1NT3FSWGxqbDd0OExiR1BJck5YUHZZMDNaUXdsRjkwUkxWTXU4bGdBd1BDb2pFVQ?oc=5",
       "date": "2026-12-17T09:36:20+08:00"
-    },
-    {
-      "title": "美國出口管制遭突破…中國軍方試圖取得Nvidia晶片 遭查獲79件 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mRXRYQUFKNDMzRHVKbnpSREZVOEVzSWwxMW9QbzNObXRPdGczbFpFWmZqeE0tbTc2MDBBQ25QZGNRU2NadTFJdmJHUDVvMzBlVjlFOFJLeGR3ZF9ibmxRMG05MV9CWFc1a0VUM3B4MzlNVHdRX1Z6WHN3?oc=5",
-      "date": "2026-12-17T08:56:00+08:00"
-    },
-    {
-      "title": "據報Anthropic(ANT.US)洽商170億美元貸款採購Nvidia(NVDA.US)晶片 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUxSNkxLOHRKYmNsd2hnLXFUVW5FSkwzV2I3UlFyODNIVkdWVHdXRGJYRGt4aGRLQVI5bEp5NVd0blcteWwwZHhNMmprY055RFdtVU9wTmd2SjV1RElKZ3FpcEFxYTNsamdWU3llZXZSNm0yQnBHM0tJVzZpQ0Y0V1ladmNOd0tFR253?oc=5",
-      "date": "2026-12-17T08:46:00+08:00"
-    },
-    {
-      "title": "傳SpaceX(SPCX.US)與博通(AVGO.US)自主研發AI晶片 降低對Nvidia(NVDA.US)依賴 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnBwbGwyVGM1OXVCTTFpWUVoS1kwN1hLekJjVnlRTFhOWEE4SVIteXRwa2tfQ3dBdFlxNVBSRl9OVkU2YUg1Y25SUkF6YmVhYVNzcm9lQ245U1lmN3R4R3d3dzhrWkFSVGs3dGd5UXJGbXByMGRCV2pvelBTTUZ4V055WUY0SzFUczJ4V3FCVF9JY2lfelhKYURHRmNBeGFZ?oc=5",
-      "date": "2026-12-17T08:31:00+08:00"
-    },
-    {
-      "title": "地端 AI 大加速：NVIDIA SoloSpec 在 DGX Spark 實測，寫程式快 7 倍，寫文章只快 2 倍 - https://cyberq.tw/",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TMDBUZG4zMmdMcEVzRlVyYU1MNktrLTNlZEN2YlhzVzdqd3Y5cFBhQ0tVRGVMS1pNZUNpdWlsLWRuX2p1UTd5eWxVeGxoSTVMWmtMNkFWQnlmVDhSNFpSM1BRZVRwNXVuUXdSY1hlOVVFQQ?oc=5",
-      "date": "2026-12-17T08:30:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T09:55:48.648571+08:00"
+  "updatedAt": "2026-12-17T10:33:44.474858+08:00"
 }
