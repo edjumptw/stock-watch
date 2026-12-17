@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-15T00:00:00+08:00",
-  "close": 330.0,
-  "change": 6.0,
-  "changePct": 1.8519,
-  "volume": 32847000,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-16T00:00:00+08:00",
+  "close": 336.5,
+  "change": 6.5,
+  "changePct": 1.9697,
+  "volume": 44426848,
   "bias": "偏弱",
-  "performance20": -8.59,
-  "volumeRatio": 0.79,
+  "performance20": -4.4,
+  "volumeRatio": 1.1,
   "recommendation": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 347.925,
+        "price": 347.15,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7917
+    "volumeRatio": 1.1018
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -8.59%。",
-    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
-    "RSI(14) 為 39.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -4.40%。",
+    "本日成交量為前 20 日均量的 1.10 倍，量能接近平常。",
+    "RSI(14) 為 41.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1168,43 @@
       "ma5": 341.7,
       "ma20": 347.925,
       "ma60": 464.7917
+    },
+    {
+      "date": "2026-12-16",
+      "close": 336.5,
+      "volume": 44426848,
+      "rsi": 41.17,
+      "ma5": 337.8,
+      "ma20": 347.15,
+      "ma60": 461.5833
     }
   ],
   "news": [
     {
-      "title": "國巨*11月營收180.31億元年增47.01% 1—11月達1677.82億元 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53bXBOVGxSWFRYTHhabC1adlJrTnlNSWN0UHAzWEVCMEJwN3pJOFhXWFhVVTkwVFBfM2tBc2FIOVRKcElmOTJsSmNxcVB3T2c?oc=5",
-      "date": "2026-12-17T02:13:19+08:00"
-    },
-    {
-      "title": "止跌契機浮現、發財機會降臨、鎖定被錯殺的成長飆股、國巨、智邦、世芯⊕、啟碁⊕ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ISHdabHpiNUtIZks0OVdpeUZkdmJRSFQ4aUU4UjN6WHhONzdoS3pTMTNvSGJ3UjhYdERIaFQySE9WSUkxSHNUcUZkdW5sUUU?oc=5",
-      "date": "2026-12-16T17:07:28+08:00"
+      "title": "國巨目標價750元還不是最高！官股投顧點名被動元件3強 「這檔」用量暴增至3倍、目標價喊850元 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XcUl0MGVzaEFaZnNKdTA0ZWRmMF85aEgta1BReEhzRG1NVVJCOWtSbV9NOGM5bkJqaHA1N3ZLTWhJVVpTUXlzcDJFYw?oc=5",
+      "date": "2026-12-17T07:50:00+08:00"
     },
     {
       "title": "《自營商買超46-30》國巨*(1076)、佳世達(72)、新光鋼(12) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZHFJZmF1a0FCckVuSlczV054Vjl6aU9XSmltQU5tZ1FDSGpQQ1JKUEtVZUQ5TVJGU1NqU0lib29DM1ZHNTh4QzhfSFUyZkt6UGRJNWZ4NWFUWUMxc0lDRk5UaW1aQXFDa25LM3J1MTJkZGVFemxscVFnV2xOYzBLZktlNVJkVmhV?oc=5",
-      "date": "2026-12-16T16:36:00+08:00"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRDVRaVlQcU1jVGQ2eE43U2hXR3ZCS3JXZlpIRndHX1B4ck80Z1lMVXQtQXUwOVBMTFAxY0tyVHYzOFNyZG1VLWZxY3NXdzFLTm54YTg4Z3pvOXdhaHNfQjBDYTY2SkJOZmZhVExqd1dfVk5wTlVCYU5ZNGpHbDZROEkyZ3lBbjFR?oc=5",
+      "date": "2026-12-17T07:33:00+08:00"
     },
     {
-      "title": "《投信賣超6-2》京元電(5152)、致伸(4224)、國巨*(4184) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlhTRF95OURiUHVXbnpqS3pDQTA0RWVlSmxrdTk3Ny12WTltWGh6TzIzb3hOTDVhQnZtYUtNWXdaYVNXS3VyaXBpNWZyUGRCZWpHN2FPN3NMSnVBa2xldW03enpkMlRCXzk3QUZzTlFQWm1wSnY3OENHRjJWZThodE1mc19MZWVh?oc=5",
-      "date": "2026-12-16T15:51:00+08:00"
+      "title": "被動元件缺很大！國巨、華新科報價恐分歧 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxWEszZER6SWRvN0FOcWJpb3NBRE5YVVlFdHN6MkMwY0xBTUxvQjA5V2ZaUUpUQVRuM0lBSkpzSUZ4aHk4V2stb1ZkdjkwQ0E3WEhGRnFZMmpPYTdkLWc?oc=5",
+      "date": "2026-12-17T06:30:00+08:00"
     },
     {
-      "title": "00685L 群益臺灣加權正2 - 台股新低V轉有量，原油期貨新低，國巨V轉，黃金區間整理- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiT2V1MFNzazVBN0xxaUc4U2pURGdsU0NsbC1qRXF2bllTdWpDZGtjS3VwOHlRREs0UC04NHZzRERXSHRUNHhvQUJFYjVXd2tCWUJlUmFaajM?oc=5",
-      "date": "2026-12-16T15:31:47+08:00"
+      "title": "EPS目標價1表看》國巨、禾伸堂、金山電...被動元件3王官股投顧：長短料再半年- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TS0VtVm9Uc21oa3M5NlRoRFFVSmxyb2xnZHotNno1WkhQWFRQTnpCcTZfM0V6SFhLc19ERmtEQWNGVWJ2amkxSl9PSWF1NUVZOTF0d3pjXzIwRTludUVjMHVyYncxTXQyZmc?oc=5",
+      "date": "2026-12-17T05:16:51+08:00"
+    },
+    {
+      "title": "國巨*11月營收180.31億元年增47.01% 1—11月達1677.82億元 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53bXBOVGxSWFRYTHhabC1adlJrTnlNSWN0UHAzWEVCMEJwN3pJOFhXWFhVVTkwVFBfM2tBc2FIOVRKcElmOTJsSmNxcVB3T2c?oc=5",
+      "date": "2026-12-17T02:13:19+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T02:58:58.785719+08:00"
+  "updatedAt": "2026-12-17T09:55:44.992793+08:00"
 }

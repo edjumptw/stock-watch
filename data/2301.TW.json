@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-15",
-  "dateTaipei": "2026-12-15T00:00:00+08:00",
-  "close": 186.0,
-  "change": -8.0,
-  "changePct": -4.1237,
-  "volume": 8501715,
+  "date": "2026-12-16",
+  "dateTaipei": "2026-12-16T00:00:00+08:00",
+  "close": 194.5,
+  "change": 8.5,
+  "changePct": 4.5699,
+  "volume": 14282796,
   "bias": "偏弱",
-  "performance20": -10.14,
-  "volumeRatio": 0.51,
+  "performance20": -6.49,
+  "volumeRatio": 0.88,
   "recommendation": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 202.2,
+        "price": 201.525,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5089
+    "volumeRatio": 0.8763
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -10.14%。",
-    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
-    "RSI(14) 為 38.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -6.49%。",
+    "本日成交量為前 20 日均量的 0.88 倍，量能接近平常。",
+    "RSI(14) 為 43.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,9 +1168,28 @@
       "ma5": 199.1,
       "ma20": 202.2,
       "ma60": 240.525
+    },
+    {
+      "date": "2026-12-16",
+      "close": 194.5,
+      "volume": 14282796,
+      "rsi": 43.07,
+      "ma5": 196.4,
+      "ma20": 201.525,
+      "ma60": 239.1333
     }
   ],
   "news": [
+    {
+      "title": "《自營商買超46-43》遠 百(28)、台灣強(164)、光寶科(72) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUNSTEFRSVBLaGxQeEgzeTFhYWxXSkZETEpGX21EbGdqclVhVjlkcVhfTW9iclEwNzdUQjFZUzU0LWJPSWNUVFcwWkNoUjZRSGxMbHE2bklDTkZPaFRlN3dkdFlrWGdSZ1lDbjduZllFNnFDTDdiTVZWY3V1aEE3RXo2eGNIbDZv?oc=5",
+      "date": "2026-12-17T07:33:00+08:00"
+    },
+    {
+      "title": "市場變化日報︱富喬迎漲價、光寶科短強長弱，帆宣訂單創高！還有哪些新變化？ - 優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52YWl2NFhxVmZ3S1JPS2FFLTJrQ20zVGNVWWhjMjk4dTkyTG9hSktaVnFxbFI4aFlNVGE0TFZHenk3d2ZWOTBoTDVocE5DTFhtT05rYXB3?oc=5",
+      "date": "2026-12-17T07:00:00+08:00"
+    },
     {
       "title": "目標價280元！「電源大廠」EPS上看至17.4元 高功率PSU加速放量＋有望拓展新CSP客戶 - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HbXB2c19aMnFlaW1fVk5sZzBCQ201a25nd09xbjVVckgwMUdtOW5VRU1kdDBoVXVOVG81ZXRmZ05Qb1E5ZmhvM3hiTQ?oc=5",
@@ -1185,17 +1204,7 @@
       "title": "繼台達電後光寶科也中招！同家法人大砍目標價近2成明年AI營收估少147億揭電源雙雄3大隱憂- 上市櫃 - 旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMjNPbEdUWFVlTGhTR2tjcGZCdERtMkZMQlhoeEtWV3JzeGN1Tzd5VEIyTTRHeTlxQm9IWWtEbmRtOWN2NjJfNy1ORHVGMGJNeXYzaTA2QkIwQjY5RG9maGtWQ2tsSnZjY0E?oc=5",
       "date": "2026-12-16T13:49:24+08:00"
-    },
-    {
-      "title": "AI缺電成新戰場！台達電、光寶科、高力、宏致齊亮燈 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82NWc3QmtnZE1yOVlpRXd0blY1c25iV3dFcEkwVGNIZFlNalZIazNPQzk3UEVoYUlHYk1iU0RDQ3BXbFZuN1cxclRhR28?oc=5",
-      "date": "2026-12-16T11:55:47+08:00"
-    },
-    {
-      "title": "光寶科（2301）擬以最高 4,800 萬美元收購仲琦越南子公司 - 口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11Tmw3WlJNdDdPQ2ZqT2tPNEotOTlObmp4c250Z3FfZTVJX09aYVhmbDdNRmEzY2xoTkh0Zk16WVpyWlphVTB0dnNtWWpWTTVwRU5nY2xkRkFPMkJSWkVfMW1MME5Ydw?oc=5",
-      "date": "2026-12-15T09:52:16+08:00"
     }
   ],
-  "updatedAt": "2026-12-17T04:15:55.036075+08:00"
+  "updatedAt": "2026-12-17T09:55:47.358237+08:00"
 }
