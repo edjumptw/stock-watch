@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:13:14.139726+08:00",
+  "updatedAt": "2026-12-18T01:58:32.141419+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1175,6 +1175,11 @@
       ],
       "news": [
         {
+          "title": "2327 國巨* - 【12/17盤後】09:00 發出起漲訊號的《國巨*》，收盤 +4.31% - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mOWhQU2FaMXo2NFFvRUtXczMzSG5nb00tV2Q3Nm9TaFRrYkRjNVFheU41SEgtbnU2VG9ZY0hzM0o0elJnaWEtRnlZcEE3RkNDLWhjaXFacTc?oc=5",
+          "date": "2026-12-18T00:15:53+08:00"
+        },
+        {
           "title": "被動元件漲價看懂數字 MLCC單一品項最高漲93% 國巨11月營收年增47% - 報新聞 Mega News",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1doV0lzaE9vdTlwbWlTNDhMUUVJTks5YWJRNWJ3LXRwZFFSc0ZQMGc4VlNOMThNSlhFVDRhUFc2WHBZZkduTGFKenkwenNxOHhGMTFsUVdGejl6dVIxRnI5MzBGcnBhVnVHXzZ4cEYxcWFxUnFKZVBZcGN1azQ1RnNwR1pfMmt2QWs0b1JtcVRqRTg3T0VOZncyeG1EMUhUUmVrU0lUX0ZxNHJ6?oc=5",
           "date": "2026-12-17T21:17:51+08:00"
@@ -1193,14 +1198,9 @@
           "title": "《自營商賣超29-9》國巨*(305)、遠 見(299)、臺中小(294) - 富聯網",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZHVsVC1oU2llNE0xN0FRV3dRbE9ZWnNhUmV5LTJ0QkdBdi1nT2Jvakl1eVFlMFZlWlkzbUQ3ZEFuNGhoMHhIR2ZYcjlmVXcyaXVudFhzYmJxdkhHX3Zkc2ZNYkxoWTd2SEszV1FmYW9RckxtdWRJbE9wN0JSVHg5ZlU4b1hIZU0t?oc=5",
           "date": "2026-12-17T16:36:00+08:00"
-        },
-        {
-          "title": "國巨跌到這價位能買了？花旗最新評價喊買 目標價卻從千元大砍到400元 - 工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lci1GUFNKUHN5TVZzV3dIZ05rYlRJcVd4MV9IbzB6MndCcDRKREt5SVFncFI4VnE0emZxYzVTS0pPLVFhMExUUG5lM1dNMkc1bzJ3UGE5ODNpLXZnQ19n?oc=5",
-          "date": "2026-12-17T15:06:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T00:04:49.804742+08:00"
+      "updatedAt": "2026-12-18T01:57:25.019217+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -2396,12 +2396,12 @@
           "date": "2026-12-17T17:59:09+08:00"
         },
         {
-          "title": "快訊／一度狂飆1500點、台股終場守住3萬8！台積電大漲70元、台達電噴6.59％ - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOeldxWlBRblZIc3lzWllubEJSUlIwTE85QUZfX05iOGRYUkFXM3pmdTNMSlBhLWhqVFNXeEd1WGNRQnF4N09fYmxGTDhFVW12OE9XVU1yVTF6bl8yVldrR1JFc2RQWTFRZzFKWldGOVN5Qk9uMDlmYkphd285REsyQ3RqNHJDaHpDTlBOZy1aelJKNGlPZzJRMFlBX0RFdmJxUW5sNGo1VVhZaUdtM041UGE1OWJwSGlHU0liTmdWQ3VBQ3NucHRiQzZVQm1RZTRBRGduWF9fOS1WdDRaV3BBSVh5UzhNUi1aMy0xS2k2SDVmQkxkRXBFcGROOGJ2VGxaSEVQYnZLUjQ3YzNsZ2lyMV9lcHdXajBSZjUyUUZzbFlLbl84MFc1QU5ackNmZDJaZ3M2dVhmMVNfMEtTNHJIUEctWXdQdmJSbFZJZlhzU1NtamtQX2Y4YWI4eE1CZHdrVEhYNEFCM3c5VkJlbUhZdXdqcTY0YXgtYlYzeXFnd1A?oc=5",
-          "date": "2026-12-17T13:58:45+08:00"
+          "title": "《台股盤後》收漲1400點/日K連二紅重返38K及10日線- 新聞 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZWZBSl84eVZwY09RRXlJWWVteUFMRm5xWVpfb20xYWo3RDZoUUpPdjd5RndTZXpQUXZURkVLVngxdUI3ZFlEMXlvUktRX0tzcDN5d0o1ZWJ5RXgzQnNQUk9XWXh0X3puVFdNdWRxeFVjeDg1TEhHNzFIMmpMRmNmU3lYTjFWQl9kMUY5UFo3WHBwUQ?oc=5",
+          "date": "2026-12-17T15:52:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T01:12:07.956045+08:00"
+      "updatedAt": "2026-12-18T01:57:26.095973+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3577,6 +3577,11 @@
       ],
       "news": [
         {
+          "title": "【美管制先進晶片關鍵技術！台灣未獲豁免 經部：台積電具優勢】 提出4點說明。 （#起啵） - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNNHdzbEM4dnZwdkYwUEdRZjl1LUtlTWc3a1lrU2VzWDVRM2NhN2FDd0RYdWN5UjZQUFhfMkU2bTFNMWtGR084OWtnaUpqdTR0TTFlN1JZNTNuRVEzMzRLakxYX3JGc1BnSGVxVVpoRHdQR0pCRnphbGRCQzYyWktzaFllNTJJM21ZUTA1a1YtYUlrLXpEXzRsODlYamYyaEtpTWpRd2VobDdybHExZFc4NmtSV3FOYWF4RER3UDZzZnRTVjlkNWJzMTc1VWJTek54Tmx3aFFNblZodXpSenFzOVp6SFZXU040TFJkZmNPeTY1MFRlM0tPX25qU0tmdldwN21sTGo5N1QyVFlyMXZSeVl4ejlENkxnSWFDeWw1MVlLcUh5OVdWMEEwUXFQZDNaQW1SVFczMGl0Q1IxRWtVcjgxSHNFU252bzc0Zm5EWmxXOG9idVBHWlQzd1BWVTNEMGNNbjVwUFllYW5RM3prWFdYTVlxV3YtaEMtQ1RlS3kxeEQ5MXBweWozbHQyYk9KU25JTjRtQnNPVENrMEtQUzQwZlVwTEtZbHRRN1lkTThlTmhVQ3dMNlpTMmFtQ3lfbmdmMDRkcXJpbmhnQXZFaEY2bzJZZE1oRGRGNjgxeXlhWEd1QWhqNnVmdmVoQQ?oc=5",
+          "date": "2026-12-18T01:40:35+08:00"
+        },
+        {
           "title": "三星、台積電擴大德州投資 Abbott卸任前力築美國先進晶片製造重鎮 - DIGITIMES",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5Snpsekc0OFhUd0VIV1RBbDJmdEpjdTNjMFVUUENDdFRnaXMxTXhBYk5CMUpTWE9aampsa3ViZkc5YTdmZjgyYm4zaksxb3NNY0JSYzcyUDd0dUNuTzZYaFU1RmFfSS1WWnhF?oc=5",
           "date": "2026-12-18T00:48:05+08:00"
@@ -3595,14 +3600,9 @@
           "title": "台積電2029年股價多少？外媒估目標價450美元 但「這一情況」恐跌回300美元 | 蕭宥宸 | 新聞 - 風傳媒",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ub25oWkI5c08tZkFvd1lMaTdNYUxHcGlMVFhVWU5fTy1lNlA1bmNOMjkzc3Q3WU1zZDFhTGI3VFdrbGx5eTlzN2RpQjRIZw?oc=5",
           "date": "2026-12-17T23:40:00+08:00"
-        },
-        {
-          "title": "盧特尼克國會作證點名台積電！背後原因全曝光 - 自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEdWVtb24yMUFiYUd6cGV4M1pVdzVxUy1PNEtJS1BXQjFjNFVmQVJ4cmpxTjZsREpMamN0MEZXWU1UMVJMTnpsbi1WZGtfV1pkZzlOdTdLNWsza2J5TkxF0gFkQVVfeXFMTXJPbGQxLVZPaEpRTnhvdTNlVGJ1Z0t4M1oyWS1OTXN6THhuNUh1ckl0dEV4SDUwd2pTdXVtVWF3TFFGZkNNcS1ma2VsejhEWnRJczBfckJYX1dUc3VMa1cxUjhUTg?oc=5",
-          "date": "2026-12-17T23:28:34+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T01:12:08.779907+08:00"
+      "updatedAt": "2026-12-18T01:57:26.855456+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -4788,11 +4788,6 @@
           "date": "2026-12-17T07:00:00+08:00"
         },
         {
-          "title": "光寶科:本公司代子公司LITE-ON SINGAPORE PTE. LTD.公告董事會決議發放股利 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwRlZySURFOUtQUXFTWkR1aGZYNlZjUUllUWNqUjI5TF9lOTJWRUFYaDFtWmd5NEVJT0g4WmpnTGhRbUxMNHl1cEJ0YkhYOTg?oc=5",
-          "date": "2026-12-16T14:44:46+08:00"
-        },
-        {
           "title": "繼台達電後光寶科也中招！同家法人大砍目標價近2成明年AI營收估少147億揭電源雙雄3大隱憂- 上市櫃 - 旺得富理財網",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMjNPbEdUWFVlTGhTR2tjcGZCdERtMkZMQlhoeEtWV3JzeGN1Tzd5VEIyTTRHeTlxQm9IWWtEbmRtOWN2NjJfNy1ORHVGMGJNeXYzaTA2QkIwQjY5RG9maGtWQ2tsSnZjY0E?oc=5",
           "date": "2026-12-16T13:49:24+08:00"
@@ -4801,9 +4796,14 @@
           "title": "AI缺電成新戰場！台達電、光寶科、高力、宏致齊亮燈 - 聚財網",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82NWc3QmtnZE1yOVlpRXd0blY1c25iV3dFcEkwVGNIZFlNalZIazNPQzk3UEVoYUlHYk1iU0RDQ3BXbFZuN1cxclRhR28?oc=5",
           "date": "2026-12-16T11:55:47+08:00"
+        },
+        {
+          "title": "光寶科（2301）擬以最高 4,800 萬美元收購仲琦越南子公司 - 口袋證券",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11Tmw3WlJNdDdPQ2ZqT2tPNEotOTlObmp4c250Z3FfZTVJX09aYVhmbDdNRmEzY2xoTkh0Zk16WVpyWlphVTB0dnNtWWpWTTVwRU5nY2xkRkFPMkJSWkVfMW1MME5Ydw?oc=5",
+          "date": "2026-12-15T09:52:16+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T00:04:51.737824+08:00"
+      "updatedAt": "2026-12-18T01:57:27.606731+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -5994,17 +5994,17 @@
           "date": "2026-12-17T13:50:00+08:00"
         },
         {
-          "title": "日月光投控11月營收950.30 億元 - 聚財網",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBIV05EdmM1b2MwbEJkbXh6dU9SdEZSdE43UTJfWmNVNDg2YkZMM1h4TlBaYTI3bDJYVkl5X1k3aGpaanEwQ3h4aHJ3SjY?oc=5",
-          "date": "2026-12-17T12:57:24+08:00"
-        },
-        {
           "title": "地下室電梯終於往上！日月光投控大漲逾8% 半導體權值股全面反攻 - 聚財網",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05alNtSVdjMG1GXzlwZUFYaEcwZmM5XzRnVHVEcWJVck5FZTRVRDJhLVlOYjBqY0Nta3lYUG9kOGE0S0hpTkx4TVgwV1g?oc=5",
           "date": "2026-12-17T11:21:02+08:00"
+        },
+        {
+          "title": "3711 日月光投控 - 會漲停嗎？📈畢竟悶太久了🤣🤣 - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxMDhjbFV1S0NwcHQzczM2bHpKbDFhZXNWY0w5MzdEaEltdkhBb0RzTHlfd19HaFhBa1E1eGFfLTNpU252Ymh2dlc1c1hYRkhPcU9YbXl6REM?oc=5",
+          "date": "2026-12-17T10:01:51+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T01:12:10.251001+08:00"
+      "updatedAt": "2026-12-18T01:57:28.534929+08:00"
     },
     {
       "symbol": "NVDA",
@@ -9435,6 +9435,11 @@
       ],
       "news": [
         {
+          "title": "擴展兩周即暫停：Cybercab 撞護欄端頭，德州新區服務被封 - ezone.hk",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQY2E0b2M3X1ZveXFFM1RMSUZoMVNFZDNubFJhM0FBQWlnSUIxeDBmcFZmdjMxOGVUNzFMdmxmZzcyYllJMXJIOTd0RE4xaUdIbzl2LWdpWTk0TzZ6RGROcDdraEJDb2t6Tk9kMmZ6MDhRYzdIdnk0TmFmLUM5MXFVbUNXZmpHUWFYM2dwQTZIQkpsVmk5WDZqRzVXQUM2ZkQwV2ZiX0RYWWdkNlNtRFYtR0x4MGtuX0NsUjBIdUV2UjJ6eUVWMHpIb2RsTGZaZEpBZ1k4SXQtOF9FODk0VE56NVlUSXRuMkxwalktODN2NjEwVXlwXzdiM2ZEVnVSZG1YNE8xQ0w0bGNqYllyNlVGbDBHZ1NTWkpxZjJwMlIwc3FLNWhQRWRNRzN3emd1N0FwNDNiaFFSVzk2aHNsSEpWZEYzMTY3YmFy?oc=5",
+          "date": "2026-12-18T01:22:00+08:00"
+        },
+        {
           "title": "Tesla Inc(TSLA)股票12月17日盤中上漲4.19%：投資者必看的核心資訊 - TradingKey",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGRXcVVYcHU2ejN3cHdyeWpRalB1X1d0R29ianZ5YmJ4NjR2V0JmRU5ERjBTQUs1QWJUeDF0QzdObEtCc0VMRzdubGZtT3A2QmJEeDVzQXJUakVSUldEVWxqTm9Gem1fWVYwM2xBMVl3ZV9JVVJRSUJ3c2c1ZnNRV1RpbXlWTE5MbjUxTER2YnVfUVF4cEE?oc=5",
           "date": "2026-12-17T23:17:07+08:00"
@@ -9453,14 +9458,9 @@
           "title": "據最新SEC文件顯示 Tesla內部人士出售價值12,023,046美元股份 - AAstocks",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenBQUFFORUVScVlnU1RRWTF4aHA2NEVoaElfN0VkSHJubFhCOXpmYnZSQWF3d1hibTA3dDVPZktOYlR3OVJScWpjMjFvam5aVE1CQkZDNkJsRmpMT1F4OGFIeC1yVlRuOXJCSFRRbVdKcGZPTkdQNVZxMmd4SFd4QlRFci1EOU5WYjZv?oc=5",
           "date": "2026-12-17T17:00:00+08:00"
-        },
-        {
-          "title": "Rivian 正式推送 Point to Point 駕駛輔助系統，月費約 Tesla FSD 一半、2027 年中全面開放 - INSIDE",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qVEo4dDUzM2dydm1kWWVFQkZlYnlnaTRESTF5YVVBcU1ZN3lLVE93cHJWUDVaZktZSk5VdmpYa01GUlUwLTNjX29BbW9ZVF9VN3NXc2p0XzdhbEZQWk5yV0lTZEtBMTJoTmFoSU83WWxOOW5BWnBN?oc=5",
-          "date": "2026-12-17T15:43:27+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T01:12:42.515904+08:00"
+      "updatedAt": "2026-12-18T01:58:00.706663+08:00"
     }
   ]
 }
