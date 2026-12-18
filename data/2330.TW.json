@@ -3,22 +3,22 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-17T00:00:00+08:00",
-  "close": 2090.0,
-  "change": 70.0,
-  "changePct": 3.4653,
-  "volume": 30705778,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-18T00:00:00+08:00",
+  "close": 2125.0,
+  "change": 35.0,
+  "changePct": 1.6746,
+  "volume": 50268335,
   "bias": "中性",
-  "performance20": -0.48,
-  "volumeRatio": 0.79,
+  "performance20": 6.25,
+  "volumeRatio": 1.32,
   "recommendation": {
-    "date": "2026-12-17",
-    "action": "觀望",
-    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
+    "date": "2026-12-18",
+    "action": "減碼",
+    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
     "reasons": [
-      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
-      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
+      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
+      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
     ],
     "support": [
       {
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2142.5,
+        "price": 2148.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2309.25,
+        "price": 2303.3333,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7889
+    "volumeRatio": 1.3218
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -0.48%。",
-    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
-    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +6.25%。",
+    "本日成交量為前 20 日均量的 1.32 倍，交易較熱絡。",
+    "RSI(14) 為 46.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 2034.0,
       "ma20": 2142.5,
       "ma60": 2309.25
+    },
+    {
+      "date": "2026-12-18",
+      "close": 2125.0,
+      "volume": 50268335,
+      "rsi": 46.91,
+      "ma5": 2057.0,
+      "ma20": 2148.75,
+      "ma60": 2303.3333
     }
   ],
   "news": [
     {
-      "title": "台股漲幅收斂 台積電收漲35元至2125元 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdTcyQjA4XzdrQjczVGFtT1dXMkhuVnhmUFNDX2VBRUl3U2FDaEpld25pX2dsLVBNSmhoN2dhc0lIZWExLXAzamZJN3IwaEtaVmxUMExDSldDVWthWFg2Nkx0TWZJdWFKSkVydmJxbmFuZTVacHNQZXJPOVZ6ZkREdVEtRHR0YXRUQmY5clNDYWVRX0RzaVVnYV93amN5LVg0OUVtTTV5RnZCS1prNDcyYVY5QXh0Q2ZFWmp0c21XdXZIcmdpQTdtaWVueFU5SEJWZlpydHBBMVJXbmwxOGh3aE9DOTJMMXc4dDVISUtkSGJFUFdySWZjMUdCZ2RHa1pOeFVmOA?oc=5",
-      "date": "2026-12-18T13:48:55+08:00"
+      "title": "三大法人買賣超 – 外資買超(2330)台積電、(2891)中信金，投信買超(6669)緯穎、(1301)台塑，法人合計買超205.02億元 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQcXVKWkVFeFV0YUpQOVVNeW55RmI0bGpORzNlRFZuUk8xTzl3T0p5cWstMzVZN1JXcVQydkpkeVFIRGZuVkZSMVVicXJaWGd0M3pZRWJaNW1haUgySXlxd1o5VjJ4Rm5YaDZrRlE1TVZOeWxQZ0lPQTNtM3FhWl9WX2FoMjY4Mi03bkk0anlFQU5pdzVHaGJ6QTJtQjJrNXZyU0ZQWHZpc0VXSEFCVWN3YThEZlVtQTg1UjlMRTVhcVRnV0lDYzdFQi1PYUI2ZEV0NGMzMzExb1ZaWkYxZ3V2MU5mZXRHS05YVDUzWUp3cGRpTVdDZmVxYkhwRXktOHM1WVN1VEt1TDZXWWkzMjNrN3NfbkVQXzlHV2Zta2lNSFowYjUxcXZYZmJlWUVrSWFyeFFQSGpPM29YU2RDZzUzeTBpU2lieTV3SFRrLTA5VmxhcWE4VGhwclEtY012LXotVG9hMTNyTHBJQTdRU3BHSnB5dEVCclR3dHJDRWRGS2Vzbk9paW03VVh4REZWREVEbzlzMzF4NTdlWlEzaTN1ZnZnUzhSaS1ZSExocGdnQWs4bnVUR2ZhXy1YNEZFeGQzX19GXzJvY0laN3NGVmNBNWlxTjg4cHl3UUh2LVhUbXJ1VXNDN2JIcjNYUXVORnB3S3NhaWdPdWF5MTdZeFlaRFl2OVY2b3RueTkxX0JNVjlOVU5Qc3RwT2huRFctX3ZCWnh4b29JRHlGRGhYVXdybG80RFczVDFyaXVGS0NUMTNTRklFNkVOWHZDcnFvZVRaZTBB?oc=5",
+      "date": "2026-12-18T19:56:46+08:00"
     },
     {
-      "title": "台股早盤衝破3萬9卻守不住！高盛調升目標價助攻收台積電領軍收漲5大權值股僅「這檔」收黑慘跌1.5％ - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxQb2xibFR2TE00b19VZThDNW0wS2JSOVlIeUFfWk4yblBoajg3UU95dTY4TUI5NFJGY3FCcmpnM19adXRLZEcwbWRmOVRwLXJVdHVKbHktRk1yV3N1enluQTVoV0daR0lXYUZ1c1o4Q1poLUpvWVM0aGZLSnh5QmxqaWpYVm1CMVBGeTFaSjBoXzNlRld3UmlzVnhKOHFiVWFuOGlmMW1lLVk0TUpteVctSDhIdTgwZF9lYllxLTIzVGZQYWxaSHY1elJzTmRRelc2bWM3RWdBU0ZFR0k3aTRRbkZMT29lUU5GaDh2R1lXaWUwNEc3eEJpOXhMWkJLXzBiclROVnlZcFpEQTVMU0h1NGluVlVWUENzU1h1RTFqb2g5dkJLT0pIcDk5TFNsY0dZNFpUTngxYjNBWlEzai16VnNvM0hjRVVVMmxkSjVoMWdWZFRYT2h1eVRrTG5lWXN0YXd4ZGxEeVVNd2FLN0pSUklrNEw2WTRkT056Qk5OX2xUZXp1a3dWZTF0ZnQ2WUF3UlZuVTgxdC1xQ2g3bTl5WERFSlhORFRYR3hNTllQN18xQlROY1ZuOGtIT1ZacHpyNzhXNHJ4TElpMUVwOGxrY2ctZURWVnMzRC12QU14OG1ZNW5xbWY3VG5VZTk4Sml4QXh0X1Q2ck9xQS1TOUs4UTFIRnh0Y3VwU3dLRkFnNEZpeVhCZ285b3VnUFFUeEM0dkF5Q3NIbkJQQ1lDR2FkTkE4Wjh5QTg1ckE?oc=5",
-      "date": "2026-12-18T13:46:25+08:00"
+      "title": "2330 台積電 - 爆大量留長上影線！外資買207億卻加空，別被假象沖昏頭- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XUTBFTHVvNVVGUU9YdHpUMjRESWoxcGpPWTdGQVdRX2JtSFJqTDNDVGIxbUhhU1JPREFMSHo0M0Y1b2ZUQm9hV0MwZW9XRnFUSEluYVEtLVI?oc=5",
+      "date": "2026-12-18T19:42:37+08:00"
     },
     {
-      "title": "台股收盤／台積電漲35元守紅盤！台股爆量漲170點 機器人這14檔唱嗨歌 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSTRQUVJKT2wxRjVYdm9OS1E4eEZKTUtYOTVGSkFmUmh3bUlraWtHNk1uWUVEVEZZX2phTUtCdFdnNzAzSDk5OW9yaw?oc=5",
-      "date": "2026-12-18T13:46:03+08:00"
+      "title": "2330 台積電 - 法人一日買超金額排行榜- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fbzlYdTJBNmZMaDV3eDg1Nko3aUg0ZkYxRVg3RTYwTEJNZmg2LWVJRHI3QkExZ2RUTXZLU2ZVSXVNNGYyYjNuTEJUVlQ3Vk1HUHV3Z2dlZXI?oc=5",
+      "date": "2026-12-18T19:29:24+08:00"
     },
     {
-      "title": "台積電重返2100元能追？PCB女王卻揭「3大利空」：先評估15％回檔壓力 1700元悲觀劇本曝光 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQOTRNOGN0U0NMQzY5RnBnR1dBVnFrLU1YRTFLaTBuVkZ6SnZxNFI1M2lkVHRSaVE4bEZXNE9VcVpvWnkzeVdvWTZWM3Q3YWV0bUtwV0JhOXBZNHVfMmFDQ1plUVprenFqejRRNGx1bGZFbWhSeXZWLTVMUG1JbWcwazNSdlEwTzJGTWgxaGpFdHV3QWRzdHhHM25tdUQ5S2FPWWYyU2s1cDdONFdPMnF2bjV6Qmk4Z1lwTzdLdjlYdV9nSzdiU2IzME5JaU9nWFJaTVBoOTZxaVJqcGhJTnBoNWxFZnhPdE1YUXo3MUE1QmR1eUVVMnBYS3RDUUZfWE9wQnByakNPVE9RUXlyOUpNMG1Rdk5oNjQteFBZSFl6WUxwMG9hZlc0cmJYdXBod0FrRFU5MWc2MjktUVdMMVYwYWllYjhjZ084NGlTV05DVkUwMEY2Wk8zOGgxZXlpOGRTZ1VSWGk1Q3JDODk2NkdxcW5FdlRjUQ?oc=5",
-      "date": "2026-12-18T13:28:33+08:00"
+      "title": "2330 台積電 - 從水力發電到AI載板霸主！日本百年企業如何讓台積電、輝達都找上門？ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4dzc4VDR3NXE5VXl2ZmlqQ1N4VG8ta3FwQ191N3otVHNrQ0hJNTN6WE9RQUR5VkowQy1zNGEzRk9iOXVZUkZ1OEx0cGhMQUNrZVRTOE52VVY?oc=5",
+      "date": "2026-12-18T18:37:11+08:00"
     },
     {
-      "title": "AI代理推升晶片需求！外媒看好台積電續噴：2030年股價翻倍 - TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vNnJfTkhhWl9vbE1BaVpUU3JNT3gtZlk1WjBRR1NrSTBHdmtCeHFlMlF4X1F5T0pwOEEtcTBWWmtFMnQ4TVhoaE5tY21MLWM?oc=5",
-      "date": "2026-12-18T13:21:00+08:00"
+      "title": "台股開高走低！千點漲幅大縮水 台積電收2125元 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNM2wyWEVOQnpOb1ZmeTVRODJQQ1NveHExd3hJMkRXbVdaVlpWUEZEM1FGTUoyYkZ1c21nVEJOZmFBWGtXTEc1RVJNWnVjWkVrcjQtS0JOdVpMbzNoRkR6S0dQZXptbGZRTEI4aGZFYkhfREQ4b0xocDNmbndQaG1xWXJuNlBDbEQzYmxoY2x3TGJoY2Y0RmRFVVZOT3JnUVQ1ekVLRGVmRnYtOFhlMk9UcFlXemJQbU9FcFp0emxmSUFHY1dmc0ZranRJell5QnZXSFRQc042MUNadUVYT3hwREZocnlnWExCeWtSTHBVLVc3MW9Lc0lyWkxTeGViYVA2a21XMXFwSU9qQ3YxdkRPUDY3Z3VneWFLTWYzTzBrZEJ5MXBvcFRuQzhWaFFfSTFLaEc0?oc=5",
+      "date": "2026-12-18T18:35:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T13:52:24.320782+08:00"
+  "updatedAt": "2026-12-18T20:32:17.724395+08:00"
 }

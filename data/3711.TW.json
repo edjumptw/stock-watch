@@ -3,49 +3,45 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-17T00:00:00+08:00",
-  "close": 534.0,
-  "change": 42.0,
-  "changePct": 8.5366,
-  "volume": 17953297,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-18T00:00:00+08:00",
+  "close": 526.0,
+  "change": -8.0,
+  "changePct": -1.4981,
+  "volume": 31473575,
   "bias": "中性",
-  "performance20": 5.95,
-  "volumeRatio": 0.8,
+  "performance20": 15.1,
+  "volumeRatio": 1.44,
   "recommendation": {
-    "date": "2026-12-17",
-    "action": "觀望",
-    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
+    "date": "2026-12-18",
+    "action": "減碼",
+    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
     "reasons": [
-      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
-      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
+      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
+      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
     ],
     "support": [
       {
-        "price": 524.625,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
-        "price": 457.0,
+        "price": 482.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 588.0,
-        "source": "近 20 日最高收盤價"
+        "price": 528.075,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 612.2083,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 588.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8033
+    "volumeRatio": 1.4448
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +5.95%。",
-    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
-    "RSI(14) 為 48.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +15.10%。",
+    "本日成交量為前 20 日均量的 1.44 倍，交易較熱絡。",
+    "RSI(14) 為 47.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1177,23 @@
       "ma5": 500.5,
       "ma20": 524.625,
       "ma60": 612.2083
+    },
+    {
+      "date": "2026-12-18",
+      "close": 526.0,
+      "volume": 31473575,
+      "rsi": 47.33,
+      "ma5": 507.7,
+      "ma20": 528.075,
+      "ma60": 609.925
     }
   ],
   "news": [
+    {
+      "title": "《上市盤後交易10大成交值》台積電、日月光投控 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHAxVkNuNExYeVd5RXo4N0xkTUl0TDVXOXNoWHlwUDU1d1I3T1hETWZHNkE0bnRFcl8tOE11cFpNRWhYc05sUVVIRFN2X3pfb2lNcU5EZ3IwU0N6S2pPNVJVMFl1QmhmdVhYbjE4SEV2UFZ4N2xRU25YNUI1YU8zdWdGUjhod3l5?oc=5",
+      "date": "2026-12-18T15:52:00+08:00"
+    },
     {
       "title": "青年創意點亮永續 從在地問題找到環境解方 - 財訊",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rU1JOeEZUel8xaF95X1lWY3AyeDVoUnZ4YWVqY185b1g5WlVTU2hpTDVIb2ItVVI3bWp6aTJXVmptaWRKVGJoZGdsdEs4ZlZZQk9UTGJiRm9lR2NBQ2xfVzJ4Ry1FWHVSWjRMbUlWeDhWWTRGUllLSnB5UQ?oc=5",
@@ -1203,12 +1213,7 @@
       "title": "日月光投控：矽品精密工業10/6~12/17取得廠務工程，計約5.19億元 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaVFGSTNZREt2VkxKbTJ3c0VFQTR6WnVMbXBJRDhIYlVmcGIyMi1YcE9wd0VfblhNZEVLWWVqZk5VSG5aTzU5YkxnWGViRVZsd2dwNExCdVdPN203YUl6ejBRbVE3THdDX29LMWVHVUJWTFR1R2FEWW1MR3V2amd6b2J0cFo1cXo5ZXNwSHdfYUxSei1HSnNMQmxhN2Q?oc=5",
       "date": "2026-12-17T18:21:17+08:00"
-    },
-    {
-      "title": "日月光投控：矽品精密工業取得廠務工程，計約13.1億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQTVVdkROMXBlN2p1R3NXS053MExaUWM5YXMxdU1OZkdRWFd4SWRBM2NnTE1obGZFRmMybmEwaEZSUV9qT21Dc1NTdE5vR0hWd25mZ1h1TU9xTU85MVpkWkE0NGloOUl3Rlc2cnRIN1AtWVFjSHZfeUd2ZElxaHFZS1g5dXRyQXhaSzRlNjVRV1BDUQ?oc=5",
-      "date": "2026-12-17T18:20:22+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T10:31:25.375479+08:00"
+  "updatedAt": "2026-12-18T20:32:18.822023+08:00"
 }

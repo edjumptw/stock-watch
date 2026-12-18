@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-17T00:00:00+08:00",
-  "close": 351.0,
-  "change": 14.5,
-  "changePct": 4.3091,
-  "volume": 45784484,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-18T00:00:00+08:00",
+  "close": 346.5,
+  "change": -4.5,
+  "changePct": -1.2821,
+  "volume": 38987076,
   "bias": "中性",
-  "performance20": 8.84,
-  "volumeRatio": 1.15,
+  "performance20": 17.06,
+  "volumeRatio": 1.0,
   "recommendation": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 348.575,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
-        "price": 296.0,
+        "price": 309.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 399.5,
-        "source": "近 20 日最高收盤價"
+        "price": 351.1,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 458.2667,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 399.5,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.1517
+    "volumeRatio": 0.9987
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +8.84%。",
-    "本日成交量為前 20 日均量的 1.15 倍，量能接近平常。",
-    "RSI(14) 為 44.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +17.06%。",
+    "本日成交量為前 20 日均量的 1.00 倍，量能接近平常。",
+    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1177,33 @@
       "ma5": 334.5,
       "ma20": 348.575,
       "ma60": 458.2667
+    },
+    {
+      "date": "2026-12-18",
+      "close": 346.5,
+      "volume": 38987076,
+      "rsi": 43.96,
+      "ma5": 337.6,
+      "ma20": 351.1,
+      "ma60": 454.7583
     }
   ],
   "news": [
+    {
+      "title": "2330 台積電 - 皇翔建設今日拉風買超國巨第一名- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BVzlub3ZmTU9rUnVQRDFRUnR2UVpfYm9PRnFlRGhKNkItcFh4eXpqMGp2NkNvdEVZTFdJRE5ya0NmR19rVkgwZUhqd2RaamJ4X1EtWDZNajU?oc=5",
+      "date": "2026-12-18T18:47:28+08:00"
+    },
+    {
+      "title": "《自營商賣超23-9》聯 電(150)、中再保(146)、國巨*(142) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaHYyTmFXWlZqaEVfUGlucXNOS0ZuS2NRV1dtX3k5MjBoQXhjS1NobzBqSF81Z1FpdkczUE0yRTlOd01aX0pZYlZpaE9jMGlfOEd0RmpNdC1zaWdzWllTdzkwcEg4endETk1lTGE1M1cwVkM1QUdEdHhRMnBhY2dCVkhQOGk0dmV1?oc=5",
+      "date": "2026-12-18T16:40:00+08:00"
+    },
+    {
+      "title": "華新科重挫逾6%、國巨翻黑！被動元件集體降溫 蜜望實獨強 - 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhcFRYdkJSVnh4clJKN0h5SkJoaThuWkE1NHdKblc1MnVVMzN4ZHZ5YlBxY2E3aVpCdFJRejhkaTZiUU1XZEpGNC15cUc?oc=5",
+      "date": "2026-12-18T16:18:59+08:00"
+    },
     {
       "title": "2327 國巨* - 下週撬開敵人城門！ - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZakJrQWhvRG5hb3J5TEg4ZDFrWFBydDg0S0ZTTFJibHdRZXB2NWZnLURFWmlRMnM0cGRKYVJVa0tWNWtZa1hiUnlBbnRDTlg3LW1pVnZfRU0?oc=5",
@@ -1193,22 +1213,7 @@
       "title": "2327 國巨* - 溫馨提示： 錢沒有不見，沒賣就沒輸 - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBieVdHOWQ1OVFrR0dCYmVvRDRMZTViZjVNdHBkS0JWTTdRRnRISk5zcnIzSnVWbzVkdURjUzJlbWYzdlU3SGxyQnJLWUZvWVpMVVdBZjRweGQ?oc=5",
       "date": "2026-12-18T10:38:11+08:00"
-    },
-    {
-      "title": "2327 國巨* - 又要翻黑了，下星期再來看吧- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MQUlGcjFKTDg0ZmM5dnZrUE10NVNrZ0lKdU03Y3phT0hzSmhoTWF3dkxUU09tWDlHM1YyNjdTa2NxcVg2djNQaUJVQzR2ODlLOGV1WHMybkI?oc=5",
-      "date": "2026-12-18T10:19:07+08:00"
-    },
-    {
-      "title": "2327 國巨* - 忍不住，還是忍不住翻黑 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DYUNWU2JjZWhjYndwZVFOTWZIUWh1a2JOR0F4TUVOQlZwNlpGYUhSWFc3alZUYUYydExuYmhvSTNNMnE1ZTlSRUViY05vZzlNZFJuM2xnOVI?oc=5",
-      "date": "2026-12-18T09:36:16+08:00"
-    },
-    {
-      "title": "2327 國巨* - 夜盤1500，三大法人，你還沒表態，厲害了🤔 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iREJOM2lFR1JtbTM5Z1pxc09PT2N3eW91c3BlR3FReEJfMmdLTDAyTm1SNmNybXhmdDFLT25ZaEtwUlZUd1FTX1hNV1ZGRmwwZF9oWlJDNnQ?oc=5",
-      "date": "2026-12-18T08:51:12+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T13:52:23.076952+08:00"
+  "updatedAt": "2026-12-18T20:32:16.551780+08:00"
 }

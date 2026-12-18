@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-17T00:00:00+08:00",
-  "close": 213.5,
-  "change": 19.0,
-  "changePct": 9.7686,
-  "volume": 11328007,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-18T00:00:00+08:00",
+  "close": 211.0,
+  "change": -2.5,
+  "changePct": -1.171,
+  "volume": 21407050,
   "bias": "中性",
-  "performance20": 10.34,
-  "volumeRatio": 0.7,
+  "performance20": 20.23,
+  "volumeRatio": 1.35,
   "recommendation": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,11 +22,11 @@
     ],
     "support": [
       {
-        "price": 202.525,
+        "price": 204.3,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 175.5,
+        "price": 185.5,
         "source": "近 20 日最低收盤價"
       }
     ],
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 237.9917,
+        "price": 236.7,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6981
+    "volumeRatio": 1.3492
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +10.34%。",
-    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
-    "RSI(14) 為 51.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +20.23%。",
+    "本日成交量為前 20 日均量的 1.35 倍，交易較熱絡。",
+    "RSI(14) 為 50.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1181,28 @@
       "ma5": 196.9,
       "ma20": 202.525,
       "ma60": 237.9917
+    },
+    {
+      "date": "2026-12-18",
+      "close": 211.0,
+      "volume": 21407050,
+      "rsi": 50.15,
+      "ma5": 199.8,
+      "ma20": 204.3,
+      "ma60": 236.7
     }
   ],
   "news": [
+    {
+      "title": "《投信買超9-2》國泰金(8846)、緯創(8808)、光寶科(7786) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzAxckc4WjZyeWNFNVlhY3o2b2hERW11UzVSQnFVMUVsM0x2UEFUNGVRMUZaNm44MkpLVnljOHUyMWo1ZWRjVTVPRE1kaEZvQUNZeVMzOWxOSXBZcU5XTElpbUZuZDI3aHVwbUs4TXM4V3hxQXY4QllLMkpiT2UtRTNFNERBTUh6?oc=5",
+      "date": "2026-12-18T15:47:00+08:00"
+    },
+    {
+      "title": "光寶科擬買仲琦越南子公司100%股權｜海防廠上限4,800萬美元 - 索引新聞",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTVKc2lqNVZ0cTNBWEpyXzNhcy1qSFk2M08xNmRWYnZRQngyTUFRSk5pdkRQZl8wcDVVcTVxeEZ6M0FGZzV3MHVSM1FqNzVEME5ISHpBMzNVUC11N3hVa0RvVjljNkVXS3RzSUlqdWotek9zMGVWLUZ3LUpZUXk1dWN3YWtmV2JiWTZTSTlOZWpRbXhIWWVmdEtsYUFfQmxrYmdNeQ?oc=5",
+      "date": "2026-12-18T14:47:00+08:00"
+    },
     {
       "title": "【即時新聞】光寶科(2301)目標價遭下修，這「2 檔電源概念股」盤中賣壓湧現！ - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3dMS21VMzVEaW5HNFpPaEpCc2kzdGdOTEdRTFlMdjF6UkJFMkVzQVROcUdUTHZva04xbmpVRk1TYUZtbmt5OHdEdWdJWWRiMkw2YTRWdkU3c2Q0dEU3TDE3WlQzcEtRek52RE1ITzNLdGRqSEhZcmhkbEJhR1Z2eEFlVEEtQTh5OTJjV3JXN1I?oc=5",
@@ -1198,17 +1217,7 @@
       "title": "緯創本益比殺到5.76倍！這「光電大廠」獲利2年估翻倍、雲端營收拚增70％ 法人看好AI雙雄 - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80QVozNXZNdndLcXB3ZWhFTW4xRlpBYmtoVUpCd1BqdXdGMkJuRTdqd2tHSEZ6WVNLdDZyWHU4eXBMS3BVNlV5WXhpaw?oc=5",
       "date": "2026-12-18T10:10:00+08:00"
-    },
-    {
-      "title": "《外資買超30-4》第一金(2863)、光寶科(2764)、友訊(2654) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWG1OaVBiODhYN1dnOVJvSGJ2dVRZczRmZWloVmZTYm4yODhrRjlWeEdUX2p6NXBlX2diRDlON19wVWdaZXFFVGNwUTFIYkpJZzJXMU1SWHBuREU1eWFIUlkwRW5jdVhHSFRCdzVZZUEzeS00SHY5UHpkQWhyTFVDbjZHUUdtZ0s5?oc=5",
-      "date": "2026-12-18T07:40:00+08:00"
-    },
-    {
-      "title": "緯創、光寶科 獲利有看頭 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96aTBLdC1kRkNhNHhlWEtsZ1NPYXNrQXRMRnA3a09uVWFSUzc3OWItLXA2WTZOM05xRGVwSXh3bmQzM25DT0RrRDItNUNZa2xjNU1KZ0ZPUF90T1JhZ1RETm5BQnNRYU9aV2tV?oc=5",
-      "date": "2026-12-18T04:10:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T13:52:24.842694+08:00"
+  "updatedAt": "2026-12-18T20:32:18.332912+08:00"
 }
