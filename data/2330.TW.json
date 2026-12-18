@@ -3,22 +3,22 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-18",
-  "dateTaipei": "2026-12-18T00:00:00+08:00",
-  "close": 2125.0,
-  "change": 35.0,
-  "changePct": 1.6746,
-  "volume": 50268335,
+  "date": "2026-12-17",
+  "dateTaipei": "2026-12-17T00:00:00+08:00",
+  "close": 2090.0,
+  "change": 70.0,
+  "changePct": 3.4653,
+  "volume": 30705778,
   "bias": "中性",
-  "performance20": 6.25,
-  "volumeRatio": 1.32,
+  "performance20": -0.48,
+  "volumeRatio": 0.79,
   "recommendation": {
-    "date": "2026-12-18",
-    "action": "減碼",
-    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
+    "date": "2026-12-17",
+    "action": "觀望",
+    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
-      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
-      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
+      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
+      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
     ],
     "support": [
       {
@@ -28,31 +28,22 @@
     ],
     "resistance": [
       {
-        "price": 2148.75,
+        "price": 2142.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2303.3333,
+        "price": 2309.25,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.3218
+    "volumeRatio": 0.7889
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +6.25%。",
-    "本日成交量為前 20 日均量的 1.32 倍，交易較熱絡。",
-    "RSI(14) 為 46.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -0.48%。",
+    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
+    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-17",
-      "close": 2385.0,
-      "volume": 25510076,
-      "rsi": 59.97,
-      "ma5": 2344.0,
-      "ma20": 2325.0,
-      "ma60": 2154.5
-    },
     {
       "date": "2026-06-18",
       "close": 2410.0,
@@ -1177,27 +1168,23 @@
       "ma5": 2034.0,
       "ma20": 2142.5,
       "ma60": 2309.25
-    },
-    {
-      "date": "2026-12-18",
-      "close": 2125.0,
-      "volume": 50268335,
-      "rsi": 46.91,
-      "ma5": 2057.0,
-      "ma20": 2148.75,
-      "ma60": 2303.3333
     }
   ],
   "news": [
     {
+      "title": "日中韓半導體競爭升溫！台灣不能只靠台積電 完整產業鏈成關鍵 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHFXcW93YnBhYlJrQzBrMFVXQmFfYXBtcE8tYTFHaTQ0czIwNFJ3UUNob0U4aVB5QTdFb3RzOG9RZFA2QkNjcGxfUVBIQW5IWjZhUDhtSThkb1ZlZzZLXzk1YVhpTC10WWZla19XOTJCTjMtdmhxdndfYjVLbGZocVhn0gFfQVVfeXFMUG5qMmpKdTZLdHF3dDIyZklNT21Xd09VODdFalVLWlh2QzJia1k0VjJycW9kMl9iOU9URXVETEJrQjdEOFZaMS0wbWVwbkF3ZUQ2ckhqd1Vkb3U1VFNjS0U?oc=5",
+      "date": "2026-12-19T00:10:50+08:00"
+    },
+    {
+      "title": "花蓮縣長選舉重新計票結果14號出爐 台積電德州蓋廠拍板了 將砸 226 億美元 拚 2031 年啟用 - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rSGwwb3Q2d3pLc2R3dkRhZHpRNUJSZlVwcjhJYXFpTmFfVElkOEFUOU9DN3VaY3dFOHcwM19EZXJ5d1pfQko1RUxOcUh3S0oxNWdESVZrMVdQeTNLT0g3eA?oc=5",
+      "date": "2026-12-19T00:06:12+08:00"
+    },
+    {
       "title": "開盤跳水10％！美光示警記憶體需求降溫 晶片類股遭波及台積電ADR跌逾2％ - 自由財經",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdXlpVy14Zi1lLUtjQmdtdjFwckh6bFdSTXljaFU0cTJhYUNfNFZRY280WTg2MWVXR3h2Q3gzWjFTLUlJYTJ0dGlDd2JMMFp5Yl9EcUhfenkyU1lwRWQ40gFkQVVfeXFMT0RrRnZudUJSaUdic3piR2d5dlpsa241YnlZc3dCZzFmbXlxaHdlZVcxemNTTnFlYjVMbkw2N01Ra1ZwdjJLRVZmMzhDOThyTGpNbjdFMHVtdjJUZU14YTBhMms0dQ?oc=5",
       "date": "2026-12-18T23:11:32+08:00"
-    },
-    {
-      "title": "台積電跌破2000元是買點？外媒估3情境上漲空間：2030年股價翻倍也不意外 | 蕭宥宸 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOd2M5bm1OQnFvVUtLOG5DXzNTMVRVSDN0TW5Oa19MbUxGeTU2Zzd0UzhtNDNQdXg2QlhUYk1haGE1emI4ZmJnTGVaZHpzUQ?oc=5",
-      "date": "2026-12-18T23:10:00+08:00"
     },
     {
       "title": "美股開盤費城半導體下跌149點 台積電ADR下跌7.05美元 - 壹蘋新聞網",
@@ -1208,12 +1195,7 @@
       "title": "【即時新聞】台積電認可唯一安全矽智財供應商，協助客戶加速量產時程！ - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1pIcEhxQlU2ejB0MUNKZTUyN0tBM1dsRUNBWDJ1azdmX0c5ZE1wT0kwMGtNTXJEMGRQb3dwYXFwa3ppTkgwOG1yQjhXLWVxb041ZmdRLXE5RjQ0STZSQ2R2ZzdqendxQ3FNcmtkNlQxMkxlWXVtY3QxUlpDTzNDN1BQQWE5RFBKZmFBaWFCMnk?oc=5",
       "date": "2026-12-18T22:56:41+08:00"
-    },
-    {
-      "title": "2330 台積電 - 【12/18盤後重點】指數收漲，卻是一根有人出貨的爆量黑K - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90c2N0bkk0VVFuX2JqSjVDd21DbHNnU0ltRDRZRF80YTUwckdZYkVydVBLZTZwZXlTS19jU0I5eC1xRWROWjZjUXBVSFFveHJORUFoc1MyR0g?oc=5",
-      "date": "2026-12-18T21:46:02+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T23:57:16.596437+08:00"
+  "updatedAt": "2026-12-19T00:45:17.716562+08:00"
 }
