@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-16T00:00:00+08:00",
-  "close": 971.0,
-  "change": 52.0,
-  "changePct": 5.6583,
-  "volume": 20255514,
+  "date": "2026-12-17",
+  "dateTaipei": "2026-12-17T00:00:00+08:00",
+  "close": 1035.0,
+  "change": 64.0,
+  "changePct": 6.5911,
+  "volume": 12263334,
   "bias": "中性",
-  "performance20": -8.4,
-  "volumeRatio": 1.11,
+  "performance20": 3.5,
+  "volumeRatio": 0.67,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1059.5,
+        "price": 1061.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.1088
+    "volumeRatio": 0.6709
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.40%。",
-    "本日成交量為前 20 日均量的 1.11 倍，量能接近平常。",
-    "RSI(14) 為 38.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +3.50%。",
+    "本日成交量為前 20 日均量的 0.67 倍，量能較平淡。",
+    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,6 +1168,15 @@
       "ma5": 966.0,
       "ma20": 1059.5,
       "ma60": 1401.6667
+    },
+    {
+      "date": "2026-12-17",
+      "close": 1035.0,
+      "volume": 12263334,
+      "rsi": 43.97,
+      "ma5": 964.0,
+      "ma20": 1061.25,
+      "ma60": 1390.0
     }
   ],
   "news": [
@@ -1192,10 +1201,10 @@
       "date": "2026-12-17T17:59:09+08:00"
     },
     {
-      "title": "《台股盤後》收漲1400點/日K連二紅重返38K及10日線- 新聞 - MoneyDJ",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZWZBSl84eVZwY09RRXlJWWVteUFMRm5xWVpfb20xYWo3RDZoUUpPdjd5RndTZXpQUXZURkVLVngxdUI3ZFlEMXlvUktRX0tzcDN5d0o1ZWJ5RXgzQnNQUk9XWXh0X3puVFdNdWRxeFVjeDg1TEhHNzFIMmpMRmNmU3lYTjFWQl9kMUY5UFo3WHBwUQ?oc=5",
-      "date": "2026-12-17T15:52:00+08:00"
+      "title": "IC設計漲跌互見！「這檔」連4漲16.6%、聯發科續揚狂噴339億元 世芯卻翻黑下挫 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNc1RwVERyWlhLR25FbkhPZDFLLUJDdDdBZ0VUNFNkRTVTX25ocUxiR2NHVzc3RVFzNm5YNUNaVjNTT2dleGpJN3pDampwRk1VQmdPNW50RXdsbG94Q3BIZy0zSm0tVGJZdENQeHVpTjAyUE9oeklNTEROeU1aT2dKVmkzZHgteXYzX25BZG82U2xNXzlVNmx1YXdTcDRuWTdWQ2tRYklfZEk0bmZIeHplYUJ6MVIxczhWbjJORU91NWRxYXpUSDAzdjNxZGxLeEhyeWtYSUtVODAtWXlVYmJtZ3lEUGROTEwzRjFHdEdBZkpQSGE2eWZjZ2ptbnl6cXhDQmJ2ZTBiMmFZSE02Vi1NazFMRXhXNmZrUm1qLThrNjZpYzd4b0J6bzkwejYxWGhHWk5OcE1STXh5WkVmZW1ZbUs0MzBuSnRFVTFCeC1Sc0o?oc=5",
+      "date": "2026-12-17T16:20:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T01:57:26.095973+08:00"
+  "updatedAt": "2026-12-18T09:00:22.013517+08:00"
 }

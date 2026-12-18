@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-16T00:00:00+08:00",
-  "close": 2020.0,
-  "change": 20.0,
-  "changePct": 1.0,
-  "volume": 36167031,
-  "bias": "偏弱",
-  "performance20": -7.13,
-  "volumeRatio": 0.92,
+  "date": "2026-12-17",
+  "dateTaipei": "2026-12-17T00:00:00+08:00",
+  "close": 2090.0,
+  "change": 70.0,
+  "changePct": 3.4653,
+  "volume": 30705778,
+  "bias": "中性",
+  "performance20": -0.48,
+  "volumeRatio": 0.79,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2143.0,
+        "price": 2142.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2315.0,
-        "source": "近 20 日最高收盤價"
+        "price": 2309.25,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9219
+    "volumeRatio": 0.7889
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.13%。",
-    "本日成交量為前 20 日均量的 0.92 倍，量能接近平常。",
-    "RSI(14) 為 37.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -0.48%。",
+    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
+    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -75,7 +75,7 @@
       "date": "2026-06-23",
       "close": 2490.0,
       "volume": 34264856,
-      "rsi": 66.4,
+      "rsi": 66.41,
       "ma5": 2439.0,
       "ma20": 2355.75,
       "ma60": 2186.9167
@@ -138,7 +138,7 @@
       "date": "2026-07-02",
       "close": 2465.0,
       "volume": 27485121,
-      "rsi": 58.99,
+      "rsi": 59.0,
       "ma5": 2418.0,
       "ma20": 2380.25,
       "ma60": 2256.0
@@ -1168,34 +1168,43 @@
       "ma5": 2038.0,
       "ma20": 2143.0,
       "ma60": 2315.4167
+    },
+    {
+      "date": "2026-12-17",
+      "close": 2090.0,
+      "volume": 30705778,
+      "rsi": 43.97,
+      "ma5": 2034.0,
+      "ma20": 2142.5,
+      "ma60": 2309.25
     }
   ],
   "news": [
     {
-      "title": "【美管制先進晶片關鍵技術！台灣未獲豁免 經部：台積電具優勢】 提出4點說明。 （#起啵） - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNNHdzbEM4dnZwdkYwUEdRZjl1LUtlTWc3a1lrU2VzWDVRM2NhN2FDd0RYdWN5UjZQUFhfMkU2bTFNMWtGR084OWtnaUpqdTR0TTFlN1JZNTNuRVEzMzRLakxYX3JGc1BnSGVxVVpoRHdQR0pCRnphbGRCQzYyWktzaFllNTJJM21ZUTA1a1YtYUlrLXpEXzRsODlYamYyaEtpTWpRd2VobDdybHExZFc4NmtSV3FOYWF4RER3UDZzZnRTVjlkNWJzMTc1VWJTek54Tmx3aFFNblZodXpSenFzOVp6SFZXU040TFJkZmNPeTY1MFRlM0tPX25qU0tmdldwN21sTGo5N1QyVFlyMXZSeVl4ejlENkxnSWFDeWw1MVlLcUh5OVdWMEEwUXFQZDNaQW1SVFczMGl0Q1IxRWtVcjgxSHNFU252bzc0Zm5EWmxXOG9idVBHWlQzd1BWVTNEMGNNbjVwUFllYW5RM3prWFdYTVlxV3YtaEMtQ1RlS3kxeEQ5MXBweWozbHQyYk9KU25JTjRtQnNPVENrMEtQUzQwZlVwTEtZbHRRN1lkTThlTmhVQ3dMNlpTMmFtQ3lfbmdmMDRkcXJpbmhnQXZFaEY2bzJZZE1oRGRGNjgxeXlhWEd1QWhqNnVmdmVoQQ?oc=5",
-      "date": "2026-12-18T01:40:35+08:00"
+      "title": "盧特尼克稱「晶片是台積電製造麻煩大」？杜奕瑾分析聽證會脈絡 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MaTc5Z3dod3RYSi1MT1FOZ0pnYnBNNkFQSUd2NTRkRVl1WlVhRVpzR1k5UXFzbXVEd1ZJTVB3Z1NHRGFhQTVoZldRSmtUMVR0SnhKTVRYbUdadWlJek9n0gFkQVVfeXFMTXNzM2Q3dk9ZdS03MFR2V1Mtei1lWXNJdTB6OWVaZFZHeXhvbkx0djFwR1ZMQWhsYlRiYXJtT19BaGtmQkItT2FWb2hPc09fNGMtTmwtbW5LUnhCdnR0SXVsQ1Z1UQ?oc=5",
+      "date": "2026-12-18T08:22:45+08:00"
     },
     {
-      "title": "三星、台積電擴大德州投資 Abbott卸任前力築美國先進晶片製造重鎮 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5Snpsekc0OFhUd0VIV1RBbDJmdEpjdTNjMFVUUENDdFRnaXMxTXhBYk5CMUpTWE9aampsa3ViZkc5YTdmZjgyYm4zaksxb3NNY0JSYzcyUDd0dUNuTzZYaFU1RmFfSS1WWnhF?oc=5",
-      "date": "2026-12-18T00:48:05+08:00"
+      "title": "輝達設計、台積電製造！ 盧特尼克：川普放行H200對中出口 - ETtoday新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9teGdJNnNTV1RDRFZ3YndxRlBpREZjXzhjLUdZcnpCeV9NRVp0dWZteWZNQVp3RlFVTlp3OVE5ODczdlBrbEQtdld2M1k4dG81ZnNVTUZ4RHVXQ0RmZmfSAUtBVV95cUxPVEphYnQ4UjYxM25SOVRJMHJOR2pkMTNya1RtUnMwc3dWdzRheDBIZUZUaWdPZWFBR1VqWFE4VGpRM29ZdFJVbVQwQ1k?oc=5",
+      "date": "2026-12-18T08:22:00+08:00"
     },
     {
-      "title": "聽證會被轟危及國安！盧特尼克搬出台積電 稱川普政府在捍衛1事 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQRjRfUmxjWld1cENsaXQ0cWNTRmdYU3NwUFZhWVptZm84WEtkZEVUT3JpTEhVWEl3eEV2amtCRmJjRlEtT2xWUmpKeWZSSmtGQ0NDR0lFZHhEMmxFRTdrR05raTlEQzRHOEtBMXNFZVFGX3lleUxDU2JvMzZFZ09UTkZtaTlOZTlVZ195LTY5c2JZU2dLRHpMeXE4VVRiS2haOE1mY3pEMU93ZXVaMDZLeDVUTjNESzZIRzNJNG9nbDBFcW1FZnJWU1MzVzdsNXJrNUVVZ3RfNkNxSS1UYlZrbnZmanJpSzVISzJDbjNQbGhZV0wxR0xjODRMaEFWZUNndDRpY0NxakY1R2Zwbk12T0VWX2Z5dmRjZkRxb2tzLV9CR2J2N01MaUtodGhPMnZrSDBNWnJBNWc2dGt3NHJjNG51THVxZzZaR3lsRi00YVdybVhFWjM0SmdxejVhVThYXzZId2xib0padE1VLThNTWNRTFM5bHVpTmtScmk0WmxMTzFZRTZHODNTM0JETy1nMkZSWElXc2RQelU?oc=5",
-      "date": "2026-12-18T00:16:00+08:00"
+      "title": "2330 台積電 - 今天大漲肯定要賺翻了趕快沖起來- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5SjJWVnI2ZS13NHFHVVc5N3JQUmh6REZOeHJwSkdJcEhFc1FyRnRlZVYxSkJLelBfUkJHN3ZOS0NBOW52QTlSZEtiSlQzQzhSYWtNdUJiWjc?oc=5",
+      "date": "2026-12-18T08:17:31+08:00"
     },
     {
-      "title": "輝達變局、台積電出走 許文忠： 台風險遽增 - 台灣中評網",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MeGpORHJwUVpLVUh5S1V0R3JjNWZEOEloVG83UzUxbmJyWGFNM1ZEMTFEalZBYllwTHlHLVhYTFEyZDRGNDFkRjJUaXFtazk3OC1ZUmdZU0ZXdUdJNkVkUHJtYkhHeUN2LU54WXU2QUdUc25IUnhKQk5wT08?oc=5",
-      "date": "2026-12-18T00:11:19+08:00"
+      "title": "費半飆8%、台積電ADR漲7% 台股吹響續攻號角| 股市要聞| 股市 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RSFRHWXZENUN1WUFuY3BrYlJBSWJNU21jWTd5SGIxX1F0YmxzRUd3ZG5OQUZGUzFyRXlTdGtTS0RXNUdvdmFTMnVYY3pxQkg4?oc=5",
+      "date": "2026-12-18T08:15:39+08:00"
     },
     {
-      "title": "台積電2029年股價多少？外媒估目標價450美元 但「這一情況」恐跌回300美元 | 蕭宥宸 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Ub25oWkI5c08tZkFvd1lMaTdNYUxHcGlMVFhVWU5fTy1lNlA1bmNOMjkzc3Q3WU1zZDFhTGI3VFdrbGx5eTlzN2RpQjRIZw?oc=5",
-      "date": "2026-12-17T23:40:00+08:00"
+      "title": "德州大型用電評估延半年 台積電、三星新廠供電受關注 - 優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16T004SklmR1lkSWNRbGZZSEhsWjhYdEtEajhkSldlWDZLWTdqMndzOU1qYzQxR2cydnNiSVRyeDc1UlRMRFJYZnZudkxsMW1QOFdMeDF3?oc=5",
+      "date": "2026-12-18T08:03:21+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T01:57:26.855456+08:00"
+  "updatedAt": "2026-12-18T09:00:22.746237+08:00"
 }

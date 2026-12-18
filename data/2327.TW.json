@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-16T00:00:00+08:00",
-  "close": 336.5,
-  "change": 6.5,
-  "changePct": 1.9697,
-  "volume": 44426848,
-  "bias": "偏弱",
-  "performance20": -4.4,
-  "volumeRatio": 1.1,
+  "date": "2026-12-17",
+  "dateTaipei": "2026-12-17T00:00:00+08:00",
+  "close": 351.0,
+  "change": 14.5,
+  "changePct": 4.3091,
+  "volume": 45784484,
+  "bias": "中性",
+  "performance20": 8.84,
+  "volumeRatio": 1.15,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 348.575,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 296.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 347.15,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 399.5,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 458.2667,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.1018
+    "volumeRatio": 1.1517
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -4.40%。",
-    "本日成交量為前 20 日均量的 1.10 倍，量能接近平常。",
-    "RSI(14) 為 41.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +8.84%。",
+    "本日成交量為前 20 日均量的 1.15 倍，量能接近平常。",
+    "RSI(14) 為 44.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,13 +1172,22 @@
       "ma5": 337.8,
       "ma20": 347.15,
       "ma60": 461.5833
+    },
+    {
+      "date": "2026-12-17",
+      "close": 351.0,
+      "volume": 45784484,
+      "rsi": 44.89,
+      "ma5": 334.5,
+      "ma20": 348.575,
+      "ma60": 458.2667
     }
   ],
   "news": [
     {
-      "title": "2327 國巨* - 【12/17盤後】09:00 發出起漲訊號的《國巨*》，收盤 +4.31% - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mOWhQU2FaMXo2NFFvRUtXczMzSG5nb00tV2Q3Nm9TaFRrYkRjNVFheU41SEgtbnU2VG9ZY0hzM0o0elJnaWEtRnlZcEE3RkNDLWhjaXFacTc?oc=5",
-      "date": "2026-12-18T00:15:53+08:00"
+      "title": "市場變化日報︱國巨的漲價空間、技嘉的新變數、華城其實缺板車！你看懂這些企業的變化了嗎？ - 優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fOXFGSy1uMERIcklDb080eF9hREVySVhlWXhicWpheGItRVYycUFKaU9ZT0NFUks2dEZtMmpOSER2MnQwa2N1Z2w1cHJsYW91akp5Q2dR?oc=5",
+      "date": "2026-12-18T07:00:00+08:00"
     },
     {
       "title": "被動元件漲價看懂數字 MLCC單一品項最高漲93% 國巨11月營收年增47% - 報新聞 Mega News",
@@ -1182,9 +1195,9 @@
       "date": "2026-12-17T21:17:51+08:00"
     },
     {
-      "title": "花旗大砍國巨目標價六成至400元 惟仍維持買進評等 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Lbl9ObHJQUnZmZnVYUm92UjhFa1dGRDRxSk91dUtQSWFaVEthMms2c3BBZ1E2VmFuRzNiR0FxOFBVU0JOMllfQ0E5QV92NnItd1lMM2pLTWxyZ9IBX0FVX3lxTE9sRm90b0N4cEJncHJUWk8tYnhzVzlabG1nVHFJZHR0WGpsRnBaZU5CQ2NQcnNnZkV4NmZ0a2dNaU1wVUhEM3VycEVGNlQ5OEFJbWozZWx5bFhsUWJnejVz?oc=5",
-      "date": "2026-12-17T17:51:07+08:00"
+      "title": "花旗大砍國巨目標價六成至400元 惟仍維持買進評等 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNSF85Z2pwOEx3R3pCSEl1Ymx5aWNIeFZjOFVJOVRWWVFNQVd2NkxJMW0wWFRNajdXZFAtekZtV1c2bWxqakZCLTJVSW5meGowby14MEhTbGN3RUlWQ3g1eE9KZ0h3bGdNQkZ4VEFxRC1WS19kRncza3Jid2Q2SnlsY1dXVXdNa0VyeXZtNmhkdmZBeHRmRUJOYzlRRDVmbFhOejBTRkk4SFprNUFfNW1PYzRianExX2tWMktDTnN6NDRSTjl2QXFyTy1sNlBfZlJkVUdHRjVkY3JKN3dKdTFHeUNlZUNpZnJOeU9EakVFY1ZfX2k3dWhBSnhvSXZUQTVya2NtY3NESFBCeEhCM3BpSHEybkY0OG1haXpnSGZid0NpS2hDcTY5YTdwaDJWcXBJOVN5T2pjQUVVanlkbjVpb2Y2Z2ZlUlVZeW5lM3gzbWY2YnY5?oc=5",
+      "date": "2026-12-17T18:29:14+08:00"
     },
     {
       "title": "跟著郭哲榮喊台股5萬點！他狂買「國巨、環球晶」帳面慘虧30％ 網笑：老天送你走的禮物 - Yahoo股市",
@@ -1197,5 +1210,5 @@
       "date": "2026-12-17T16:36:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T01:57:25.019217+08:00"
+  "updatedAt": "2026-12-18T09:00:20.768655+08:00"
 }

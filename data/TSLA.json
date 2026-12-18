@@ -9,7 +9,7 @@
   "close": 363.55999755859375,
   "change": -2.62,
   "changePct": -0.7155,
-  "volume": 27234200,
+  "volume": 27310700,
   "bias": "中性",
   "performance20": -4.35,
   "volumeRatio": 0.76,
@@ -37,7 +37,7 @@
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7601
+    "volumeRatio": 0.7623
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -4.35%。",
@@ -118,7 +118,7 @@
       "date": "2026-06-25",
       "close": 375.12,
       "volume": 30138800,
-      "rsi": 38.94,
+      "rsi": 38.93,
       "ma5": 387.56,
       "ma20": 404.6725,
       "ma60": 396.9667
@@ -1690,7 +1690,7 @@
       "low": 358.93,
       "date": "2026-12-16",
       "close": 363.56,
-      "volume": 27234200,
+      "volume": 27310700,
       "rsi": 44.5,
       "ma5": 357.87,
       "ma20": 381.1805,
@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
+      "title": "Optimus機器人商業化 34家受惠台廠名單一次看 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJckdkN0xLWVUweUZJSFo2UVZEaXpGLXd1T3lDaU1MT0trakZ5OFlMUGN2VjVpUF9KdWhiOUd5MHo4TlJHS1VRM0w4Y0Y0R1FLc1HSAVBBVV95cUxNcTJXb0QybnlIaktERUoySTVPUGVBV1M2cEhrN3F6UU9PcUxYc2t1REQxV0ljRUxtRC1NR2lvbmVKUTJfd0dadlhuMkg1RV9hMQ?oc=5",
+      "date": "2026-12-18T08:02:00+08:00"
+    },
+    {
+      "title": "Optimus商業化了！ 台廠34檔大進補 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6bGtGWldqazNCWU5odU01Yl9lQ2VXQzB2YjlMQ0pESkhnNXlKeUxmOE5YVUt5OEhCU2pLWDF3LW1SZnVpa3FFc2VWUQ?oc=5",
+      "date": "2026-12-18T06:59:56+08:00"
+    },
+    {
+      "title": "加州牧師涉挪用200萬信眾捐款 租海景大宅買Tesla 被捕 - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNMjRFN2ZWaTN4UTM0dUhmd2hqa0d2ZXd2Q0tBenE4NS0zdHdjRGNxY0FVdTFXcUVubzVqZDM2d2tYSThadk13RWtqZHdpLWJEaVpvSnJnVHRYNS1JRmZJWGxPUmhTR1dqYlZjUnlxd2ZFai1Cb18xUUlxdWRoX0RvdXdyWXRQbTRncWJMNjI3UFBaUUlhWEFWTHdJVndEal9qS2tNUGlNaDJaVmI3VTRyNThkNlRKanBvYktpOWo5R2Y5Z2F6SVQ4Q3NQRTQtNVFSbEp5LWRWdURSdjRJejdDT0hoSHJ3SkVqeXQ1X0x4anhjUWs3d2dkUDFPdU5CdENFOG41VDVwWVByQ3dQYk8zZDZ4c1lRVlFzT0dwX3R4WV9KV1ZXLS1YZ3NqTVNyRzEtR0Yxa3BKUWNrNkRPR1NyaGI3bEV6ejNnYXAtZHJUUXdQWGJSMnRRdWhLWHNJS3E0eVE?oc=5",
+      "date": "2026-12-18T05:18:30+08:00"
+    },
+    {
+      "title": "Tesla 計劃在奧蘭多設立 Robotaxi 中心 以吸引旅遊客羣 - TechRitual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wSzBzUDBFVWxDejVTM3VRQ2gxTW83TzVSaUdNcjFfdTM0WUNxVUVNT0RZVEVuTHhqdEpVWjZpNm5hcXEyMFI4UkZEcGNXV3JtSUxpRWZSZEo?oc=5",
+      "date": "2026-12-18T03:28:29+08:00"
+    },
+    {
       "title": "擴展兩周即暫停：Cybercab 撞護欄端頭，德州新區服務被封 - ezone.hk",
       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQY2E0b2M3X1ZveXFFM1RMSUZoMVNFZDNubFJhM0FBQWlnSUIxeDBmcFZmdjMxOGVUNzFMdmxmZzcyYllJMXJIOTd0RE4xaUdIbzl2LWdpWTk0TzZ6RGROcDdraEJDb2t6Tk9kMmZ6MDhRYzdIdnk0TmFmLUM5MXFVbUNXZmpHUWFYM2dwQTZIQkpsVmk5WDZqRzVXQUM2ZkQwV2ZiX0RYWWdkNlNtRFYtR0x4MGtuX0NsUjBIdUV2UjJ6eUVWMHpIb2RsTGZaZEpBZ1k4SXQtOF9FODk0VE56NVlUSXRuMkxwalktODN2NjEwVXlwXzdiM2ZEVnVSZG1YNE8xQ0w0bGNqYllyNlVGbDBHZ1NTWkpxZjJwMlIwc3FLNWhQRWRNRzN3emd1N0FwNDNiaFFSVzk2aHNsSEpWZEYzMTY3YmFy?oc=5",
       "date": "2026-12-18T01:22:00+08:00"
-    },
-    {
-      "title": "Tesla Inc(TSLA)股票12月17日盤中上漲4.19%：投資者必看的核心資訊 - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGRXcVVYcHU2ejN3cHdyeWpRalB1X1d0R29ianZ5YmJ4NjR2V0JmRU5ERjBTQUs1QWJUeDF0QzdObEtCc0VMRzdubGZtT3A2QmJEeDVzQXJUakVSUldEVWxqTm9Gem1fWVYwM2xBMVl3ZV9JVVJRSUJ3c2c1ZnNRV1RpbXlWTE5MbjUxTER2YnVfUVF4cEE?oc=5",
-      "date": "2026-12-17T23:17:07+08:00"
-    },
-    {
-      "title": "特斯拉 Apple Music 終於能播放無損音質？第三方開發者展示高解析度音源支援 - electrify.tw",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96LWhndWdLLTFxVkNGUEFkRFV2YjRRVzFocHhaT0EzaFNZNWtZNDgtZ1p2VXQ0dTcxbnVrX1lYYm15SzNoeVVIcjRsd243S2I5XzIweXVPZGpxZHg5SDdrS2NnUmdnOTl4NHc?oc=5",
-      "date": "2026-12-17T20:02:51+08:00"
-    },
-    {
-      "title": "特斯拉無人駕駛Cybercab開上邁阿密海灘步道 - Martin Cid Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNS2l2eWRoc1RkdzVFYUpNaEJJdkJQbXNHUnM5T0R6MjlfdDluVDhBYl81UUh3UDZNUHlGVE5vTFJzUW9SNXBlS3k3bUlzTlFTelNxdmE2cGxraVBMZ3VVVUdWdmRtVTFjaTRTeXhpYWVxNzRyLUtBazg5Y1FFVXpWdFJac01SaFk4X3lJNHNWR1gwcnVWMURBcno5YVU5aXg0YVhhSk9lRTYwS29YVXVXS0hPYld2NHdvNFhLTU5fN29nUHVxdm5pNEU3VVY4R3piUGEtWlpsd3kzaEJRLUJ2LUF3eld5VkJCVXY5VGZ5WjJfNkpHVlJKMDcxRVhQT2VBSTNtaTJXUDEwemwyZURMUW5NcU90a0FoMUFKcnZ2UU1iZHBmRFJ2R3Fn?oc=5",
-      "date": "2026-12-17T19:09:25+08:00"
-    },
-    {
-      "title": "據最新SEC文件顯示 Tesla內部人士出售價值12,023,046美元股份 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenBQUFFORUVScVlnU1RRWTF4aHA2NEVoaElfN0VkSHJubFhCOXpmYnZSQWF3d1hibTA3dDVPZktOYlR3OVJScWpjMjFvam5aVE1CQkZDNkJsRmpMT1F4OGFIeC1yVlRuOXJCSFRRbVdKcGZPTkdQNVZxMmd4SFd4QlRFci1EOU5WYjZv?oc=5",
-      "date": "2026-12-17T17:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T01:58:00.706663+08:00"
+  "updatedAt": "2026-12-18T09:02:13.989414+08:00"
 }

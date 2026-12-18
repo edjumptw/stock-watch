@@ -9,10 +9,10 @@
   "close": 123.27999877929688,
   "change": 4.06,
   "changePct": 3.4055,
-  "volume": 309337100,
+  "volume": 312834900,
   "bias": "偏弱",
   "performance20": -20.7,
-  "volumeRatio": 0.93,
+  "volumeRatio": 0.94,
   "recommendation": {
     "date": "2026-12-16",
     "action": "觀望",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9283
+    "volumeRatio": 0.9388
   },
   "commentary": [
     "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -20.70%。",
-    "本日成交量為前 20 日均量的 0.93 倍，量能接近平常。",
+    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
     "RSI(14) 為 33.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1690,7 +1690,7 @@
       "low": 118.25,
       "date": "2026-12-16",
       "close": 123.28,
-      "volume": 309337100,
+      "volume": 312834900,
       "rsi": 32.98,
       "ma5": 123.844,
       "ma20": 140.289,
@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "【00:55 即時新聞】Coherent(COHR)勁揚10% NVIDIA光學投資題材持續發酵 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaGNfRVVRSVd2UUwxVDFuZnJjY25BNExQelZmYlRaZGkzYUFRMVJybjl0SjJRUmEyUmtsM2ljZE9VN1Z2Rm1IeVI3M3psSWhpZkNwdzR1TjhMaTAzV3padGo5aVJEdVpRTWdnS3BMZ0ZrQVFEeTR1SlhHVmxmeXoyZjhIMldHdkk4dW8wbVNB?oc=5",
-      "date": "2026-12-18T00:55:20+08:00"
+      "title": "道指急升1057點 納指升逾4% Nvidia飆約12% - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMGJRbXo3WW5FRDRidHQxSUh2SUFBOHdVN195X3JoVVFrZ21nM09aNWQ1dHh6TFlmeUVKVU1xNUVHeEZqY3ZnendwQUJPSy04Z0VWR2llWXRKbGhsQzgtbXZjbU5ZYUxHU3dCWTduV083akExSUdrQTZPcF9jOGdzbzBoaWFLVGJSQ0diZjRoZjl3SWlNb3N6OFd2Vmlvd3V3T292N2VhWXY0dV9vMmpyY1VMRXZlbHphVFloRjA2cWZrOUYzUDhteHJmQzJVQ19KRVZxaEM0cDI1WldpWHoxallRUXJ4ZTE4b2tMd1V3cFBXbkdTTU1vcTZFZTROdw?oc=5",
+      "date": "2026-12-18T08:45:05+08:00"
     },
     {
-      "title": "鴻海子公司爆內鬼 涉竊Nvidia晶片疑銷中國 12人收押 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lWEhSMHlNdzhCbVdQdTVMQWpuWkpGMTUzWlIyQkRnZVVOMzgxVmdYd2I5R3hSbEdnQXF3VUlpdkd0NjFYU1Q2TTNZUjJoY0xqWS1kellYSnZKMmhIRl95WUFR0gFnQVVfeXFMTXhvaVdCMXowMHJ5bVhmTDZWb0VkMGo4Uk9sd3BWbld6cHMyWTZOazZqLV82bXh3VWt5Ri1JdVZnVjc4bl85VlJoOHZhZU5YSkR2YTJLNUlLQ3I1UlRWTFNmV21zcWF4WQ?oc=5",
-      "date": "2026-12-18T00:39:59+08:00"
+      "title": "美商務部長：若Nvidia(NVDA.US)未能妥善審查客戶或面臨巨額罰款 - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNk9henR5UVJYcElrczliWmpMZENTYW0zNmEwdzljczMzR3FBWHpveGtqY2Zzc1N4NGgzMi04SFktbDlIb3IzTUgxTDNmdDY5Qm1KYks0WGpFeGxLX1hWTDhqSGx4X052ODNzUncxUTVzWkIwa2RQTzlJRUJCbkdhU2tOU0xyNWxMeW5SRmY2VHpXMXdlQzBxaFZGS2FhYlZmdUE?oc=5",
+      "date": "2026-12-18T08:38:00+08:00"
     },
     {
-      "title": "NVIDIA宣布《控制：共振》免費試玩版現已推出同步公開多款RTX與GeForce NOW最新遊戲消息 - Zeek玩家誌",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DRXM2VVlBNmVlcDhLTnpBVENpTTZiTVB3bGZ5RFpaalBmaXRWazE5dkZleTFWcnl5UndFTXJCQWVpQW9PLVdWblliVUVfbm5UUlE?oc=5",
-      "date": "2026-12-18T00:38:15+08:00"
+      "title": "美商務部長：若Nvidia(NVDA.US)未能妥善審查客戶或面臨巨額罰款財經新聞Financial News - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTk9GNHMzZk94ZjZHd3J3T21NZlE1ZTVPMXRIblcydEgxZGF6NjZxbTlPTXpZanlxeHpsMFE0OVJBR1VmdXVtZkJDcVhVajhlcnN1UWtuU3NsdDZoemJYVnl1MjlUOUxDaDU3c2g4dG9qSVpONVBtVDE3Ny1peDd1dU0zMmtTZEMtRFJXN1ZYR3ViNjBRcVE?oc=5",
+      "date": "2026-12-18T08:38:00+08:00"
     },
     {
-      "title": "Anthropic傳洽談2.7兆日圓籌資，Nvidia股價大漲8.8%；對中出口公聽會變數仍多 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kUDlvTUNJNkJ1TTlGVXk1Q09XVmZlNFh4WUc4NGdUdVhfUVFJYmk1MVRnSW5YWGY2bllNVFRneGRiOEVQdHBwbXpWTUZkUDBWRU5wd2k1ZFBTMHVDTXFKSHhVanB3UThFSmRoRmpEQ1JHNGZzN190ekpn?oc=5",
-      "date": "2026-12-18T00:35:00+08:00"
+      "title": "貝森特：輝達 H200 是美國銷中最先進晶片，未來門檻將提高 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVhrVF9fdGJSTGp1c0FWcjkyekJYd1Z4QWV3RjgyUkhuSVpQWkwxNjRwWmx2bmluLUR5UDFGbUMxd3R2UGFIeGdJLTI3MWdDNG5XUk5IcHdfWXM5T1JhZ2ZXcGs0NmN5MkFpaW03WnhOTTctdUtLRDBQNFRGNVRqeTFaQzVmTE9kM0o0dzdwanpaRU5zc2VDRzVTQ2ZtSGhrc043REhfWGtIOU4y?oc=5",
+      "date": "2026-12-18T08:27:46+08:00"
     },
     {
-      "title": "【00:25 即時新聞】NVIDIA(NVDA) 急漲10%：AI晶片融資與美中晶片合作提振買氣 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmtRX0hJemNESVVFdkhXMXFLOUczMHViM1ZQZlRoR24yZmxIUHZOSkVRcDFFcEJsUmFnME9TbTViM0dBbHR0Mi1kU1A3TlJsYi13b1MtWUp0bGxzSnhTZ2c1c2l5ekt2LTVyYTNLSkxHYVF2SVFZR195MTFEMmJLUVk2RXJhRGJBeDY3X3ln?oc=5",
-      "date": "2026-12-18T00:25:38+08:00"
+      "title": "韓國三星電子攜手Nvidia，GeForce NOW首度導入HDR10+遊戲技術 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HLTB3dGRaOWJZcW9waFZBaXU4MU5lNERvb010VURFbkZ3UWFBZG1YR3pBR1YtQkpWQ3NtVkQxX2RwT044bDYyckpkM0MtRGxWVGZlQm5KU3Z3SGdmNXo1VFF3SU9RYndoVm1xLXFtNEZObHNfTlo2eFpB?oc=5",
+      "date": "2026-12-18T08:05:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T01:12:11.003442+08:00"
+  "updatedAt": "2026-12-18T09:00:25.062861+08:00"
 }
