@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:18:07.150945+08:00",
+  "updatedAt": "2026-12-18T21:55:35.520968+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1193,6 +1193,11 @@
       ],
       "news": [
         {
+          "title": "009809成分股添18檔新血！「這2檔集團夯股」、川湖、國巨全入列 長榮、臻鼎成唯二遭刪個股 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNX1NwN19XNm1IMnFmTUFTV19TaDB5bENXWWVIS1JwVklneDh0MzFha1BGRlVmNWdHMUtNU1JjV0hsSW5fRmN5MnhZT201MHY1UWdNQ3ZhcVdMX0NhTmt2d09mX3VTZHFrV1FqbjhLWG5jNV9fS1NiSDY1V3pjTFpueFpZOW9XX3czRGlJbDJveW5tcFBKRHBBcFc1b1FENlFuVjZfdHZkU3ZFUVBUNzB0MzcxNjJnNGs3SjEzZmxMV0lxdDJwWVFqcjJndHZGNVJ3ZEdXc19ldWtEaFhtMkhpNjZmdjVtRXdITlJZbkoySVJjZGpoQjhZamRiZ29iRHBLckVjQWZZZGhEUW1Fd1lWWnUwUmgyeFBTSnBzdVZYdVNab1BEWmsyN3dCUE5ETkNpdVpqbjRYQXpYaTQ5cjdqVVJNc25RNVhXSThrLUhhWnlaSU1zUWJtbGJDaGVtNDVwSmVqTUc4WFJzQXQxdk1HYlBEaGw?oc=5",
+          "date": "2026-12-18T21:15:00+08:00"
+        },
+        {
           "title": "2330 台積電 - 皇翔建設今日拉風買超國巨第一名- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BVzlub3ZmTU9rUnVQRDFRUnR2UVpfYm9PRnFlRGhKNkItcFh4eXpqMGp2NkNvdEVZTFdJRE5ya0NmR19rVkgwZUhqd2RaamJ4X1EtWDZNajU?oc=5",
           "date": "2026-12-18T18:47:28+08:00"
@@ -1208,17 +1213,12 @@
           "date": "2026-12-18T16:18:59+08:00"
         },
         {
-          "title": "2327 國巨* - 大哥爭奪戰- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GLTVZWTB6QmRra0RBRUlCLWd3SnF3el9LY0NJMG02ekdBbno1VmpVSW9ETFhjM3R1V0tYV2RJRlZNbXRPVjRvU2Vxb2NEcW9FWk91UWNzWi0?oc=5",
-          "date": "2026-12-18T12:41:29+08:00"
-        },
-        {
-          "title": "2327 國巨* - 下週撬開敵人城門！ - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZakJrQWhvRG5hb3J5TEg4ZDFrWFBydDg0S0ZTTFJibHdRZXB2NWZnLURFWmlRMnM0cGRKYVJVa0tWNWtZa1hiUnlBbnRDTlg3LW1pVnZfRU0?oc=5",
-          "date": "2026-12-18T10:53:18+08:00"
+          "title": "從被動元件、記憶體漲到ABF 載板、資安：2026 五大族群誰先見頂、誰還在漲？【2026年度回顧】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxONFJCNm94RXhFc093RmtkZTdQVVRoQkR0dVdaQWgtckVXUDVWR0dNZXU1dUl2azR2TE1kZ2hvek1WR29YVk91dVl3TW1YSzRGSDBzSmU3QmRXVWpyazlPbHVIN2RVTktzQ0Q0R1BrTGpIRGxabUZrT2lWTGxRSXdrZzVoWlNwalRhY01PYU5TcW53VnZBWFdNakNuZVpNNFk1Q1paOUhPUFRpTDNpa2JpMGtLOHlkSVo2NEtaQU1FQXhWd2lwS1RFYmRUYmVHSG1CbUlNOTh1NzVlWTdhUlNRa25OeF9mZnB2MFpWN2x5ZUdHR3pia2VGTnRmQjBGTWJuT1RFVDk1bGRrVTRLa09lM0ZiVmpBZWthY0hXVHhZVUdhVDdKeW81dGN1NGVHWUhhc3MzTl9mN1VQVzNCQ0J6b1NDY0xRUElRaUJWekdaV1FGVWt5dHBvM2tSM2N4ZnZ6RUgxNzROU0NtOEdMUGUtV1Zxd3U0OGIxREE5SUNHN2VZVExQcDNGVE5MM1pOTWZFbmlnZmd0WUZUZ2N2cjBJNzh5Z0F3Q0Qzc1VUUGdyRFB6b3RmTUotYVlIRFJPRlNoTlJlUVpQcUlBNVlxNHpTSGsxVGZ6bW1kQnJ4UzUtak5BaS14ZjVwNl9YNThQY3BqbVI0cmJIcExCYVJtYVhRMg?oc=5",
+          "date": "2026-12-18T15:25:39+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T21:16:55.572659+08:00"
+      "updatedAt": "2026-12-18T21:54:23.949127+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -3631,9 +3631,14 @@
       ],
       "news": [
         {
-          "title": "跌破2000元反而是買點？外媒重大預言台積電「這年」股價恐翻倍 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qSnp5cWdWX2I0QUtJRWxWT0JXTk9wdkxyZExBVDVNUk5YYVpOeGxxOVJWTGotV1lsMTUzQlNpODJMOExFaTA0eEYzTQ?oc=5",
-          "date": "2026-12-18T21:07:40+08:00"
+          "title": "2330 台積電 - 多頭氣盛台指期夜盤再登39K 大關- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3TG8wY2wzS1R5VmcyZkpjUk8tZGhVU2dPNkFMUUQ5LUVzSDZWR050YTVXc3F2Mnh6TkJTT1NvZ05vMEpzbzhrR2k4Nmh2YkhtYnZTWmpNNVI?oc=5",
+          "date": "2026-12-18T21:20:37+08:00"
+        },
+        {
+          "title": "跌破2000元反而是買點？外媒重大預言台積電「這年」股價恐翻倍 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPbXJqS0dLeDdkYmowNjFBU0dxeWUzem1HOXJRdlFhYTlTT3VSc3luTnRSRlEzRC1iNkFEMk5wT1NwUzI5ZE0xcFBOaHFZT3hodFJDdmQtVTN3QzYzMGZkN2xnUnhldGtEWGQzNnZkaTVlTncyWnNjNXlyU29RRy1pREl3c2tNRE1rZ3VZd1NaZFI5elhhS2ozUVBudVQ4NVA4clFIZ3RZa05JY0ZTNkpJdFlYanVpT3poLTNSLVZXaUVxVWtrM0tlS1RQVDE2UUo1QVl5emJ4OTR0WEp4MjJWeno4Skw4dVJYS2pIcHc2cHkwVlpJQWhmMUxGalNoN2JfLUphaWVsWk91cm5Xb1RPUGhLOElHZUo2YnVvWnIwdjJxX2EzbXlZbUFoNVNTZFlvU3hiS0lPZUhqa2g4Zl9GNGU4YjhhUi1PdzBtd25xbmlfY3hsVmJLY1RJdmx6RkRnRmw2aEIwd1QxRHVxSXBzVGprdm9CS3JQOEdYeg?oc=5",
+          "date": "2026-12-18T21:09:00+08:00"
         },
         {
           "title": "台積電跌出黃金買點？ 外媒喊機會來了2030年上看這價位- 財經 - 中時新聞網",
@@ -3649,14 +3654,9 @@
           "title": "三大法人買賣超 – 外資買超(2330)台積電、(2891)中信金，投信買超(6669)緯穎、(1301)台塑，法人合計買超205.02億元 - 永豐金證券",
           "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQcXVKWkVFeFV0YUpQOVVNeW55RmI0bGpORzNlRFZuUk8xTzl3T0p5cWstMzVZN1JXcVQydkpkeVFIRGZuVkZSMVVicXJaWGd0M3pZRWJaNW1haUgySXlxd1o5VjJ4Rm5YaDZrRlE1TVZOeWxQZ0lPQTNtM3FhWl9WX2FoMjY4Mi03bkk0anlFQU5pdzVHaGJ6QTJtQjJrNXZyU0ZQWHZpc0VXSEFCVWN3YThEZlVtQTg1UjlMRTVhcVRnV0lDYzdFQi1PYUI2ZEV0NGMzMzExb1ZaWkYxZ3V2MU5mZXRHS05YVDUzWUp3cGRpTVdDZmVxYkhwRXktOHM1WVN1VEt1TDZXWWkzMjNrN3NfbkVQXzlHV2Zta2lNSFowYjUxcXZYZmJlWUVrSWFyeFFQSGpPM29YU2RDZzUzeTBpU2lieTV3SFRrLTA5VmxhcWE4VGhwclEtY012LXotVG9hMTNyTHBJQTdRU3BHSnB5dEVCclR3dHJDRWRGS2Vzbk9paW03VVh4REZWREVEbzlzMzF4NTdlWlEzaTN1ZnZnUzhSaS1ZSExocGdnQWs4bnVUR2ZhXy1YNEZFeGQzX19GXzJvY0laN3NGVmNBNWlxTjg4cHl3UUh2LVhUbXJ1VXNDN2JIcjNYUXVORnB3S3NhaWdPdWF5MTdZeFlaRFl2OVY2b3RueTkxX0JNVjlOVU5Qc3RwT2huRFctX3ZCWnh4b29JRHlGRGhYVXdybG80RFczVDFyaXVGS0NUMTNTRklFNkVOWHZDcnFvZVRaZTBB?oc=5",
           "date": "2026-12-18T19:56:46+08:00"
-        },
-        {
-          "title": "2330 台積電 - 爆大量留長上影線！外資買207億卻加空，別被假象沖昏頭- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XUTBFTHVvNVVGUU9YdHpUMjRESWoxcGpPWTdGQVdRX2JtSFJqTDNDVGIxbUhhU1JPREFMSHo0M0Y1b2ZUQm9hV0MwZW9XRnFUSEluYVEtLVI?oc=5",
-          "date": "2026-12-18T19:42:37+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T21:17:02.204586+08:00"
+      "updatedAt": "2026-12-18T21:54:25.849929+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -6073,6 +6073,11 @@
       ],
       "news": [
         {
+          "title": "3711 日月光投控- 爆量高低洗刷，反彈路上別砍在底部！ - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TaHF2UVA4dFAwM1VNUnVGM2Ftc1JtNFV6LWJrR1Z1X1JnWkFCaGxtLTRjUm9qa1A1NklHSUZ2ZlFTY01odTI3RDNqRzdGaUphQVYyZU9IOEQ?oc=5",
+          "date": "2026-12-18T21:38:43+08:00"
+        },
+        {
           "title": "3711 日月光投控- 🤔 老子有錢有標價錢的都不算貴🤔 - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MSWFVWnVqbUdSRUVRY09vR3BpLW10WXZrMW1SdzVOVzBjR1hObDlnQ2JhVmZEUEFiX1Q3aFdJV0N1alV6ZUFtcnpqVFJtT2kzdEU2Y1ZYZ20?oc=5",
           "date": "2026-12-18T19:52:41+08:00"
@@ -6091,14 +6096,9 @@
           "title": "日月光投控ADR週四收33.84美元，飆漲8.74%，折合台幣每股約560.39元 - 富聯網",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUl1dlVNaVEwN2k0RGRDOGc3UnJnXzgyVUg1YU5WLTFIT0RTZ2tUaWVlRVFXNnVWdTVKMnpsbDEzUjJGZXpmUlBXQ3Z0Wkh1WEd1Z1hzUkV3RFpGVFN0cHB3bjAyQ1AxMVB6VXR4VXcyNXpzT1dmWlhDa291RndVb2s2R2t5LV9C?oc=5",
           "date": "2026-12-18T08:15:00+08:00"
-        },
-        {
-          "title": "【即時新聞】美股科技類股齊揚帶動，日月光投控(ASX)強彈逾8%，先進封裝需求推升營收！-川爺講美股 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajItcWNDWkZEdEcxaVJaSFh6VVN5dktqTDBWZkNWNFJiNUlsSl9yUWw2YXl6bHpzX2NQY1k2WUdwZUt5QVJTdWxJQXFJeWNpOEV3NkduQWFyZGNRNHNMSEo5Q2tGMTljY0ZtUWN4X2tOVFB2MllnMmc2TWVBRk5hZHZUUQ?oc=5",
-          "date": "2026-12-18T01:56:34+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T21:17:03.527519+08:00"
+      "updatedAt": "2026-12-18T21:54:27.239541+08:00"
     },
     {
       "symbol": "NVDA",
@@ -9555,6 +9555,11 @@
       ],
       "news": [
         {
+          "title": "Tesla FSD通過歐盟表決將適用境內27國 市區道路也能放手駕駛 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUQmx1eFZjb0JadWtkS2duNEd2YkFQYnI0bkNhQzFQcWhkOElFRGN2S2NPMUFtdzAyNTdQNjVwUzVtRTBYekdPLWlqdE1yOUlidVNJYl9DajVHQmNvVk1aMzJR0gFiQVVfeXFMUFRCbHV4VmNvQlp1a2RLZ240R3ZiQVBicjRuQ2FDMVBxaGQ4SUVEY3ZLY08xQW13MDI1N1A2NXBTNW1FMFh6R08taWp0TXI5SWJ1U0liX0NqNUdCY29WTVozMlE?oc=5",
+          "date": "2026-12-18T20:05:56+08:00"
+        },
+        {
           "title": "駕駛者天堂之鑰！FSD有何神奇？Tesla車主都在等交通部放行、根本全自駕神器 - CARLINK鏈車網",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UbEp6TkJTZ0E2OFZ5T1FYUFRXdURlRks5VTJ3S2E0cGd5SGlLZnN3Wk9oN1FILXNFZ2NGeUFJeUdvRWlsX0VZbHJyd3JMN2JQVnBUN0FNWGRZX3Nk?oc=5",
           "date": "2026-12-18T19:35:06+08:00"
@@ -9573,14 +9578,9 @@
           "title": "Rivian Point to Point對比Tesla FSD：月費只要一半，還有Rivian坦白說出的天花板– 馬丁西德雜誌 - Martin Cid Magazine",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZ2RMeTNEZVIzakdhX0dhWkRwUk0xQkNVZk55Tl9WWVV6TWoyNXZsTGhBbnJfV3U0cU1NRzlYWUFKdkk1VWdhUUVyY3Z4cm1abk5QX0Y4SDZoeUl6YWFkWlFWU0JoQnBLRkxkWQ?oc=5",
           "date": "2026-12-18T17:41:43+08:00"
-        },
-        {
-          "title": "Tesla FSD最快明年來台 充電也交給AI 一年最多省8,400元 - 中華新聞雲／中華日報",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDVfV3Rpck5ia1VfYjFfUlhLR2ZWZjN0NEdrdzQ3cXJibnVyWGJSZnhVRU1DWTR4N1dlV21vVnNIdFd1UlZMWnAwZVQ5d0ZScFE?oc=5",
-          "date": "2026-12-18T17:39:01+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T20:33:50.275352+08:00"
+      "updatedAt": "2026-12-18T21:55:04.055064+08:00"
     }
   ]
 }
