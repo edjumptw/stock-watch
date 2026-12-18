@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:35:21.108890+08:00",
+  "updatedAt": "2026-12-18T21:18:07.150945+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1208,17 +1208,17 @@
           "date": "2026-12-18T16:18:59+08:00"
         },
         {
+          "title": "2327 國巨* - 大哥爭奪戰- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GLTVZWTB6QmRra0RBRUlCLWd3SnF3el9LY0NJMG02ekdBbno1VmpVSW9ETFhjM3R1V0tYV2RJRlZNbXRPVjRvU2Vxb2NEcW9FWk91UWNzWi0?oc=5",
+          "date": "2026-12-18T12:41:29+08:00"
+        },
+        {
           "title": "2327 國巨* - 下週撬開敵人城門！ - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZakJrQWhvRG5hb3J5TEg4ZDFrWFBydDg0S0ZTTFJibHdRZXB2NWZnLURFWmlRMnM0cGRKYVJVa0tWNWtZa1hiUnlBbnRDTlg3LW1pVnZfRU0?oc=5",
           "date": "2026-12-18T10:53:18+08:00"
-        },
-        {
-          "title": "2327 國巨* - 溫馨提示： 錢沒有不見，沒賣就沒輸 - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBieVdHOWQ1OVFrR0dCYmVvRDRMZTViZjVNdHBkS0JWTTdRRnRISk5zcnIzSnVWbzVkdURjUzJlbWYzdlU3SGxyQnJLWUZvWVpMVVdBZjRweGQ?oc=5",
-          "date": "2026-12-18T10:38:11+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T20:32:16.551780+08:00"
+      "updatedAt": "2026-12-18T21:16:55.572659+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -3631,6 +3631,21 @@
       ],
       "news": [
         {
+          "title": "跌破2000元反而是買點？外媒重大預言台積電「這年」股價恐翻倍 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qSnp5cWdWX2I0QUtJRWxWT0JXTk9wdkxyZExBVDVNUk5YYVpOeGxxOVJWTGotV1lsMTUzQlNpODJMOExFaTA0eEYzTQ?oc=5",
+          "date": "2026-12-18T21:07:40+08:00"
+        },
+        {
+          "title": "台積電跌出黃金買點？ 外媒喊機會來了2030年上看這價位- 財經 - 中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ETHZmS2twYTR3a182SVl6cmx1YUhBV0ZyUjMtNVY1MWl1cDJ4OFJTZm41cTl0MGFOWGJUNjFHM1lmSW15M2k2QW9fTTV5R0NCS0pXeXlIT2g4UmRudFlmY29KNlVIc0o3OXpzU01R?oc=5",
+          "date": "2026-12-18T21:06:11+08:00"
+        },
+        {
+          "title": "【即時新聞】台積電認可唯一PQC硬IP供應商，大摩看好合作效應助客戶省近2年時程！ - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3Boc0JhR3Z3aHo2cGhxVlczeDNlbXdpbGc4SGt6aWFmb0hKQk82Y1o5enBpSGJwSXhkMUd0b2ZfTmllM0xWeWZ4Qk5YRDdZYWtpMzZUMUIxSGZkOGlKZXNIYlJzTnpCXzhVaGlCSWxvaDlidXZ0RklLRGdQQ1dkSnZoUldpNWpZSmx3cEU1eUE?oc=5",
+          "date": "2026-12-18T20:58:31+08:00"
+        },
+        {
           "title": "三大法人買賣超 – 外資買超(2330)台積電、(2891)中信金，投信買超(6669)緯穎、(1301)台塑，法人合計買超205.02億元 - 永豐金證券",
           "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQcXVKWkVFeFV0YUpQOVVNeW55RmI0bGpORzNlRFZuUk8xTzl3T0p5cWstMzVZN1JXcVQydkpkeVFIRGZuVkZSMVVicXJaWGd0M3pZRWJaNW1haUgySXlxd1o5VjJ4Rm5YaDZrRlE1TVZOeWxQZ0lPQTNtM3FhWl9WX2FoMjY4Mi03bkk0anlFQU5pdzVHaGJ6QTJtQjJrNXZyU0ZQWHZpc0VXSEFCVWN3YThEZlVtQTg1UjlMRTVhcVRnV0lDYzdFQi1PYUI2ZEV0NGMzMzExb1ZaWkYxZ3V2MU5mZXRHS05YVDUzWUp3cGRpTVdDZmVxYkhwRXktOHM1WVN1VEt1TDZXWWkzMjNrN3NfbkVQXzlHV2Zta2lNSFowYjUxcXZYZmJlWUVrSWFyeFFQSGpPM29YU2RDZzUzeTBpU2lieTV3SFRrLTA5VmxhcWE4VGhwclEtY012LXotVG9hMTNyTHBJQTdRU3BHSnB5dEVCclR3dHJDRWRGS2Vzbk9paW03VVh4REZWREVEbzlzMzF4NTdlWlEzaTN1ZnZnUzhSaS1ZSExocGdnQWs4bnVUR2ZhXy1YNEZFeGQzX19GXzJvY0laN3NGVmNBNWlxTjg4cHl3UUh2LVhUbXJ1VXNDN2JIcjNYUXVORnB3S3NhaWdPdWF5MTdZeFlaRFl2OVY2b3RueTkxX0JNVjlOVU5Qc3RwT2huRFctX3ZCWnh4b29JRHlGRGhYVXdybG80RFczVDFyaXVGS0NUMTNTRklFNkVOWHZDcnFvZVRaZTBB?oc=5",
           "date": "2026-12-18T19:56:46+08:00"
@@ -3639,24 +3654,9 @@
           "title": "2330 台積電 - 爆大量留長上影線！外資買207億卻加空，別被假象沖昏頭- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XUTBFTHVvNVVGUU9YdHpUMjRESWoxcGpPWTdGQVdRX2JtSFJqTDNDVGIxbUhhU1JPREFMSHo0M0Y1b2ZUQm9hV0MwZW9XRnFUSEluYVEtLVI?oc=5",
           "date": "2026-12-18T19:42:37+08:00"
-        },
-        {
-          "title": "2330 台積電 - 法人一日買超金額排行榜- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fbzlYdTJBNmZMaDV3eDg1Nko3aUg0ZkYxRVg3RTYwTEJNZmg2LWVJRHI3QkExZ2RUTXZLU2ZVSXVNNGYyYjNuTEJUVlQ3Vk1HUHV3Z2dlZXI?oc=5",
-          "date": "2026-12-18T19:29:24+08:00"
-        },
-        {
-          "title": "2330 台積電 - 從水力發電到AI載板霸主！日本百年企業如何讓台積電、輝達都找上門？ - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4dzc4VDR3NXE5VXl2ZmlqQ1N4VG8ta3FwQ191N3otVHNrQ0hJNTN6WE9RQUR5VkowQy1zNGEzRk9iOXVZUkZ1OEx0cGhMQUNrZVRTOE52VVY?oc=5",
-          "date": "2026-12-18T18:37:11+08:00"
-        },
-        {
-          "title": "台股開高走低！千點漲幅大縮水 台積電收2125元 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNM2wyWEVOQnpOb1ZmeTVRODJQQ1NveHExd3hJMkRXbVdaVlpWUEZEM1FGTUoyYkZ1c21nVEJOZmFBWGtXTEc1RVJNWnVjWkVrcjQtS0JOdVpMbzNoRkR6S0dQZXptbGZRTEI4aGZFYkhfREQ4b0xocDNmbndQaG1xWXJuNlBDbEQzYmxoY2x3TGJoY2Y0RmRFVVZOT3JnUVQ1ekVLRGVmRnYtOFhlMk9UcFlXemJQbU9FcFp0emxmSUFHY1dmc0ZranRJell5QnZXSFRQc042MUNadUVYT3hwREZocnlnWExCeWtSTHBVLVc3MW9Lc0lyWkxTeGViYVA2a21XMXFwSU9qQ3YxdkRPUDY3Z3VneWFLTWYzTzBrZEJ5MXBvcFRuQzhWaFFfSTFLaEc0?oc=5",
-          "date": "2026-12-18T18:35:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T20:32:17.724395+08:00"
+      "updatedAt": "2026-12-18T21:17:02.204586+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -6073,6 +6073,11 @@
       ],
       "news": [
         {
+          "title": "3711 日月光投控- 🤔 老子有錢有標價錢的都不算貴🤔 - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MSWFVWnVqbUdSRUVRY09vR3BpLW10WXZrMW1SdzVOVzBjR1hObDlnQ2JhVmZEUEFiX1Q3aFdJV0N1alV6ZUFtcnpqVFJtT2kzdEU2Y1ZYZ20?oc=5",
+          "date": "2026-12-18T19:52:41+08:00"
+        },
+        {
           "title": "《上市盤後交易10大成交值》台積電、日月光投控 - 富聯網",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHAxVkNuNExYeVd5RXo4N0xkTUl0TDVXOXNoWHlwUDU1d1I3T1hETWZHNkE0bnRFcl8tOE11cFpNRWhYc05sUVVIRFN2X3pfb2lNcU5EZ3IwU0N6S2pPNVJVMFl1QmhmdVhYbjE4SEV2UFZ4N2xRU25YNUI1YU8zdWdGUjhod3l5?oc=5",
           "date": "2026-12-18T15:52:00+08:00"
@@ -6091,14 +6096,9 @@
           "title": "【即時新聞】美股科技類股齊揚帶動，日月光投控(ASX)強彈逾8%，先進封裝需求推升營收！-川爺講美股 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajItcWNDWkZEdEcxaVJaSFh6VVN5dktqTDBWZkNWNFJiNUlsSl9yUWw2YXl6bHpzX2NQY1k2WUdwZUt5QVJTdWxJQXFJeWNpOEV3NkduQWFyZGNRNHNMSEo5Q2tGMTljY0ZtUWN4X2tOVFB2MllnMmc2TWVBRk5hZHZUUQ?oc=5",
           "date": "2026-12-18T01:56:34+08:00"
-        },
-        {
-          "title": "日月光投控：矽品精密工業10/6~12/17取得廠務工程，計約5.19億元 - 台視全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaVFGSTNZREt2VkxKbTJ3c0VFQTR6WnVMbXBJRDhIYlVmcGIyMi1YcE9wd0VfblhNZEVLWWVqZk5VSG5aTzU5YkxnWGViRVZsd2dwNExCdVdPN203YUl6ejBRbVE3THdDX29LMWVHVUJWTFR1R2FEWW1MR3V2amd6b2J0cFo1cXo5ZXNwSHdfYUxSei1HSnNMQmxhN2Q?oc=5",
-          "date": "2026-12-17T18:21:17+08:00"
         }
       ],
-      "updatedAt": "2026-12-18T20:32:18.822023+08:00"
+      "updatedAt": "2026-12-18T21:17:03.527519+08:00"
     },
     {
       "symbol": "NVDA",
