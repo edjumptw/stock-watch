@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-17T05:00:00+08:00",
-  "close": 123.27999877929688,
-  "change": 4.06,
-  "changePct": 3.4055,
-  "volume": 312834900,
-  "bias": "偏弱",
-  "performance20": -20.7,
-  "volumeRatio": 0.94,
+  "date": "2026-12-17",
+  "dateTaipei": "2026-12-18T05:00:00+08:00",
+  "close": 137.77000427246094,
+  "change": 14.49,
+  "changePct": 11.7537,
+  "volume": 386340900,
+  "bias": "中性",
+  "performance20": -8.74,
+  "volumeRatio": 1.18,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,7 +29,7 @@
     ],
     "resistance": [
       {
-        "price": 140.289,
+        "price": 139.6295,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.9388
+    "volumeRatio": 1.176
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -20.70%。",
-    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
-    "RSI(14) 為 33.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.74%。",
+    "本日成交量為前 20 日均量的 1.18 倍，量能接近平常。",
+    "RSI(14) 為 43.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1695,34 +1695,47 @@
       "ma5": 123.844,
       "ma20": 140.289,
       "ma60": 186.6407
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 130.41,
+      "high": 138.46,
+      "low": 130.35,
+      "date": "2026-12-17",
+      "close": 137.77,
+      "volume": 386340900,
+      "rsi": 43.84,
+      "ma5": 126.284,
+      "ma20": 139.6295,
+      "ma60": 185.1783
     }
   ],
   "news": [
     {
-      "title": "Mistral攜手Nvidia推開源新模型 小體積拚前段效能 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNVFJCaXlvWC0tNzhLdlFlbGRTdy1ocUZ3UVZZVFpTRWE4aV9LWXVXei1lY0tHQmlRSUp1NVZuZ0xfek9paUVBNzMzc1o5RVFfYnRVR0pSYTA2NWRUQ1JwVmY2TmtNMFBPTXBOeUJYQkVHUHBwV250U1pvWVRpX042MVkzZFpncG1SQUw3WjFYM3VzZ1ZfOVBGNXB6aDVfZnBybWRFdm1sN1lTRF9RNjZ0TnNXdWdOUkh1ZnNnUmtRUWNVWnQ2ZjljQVE4czRrVWxwZEVOa3N3dVNtanBLSG5Yc1o1dEZnM3lYeDFERkJjTGZJRVIzbC10cmJvUEpHRW1rNXlkMzBvZVR5TVlYSVp2STBnSm1OZzhkRWNXS0o4MHBrd2hpc3c?oc=5",
-      "date": "2026-12-18T09:29:28+08:00"
+      "title": "國會議員Nvidia持股曝光 負責調查的委員會裡有9人是股東 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12VjhhbjdEc0RmNXJXLUxUQmRrbjNTU1BSYjVuWmtsSUJnSDB2N1lqQTVZMUxKQkVGZDZqNjNqN05aRkNzM3duNWZjZC1VVDNQYVpkY3g1N2hxcHNabW5WQ3h30gFnQVVfeXFMTzlVeDc2c0gxSzRGeU9KajE0TXFuZTBvV2h4WHFOWWlGMmxzeTR5Q3JrX1pvVUstUDNmV3FpTTBYX0h6TFZ1UFZUd2NOaU9tYnF0ZVVlcm9mTERJRklvaDAzZ3BrVHd4TQ?oc=5",
+      "date": "2026-12-18T10:20:32+08:00"
     },
     {
-      "title": "美商務部長參院作證：NVIDIA若未盡責KYC恐吞重罰 稱應對黃仁勳進一步調查 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXFXLTV4eFJGNF9BaXdTaXdQWDRwSndSaWRSeTBhQk1UY0lOZUVrMEd6UVM5WWhnclpHT1NzMVA2Q3EwOXdNQjc3dHoxa1pIMHRzM2tlWEd0ek5VeXhvdHIyamVtX0hTU0VlRk1ScUxrcUhTM1hRRGlnNU5wUUpQbVFYWTQwWGQ4dFJSWEV0SVB6MGIxZjVOUUtxYUliLXpBS3RB?oc=5",
-      "date": "2026-12-18T09:18:00+08:00"
+      "title": "美商務部長稱Nvidia或面臨重大罰款 指黃仁勳婚外情值得調查 參院傳召董事作供 - singtao.ca",
+      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOUnRMd0FMOV82NEpwUmgyZUVXTEk3bl9yNUtRbzY0Rmp2WWdMVlZndXN0cW9ZZG9nUFdyako4bGVFakRNZy04MmRxUWpaRGh4RHBFQ1ZQTlpEMUhpa2ZidXh2OGctX2F0LU81cmpsQk5UN1dwTkpOb01qTnk2Y2k3di1NUnFxNl9yUFhyTEhyV3RSXzVXZFV0RmZseXBKaDFJZW84QzFvNldhNVFDQ1U4bWR6dEE5V1FmNW8wc0Mwc0lEYWlrS3VYTThhOUFaVlljN0MzYm5zbEpaWXY0S0JMZ0xXTFlkQ0o0UzAxS2FyQmZwRHpjNjBoZ2xPZ0ZKUDh6Z1ZsVDdMWUx1b3RDb3BJSlM4RkE5alNWUklEWUd4ZE5nY05idVgwQ3A4aUYzSmNqTVJSRU9zTndwMUIyN19JZFdtS25ZVmUxMXRhZFhnaVlBSDlUdjdVNllyZEh2OEswY0s1VXUzOUFwY1N1UGpaUFNyazJUSjdhSzVyOFhjNTU0NEsyS2pZX2Q5QVFPOTcyQ1BUSUVOU0FlUklCYnpsV2RyMkFoY2RIeXZGak4wUHdudm4wX3NQOF93RnpPaVN4cFh4TFU2NkZPZlVLMmJtV1ExcFpZaml3T0NIUGJweWFiRllNM01B0gGKAUFVX3lxTFBnNkZFVFp1RVpjWl9CaXpiLXktUDROVkVWeGE3Qk9DczZtdTVGY1RmQ2JNUnlTRXhXcXR0dVJENmtqZEZ6Yy1LZi02WHNkVDJkSUhzNmw3NU83NkgtdDlKRzlBRENwTEFUOW4wbVlxWU40MmdmN0VMVnNrYXN5ZVNlTDVvbVNFOFJWdw?oc=5",
+      "date": "2026-12-18T10:15:00+08:00"
     },
     {
-      "title": "Lutnick聽證會發言帶動安撫行情，Nvidia股價飆漲11.9%、市值達3.3兆美元 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BQWw5VVJ2S1hmWEMwSms3RmlkSG5TOE5iWU05RGNicXR4cVJMbnpwTnZsR1dPZm5BdnBBVmx0TzBCWmpZQXlFVUxheXpoUGI3SDlaNEVvTHVHU1RzX19DNzhyYzdPNW5heXh2a2U4cWxLLUZVU0tfUW1B?oc=5",
-      "date": "2026-12-18T09:05:00+08:00"
+      "title": "BIS新規加劇NVIDIA出貨下修壓力 2027年高階雲端GPU出貨量年增降至11.7% - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNblFhWWtQSW1wejNPTWozY2FDengtQm5GU3VPbUpEOHZzX0VlNUV2MDFvaFB2cmpSby1MVE5mVE1ySWg2ZnEtSVRYZVJ0MWt5R2t6X0FZclhQSlcyNVlYdVpmWTN3SnRQOGpWWTljTDdtRUhodUtEWjB5dVNqelgwWE5uajMzTjRjTHJyUlBR?oc=5",
+      "date": "2026-12-18T09:58:51+08:00"
     },
     {
-      "title": "Nvidia「只租不賣」拆帳方案曝光每小時先收5美元超過8美元再分帳| 美國綜合| 美國 | 世界新聞網 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNLUdOOHlxSzhJQlN2Wnhvc0FOcFdCWHE1X1NoOU9EVVU2QlR0VlhUS19BWG94LWExOGtHTFdVbHpJOFdUZndiaVRMRmNZYTBETUFYeFgzZmphZDZhNzJzU0hR?oc=5",
-      "date": "2026-12-18T09:00:16+08:00"
+      "title": "輝達「只租不賣」拆帳方案曝光每小時先收5美元超過8美元再分帳| 全球財經| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tRXpfM3lJeFQ4a20zclhPRFpWeDZKZHhtR002cFRWSDdCWXFqaW9CUXdjbUFTLS1INXJSX3lvem1VZzhUd0ZRTmoxWXVxd1Bi?oc=5",
+      "date": "2026-12-18T09:54:38+08:00"
     },
     {
-      "title": "道指急升1057點 納指升逾4% Nvidia飆約12% - 巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMGJRbXo3WW5FRDRidHQxSUh2SUFBOHdVN195X3JoVVFrZ21nM09aNWQ1dHh6TFlmeUVKVU1xNUVHeEZqY3ZnendwQUJPSy04Z0VWR2llWXRKbGhsQzgtbXZjbU5ZYUxHU3dCWTduV083akExSUdrQTZPcF9jOGdzbzBoaWFLVGJSQ0diZjRoZjl3SWlNb3N6OFd2Vmlvd3V3T292N2VhWXY0dV9vMmpyY1VMRXZlbHphVFloRjA2cWZrOUYzUDhteHJmQzJVQ19KRVZxaEM0cDI1WldpWHoxallRUXJ4ZTE4b2tMd1V3cFBXbkdTTU1vcTZFZTROdw?oc=5",
-      "date": "2026-12-18T08:45:05+08:00"
+      "title": "輝達海外伺服器擬「只租不賣」 傳每小時先收5美元再分帳 - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4ydVE4dmJhMzRyN19QVmVkZkZWbEhNM2xYMXZobHRIM2wzRnYtb1VHSjYzRGVnLUhyWVIxU01HQzRFcTd3N2xGalc5UGVMZ3ZpelhtOV84LWU?oc=5",
+      "date": "2026-12-18T09:36:20+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T09:33:26.888564+08:00"
+  "updatedAt": "2026-12-18T10:32:02.504333+08:00"
 }

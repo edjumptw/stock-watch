@@ -4,17 +4,17 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-16",
-  "dateTaipei": "2026-12-17T05:00:00+08:00",
-  "close": 363.55999755859375,
-  "change": -2.62,
-  "changePct": -0.7155,
-  "volume": 27310700,
+  "date": "2026-12-17",
+  "dateTaipei": "2026-12-18T05:00:00+08:00",
+  "close": 376.0299987792969,
+  "change": 12.47,
+  "changePct": 3.43,
+  "volume": 26533700,
   "bias": "中性",
-  "performance20": -4.35,
-  "volumeRatio": 0.76,
+  "performance20": -2.0,
+  "volumeRatio": 0.74,
   "recommendation": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -29,20 +29,20 @@
     ],
     "resistance": [
       {
-        "price": 379.0523,
+        "price": 378.9842,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 381.1805,
+        "price": 380.796,
         "source": "MA20（近 20 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7623
+    "volumeRatio": 0.7354
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -4.35%。",
-    "本日成交量為前 20 日均量的 0.76 倍，量能較平淡。",
-    "RSI(14) 為 44.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -2.00%。",
+    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
+    "RSI(14) 為 49.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1695,9 +1695,27 @@
       "ma5": 357.87,
       "ma20": 381.1805,
       "ma60": 379.0523
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 373.05,
+      "high": 381.13,
+      "low": 371.08,
+      "date": "2026-12-17",
+      "close": 376.03,
+      "volume": 26533700,
+      "rsi": 49.41,
+      "ma5": 363.502,
+      "ma20": 380.796,
+      "ma60": 378.9842
     }
   ],
   "news": [
+    {
+      "title": "Tesla｜特斯拉「聖誕老人模式」新玩意 向路過行人送上祝福 - 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxONWN1bk9NUUxxUGtybmFmblRIN2xMdU4yZmpaNnBLRnFEZmkzN0dsNTFwVVpPZGhUeVBONXJTMTg3WDBCUlVKdG9GYW16T04xbEF5bWRGWVRFcUF3TGRPY3NwT3NUa1o0ODkzZmE1V0NiQlJOLUl0bHFIdWZHTFNIRGhfS2FFamh0MVFjSk5UeXhpY0c0UkIwNXVmZlp3djZrYmwzUHU5NnFuNmpvaWlwSWxiY2hOT19fZmxnRXZqRmxMMHdfbFlFblhQQWwwTFA4Tk41LUxJOEoyZmE0eTZqOGNJaFlGTV96UGVRZ09jdm02cjdHbzJ3bnpvR29YeFMxcnkwX25RaWkyc29qdDNOckZibTdKMUFQUHlPUEJ4Zy1ETDJ4TmdQVkM5SkR1U1dldkkxZlpIRm1zX1dKZE5SSURjUkFQWHZwREpEdzRPOVF0RVhORjNUNENLYVgwRWU5cDhmQUpMOHRHTHZJSEhtcWpIVjVzVXAyZjl1YU1XM3U0T2NNXzROTHA3di04U0pO?oc=5",
+      "date": "2026-12-18T10:00:00+08:00"
+    },
     {
       "title": "Optimus機器人商業化 34家受惠台廠名單一次看 - ETtoday財經雲",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJckdkN0xLWVUweUZJSFo2UVZEaXpGLXd1T3lDaU1MT0trakZ5OFlMUGN2VjVpUF9KdWhiOUd5MHo4TlJHS1VRM0w4Y0Y0R1FLc1HSAVBBVV95cUxNcTJXb0QybnlIaktERUoySTVPUGVBV1M2cEhrN3F6UU9PcUxYc2t1REQxV0ljRUxtRC1NR2lvbmVKUTJfd0dadlhuMkg1RV9hMQ?oc=5",
@@ -1717,12 +1735,7 @@
       "title": "Tesla 計劃在奧蘭多設立 Robotaxi 中心 以吸引旅遊客羣 - TechRitual",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wSzBzUDBFVWxDejVTM3VRQ2gxTW83TzVSaUdNcjFfdTM0WUNxVUVNT0RZVEVuTHhqdEpVWjZpNm5hcXEyMFI4UkZEcGNXV3JtSUxpRWZSZEo?oc=5",
       "date": "2026-12-18T03:28:29+08:00"
-    },
-    {
-      "title": "擴展兩周即暫停：Cybercab 撞護欄端頭，德州新區服務被封 - ezone.hk",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQY2E0b2M3X1ZveXFFM1RMSUZoMVNFZDNubFJhM0FBQWlnSUIxeDBmcFZmdjMxOGVUNzFMdmxmZzcyYllJMXJIOTd0RE4xaUdIbzl2LWdpWTk0TzZ6RGROcDdraEJDb2t6Tk9kMmZ6MDhRYzdIdnk0TmFmLUM5MXFVbUNXZmpHUWFYM2dwQTZIQkpsVmk5WDZqRzVXQUM2ZkQwV2ZiX0RYWWdkNlNtRFYtR0x4MGtuX0NsUjBIdUV2UjJ6eUVWMHpIb2RsTGZaZEpBZ1k4SXQtOF9FODk0VE56NVlUSXRuMkxwalktODN2NjEwVXlwXzdiM2ZEVnVSZG1YNE8xQ0w0bGNqYllyNlVGbDBHZ1NTWkpxZjJwMlIwc3FLNWhQRWRNRzN3emd1N0FwNDNiaFFSVzk2aHNsSEpWZEYzMTY3YmFy?oc=5",
-      "date": "2026-12-18T01:22:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-18T09:02:13.989414+08:00"
+  "updatedAt": "2026-12-18T10:32:33.769748+08:00"
 }
