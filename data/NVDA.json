@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-18T05:00:00+08:00",
-  "close": 137.77000427246094,
-  "change": 14.49,
-  "changePct": 11.7537,
-  "volume": 386340900,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-19T05:00:00+08:00",
+  "close": 141.22000122070312,
+  "change": 3.45,
+  "changePct": 2.5042,
+  "volume": 375444553,
   "bias": "中性",
-  "performance20": -8.74,
-  "volumeRatio": 1.18,
+  "performance20": -3.26,
+  "volumeRatio": 1.14,
   "recommendation": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -23,26 +23,30 @@
     ],
     "support": [
       {
+        "price": 139.3915,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 119.22,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 139.6295,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 165.05,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 183.789,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.176
+    "volumeRatio": 1.1357
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.74%。",
-    "本日成交量為前 20 日均量的 1.18 倍，量能接近平常。",
-    "RSI(14) 為 43.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -3.26%。",
+    "本日成交量為前 20 日均量的 1.14 倍，量能接近平常。",
+    "RSI(14) 為 46.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -118,7 +122,7 @@
       "date": "2026-06-26",
       "close": 192.53,
       "volume": 179304100,
-      "rsi": 37.5,
+      "rsi": 37.49,
       "ma5": 199.192,
       "ma20": 207.765,
       "ma60": 205.8748
@@ -131,7 +135,7 @@
       "date": "2026-06-29",
       "close": 194.97,
       "volume": 148835700,
-      "rsi": 40.09,
+      "rsi": 40.08,
       "ma5": 196.456,
       "ma20": 206.9565,
       "ma60": 206.1952
@@ -144,7 +148,7 @@
       "date": "2026-06-30",
       "close": 200.09,
       "volume": 166476700,
-      "rsi": 45.22,
+      "rsi": 45.21,
       "ma5": 196.466,
       "ma20": 205.743,
       "ma60": 206.5735
@@ -352,7 +356,7 @@
       "date": "2026-07-23",
       "close": 208.76,
       "volume": 110505300,
-      "rsi": 52.93,
+      "rsi": 52.92,
       "ma5": 206.84,
       "ma20": 202.7755,
       "ma60": 209.0425
@@ -1690,39 +1694,52 @@
       "low": 130.35,
       "date": "2026-12-17",
       "close": 137.77,
-      "volume": 386340900,
+      "volume": 390900900,
       "rsi": 43.84,
       "ma5": 126.284,
       "ma20": 139.6295,
       "ma60": 185.1783
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 137.65,
+      "high": 141.715,
+      "low": 134.57,
+      "date": "2026-12-18",
+      "close": 141.22,
+      "volume": 375444553,
+      "rsi": 46.08,
+      "ma5": 129.022,
+      "ma20": 139.3915,
+      "ma60": 183.789
     }
   ],
   "news": [
     {
-      "title": "三星、LG搶攻高階顯示版圖：從NVIDIA雲端合作到AI螢幕布局的產業觀點分析 - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4NUROYVJKZDdzUHpiUFV1Z204dl96NUw2d3hJVUM1SGVHMjhNUU43STVyZEJHTGtEdjQwTXdZYWRMeDkwWGE4b2xXTmg3XzJxR2NzVkFibFl0Y3hFd3B1UFhueFRRUGM?oc=5",
-      "date": "2026-12-19T01:42:22+08:00"
+      "title": "NVIDIA 新技術震撼曝光 RTX 4090 流暢渲染 6000 萬株植物 - GameApps.hk",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTTNZMVNQSDlNMkNRd3lUdHZJQ3JYek1CclFRdWYzOUhGTVFUZmJhSV9oY2xxbWxJRnQ3Zkk3Y1FURjBGR19HcGJTX2FHMUtDR0NGNXpZVXc2M19WUG9WZExZTldrNE51VVBCdUMtWk5YTGdNal91c3l6b1ZmR3FTRW1maEU5WXdDSFRoVURacGRPV20yUVIyQV9B?oc=5",
+      "date": "2026-12-19T08:06:19+08:00"
     },
     {
-      "title": "Nvidia正要求AI雲端服務商監管其客戶的客戶 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aNEJ4V3UtaHFZdE1HLTJLRzZpLTAzQ3MzMEVrcm43cjFza0txcUtRRVlLdTRuelhoLVFqdWN1OFRHMnJuNFBUd0xnbGN1X1FQQmtDQlF6Qi1fX2RCTnBxSklR0gFnQVVfeXFMTm9mcWNXWndFdXFZZ0ZwN2dHZExsRkxaeUtmcFBwdFJreF9WTlBpUVJOal9HajBXeVlGd0Y2X0NZWVRmaGtadzNCZ2poc05JdngzZ2JfMVBXblJlcW9PTGpyWXdWSmtObw?oc=5",
-      "date": "2026-12-19T00:17:54+08:00"
+      "title": "美國宣布47實體列晶片管制黑名單！12家台企及個人入列 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JblFwODd3MW5QZkF2OGlJWDlja2pQU1NmQkk1MkxRa1BjOU1vOTYydF9FQlVYNkZ2YXpMc25HM3VQY0JiNmRiNmxvVVJmblVvVXMyRUNXd1BXNDZGWHU40gFkQVVfeXFMTUU1NmJaT0MybU45SWNBRkJsTWJRQ25mV1ZVaHdZNjQwLW1pZVM3NC1SU0R6ZElUSkk3R28xTWJyOGQyZ0tzbWtCRXlhN0gwWGVGV3loVWs5MjFNZk4tYTlGU1JTZQ?oc=5",
+      "date": "2026-12-19T07:35:47+08:00"
     },
     {
-      "title": "做空機構 Culper 再轟輝達：Nvidia 正借錢給客戶買 GPU，我們仍選擇放空 - 動區動趨",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVRLc1FlNjh6MFgwNUZ0ZkZXd3pvODJFc3pUVXBRai0wZDVmVXFtZDR0TloxYjRYVUphNFVnVEx0aVFoRlcxdVlSVUlVdTE5MzlCT2huclJMNjRRdHphUG5vcXVGWGxsdW9pZWFQN3pxY0NtNEdvWkdvNHhYLTVpZ09lSU5HVWpfel9tOTRXdkp3QQ?oc=5",
-      "date": "2026-12-19T00:17:44+08:00"
+      "title": "汪志雄觀點：Nvidia晶片成為美國國安問題是個假議題 | 汪志雄 | 評論 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9teGFxbC01bXlCdVRHZmdOYnpURE1UVmhaRFF4ZnYxanJLRDJwdVhEeG5TMVFqazBjYVhnYTI1US1vM0dMS3VBdVZvdW1zUQ?oc=5",
+      "date": "2026-12-19T06:30:00+08:00"
     },
     {
-      "title": "三星聯手NVIDIA將HDR10+導入GeForce NOW，LG端出高亮度45吋 5K2KOLED電競螢幕 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQT3d4TDNtaC13Rm9zNXhBSTZYWVJEMFM1cEdJN1BIVjRaU3gtWUgwY3IzZEYxaFpIWTBpaTQtVDlILUJfeHlJNmZ6SGRZV0NjYS1pMkRCcUNmQUxJT1B2SzhPbVdNNHBaakxjNEprdG16Qjhxd013TU1XTGRpWTVNR0ZmYXFuYkVvZWRnbVlLblJScTR0QUhCT3Mxa3cxeUVHZnVNYmtzdE5NVGlibndiT1Nic2Y0a01HN0l6X01uNVNQZ0FYUHZkLWRoSzR2bVpDelplUUVMUnJxNDBoQ2N0RmdUOERCcllQbl9HSl9UVUhfSk1KNjR1WEItcmxjRy05M19TQU9hMmR0UDlfZ0FvQ1N2a1JmeXJkTDVRUHJrcTFtZ0RaeS1GeHhjZFFWRTktdGhyUnhIbWhIcVZLRVdxZ1hCR2F4cHZ3MWZmZFhhZ2lvVE5NNUg4OXpR?oc=5",
-      "date": "2026-12-18T23:43:02+08:00"
+      "title": "Mistral 5為何受關注？解析NVIDIA合作與極小參數量優勢 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IaFBMWW51ZDB4cWtjQWdiNWFldkRkYXhkOURyS0dGSWROVURMVU1DYU9USHJ1c1lFNjZHWmRSeXhYckM0RUlORkJrTWZhRG0tNGw4MklfN3EtS1hFN2lUV0g4RkZPdS1r?oc=5",
+      "date": "2026-12-19T04:56:51+08:00"
     },
     {
-      "title": "輝達要 AI 雲端商查「客戶的客戶」，CNBC：晶片出貨恐延後 - 鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yXzNQN3NTdnRrLWozQVpZa1lQY3VDQzlQUXp6WGdXbkl1OEhPVkdiOG5MQVRxdWZyRUVFc2NBaHJ6cXNuNjhzWG12ZEtyUE1uaURIbDVXbEkzaG5yLUVCcFNZRXRwWnVteWU3dEgzb0lpQQ?oc=5",
-      "date": "2026-12-18T23:04:19+08:00"
+      "title": "就Nvidia案遭兩黨圍攻 美商務部長卸責財長貿易代表 - 20261219 - 國際 - 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNakYzTlRSb2FmMllyV3pOakc1WWRISjJTbXpQRkZzdFMtXzdvZEk2Tm9tRGtpeGlXU3Riamw3TXpXaGNQS240dVBxRzd5a0MxX1dPNk5RSjBHNldTc0V3MTJGMW54SFoxMnljRGNWZHJVUUhDOEc4ZTNGd19oX2FaeVV5X24zYUZsekZ4aGN2ZEpXNUNILWxxOEUwbWcxX0VkaXdCeFFQWnNlSF83R1JRYlNKVlNhWjNYaTB5SVNEZmZnendfNlhVWURKWjdMLWtuWV9uck1KV0YyU21iR1dDbmFuS0FYcU1KSEpBeVlNd19tbHpLeFF4SmtQWEUzNG9xZFU2R2xReWdVQ21nNkc0djhQUTZpWWZ0LUo0bUF3a2tmUVRYZDFDZndMR1dXd2xLYWhuMjVMQWpEbWJZcUpBdHpsUGNfdVQ3MWJKakJzUlNEc2ZuaXNGTEVyUW9pQnBtSXo3eGdNLXJ3UF8zaVpiWmgzQUVsVUNwbUZtN1FSSWgyTkR2SnpOOA?oc=5",
+      "date": "2026-12-19T04:30:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T01:45:10.063375+08:00"
+  "updatedAt": "2026-12-19T08:54:13.822873+08:00"
 }

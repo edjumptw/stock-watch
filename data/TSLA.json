@@ -4,45 +4,45 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-18T05:00:00+08:00",
-  "close": 376.0299987792969,
-  "change": 12.47,
-  "changePct": 3.43,
-  "volume": 26533700,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-19T05:00:00+08:00",
+  "close": 393.3299865722656,
+  "change": 17.3,
+  "changePct": 4.6007,
+  "volume": 57128895,
   "bias": "中性",
-  "performance20": -2.0,
-  "volumeRatio": 0.74,
+  "performance20": 5.05,
+  "volumeRatio": 1.58,
   "recommendation": {
-    "date": "2026-12-17",
-    "action": "觀望",
-    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
+    "date": "2026-12-18",
+    "action": "續抱",
+    "summary": "已有持股可續抱，盯住月線與下方支撐。",
     "reasons": [
-      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
-      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
+      "收盤站在月線之上，月線也未低於季線，趨勢仍有支撐。",
+      "RSI 介於 40 至未滿 75；已有持股可續抱，尚未持股先等更合適的分批買點。"
     ],
     "support": [
       {
-        "price": 345.82,
-        "source": "近 20 日最低收盤價"
+        "price": 381.742,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
+        "price": 379.2407,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
     "resistance": [
       {
-        "price": 378.9842,
-        "source": "MA60（近 60 日收盤均價）"
-      },
-      {
-        "price": 380.796,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 424.76,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7354
+    "volumeRatio": 1.5839
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -2.00%。",
-    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
-    "RSI(14) 為 49.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +5.05%。",
+    "本日成交量為前 20 日均量的 1.58 倍，交易較熱絡。",
+    "RSI(14) 為 55.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1690,11 +1690,24 @@
       "low": 371.08,
       "date": "2026-12-17",
       "close": 376.03,
-      "volume": 26533700,
+      "volume": 26664600,
       "rsi": 49.41,
       "ma5": 363.502,
       "ma20": 380.796,
       "ma60": 378.9842
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 375.465,
+      "high": 393.8199,
+      "low": 374.591,
+      "date": "2026-12-18",
+      "close": 393.33,
+      "volume": 57128895,
+      "rsi": 55.33,
+      "ma5": 372.334,
+      "ma20": 381.742,
+      "ma60": 379.2407
     }
   ],
   "news": [
@@ -1721,8 +1734,8 @@
     {
       "title": "歐盟批准Tesla FSD (Supervised)駕駛輔助系統，對產業有什麼意義？ - 車未來Auto Future",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Vd05xdkJUS25TMkMyS3d2R3NySDRFWXdvQ3drekdPQmpfV045RnAyZkZleFZBVHNGbWtLOVZmY2RyQUgtajdaSlJScFAxbU43UTMxR2RvZjQ1QXdn?oc=5",
-      "date": "2026-12-18T22:53:55+08:00"
+      "date": "2026-12-18T22:53:56+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T01:45:41.389985+08:00"
+  "updatedAt": "2026-12-19T08:54:45.349369+08:00"
 }

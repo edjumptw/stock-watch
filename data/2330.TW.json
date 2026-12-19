@@ -3,22 +3,22 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-17T00:00:00+08:00",
-  "close": 2090.0,
-  "change": 70.0,
-  "changePct": 3.4653,
-  "volume": 30705778,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-18T00:00:00+08:00",
+  "close": 2125.0,
+  "change": 35.0,
+  "changePct": 1.6746,
+  "volume": 48984013,
   "bias": "中性",
-  "performance20": -0.48,
-  "volumeRatio": 0.79,
+  "performance20": 6.25,
+  "volumeRatio": 1.29,
   "recommendation": {
-    "date": "2026-12-17",
-    "action": "觀望",
-    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
+    "date": "2026-12-18",
+    "action": "減碼",
+    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
     "reasons": [
-      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
-      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
+      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
+      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
     ],
     "support": [
       {
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2142.5,
+        "price": 2148.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2309.25,
+        "price": 2303.3333,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7889
+    "volumeRatio": 1.2881
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -0.48%。",
-    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
-    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +6.25%。",
+    "本日成交量為前 20 日均量的 1.29 倍，交易較熱絡。",
+    "RSI(14) 為 46.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1168,43 @@
       "ma5": 2034.0,
       "ma20": 2142.5,
       "ma60": 2309.25
+    },
+    {
+      "date": "2026-12-18",
+      "close": 2125.0,
+      "volume": 48984013,
+      "rsi": 46.91,
+      "ma5": 2057.0,
+      "ma20": 2148.75,
+      "ma60": 2303.3333
     }
   ],
   "news": [
     {
-      "title": "台積電跌破2000元是買點？外媒估3情境上漲空間：2030年股價翻倍也不意外 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPSkxPVmZfM0c4aFhoalQ3bVpsV3p0TVYwSVVoTm5aNmQxMWk3eXE1MHZIUm5Dc3FwZm96R1I2Q2JtNmV6eGpCcFZHM3J4NThIMW5BN3U1ZEJUNDdHdjdXeUZNNnphSDc3cksteGE0Wm45M3JrWFlMUkJBR2RBQ0tuZGxjeWNsYURrTy1Lb2lkV0FubkZyYllmcGNMQWo1dml5cVFDVFpHbDhqNUZ1TDN3Q2NZd20yb2JtYWZhZllWWTFYRDVsWWFhTUtHRG90OUNiQXNaUWxtYUFKS0lLUGNkaDVnLVpjcDVueGNaNVJEZEVQaEFQb01ScmRCcC03OUp0cFg3dDltWHhZY1d5YTByX0sxZHJyT3QxOXllZG1qTjdqSFQyUXRMY1JSRm9qVk85aE5ZSGFCZ0M0NWw2NDR2OUxYRE9EOUdZTHp6RUxjOXh2TmQxR2FLM3lZYU5KTUFhdDREOEY1YjNDaThhdmtOU2hIZkN1clNIdXU2Mnd0aGhEeGI5TTdjaGgxT2VBSkV2U2hlajJvdy03MVQ4TDk3MEVxLVoydw?oc=5",
-      "date": "2026-12-19T01:10:20+08:00"
+      "title": "台積電2,000元是甜甜價？PCB女王解析3類人怎麼買 揭明年投資一字訣、點名4檔 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSR0xzZWdmWXp0NXVPOVJvZkhSRnMxYTBsc0ExVTFHOXVzY2c5Rlo4ajZCaWV2YXFoUm4wZVM2UllCUDJVdlRteElaMjEyMDZxUEVvTGlYdUpDOUxJUmVj?oc=5",
+      "date": "2026-12-19T08:43:00+08:00"
     },
     {
-      "title": "2330 台積電 - 日中韓半導體競爭升溫！台灣不能只靠台積電完整產業鏈成關鍵- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42MFBmUFhBRlVjV1pTV3ZSUmZiU05KclBGS0dCXzlfTmhja0JqTE41OWgzR1VsLWlDRlJmaWpqY1p2X2JjbHllSkd6dUVONWhCNnNwUXFHUWI?oc=5",
-      "date": "2026-12-19T00:49:59+08:00"
+      "title": "美股｜四巫日大逆轉！4大指數連3紅 Anthropic暴衝近13％ 台積電ADR逆勢收黑- 國際 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96ZDVCWHBiOEZOem1lYkdENTJaeGJ3RUJpRmdRUHZEZlM4ZWh1dlVFRFljQ2xnMzdORmgtSzR3aVlQLTdXYWNYcllMa3BCTTR1bnAwUXgxYmFXdTdwUGVv?oc=5",
+      "date": "2026-12-19T08:26:00+08:00"
     },
     {
-      "title": "日中韓半導體競爭升溫！台灣不能只靠台積電 完整產業鏈成關鍵 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyUnJXcVFXRE1PUnBQanBGLVFEQXN1a0VwX0hjQTlJMUI1T2tubWM4RndVWUk4eDNRcldOSXo5UnpXRE5wTFFSRVByRVE1VWV5WWt3SzlJcUxSZ9IBX0FVX3lxTFBuajJqSnU2S3Rxd3QyMmZJTU9tV3dPVTg3RWpVS1pYdkMyYmtZNFYycnFvZDJfYjlPVEV1RExCa0I3RDhWWjEtMG1lcG5Bd2VENnJIandVZG91NVRTY0tF?oc=5",
-      "date": "2026-12-19T00:10:50+08:00"
+      "title": "2330 台積電 - GPU下跌的以及近期美股，台灣供應鏈個人看法- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwRHdwRi1lUEJySkZKUWRLeWo4SVhBRDhkREhCblc1OVVrU1Y4MERHa2tWSG1oUjhzcjZtb2V0UEl3aVFfbVQzd2ZGaWFlYm5PUlhWVzVoaE0?oc=5",
+      "date": "2026-12-19T08:23:45+08:00"
     },
     {
-      "title": "花蓮縣長選舉重新計票結果14號出爐 台積電德州蓋廠拍板了 將砸 226 億美元 拚 2031 年啟用 - Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rSGwwb3Q2d3pLc2R3dkRhZHpRNUJSZlVwcjhJYXFpTmFfVElkOEFUOU9DN3VaY3dFOHcwM19EZXJ5d1pfQko1RUxOcUh3S0oxNWdESVZrMVdQeTNLT0g3eA?oc=5",
-      "date": "2026-12-19T00:06:12+08:00"
+      "title": "2330 台積電 - 輝達只租不賣，伺服器零件廠商慘了- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zYXpxZzdJbmxmYTN1T0QxZ1hxcm9QdXVoUnM2R3pQZmVsNjdyMmRRTzZVWkc0Q2c0UEhmV0FzQ3ZpRDRIajU3R1V3eTJsS3JWbUZMQTVxREQ?oc=5",
+      "date": "2026-12-19T08:20:24+08:00"
     },
     {
-      "title": "開盤跳水10％！美光示警記憶體需求降溫 晶片類股遭波及台積電ADR跌逾2％ - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zdXlpVy14Zi1lLUtjQmdtdjFwckh6bFdSTXljaFU0cTJhYUNfNFZRY280WTg2MWVXR3h2Q3gzWjFTLUlJYTJ0dGlDd2JMMFp5Yl9EcUhfenkyU1lwRWQ40gFkQVVfeXFMT0RrRnZudUJSaUdic3piR2d5dlpsa241YnlZc3dCZzFmbXlxaHdlZVcxemNTTnFlYjVMbkw2N01Ra1ZwdjJLRVZmMzhDOThyTGpNbjdFMHVtdjJUZU14YTBhMms0dQ?oc=5",
-      "date": "2026-12-18T23:11:32+08:00"
+      "title": "台股下週迎多頭？台指期盤後強拉842點 台積電期貨同步走高 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPVU9WaW9OQXU1ZDQ4NVZiRktqSXRaYkdLZmJjNUp3aEE2akZabTFRdmpHbWRmakRrakNic2l6Ti1QNUhKQWtRNUtPcFJqYjVJbmV1Sm96ZTVza3lLV3ptMmp3d3pGUXJIQzhCeG1QMERGdVRZMmxMWGVPSmhNQU5GWmF4V3NMZFJ3aXkxa1U0R1F3WExwY0luX2pUS3JVMEhQdUdBa1NoVTIxU2xidDZ5OVdRUWV6MEc2cUJmN0dhUkhXdXRtNk9WU3VzWkJZREZyc2Yxd1RrbENmbXM0ZldERUxMQ2RDaDVwenRUWnpTandSTF85NHV6eWtEalBqRENsWWs2UXpiVkQ2bzlNX1ZfXzd4Znl1cGk4dDZoTG1FUTZXa0ZYN0poY19sZ3lEN2VGMWZsTFpMX0wtUVItUFAzLVlua0I5UE54NmJobnhKVUc2cERVNmVBM2NXR0NoRW5xS1lHd1ZySEllVldSVW1FTEtuQk4xMDZNeDV0UnMzQUJLdw?oc=5",
+      "date": "2026-12-19T07:45:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T01:45:07.919655+08:00"
+  "updatedAt": "2026-12-19T08:54:11.944148+08:00"
 }

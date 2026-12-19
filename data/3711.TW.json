@@ -3,49 +3,45 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-17T00:00:00+08:00",
-  "close": 534.0,
-  "change": 42.0,
-  "changePct": 8.5366,
-  "volume": 17953297,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-18T00:00:00+08:00",
+  "close": 526.0,
+  "change": -8.0,
+  "changePct": -1.4981,
+  "volume": 31295868,
   "bias": "中性",
-  "performance20": 5.95,
-  "volumeRatio": 0.8,
+  "performance20": 15.1,
+  "volumeRatio": 1.44,
   "recommendation": {
-    "date": "2026-12-17",
-    "action": "觀望",
-    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
+    "date": "2026-12-18",
+    "action": "減碼",
+    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
     "reasons": [
-      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
-      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
+      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
+      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
     ],
     "support": [
       {
-        "price": 524.625,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
-        "price": 457.0,
+        "price": 482.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 588.0,
-        "source": "近 20 日最高收盤價"
+        "price": 528.075,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 612.2083,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 588.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8033
+    "volumeRatio": 1.4366
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +5.95%。",
-    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
-    "RSI(14) 為 48.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +15.10%。",
+    "本日成交量為前 20 日均量的 1.44 倍，交易較熱絡。",
+    "RSI(14) 為 47.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,6 +1168,15 @@
       "ma5": 500.5,
       "ma20": 524.625,
       "ma60": 612.2083
+    },
+    {
+      "date": "2026-12-18",
+      "close": 526.0,
+      "volume": 31295868,
+      "rsi": 47.33,
+      "ma5": 507.7,
+      "ma20": 528.075,
+      "ma60": 609.925
     }
   ],
   "news": [
@@ -1182,7 +1187,7 @@
     },
     {
       "title": "《上市盤後交易10大成交值》台積電、日月光投控 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHAxVkNuNExYeVd5RXo4N0xkTUl0TDVXOXNoWHlwUDU1d1I3T1hETWZHNkE0bnRFcl8tOE11cFpNRWhYc05sUVVIRFN2X3pfb2lNcU5EZ3IwU0N6S2pPNVJVMFl1QmhmdVhYbjE4SEV2UFZ4N2xRU25YNUI1YU8zdWdGUjhod3l5?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZkJrb3B5NWZaeXl4eW9wQXQwYzgtRHpQdUZjbnhvQklkUzcxQU5kRU5KTG5hYjFWWU5nVk1JbUp5c0J6M1FOdkZGdmIyV0hCSDM5Y0tfelFXQ05mVVdlQ3JuV3hUTFJMOXhfdmFqakljWXA2NjNSV2s0aXQ4Q1FBSDFheU02VUEx?oc=5",
       "date": "2026-12-18T15:52:00+08:00"
     },
     {
@@ -1201,5 +1206,5 @@
       "date": "2026-12-18T01:56:34+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T00:45:19.100233+08:00"
+  "updatedAt": "2026-12-19T08:54:13.255937+08:00"
 }

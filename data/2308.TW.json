@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-17",
-  "dateTaipei": "2026-12-17T00:00:00+08:00",
-  "close": 1035.0,
-  "change": 64.0,
-  "changePct": 6.5911,
-  "volume": 12263334,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-18T00:00:00+08:00",
+  "close": 1050.0,
+  "change": 15.0,
+  "changePct": 1.4493,
+  "volume": 14035164,
   "bias": "中性",
-  "performance20": 3.5,
-  "volumeRatio": 0.67,
+  "performance20": 16.67,
+  "volumeRatio": 0.8,
   "recommendation": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,13 +22,13 @@
     ],
     "support": [
       {
-        "price": 900.0,
+        "price": 919.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 1061.25,
+        "price": 1068.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6709
+    "volumeRatio": 0.8022
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +3.50%。",
-    "本日成交量為前 20 日均量的 0.67 倍，量能較平淡。",
-    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +16.67%。",
+    "本日成交量為前 20 日均量的 0.80 倍，量能接近平常。",
+    "RSI(14) 為 45.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,6 +1168,15 @@
       "ma5": 964.0,
       "ma20": 1061.25,
       "ma60": 1390.0
+    },
+    {
+      "date": "2026-12-18",
+      "close": 1050.0,
+      "volume": 14035164,
+      "rsi": 45.24,
+      "ma5": 983.0,
+      "ma20": 1068.75,
+      "ma60": 1376.25
     }
   ],
   "news": [
@@ -1177,14 +1186,14 @@
       "date": "2026-12-18T18:56:20+08:00"
     },
     {
-      "title": "台股破底翻、周漲1,623點！台達電稱霸五大權值股 下周緊盯三變數 - udn",
+      "title": "台股破底翻、周漲1,623點！台達電稱霸五大權值股 下周緊盯三變數 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GM2k2Mkw0MzNkeFBzTWh3VFJYNDMxSW9rTXJOWXcxM09qM2g5TUNZN015NUl3elVqRHJFbzVoX0hKVVNubkRLdlBDTkhmb3lG0gFWQVVfeXFMUDM4d09BWVVmTmtndnk2M0ZJUDY1Y0lnZGY5ZmF6YVJvVHVtRy1PbXBZT0RqSW14M0JPQXA2bGVVaU1yb0lVM2FtcFNSbVBfSlVkZGFSaWc?oc=5",
       "date": "2026-12-18T16:45:06+08:00"
     },
     {
-      "title": "單月狂收719億、AI營收占比逼近5成！這「電源大廠」再闢新戰場 商機一路延伸至太空 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcVlYZm1RSFF1TUdzbjBEdnNiNmVwbGxMQTg2V3dPWmtMY081M1Z4WUMyRmxnNWtzVTIxa05NSzVwZ3A1bC1xRnlEaw?oc=5",
-      "date": "2026-12-18T16:03:00+08:00"
+      "title": "台達電（2308）做什麼？營收創歷史新高，股價卻上演千元保衛戰？從電源龍頭到 AI 資料中心布局一次看｜股市話題 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxPVjZES0tKTFVQaGc0eTM4cGJ1eE40OUp1RXNwOS1uQ2JwTnZpUzc5SFZsb1V5RzZZQ21RZnBCME5QcHcyM0xSR2RXV0pjTGJMaDFKNTNsRlRWZlNZcEZwWktjcEVHUUQxR2pyV0lBZDAxRlFGN3l3aDFTV3A4VVEzMkQzUnNXcElpb3l2cUdsZTdDRmxVQUJvUUFkdndDdjFMWEtnX05uWDltUGVUQ0Q2bzZXTmRrWi02QXlDd1VpdG95dVV0WWh3dTdhOUJsUEJsUnl4NG9RUmhzQjlGUDduNEZlNFBjTXhZSXhiOEIxV3lMNlQ4SWVoQ2ctekxBZ0RUOUt0SjRjR0MtWXhXc010U1NHYUJvQkJfZ1VLU3c4UDJKR2daMUZreFE5czI1dUxVVFlzY2haUjZZTjhhc1hmS0czWXgtdVFGSlBVREprS2FfLUpTRE9RM0x6UnU3ZEMydnVwcEZSbGNOZG4xdVZrWnhCZjI3UHpibXZXdWZxQWU0aC1DMEtkU2pBMUtGbEpadHh6cGpzaVFyeGZITmFfbXBJX3FxTjhfd0tMZUx1ZHE5RDRxSWZSSHpuRFR4YmhsYmtYbHdxanRCVEppTC1vWUM1NGx6ZjVKdXJobFdzaHNyV25qYWJ5Q2IwcVhsOGtVUkJCT21JOE1kUmNmX3dScXRNUjUwanBuOGpzVnNqdERQMDRzNWV2NHJ5cFo0aDN2dElWNGp4MDc5RW45QVlBSnpkYVlWbGRRQnpkTFFXcXQ5LTUzMHRhclo2Q29mYUtWbUJrSlctQ1pxcnROVHV6Q3hVSGRrUkItRVhtNEFBWHFuM2lpeUxyZktzNXkxSmdKVmVYbnYyTU8?oc=5",
+      "date": "2026-12-18T16:06:30+08:00"
     },
     {
       "title": "台達電攻AI電力氫能，檳城擴產拚HVDC - 台視全球資訊網",
@@ -1197,5 +1206,5 @@
       "date": "2026-12-18T10:57:18+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T00:45:16.885391+08:00"
+  "updatedAt": "2026-12-19T08:54:11.216306+08:00"
 }
