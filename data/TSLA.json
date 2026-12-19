@@ -9,10 +9,10 @@
   "close": 393.3299865722656,
   "change": 17.3,
   "changePct": 4.6007,
-  "volume": 57128895,
+  "volume": 57212900,
   "bias": "中性",
   "performance20": 5.05,
-  "volumeRatio": 1.58,
+  "volumeRatio": 1.59,
   "recommendation": {
     "date": "2026-12-18",
     "action": "續抱",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.5839
+    "volumeRatio": 1.5862
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +5.05%。",
-    "本日成交量為前 20 日均量的 1.58 倍，交易較熱絡。",
+    "本日成交量為前 20 日均量的 1.59 倍，交易較熱絡。",
     "RSI(14) 為 55.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1698,12 +1698,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 375.465,
-      "high": 393.8199,
-      "low": 374.591,
+      "open": 375.5,
+      "high": 393.82,
+      "low": 374.59,
       "date": "2026-12-18",
       "close": 393.33,
-      "volume": 57128895,
+      "volume": 57212900,
       "rsi": 55.33,
       "ma5": 372.334,
       "ma20": 381.742,
@@ -1711,6 +1711,11 @@
     }
   ],
   "news": [
+    {
+      "title": "奧斯丁市批准 Tesla「Giga Texas 生態樂園」項目行政用地計劃 - TechRitual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XaG9iMGZiMjctUGtMWmQ2M0hsUHFKN3JFZGZscGtQNkhwa2NBYmxOYWFqblZCYlVWbzRDQ1FUUlVkNmxYeXh0MjQ3TXNfZkxSb2tkTjgwaUU?oc=5",
+      "date": "2026-12-19T09:30:02+08:00"
+    },
     {
       "title": "Lexus LFA接班車恐改V8！固態電池卡關計畫轉彎！ - JUKSY 街星",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pMzRnUE9GaUlYVWJ0S0NMRkd0cE1lNmNCN255alRVQWZwNXpfc3hBZ3JqVzM5ODRSZlVUQWxqc2VHc3RaNXgxZU05WGM?oc=5",
@@ -1730,12 +1735,7 @@
       "title": "駕駛者天堂之鑰！FSD有何神奇？Tesla車主都在等交通部放行、根本全自駕神器 - CARLINK鏈車網",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UbEp6TkJTZ0E2OFZ5T1FYUFRXdURlRks5VTJ3S2E0cGd5SGlLZnN3Wk9oN1FILXNFZ2NGeUFJeUdvRWlsX0VZbHJyd3JMN2JQVnBUN0FNWGRZX3Nk?oc=5",
       "date": "2026-12-18T23:55:04+08:00"
-    },
-    {
-      "title": "歐盟批准Tesla FSD (Supervised)駕駛輔助系統，對產業有什麼意義？ - 車未來Auto Future",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Vd05xdkJUS25TMkMyS3d2R3NySDRFWXdvQ3drekdPQmpfV045RnAyZkZleFZBVHNGbWtLOVZmY2RyQUgtajdaSlJScFAxbU43UTMxR2RvZjQ1QXdn?oc=5",
-      "date": "2026-12-18T22:53:56+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T08:54:45.349369+08:00"
+  "updatedAt": "2026-12-19T13:42:27.552169+08:00"
 }
