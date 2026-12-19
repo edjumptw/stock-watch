@@ -51,19 +51,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 207.33,
-      "high": 211.39,
-      "low": 206.5,
-      "date": "2026-06-18",
-      "close": 210.69,
-      "volume": 241272000,
-      "rsi": 50.38,
-      "ma5": 208.078,
-      "ma20": 211.7945,
-      "ma60": 203.559
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 211.44,
       "high": 213.99,
       "low": 207.72,
@@ -1716,30 +1703,30 @@
   ],
   "news": [
     {
-      "title": "外媒：美政府高官保證黃仁勳不構成國安風險 Nvidia 始同意其復任行政總裁 - 巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNWlprazdPNWJWelFXY2sxWGxYcUpucXlRTUdxcUJNLTNuSTlad0RSQmxFaUNNOGgtTnFRX2VraHUzMFR5NURLeFl3OE1EeHAyTE93SzdReGxRNWN4b1dKQ3ZNdE1IelBxS1lwWEdFbENkLWZtR3g3ZVZYZHV6ZlBVMU5VQ0p5dUhIam5vaFZqSXRNZ1ZDSW5ONmVHUmFock9OeVdaUkhjc3RLcXNaQS1qNHk1WXRfalI5R3Q2Qmg0U1hzal93bENvcU5oMS1INE45dzI3RHBDVTQ1X2xSaC1ULUFMVExUSmRmQnUyOFcyZ3JoSjVEYm56aDloQXBVUXFQSWtLM05hc1BEWGNUWkd3SWxIX2JJZXJLZU4xcmQ4V3JWWEFSVExSdmRfOXloN25SR3hZc21SMkJmME9rZkZJTGFUMG9ROS1fb2hHT0p1TVIwMlo4TEVuZjZrTktPM2hKQkphMDNDMkRRN28?oc=5",
-      "date": "2026-12-19T13:22:52+08:00"
+      "title": "技嘉24日舉行尾牙 輝達議題受矚目 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ENDh3c2pUbUwyaUV1RTlWTEdtSVBkUzZhRlhKMThYMnZmNGE4alBJQ05BV2JYRGp5OG9QQm9zQ1RUeXA4RUV3UmRGM2NDWmhnbmc4a2pJSXN0UdIBX0FVX3lxTFBhcEdPUERLRE9sXzFWWkdXamtJVHdBQUV6N213VkxNdkZfdTRkLUtzOWFUZVBxQ0NSd0JZUDNzdGs2RFM2LVVhME9jRExWZkJwTjVJaTJnSjVlQ3lIVXBJ?oc=5",
+      "date": "2026-12-20T00:17:12+08:00"
+    },
+    {
+      "title": "Nvidia晶片「只租不賣」更好賺？分析師揭獲利盤算 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55SHMxYm91S0VSdy05SW1Tc3g3amFfQmlCV2c5eGZ5T0dFRG5OUHdvZkItMm5nTzJZVzQ4OEU5dFJNT3RqbVhzZEF0SnN6VVhhaWRfeng5eEVEV2ZiVzZ3TnBGYmItVnNVaUJnZURtTDZ6TGhKOXZfMkU4alFkQdIBZ0FVX3lxTFB6c3pWYkdFMWNtXzhmTG4tdlRNSU1INlhObVd1Sml4RmFraWwyMUF0X3JFbWNUUUx0RjNhYkozLVdJU1VKNzJ2UkFHM19pbWw1emxrY0k2WjBwUlFRLTM5S0VzMnB3OTQ?oc=5",
+      "date": "2026-12-19T23:53:27+08:00"
+    },
+    {
+      "title": "曾與國安官員討論黃仁勳回任 Nvidia：無接班人選 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoalpRenpCcEkxUkYzaGp4S2ItN1VvenNaN2NGUmlKbUpVX194TllGRUxwZFE5REpPSkxIY2NOYUpwZUgtbFZGRXdzR0lrVjA2djNESHlId0ZhTjdPQXUwOERR0gFnQVVfeXFMTmN4OXhfN2U2VXJBekIycUhYMnVOdVBTZFVHSUh6WjVlc2xkejlCQVhqSHR0NWpISkxvejd3aFkya1Z5UXc5NEhsU3BVQVF2eDhGNlRienQxTW44bFBWRkVyQ2MyQk1lYw?oc=5",
+      "date": "2026-12-19T14:27:00+08:00"
+    },
+    {
+      "title": "Nvidia只租不賣 分潤模式出爐 成為全球AI運算資源把關者 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fd1ItX0xUWFNveDhxWk9Qb1NSQjBJUzFkRXdzamswRXdkbGtXZ0lIdGktSkJYZHQtQVp6NEZvMFc5OXpMbHBjbmJ3MEhyb2k0Tmpra1VnMm0xenJuVVFhUC1n0gFnQVVfeXFMT1BuMTN4c0xZblczWTlCQ0U5b2NkYTJxWl84N1ZHNklsZ2JsSE16VG94SGNLSjRiYVZMU3RzNFB2akJhcFJnWERHSldPMVFwZ1d6NFVHcFU3OFZ4Sk9DdGJHQXRMWkpKYw?oc=5",
+      "date": "2026-12-19T14:09:00+08:00"
     },
     {
       "title": "週末新聞速寫：川普稱中國是全球晶片製造中心| 川普化解美財長與商務部長NVIDIA晶片出口中國分歧| NVIDIA祭新合規要求嚴查算力下游流向 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLYmhLM0cwQzJhcFFYT2xJX1R4Z3U5Uzd5aDZQVDh5WDBUbTdIVUwybjlvM1lnV3lxODhnYlVLZ2Y3QWM0OWh2dmc4RFVRTm1sZ2VPM29ENkpoaFFBS0xlMTY2UnVKSFlZNGVB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNVQ5WG5ta09EekwxM1lLZ3k0ejVHZzZ0ZW84M1AzYmdsajFpNWVFeDFycDRPeDVEU1lnanBzVlI5ZF9acjVka0UwazcxbXdKLVZDRUZiYnhaMmpRQ0NJckp2TkZvZ0drV3VzSG5IRFNXRGF5MDFrZWRtbUl4dEZxaTNDbDE1cWUtS0oyV3l3?oc=5",
       "date": "2026-12-19T12:31:00+08:00"
-    },
-    {
-      "title": "Nvidia 回聘黃仁勳內幕曝光，董事會曾諮詢美國國家安全官員意見- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VUXV6MHZLSEZzVXJGUGM0VndWQnJqLUlSSUdMOHRENmdfNjJ0WTliSmNGYmRkazFrUDltd29HZUJRYkViZlhDYmJ2T3dmZ0lBNVVZeXdZWjY?oc=5",
-      "date": "2026-12-19T12:28:43+08:00"
-    },
-    {
-      "title": "彭博：黃仁勳女兒躋身Nvidia核心儼然接班人 父親復職後變和氣了 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CUTRjWk5scUJCeENKYzRvcUREUTM2eFVDMGpJVURHQl9qcWszMW1weWt3SUVLNlF5cFRnTTNYWUR3VUlsaDQ1SWthOEhJUTZUVXhZVW1tY0JLZ3Y2THBLckdn0gFnQVVfeXFMUGlscnA2dlN3Mk5naTB6Ym4zMS1PdzcwRjZacnRuX1ptTVZZRHNvc3c2cUlCbUd1eHVtUGlkMHZFdXpYQm5hNFdyWEFtcjRhWHFhRXphRDhFampPaklNSWlRbEJyem8tOA?oc=5",
-      "date": "2026-12-19T12:10:19+08:00"
-    },
-    {
-      "title": "Nvidia只租不賣防堵轉運 AI雲端業者影響一次看 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HcEp4WUpRbkhwZGY5Y0tPbTRUZy1UZElkWDVUbTJnNWtMdWJScHRudWdkcHZsNUM1YWVoN1JuWGFVTXVSMVRTeGlMUGs3anlWdm5PNF93TmtMUUNYeHFIekln0gFnQVVfeXFMUEpTWnRhcW9nWEJBNE4wakVNVXBzckllVVMza1NTNDA3NVlMVWtBRnZneTB1S0xJa3VjdlBJU3RyVlExNjBYeW1fRl84ZzN6azRTZmtwQzhCamsyWVd3TC1fZ0VLZlJ5bw?oc=5",
-      "date": "2026-12-19T11:40:28+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T13:41:55.963779+08:00"
+  "updatedAt": "2026-12-20T01:11:12.078100+08:00"
 }

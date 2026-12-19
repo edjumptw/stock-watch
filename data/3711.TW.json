@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-18",
-      "close": 613.0,
-      "volume": 34220952,
-      "rsi": 60.02,
-      "ma5": 596.0,
-      "ma20": 591.0,
-      "ma60": 499.4333
-    },
-    {
       "date": "2026-06-22",
       "close": 674.0,
       "volume": 34148594,
@@ -1181,14 +1172,14 @@
   ],
   "news": [
     {
+      "title": "《日月光投控》12/18 誰在倒貨？【台灣摩根士丹利】賣超 4,790 張居冠 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vdWQtbEtQM3FYM3lYX1NjcWpOVmpXRWxycTNZanBvbXBKMzFtVUM3ZUxKXzhFNEhKTDJ2b0xlbF9JNGFVcFhyM3ZwYV9PbmVfZGtNSHQ3WTk?oc=5",
+      "date": "2026-12-19T15:15:19+08:00"
+    },
+    {
       "title": "3711 日月光投控- 🤔 老子有錢有標價錢的都不算貴🤔 - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MSWFVWnVqbUdSRUVRY09vR3BpLW10WXZrMW1SdzVOVzBjR1hObDlnQ2JhVmZEUEFiX1Q3aFdJV0N1alV6ZUFtcnpqVFJtT2kzdEU2Y1ZYZ20?oc=5",
       "date": "2026-12-18T19:52:41+08:00"
-    },
-    {
-      "title": "青年創意點亮永續 從在地問題找到環境解方 - 財訊",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rU1JOeEZUel8xaF95X1lWY3AyeDVoUnZ4YWVqY185b1g5WlVTU2hpTDVIb2ItVVI3bWp6aTJXVmptaWRKVGJoZGdsdEs4ZlZZQk9UTGJiRm9lR2NBQ2xfVzJ4Ry1FWHVSWjRMbUlWeDhWWTRGUllLSnB5UQ?oc=5",
-      "date": "2026-12-18T10:00:00+08:00"
     },
     {
       "title": "日月光投控ADR週四收33.84美元，飆漲8.74%，折合台幣每股約560.39元 - 富聯網",
@@ -1206,5 +1197,5 @@
       "date": "2026-12-17T18:21:17+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T09:25:14.436000+08:00"
+  "updatedAt": "2026-12-20T01:11:11.462250+08:00"
 }

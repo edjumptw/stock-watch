@@ -49,15 +49,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-18",
-      "close": 210.5,
-      "volume": 20787683,
-      "rsi": 48.1,
-      "ma5": 210.6,
-      "ma20": 224.625,
-      "ma60": 191.1333
-    },
-    {
       "date": "2026-06-22",
       "close": 231.5,
       "volume": 44405482,
@@ -1190,11 +1181,6 @@
       "date": "2026-12-19T05:00:39+08:00"
     },
     {
-      "title": "《自營商買超56-55》大 量(15)、光寶科(42)、台 塑(293) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2RGdUYxSVU0Zk82dDdoRXd5RnFuYnUwQkFZSHJkaWVscU92TnlSbXgzRXJiN1lrUHJpZmpyX2tpT2Q4dExJdUZucy1SUHB1QUR3RXBYNDBQWDNXX1FtSmNPT0JhU3A4TWl4Z1pXSVNzTEFSdmFtODBUUWRCVzE0ZEpsU2ZVUFdL?oc=5",
-      "date": "2026-12-18T16:40:00+08:00"
-    },
-    {
       "title": "【即時新聞】光寶科(2301)目標價遭下修，這「2 檔電源概念股」盤中賣壓湧現！ - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3dMS21VMzVEaW5HNFpPaEpCc2kzdGdOTEdRTFlMdjF6UkJFMkVzQVROcUdUTHZva04xbmpVRk1TYUZtbmt5OHdEdWdJWWRiMkw2YTRWdkU3c2Q0dEU3TDE3WlQzcEtRek52RE1ITzNLdGRqSEhZcmhkbEJhR1Z2eEFlVEEtQTh5OTJjV3JXN1I?oc=5",
       "date": "2026-12-18T11:39:02+08:00"
@@ -1208,7 +1194,12 @@
       "title": "緯創、光寶科 獲利有看頭 - 中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96aTBLdC1kRkNhNHhlWEtsZ1NPYXNrQXRMRnA3a09uVWFSUzc3OWItLXA2WTZOM05xRGVwSXh3bmQzM25DT0RrRDItNUNZa2xjNU1KZ0ZPUF90T1JhZ1RETm5BQnNRYU9aV2tV?oc=5",
       "date": "2026-12-18T04:10:00+08:00"
+    },
+    {
+      "title": "緯創、光寶科獲利有看頭- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41S0RrZ3lVNGwwWmVZRWRfMDlWUzhHS09LQnRDWXFKYjYxNV9iTEVIVFBqcnpLMWZoTTBhLXREYXJDU2FHQm0wUjJxb0c1MWtjdkNJaHBPWUo1cVlpcWZZ?oc=5",
+      "date": "2026-12-18T03:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T08:54:12.563324+08:00"
+  "updatedAt": "2026-12-20T01:11:10.723392+08:00"
 }

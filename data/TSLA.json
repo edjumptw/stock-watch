@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 398.1,
-      "high": 402.52,
-      "low": 384.7,
-      "date": "2026-06-18",
-      "close": 400.49,
-      "volume": 58384700,
-      "rsi": 47.03,
-      "ma5": 403.822,
-      "ma20": 413.6975,
-      "ma60": 395.931
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 394.85,
       "high": 414.75,
       "low": 394.4,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
+      "title": "Aaron Vaccaro談創業！使命比產品更耐打！ - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TRXRRTjFsS3VhSHlNeUdJdHJxYzYxcXVwTmkyNndJNnRaRGRUb3R2NVYtbnowX1BKNG0tc0N2QkRZUTFGS1A0dWgxVEQ?oc=5",
+      "date": "2026-12-20T00:46:18+08:00"
+    },
+    {
+      "title": "效法 Tesla 掌握核心算力！Volkswagen 啟動「Lambda 51°」自主晶片研發計畫 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01UGRnMkVROTlla19JbXJvbFR5NGtOSEthV0xZYWE4WDQwUTZLc2FDMW5INVFmUkhiOEtTZGI5LVc5b0FQUHFSOHFiamowTEZvdTRKRTEtclVHV2ZDSmlj0gFfQVVfeXFMTTVQZGcyRVE5OWVrX0ltcm9sVHk0a05IS2FXTFlhYThYNDBRNktzYUMxbkg1UWZSSGI4S1NkYjktVzlvQVBQcVI4cWJqajBMRm91NEpFMS1yVUdXZkNKaWM?oc=5",
+      "date": "2026-12-19T16:54:29+08:00"
+    },
+    {
+      "title": "要跟Tesla Cybercab搶生意？Rivian D2 Robotaxi上路還要2年 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FVGRQZlo3RjNKUUJwQmxUUlRSUVNrdWNTVXVUamdkeUxHRERDS3ZtQlEtQ0M0aXE2UzlTT2I1N05rakk3OFBKYW9lSmROYXQ0ODNaTk1iOTRaS04yU3RHeTNHUFozVkdRbC1UUG50UjJQd3hkSXVQRE1XNkPSAV9BVV95cUxQRFBCcWNBUzNjWEdjbUdMNWltVWhRVGRDYkRULTV3elFzYUxvMnZwdGU4b3dmNnJfeG5SS2JXZE5MYW1Cb1lLVzV6bk1OOTNBdjhDMkd2ei1zZlBuWlZxdw?oc=5",
+      "date": "2026-12-19T15:25:35+08:00"
+    },
+    {
       "title": "奧斯丁市批准 Tesla「Giga Texas 生態樂園」項目行政用地計劃 - TechRitual",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XaG9iMGZiMjctUGtMWmQ2M0hsUHFKN3JFZGZscGtQNkhwa2NBYmxOYWFqblZCYlVWbzRDQ1FUUlVkNmxYeXh0MjQ3TXNfZkxSb2tkTjgwaUU?oc=5",
       "date": "2026-12-19T09:30:02+08:00"
     },
     {
-      "title": "Lexus LFA接班車恐改V8！固態電池卡關計畫轉彎！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pMzRnUE9GaUlYVWJ0S0NMRkd0cE1lNmNCN255alRVQWZwNXpfc3hBZ3JqVzM5ODRSZlVUQWxqc2VHc3RaNXgxZU05WGM?oc=5",
-      "date": "2026-12-19T01:03:09+08:00"
-    },
-    {
-      "title": "Tesla Inc(TSLA)股票12月18日盤中上漲4.23%：背後推手曝光 - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbDg3WFI3MS15OUdaZUl4RGFpUXo5eUMzbk1hcmZfS2cwa3VidU9CS1JKeUZzaUJnN1k0ZzNsT1JBbk4wQ0FOanVzRGVWLUxkcFhlWFd3NF8xc0lKTUl6RDhKdHBIN1IyMDZIVU9ucFQxVW1LQkVocDBRZzB4aU43aEt1Y0FENWV6OFpjWVVxWWc5RGQ2ckE?oc=5",
-      "date": "2026-12-19T00:21:03+08:00"
-    },
-    {
       "title": "Seaport Global維持Tesla「買進」評等，目標價從475美元調升至483美元 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CUy0zVWJ4cmt0V0g5QU5XNkVXSXR1VWYzdC01bXl2M1dXMlFFN19TX1NWZkJDYW1KaTR5UXZoZFpzTlNzd0xaaDVFV2JYTjlyVGlVZi1kMWlEdVhfODJncjB3M2FtbkFkZkduVQ?oc=5",
       "date": "2026-12-19T00:01:30+08:00"
-    },
-    {
-      "title": "駕駛者天堂之鑰！FSD有何神奇？Tesla車主都在等交通部放行、根本全自駕神器 - CARLINK鏈車網",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UbEp6TkJTZ0E2OFZ5T1FYUFRXdURlRks5VTJ3S2E0cGd5SGlLZnN3Wk9oN1FILXNFZ2NGeUFJeUdvRWlsX0VZbHJyd3JMN2JQVnBUN0FNWGRZX3Nk?oc=5",
-      "date": "2026-12-18T23:55:04+08:00"
     }
   ],
-  "updatedAt": "2026-12-19T13:42:27.552169+08:00"
+  "updatedAt": "2026-12-20T01:12:43.137147+08:00"
 }
