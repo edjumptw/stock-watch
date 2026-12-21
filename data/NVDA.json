@@ -1703,6 +1703,21 @@
   ],
   "news": [
     {
+      "title": "Nvidia 晶片轉運調查｜Megaspeed 前 CEO 黃樂據報在上海重建業務 消息指受出境限制 - ezone.hk",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOZkI5ZzVsUDkxR2tWd1huV0pqc1doWE5SbHp5WThyNV9idkVhZ3FnNUl2bm5JUE9DNEg1N012TEk2NnpVdi1faUo0MXZmbnVwYWNJQWR3bUhtLWdxVnkySVVBX1J6elNtWWpydERpcjhKdTc0Yzhib184RnpFckJrbG1qRlk3OFotaU1nYVBtRlM1dVZ2X3RnV25uRUhSWW9XbklNOV9PVVBMRUMwR2xXS29QOW5ZSkFCNkF2T003bS1WRFpCZG5zOGNvdVNlbXhOaUo4LXFKX0ZQS1Rvdk8zaVhYRVBsa3dUTm5NSHJIcDE4bmI5bkcwYzJOQ2pxSmxveUhYMjJmaUdKbmNZam11Yng5dHJwaXRKWUJ1TkVzVnd3NlhZRWFCeVhkSUdjZkIxMnZ4WmhzVHB3am4tVjg1OWdqOGJTVEZZek1EanUzM3E1UmNUay1KaldreXlkR0EtdzdoRE40UHFuREdiMUJPa0lGdnJXOWhoNFRjR1lWNjRKTm1RcTlQVFJlekhucXZORWFjd0Z1bGVaWW81S2w4LVNn?oc=5",
+      "date": "2026-12-22T00:38:00+08:00"
+    },
+    {
+      "title": "中系記憶體廠優先支援華為頂替NVIDIA？ 聯發科、聯詠仍憂缺料 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZjdwVy1tRnBtdG5KZkdGX3lHVUxEdXctbE9rYWhQM1VzakFhaWNVRklGaDR0bHFKcllfQkpYTUFjSUxBT0lJd1RnemNfb0MwMFgzZ0d1OUYtcFFyTnpETGtNLTRmc050LUFQVUtVSHZYYXJOOEQ1LTl3M2lsc09lMmdNaGVSZDRhbkVyZ0c0T1ZVRlU1N0JIeExxTUVQV3FvVW1LSUF6ZUFDQlZPSUpneURZa1RuT1JTTy1LZW44emJ2Zw?oc=5",
+      "date": "2026-12-22T00:30:00+08:00"
+    },
+    {
+      "title": "非中國開源模型選擇又加一！NVIDIA 發表開源MoE 模型 NVIDIA Cascade 3，總參數31.6B 每次僅啟用3B - 電腦王阿達",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94bU5WMmRkeHFveTk5ZW1oN2dCNV92T0sxSndhUHpFckNDWFMwNzhjc3c3N1R6NHhfaUowM1NoRkhNa2xrS0h4RklLdUlfaUxCR3c?oc=5",
+      "date": "2026-12-22T00:22:07+08:00"
+    },
+    {
       "title": "測試XXXXXXX NVIDIA NBA 2027 和《霍格華茲之遺》中的 DLSS 5 - Root-Nation.com",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0NvSmVFY2wxdE9nVUJxa09ZNFRTdmh1Q0tiLUQ0bXNsVUctY2F3Y3BjcEpFWUtaNllaeWhXQzBXZXhXSGlxZkVaSjZyaHNrTEduZ3g0YnJtS2tDVENRX0dFNXpFS2RQYlFPWlZQVTlBOWhuZnlTLUFRenlUTXVGU1Y3MkdOZTF5MmtTRGF3NHNfLWR6Mktz?oc=5",
       "date": "2026-12-21T23:12:18+08:00"
@@ -1711,22 +1726,7 @@
       "title": "【22:35 即時新聞】Nebius Group (NBIS) 跌5%／周漲逾25% 受惠Nvidia新「分潤租賃」雲端題材震盪整理 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeURyVmVBQ2hiOTZlczUxcGdxRTdnZzlLSFVkaEU4R2NwTFBJbXloVjlDOVgwNGJzQ3Q0UU01QVB5dDdTaFJDT3FTV2s5T1FDc0lncW1MdlJKX1BoSUQ2M283T3dFR1otTWNVYVN1Y2JhSzF4Z19GTUIxdDdUZHE5WXFJelRPZEZYTGl1RUxB?oc=5",
       "date": "2026-12-21T22:35:27+08:00"
-    },
-    {
-      "title": "審查 ASUS ProArt P16 NVIDIA RTX Spark N1X，第一部分：了解人工智慧計算機 - Root-Nation.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNzdKZWlRRV9xR0ZXLUZmVm5ZY2lXamZUbXliYWtUNW5BZ2Zhdy05OXVQVTBhNWZWUE5Cb0p3WW9IemlTYkxvbXk2Mkdwak5DTmd5RUZTQW5tUmVkQWIyMi11OVA2X2Q5N3JDWGFKa2h6VzN6U05KbFQycy1BTjhVZ2JNN0Q5eUE1MEhFdkNKdWlpc3U5MlpPOGNZLW9hNkJ5ZG1SWkgydWpSRHhGVkE?oc=5",
-      "date": "2026-12-21T22:10:18+08:00"
-    },
-    {
-      "title": "【Nvidia】郭明錤：英偉達明年恐迎新一輪政治及監管風險 黃仁勳能否續任CEO成隱憂 - 香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxOODlOVkNPeVJoT2lncDh4YWVTNmFhUXlmSmR2ajhiRU41Z1FjZjIxTHFHVHU4S0dfMk9yZ2FtNmhiM0ZTSjFDMnBvMjN5YjZwdXQydlFNSHhqRFNOak1MSXFrNURXdFlGZzdkY1dEb210ZTY3SmlsUTRTUzNKUDF3Q3BGWnp5dTAwVUN3dGktYm9qd2IzQzF5MzFxRTZEbHk5bjNPdmZWNGNmVXJvRVZKdU5qaVh0S2EzdnhoalZEbGwzdldrdzgtMDVyQkg5Q3ByZjJ2OGFhRUxpWlNJcDRwU01pQ1pac19VamFBdzY0SWlwQVMxTS1wbzJOZmdHbWhreERZTmZ3NlNHMTgwaklIQTg3X25Xb182MW5wMTRCcGotckJrenJrOVlqWURZQUQtNGltZWhuY3ROT1JPUGJtZXk3c3B4Q2U4Ry1NN2g2MEdDMXhoWTRzUFRpM2owN2MzZnJ0eWhSajd2RWxvY2tYdy1XMmlnMlJIaW9EV3NMMVdkTFl4bU11Q3JRTG1SQUt6Z0RjUlpDaUIycGlING5HZmszY0pvQkhQSlFvWFNoYnJlenJES3AtQ2Q3YkhDckhmQWFtSldzZXRaUlo4Zld2YVF4WVhMTFVaTXppVGNKRDRBSTg3YWQ1aWJrdGVFVkJtb0pzRA?oc=5",
-      "date": "2026-12-21T21:57:17+08:00"
-    },
-    {
-      "title": "美參議院通過晶片出口管制方案 Nvidia Blackwell 晶片追蹤及設備維修成焦點 - 電腦廣場",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNUjlxYUxPejZoSDFlWjZGZ3M2OXZKa3UwVGZ3ZXc3SElRUWFLRFI0U0hLTXVWZV9BSXZXNEhmcGlEeE1PNEpNcGtGOGVZaFd2UU1fa3Q5ZXpTVzhGTU1tNG9DYlR2Qms2WERjQ285b3I0eW5FRW1RbC10eGo4dC1INURWWTBPRkZrUUJvc3gybmhTOURZSkU2T2pGUUdxNUpfOVBzcW1JMDMxczIwOE9DcnF2Um00NVZoRkpXMGQzT005R3QzeW13TkQyV0VFdkhlNXJVdlR3bHZ5c1UzTVowSnJydzJXQk9VY0tFQ3VwZmswZWlVX0ExX3gyeW5HMm4wZGJHdjFUbUtibklQdF9NdVNaQ2cwazJmR20xVDQ5TVBLakFLRWlvRnE2b1l0aVpDdC1qaGlQc1Nqb0hVY0FvZGlZMjU5X0UtQ0E?oc=5",
-      "date": "2026-12-21T20:01:30+08:00"
     }
   ],
-  "updatedAt": "2026-12-22T00:05:32.237292+08:00"
+  "updatedAt": "2026-12-22T00:52:53.935163+08:00"
 }
