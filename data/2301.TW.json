@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-21",
-  "dateTaipei": "2026-12-21T00:00:00+08:00",
-  "close": 215.5,
-  "change": 4.5,
-  "changePct": 2.1327,
-  "volume": 15115702,
+  "date": "2026-12-18",
+  "dateTaipei": "2026-12-18T00:00:00+08:00",
+  "close": 211.0,
+  "change": -2.5,
+  "changePct": -1.171,
+  "volume": 21277063,
   "bias": "中性",
-  "performance20": 16.17,
-  "volumeRatio": 0.94,
+  "performance20": 20.23,
+  "volumeRatio": 1.34,
   "recommendation": {
-    "date": "2026-12-21",
+    "date": "2026-12-18",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,11 +22,11 @@
     ],
     "support": [
       {
-        "price": 205.8,
+        "price": 204.3,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 186.0,
+        "price": 185.5,
         "source": "近 20 日最低收盤價"
       }
     ],
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 235.55,
+        "price": 236.7,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9417
+    "volumeRatio": 1.341
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +16.17%。",
-    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
-    "RSI(14) 為 52.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +20.23%。",
+    "本日成交量為前 20 日均量的 1.34 倍，交易較熱絡。",
+    "RSI(14) 為 50.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,15 +1172,6 @@
       "ma5": 199.8,
       "ma20": 204.3,
       "ma60": 236.7
-    },
-    {
-      "date": "2026-12-21",
-      "close": 215.5,
-      "volume": 15115702,
-      "rsi": 51.99,
-      "ma5": 204.1,
-      "ma20": 205.8,
-      "ma60": 235.55
     }
   ],
   "news": [
@@ -1188,6 +1179,11 @@
       "title": "雄工6新生獲宋恭源獎學金各30萬 北上光寶總部領獎 - 中華新聞雲／中華日報",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15VFlOZ2VkMGJvYm0zcHM4SjRpWG5JUmJoWWpXZEtyanpfS29pZGMzejBfNXZjSTR6aDhaOHdGZFhfbVV4c1ZJX2x4cmQzb2pmQmc?oc=5",
       "date": "2026-12-21T17:28:26+08:00"
+    },
+    {
+      "title": "《華僑及外國人賣超2-2》東台(6972)、光寶科(6877) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXNPNy1VS25kYmFsY001eFI2WjBpRGpRSXBKUWZucVhiSU1tR0VGY05XUjRiMG1jMVZWVmk0dFN0dmFSbjd1bmdRbHk0ZnlnQURxbVlSb0tlYS1BeU5nTzRMZWpvcUstS1hfRDZ0NHQ4ZElITDlFLTVFX3VabjhvUllUaWh4TEVZ?oc=5",
+      "date": "2026-12-21T16:32:00+08:00"
     },
     {
       "title": "AI缺電成新戰場！台達電、光寶科、高力、宏致齊亮燈 - 聚財網",
@@ -1203,12 +1199,7 @@
       "title": "【即時新聞】光寶科(2301)目標價遭下修，這「2 檔電源概念股」盤中賣壓湧現！ - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3dMS21VMzVEaW5HNFpPaEpCc2kzdGdOTEdRTFlMdjF6UkJFMkVzQVROcUdUTHZva04xbmpVRk1TYUZtbmt5OHdEdWdJWWRiMkw2YTRWdkU3c2Q0dEU3TDE3WlQzcEtRek52RE1ITzNLdGRqSEhZcmhkbEJhR1Z2eEFlVEEtQTh5OTJjV3JXN1I?oc=5",
       "date": "2026-12-18T11:39:02+08:00"
-    },
-    {
-      "title": "【即時新聞】光寶科(2301)營收創122個月新高，外資狂掃還能追？ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX1FwTkxTZVhWUl9nbEstWXBWRmV0ZXNGczlneWx2Wl9hVFZnakh3UEZxMDFpb05wdGwzcnlyVUlyTVhxdWFRSHpDLTNGV0hfTkZOaTNxX0x6M2VjZEx6ZXYzWGx6MTQyT1NtMU0yYmtjMFFzYjlLbVhrc3E1UFJrc0RSOW1QbGVuT21DcW9MS1Y?oc=5",
-      "date": "2026-12-18T10:50:45+08:00"
     }
   ],
-  "updatedAt": "2026-12-21T22:57:59.109248+08:00"
+  "updatedAt": "2026-12-22T00:05:30.855083+08:00"
 }
