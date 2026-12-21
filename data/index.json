@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:53:56.266907+08:00",
+  "updatedAt": "2026-12-22T01:59:25.572832+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1175,6 +1175,11 @@
       ],
       "news": [
         {
+          "title": "2330 台積電 - 皇翔停損國巨、聯發科血虧三億元- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wbDBBZUVNN21oWGpJeHAwUW8tUk9ad0VxVkFSeWFrWHFCcGF6UVI5UFBaRHB6Z1F1T1VNMlgwMFBoVUphWERaWlE5cWhWN2lPUkNjTjdWVDU?oc=5",
+          "date": "2026-12-21T21:55:09+08:00"
+        },
+        {
           "title": "2327 國巨* - 2545 皇翔賣國巨、聯發科合計約賠3.077億 - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FMDFjTnZVMEFfSUVrMDc0SUpROEkwN3BtakxvU3ZnX0pfeERlbjBreXBCTkZ5WlgxSUc5SnB4YTFGR1ZDbHJ6bU1jRkhzazRLVXpvS0JkOVk?oc=5",
           "date": "2026-12-21T20:04:25+08:00"
@@ -1190,17 +1195,12 @@
           "date": "2026-12-21T19:05:00+08:00"
         },
         {
-          "title": "《自營商買超59-47》晶豪科(63)、榮航太(73)、國巨*(276) - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa3RwLXlYWU8ySThET09HaG5jYlhuVjNWZHk2VnpnUVFsZVBCMHVoWHhnNDBxTEhQQ3J0MnlfaEhGbnZNbTJYWnY1Uk1LTURhOXJ4OVNWN1FBZXZubGFRU1daeU5jQmlJUFN2aDBlbUZnOTE4TjV0VHc0QjFwZGg5TXRUcjRCSjlm?oc=5",
-          "date": "2026-12-21T16:33:00+08:00"
-        },
-        {
-          "title": "搶反彈就賺3000萬！邱沁宜：股市神人今年狂賺2.4億「 竟也栽在這1檔」 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96ZEh6VzFpNzVZbFFmTnZidS1JZ01ELXJPWGhCRExYaEhSSDlmTHFLUTR1a0FqRHVLRWRWdTVVSDUwN0hfT0drdUFmbw?oc=5",
-          "date": "2026-12-21T16:28:11+08:00"
+          "title": "1303 南亞 - 🥰週二台玻啟碁合勤控南亞新漢神達所羅門國巨華經資通大銀仁寶- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCTDRaamlrZ1NtczRGZ0JLZ21zRU9VVks1NEcyMDY2NDZZWV9UVnU3cUJZWGc2emxmd3k1OG9wV2RFaENJU1l1OXFTeWhUWEQ1WDc4YlctRDg?oc=5",
+          "date": "2026-12-21T17:58:26+08:00"
         }
       ],
-      "updatedAt": "2026-12-22T00:52:50.936705+08:00"
+      "updatedAt": "2026-12-22T01:58:18.030556+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -2376,9 +2376,9 @@
       ],
       "news": [
         {
-          "title": "2308 台達電- 2026/12/22 利K賺選股方針- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiSHZJUGZlVHFhUnZyNHJYNWw5UlhZd2E3cDYtX2w2aDJ3TldWTlJvcWxHNmxVVU03MTZxdGVuQm02YnJydGVMWkdRYVF4TWhieHZTNERzQ04?oc=5",
-          "date": "2026-12-21T22:41:29+08:00"
+          "title": "2308 台達電- 12/22-台達電LSS多空突破價- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50Z0lBcGIyYUE0WnRQVzFRbmFoS2RJb1JYN0hQYWRwUW95Mi02SjJ4VXlNX1JibG9CSnFpT3RBYTMwYkd3MzM5NEU3ekk5X1VlTnNmSFhVQVA?oc=5",
+          "date": "2026-12-21T20:13:27+08:00"
         },
         {
           "title": "台達電AI智慧製造方案 斬獲國際電感大廠訂單 - 自由財經",
@@ -2401,7 +2401,7 @@
           "date": "2026-12-21T16:30:56+08:00"
         }
       ],
-      "updatedAt": "2026-12-22T00:52:51.729911+08:00"
+      "updatedAt": "2026-12-22T01:58:19.305551+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3577,6 +3577,11 @@
       ],
       "news": [
         {
+          "title": "英特爾次世代處理器傳交台積電2奈米製程| 科技 - 非凡新聞台",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HamxCWmdVamtzY0VBMURsZm5yNmdZR2RHZ3pxM05oR2Z0M19sSl9lVlNhSHU1dzZPOTMwTnpJNlN0LThvTXhTdXFtZ0dPaDdfemNMaUZfLXJZbE5N?oc=5",
+          "date": "2026-12-22T01:27:32+08:00"
+        },
+        {
           "title": "台積電、三星、馬斯克德州大對決 合計2,740億美元投資各有盤算 | 科技產業 | 產業 - 經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hbVFKLTZOV0ZleEVYbG1BZ2NDWGs5c0g0NkhLRHl3UzhiZ3U3MHBQQVcwMXhPcVJraW9VYUczNDFsUjFta19mYmZNUU93RVhlSU01US1RT1JlbkU?oc=5",
           "date": "2026-12-22T00:36:54+08:00"
@@ -3595,14 +3600,9 @@
           "title": "美股早盤／台股回4萬再等等？美股四指僅費半跌逾1% Anthropic重挫8%、台積電ADR反漲近1% - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPQUd6YnVMaC1hWmYxVXlZSk9iYy1CUmhrU3FEODZqR1FRVkptek1uRDAtTGFvZXBxRG9hejJFVlBBejJxbmRyMDlqeFRkak8zclk1ZWZxYTJXR3pFbUw2bjNCelRNeHBWaDJ6ejBCZnVwLVl0TUp3WU8tZ2cxQ2pMSEo2SVZHaFJOcWVtOEozVnFESTBNbV9aRXJqaUczOFJBdzk4b3V4V05DWTc4VjhJLWNOMkk0TDh3aFJiM051VTRNa0RjZm9oUU5WX0xMb29QZGtuMXBQQkZyanRScW50UUNNMHJGY18wd1h3UHVMaG9TemlpeW5wSFhGUWNLeEx3S2hwMXcxT0o4TTgtUldVQVVlNE9TZzFRR3NUQ2xWeGdjU1IzNUtnMUZXemZDM09sQV9mOUx1RlVRekNIN0VBd0F1cU5ZNHZpbklDZUIwOUxSWktaVWEzZ09VS3I3dWVTb0NVb3RkSnFVSzVwb1RCQk9uNDhYbi1jZW05UUJHRUlLVTNIdU8tRVdIbmtEeDhzM3VTRVE2VFhxcUZqMzBIWm4xb1l2cmdGSDY5bDFrMk95ODFFbGRxbnFoTVNrcjNlbkwySU1B?oc=5",
           "date": "2026-12-21T22:48:00+08:00"
-        },
-        {
-          "title": "快訊／美股開盤那指繼續紅 台積電ADR也漲1.74%、台指期夜盤一度攻上40K - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNcnF0Tk5RZ1BKdHpCUFpLS2sxcko3anNJT1pfbjl1X2lHaDU3d2lpMTlGaEEwaWhVc1JyclpxcVA5aV8waXZXTzZUak1ZTW9mbDRBZWw4ZnJHN2lfQ1JiY0FYRHhHaFVfVmdVOExhM2xHYlJWV0FaUkNJY2FmX3dPXy1QQzQ3QzNodHBtM0kxX21XZmt6Q2ZSMUNJRDc5U2JxVnpmYUJVcVQ2ekFXWnUyangtTzJuMmpLSndYWnNLOFdDaVY3YmdGcUVXZm9Qa0wtT0RBRHNNWkZEZW5jSldtSlVYX0tuTXdzU1BUZ2REeVlreDFEdHFKV3U0akNCOHpzU1hiZUN3V0gteUNWREZHOGItVmVhQlBxMTJsVWdaU0xfeGEyNjZaMWtDLXZkWENhM3VKeEZKTEJtQWJWRGo5SnJNSDhxQXpkQUduc3RlS2lLeG1xaTFhZ09iNFM?oc=5",
-          "date": "2026-12-21T22:43:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-22T00:52:52.292009+08:00"
+      "updatedAt": "2026-12-22T01:58:20.062406+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7715,32 +7715,32 @@
       ],
       "news": [
         {
+          "title": "英偉達面臨2份股東提案 要求降低罷免董事門檻及揭露遊說金額 - Singtaousa",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZU5nNkJrMVRHbjNEUFFzVUNNcnJRSHJkVFZlMjBmLXpYNWpGVU9BR3BuS2hjMlVrcWRFVFZzeEhEdVB5bWFUWkNzN3RBbHY1Z1Vha0JRUEdlZ2ZXTTFYU1M5UDVFODMtYnVaSnpYWGxNaFM2RGVKMHhMR2FxZUp4U2JWOEVPWl9QRmI1MzlZb0owYVBNa2JINDgwc1p2dDc1bDVYYXdhWUNrTVNEaVZ2SWNPWU83ZUozWGJvZDRGMEF3cU0tRmFHUndOMDVxVDhmV3NMSFhMQTE2VFQ2?oc=5",
+          "date": "2026-12-22T01:54:40+08:00"
+        },
+        {
+          "title": "MSFT 微軟 - Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVUUEtQ0kwd29LZ196d1AwVHRUZXNxaFZybThYYmtONTY5WThyVV9RUTZEaVZwaFhhUnlIaXpaZjhIVE1jQk5xQjIzTmJmM09adXdKMjdOTG0?oc=5",
+          "date": "2026-12-22T01:29:16+08:00"
+        },
+        {
+          "title": "Nvidia客戶涉嫌走私晶片予中國 據報因監管鬆散兼走捷徑 - singtao.ca",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNRGd4ZHNjLTFzOWtOd1BNZi1Hd0R1VlVqTnU2Y0VuanhWS2JCMW9IY2lhQi1EMDRvcDlRbGlXbWFRZkFFRG1lU3JOOUN2a3FyNjRodWhJcFltUDNMYzczVllKei0zUm5XVi1JUndtNzdfWkdqX2ZFSDhoOUdZdG1QVXQwQkVPMWZCODdWMzZ2bnZpOGRLVHpvaS0xeFBCMDVjRy1hVkZmS0RVQzByWkZkblREbzQ1YmozQjVtYy1wNDQ2MFpkdThFUWtlMUhvUnlkTFlIek1LS2RlMlp6allMYUZmNEZWTmtTVVN1cGdsQWF1YllxVHhJM0pZdnZBTm1qWUxuVWQxcF9sdU9JTFBkZHRwOEtURHoxS3pxaEJuWkIzVUZlRWJoVWtPeVlmTU9hZGhMOGhNVS05WTNKY3psclFtelhBeGVXakVUcHA1VlA3SmxnWi1oWVA1VGpEaTNCY3UyR2pEMFdSQkV1ZFJ6cndLWlFzQdIBjAFBVV95cUxPT1I3YkswZVlaMEFjUWxNdjVwVTRfWmZWaHkxbm1RdWx1ZnB0MTlBMGN2Yl9Qc0lrMTE3bTZ4WGVWM201TEtzWEwyN3RqcFJmSVl1OVgzYl9UNnhvNllzR0cyLWU2NmNoNFFPTVVSREtEbDVLRnBJWkNFamtHZDlFTHNRdklnSUx2cGJZcA?oc=5",
+          "date": "2026-12-22T01:02:10+08:00"
+        },
+        {
           "title": "Nvidia 晶片轉運調查｜Megaspeed 前 CEO 黃樂據報在上海重建業務 消息指受出境限制 - ezone.hk",
           "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOZkI5ZzVsUDkxR2tWd1huV0pqc1doWE5SbHp5WThyNV9idkVhZ3FnNUl2bm5JUE9DNEg1N012TEk2NnpVdi1faUo0MXZmbnVwYWNJQWR3bUhtLWdxVnkySVVBX1J6elNtWWpydERpcjhKdTc0Yzhib184RnpFckJrbG1qRlk3OFotaU1nYVBtRlM1dVZ2X3RnV25uRUhSWW9XbklNOV9PVVBMRUMwR2xXS29QOW5ZSkFCNkF2T003bS1WRFpCZG5zOGNvdVNlbXhOaUo4LXFKX0ZQS1Rvdk8zaVhYRVBsa3dUTm5NSHJIcDE4bmI5bkcwYzJOQ2pxSmxveUhYMjJmaUdKbmNZam11Yng5dHJwaXRKWUJ1TkVzVnd3NlhZRWFCeVhkSUdjZkIxMnZ4WmhzVHB3am4tVjg1OWdqOGJTVEZZek1EanUzM3E1UmNUay1KaldreXlkR0EtdzdoRE40UHFuREdiMUJPa0lGdnJXOWhoNFRjR1lWNjRKTm1RcTlQVFJlekhucXZORWFjd0Z1bGVaWW81S2w4LVNn?oc=5",
           "date": "2026-12-22T00:38:00+08:00"
         },
         {
           "title": "中系記憶體廠優先支援華為頂替NVIDIA？ 聯發科、聯詠仍憂缺料 - DIGITIMES",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZjdwVy1tRnBtdG5KZkdGX3lHVUxEdXctbE9rYWhQM1VzakFhaWNVRklGaDR0bHFKcllfQkpYTUFjSUxBT0lJd1RnemNfb0MwMFgzZ0d1OUYtcFFyTnpETGtNLTRmc050LUFQVUtVSHZYYXJOOEQ1LTl3M2lsc09lMmdNaGVSZDRhbkVyZ0c0T1ZVRlU1N0JIeExxTUVQV3FvVW1LSUF6ZUFDQlZPSUpneURZa1RuT1JTTy1LZW44emJ2Zw?oc=5",
-          "date": "2026-12-22T00:30:00+08:00"
-        },
-        {
-          "title": "非中國開源模型選擇又加一！NVIDIA 發表開源MoE 模型 NVIDIA Cascade 3，總參數31.6B 每次僅啟用3B - 電腦王阿達",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94bU5WMmRkeHFveTk5ZW1oN2dCNV92T0sxSndhUHpFckNDWFMwNzhjc3c3N1R6NHhfaUowM1NoRkhNa2xrS0h4RklLdUlfaUxCR3c?oc=5",
-          "date": "2026-12-22T00:22:07+08:00"
-        },
-        {
-          "title": "測試XXXXXXX NVIDIA NBA 2027 和《霍格華茲之遺》中的 DLSS 5 - Root-Nation.com",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0NvSmVFY2wxdE9nVUJxa09ZNFRTdmh1Q0tiLUQ0bXNsVUctY2F3Y3BjcEpFWUtaNllaeWhXQzBXZXhXSGlxZkVaSjZyaHNrTEduZ3g0YnJtS2tDVENRX0dFNXpFS2RQYlFPWlZQVTlBOWhuZnlTLUFRenlUTXVGU1Y3MkdOZTF5MmtTRGF3NHNfLWR6Mktz?oc=5",
-          "date": "2026-12-21T23:12:18+08:00"
-        },
-        {
-          "title": "【22:35 即時新聞】Nebius Group (NBIS) 跌5%／周漲逾25% 受惠Nvidia新「分潤租賃」雲端題材震盪整理 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeURyVmVBQ2hiOTZlczUxcGdxRTdnZzlLSFVkaEU4R2NwTFBJbXloVjlDOVgwNGJzQ3Q0UU01QVB5dDdTaFJDT3FTV2s5T1FDc0lncW1MdlJKX1BoSUQ2M283T3dFR1otTWNVYVN1Y2JhSzF4Z19GTUIxdDdUZHE5WXFJelRPZEZYTGl1RUxB?oc=5",
-          "date": "2026-12-21T22:35:27+08:00"
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd21qcnZzcG5SanJkTVd6RUJXN1gtWUc1VzIzVjVVd1BJNjZoQUdVQ2F6R3Z3X0pCRTJjcDNCTi11elBMREdYOTJndVdhTUVsdUJ2Sktjb290X0VubUdLUFREQlotZEJNWW9XRmJacGVleHJkMGl3UUtiTDl0bDNZX0dkenhYbE54Z2hVMk5QQkFGeHl5cWx2Nkcyck9ZRTAxLWNnZE9ieVlpVzNpOVZMT3ZOamFuUFRFQ1Rkb1JVMG12dw?oc=5",
+          "date": "2026-12-22T00:31:02+08:00"
         }
       ],
-      "updatedAt": "2026-12-22T00:52:53.935163+08:00"
+      "updatedAt": "2026-12-22T01:58:22.589588+08:00"
     },
     {
       "symbol": "TSLA",
