@@ -96,7 +96,7 @@
       "date": "2026-06-25",
       "close": 195.74,
       "volume": 149550000,
-      "rsi": 39.59,
+      "rsi": 39.58,
       "ma5": 202.824,
       "ma20": 208.851,
       "ma60": 205.5727
@@ -200,7 +200,7 @@
       "date": "2026-07-08",
       "close": 204.12,
       "volume": 147419100,
-      "rsi": 50.99,
+      "rsi": 50.98,
       "ma5": 197.802,
       "ma20": 201.695,
       "ma60": 207.8843
@@ -1703,30 +1703,30 @@
   ],
   "news": [
     {
-      "title": "華碩施崇棠力挺黃仁勳 為Nvidia陷管制風波抱屈 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54WDREUDFEWkJGbFlleDNNZGlJQTlMMzhFcFc5MjZvSU9fcDhYWDNwVkhBVmg3bi1teGo2cF9RZ3c2bHJNVDh2S3ZRbkZLZW5SWV9DbkZGbjVHZFNPWUdxcC1n0gFnQVVfeXFMTVlSUGt0aDhwOW5mWnRJQjRWckhBMTVtbDE3RjlGczFJd0lROWE5R0RxSWNVZ0hUNno1XzNOclpTcjdOcTV1YzlwUXljbzNpYkFvSDdMaWZzQWJTZXNTRFNSa3AyMmU5bw?oc=5",
-      "date": "2026-12-21T00:39:11+08:00"
+      "title": "【22:35 即時新聞】Nebius Group (NBIS) 跌5%／周漲逾25% 受惠Nvidia新「分潤租賃」雲端題材震盪整理 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeURyVmVBQ2hiOTZlczUxcGdxRTdnZzlLSFVkaEU4R2NwTFBJbXloVjlDOVgwNGJzQ3Q0UU01QVB5dDdTaFJDT3FTV2s5T1FDc0lncW1MdlJKX1BoSUQ2M283T3dFR1otTWNVYVN1Y2JhSzF4Z19GTUIxdDdUZHE5WXFJelRPZEZYTGl1RUxB?oc=5",
+      "date": "2026-12-21T22:35:27+08:00"
     },
     {
-      "title": "Mac 遊戲延遲大幅改善 玩家自製技術媲美 NVIDIA Reflex - GameApps.hk",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNTVJYktRNFlJMnlZV2cwNmM3TnN2TTV2T0Z1MmIyb0J4X3ZraUJCdTdySjRKSzlmUXFSei1GOHYtOThyYnk3MEdDR0cyM2tkNkh2WFM1ZFpCUmM1SlUwY3FBZlhFRVJGQ1pWTlI3STZLWFA5LTBiOU5ZRkZIakxrR19tbl91bzlwZXBJWk1qV1ZkS1VsNVE?oc=5",
-      "date": "2026-12-20T22:27:35+08:00"
+      "title": "【Nvidia】郭明錤：英偉達明年恐迎新一輪政治及監管風險 黃仁勳能否續任CEO成隱憂 - 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxOODlOVkNPeVJoT2lncDh4YWVTNmFhUXlmSmR2ajhiRU41Z1FjZjIxTHFHVHU4S0dfMk9yZ2FtNmhiM0ZTSjFDMnBvMjN5YjZwdXQydlFNSHhqRFNOak1MSXFrNURXdFlGZzdkY1dEb210ZTY3SmlsUTRTUzNKUDF3Q3BGWnp5dTAwVUN3dGktYm9qd2IzQzF5MzFxRTZEbHk5bjNPdmZWNGNmVXJvRVZKdU5qaVh0S2EzdnhoalZEbGwzdldrdzgtMDVyQkg5Q3ByZjJ2OGFhRUxpWlNJcDRwU01pQ1pac19VamFBdzY0SWlwQVMxTS1wbzJOZmdHbWhreERZTmZ3NlNHMTgwaklIQTg3X25Xb182MW5wMTRCcGotckJrenJrOVlqWURZQUQtNGltZWhuY3ROT1JPUGJtZXk3c3B4Q2U4Ry1NN2g2MEdDMXhoWTRzUFRpM2owN2MzZnJ0eWhSajd2RWxvY2tYdy1XMmlnMlJIaW9EV3NMMVdkTFl4bU11Q3JRTG1SQUt6Z0RjUlpDaUIycGlING5HZmszY0pvQkhQSlFvWFNoYnJlenJES3AtQ2Q3YkhDckhmQWFtSldzZXRaUlo4Zld2YVF4WVhMTFVaTXppVGNKRDRBSTg3YWQ1aWJrdGVFVkJtb0pzRA?oc=5",
+      "date": "2026-12-21T21:57:17+08:00"
     },
     {
-      "title": "華碩施崇棠為黃仁勳抱屈 澄清NVIDIA未暫停供貨 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZGVtTlhpRG9NU1pTVmpxR0pDaEptLVM1ZktJUlVUbE82ZldmM3V1OTBObWpkaEE1UVhvdENhc0FOUllTZ2VjYWlxQkxfM3ZnNE5MSXFWcjM4X0ZKLWtJT2VWNUpRN3U4Y19RUGlNQ3h4SFUyWU5QSC1IeUl5cjI4Xy1ZcGZEdEFXSWgwdGpR?oc=5",
-      "date": "2026-12-20T20:34:00+08:00"
+      "title": "美參議院通過晶片出口管制方案 Nvidia Blackwell 晶片追蹤及設備維修成焦點 - 電腦廣場",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNUjlxYUxPejZoSDFlWjZGZ3M2OXZKa3UwVGZ3ZXc3SElRUWFLRFI0U0hLTXVWZV9BSXZXNEhmcGlEeE1PNEpNcGtGOGVZaFd2UU1fa3Q5ZXpTVzhGTU1tNG9DYlR2Qms2WERjQ285b3I0eW5FRW1RbC10eGo4dC1INURWWTBPRkZrUUJvc3gybmhTOURZSkU2T2pGUUdxNUpfOVBzcW1JMDMxczIwOE9DcnF2Um00NVZoRkpXMGQzT005R3QzeW13TkQyV0VFdkhlNXJVdlR3bHZ5c1UzTVowSnJydzJXQk9VY0tFQ3VwZmswZWlVX0ExX3gyeW5HMm4wZGJHdjFUbUtibklQdF9NdVNaQ2cwazJmR20xVDQ5TVBLakFLRWlvRnE2b1l0aVpDdC1qaGlQc1Nqb0hVY0FvZGlZMjU5X0UtQ0E?oc=5",
+      "date": "2026-12-21T20:01:30+08:00"
     },
     {
-      "title": "6442 光聖 - 輝達（NVIDIA）更改營運模式是否有利光聖？ - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GQUJ3eWFBSzBoV0tqNGU3bUdtUmxVcjhhTHc3dHBqZWEwZFkyQ0pCY3ZxY2VpbHpiYXp0VjFlajJQeVIyakVoczBIMzRRdWJtdG03VWNqMmo?oc=5",
-      "date": "2026-12-20T19:43:00+08:00"
+      "title": "網頁遊戲畫質有望大進化？開發者把DLSS5搬進瀏覽器 吸引NVIDIA總監朝聖 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc081bUpxUXUxaHhCaDRhcW5wVV9ISTN6WEUtWklPVmJjUG45U0NOdUtJcXdtT05Fdjk2X2xiaVJXcVhobXVZSzFpanZYRUZBME5CQWYxY3pIZ1VxWG51WjZwWU5RbHd4bHJHT29VUVJUcmpHdW9EZ3M5c0Z3VWdlMWNoUGRwNlN4MEQ0?oc=5",
+      "date": "2026-12-21T18:06:54+08:00"
     },
     {
-      "title": "施崇棠為黃仁勳抱屈：水能載舟，也能覆舟 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tYldxMjRXTVVaQ05lLUY0OXhsdGVfTFRXZ2J1MGExZEJhOUxFanJVMFJ0Y2tBV3hfQ21uZWZVeDBCV180UzdVOUlqalNXSEdCZjlVUUt3VXd3OG5ReFc4X1dBelYwZ01lRU5jakZXUGc?oc=5",
-      "date": "2026-12-20T18:25:20+08:00"
+      "title": "Nvidia客戶涉嫌走私晶片予中國 據報因監管鬆散兼走捷徑 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPWElMV0lCY25IVS11UjF4M3ZMTnhpV3Nmcm5Kb21rQTFIYzVBSFdlSzVBbXdTWENlRVBQekpOSG9qemwzTUV1am1iREU0SmpwZWdZNVU5Y29YNURMcFFOYUwwUVRnVVJCM2lxdkc2S0FJc0VNX0NBQmIyZC1lUjR3UkJ1QTR5dGlGNGhIc2RNMV81NHhwVE9VaVlvNUl1SnBSTGxDdVZqVG13UkVvb1VCTERMRE8tQ0RiSEpnSXNPVWhkY1NpME82b09WVDM0SVhJYVBCVjc0N3gtM25QTWtXeklOb19yVkdCdjNBVDRHNEktdXdGQmQtVnJKR0RGbTdjUC03NHJrSmJfcDJUUVAyT1NHTUZIT05IOHRUdFNVaXVQZkhpSXVYakFMcnhWOU5qa0pYbWRKbWt1UUpObVNfcWNYLUdRYjFGUW42SDkxT0VlNEdZZEY0MFJUUEQ0UUxndVo3dE5YZEV2TWh4eVhoclZwQQ?oc=5",
+      "date": "2026-12-21T18:02:31+08:00"
     }
   ],
-  "updatedAt": "2026-12-21T01:25:02.122696+08:00"
+  "updatedAt": "2026-12-21T22:58:00.555510+08:00"
 }

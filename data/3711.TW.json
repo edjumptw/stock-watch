@@ -3,45 +3,49 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-18",
-  "dateTaipei": "2026-12-18T00:00:00+08:00",
-  "close": 526.0,
-  "change": -8.0,
-  "changePct": -1.4981,
-  "volume": 31295868,
+  "date": "2026-12-21",
+  "dateTaipei": "2026-12-21T00:00:00+08:00",
+  "close": 548.0,
+  "change": 22.0,
+  "changePct": 4.1825,
+  "volume": 17608665,
   "bias": "中性",
-  "performance20": 15.1,
-  "volumeRatio": 1.44,
+  "performance20": 13.69,
+  "volumeRatio": 0.81,
   "recommendation": {
-    "date": "2026-12-18",
-    "action": "減碼",
-    "summary": "已有持股可考慮分批降低部位，先留意回檔風險。",
+    "date": "2026-12-21",
+    "action": "觀望",
+    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
-      "收盤跌破月線與季線，且成交量達前 20 日均量的 1.2 倍。",
-      "已有持股可分批降低部位；尚未持股先等價格穩定，避免急著追價或接跌。"
+      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
+      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
     ],
     "support": [
       {
-        "price": 482.0,
+        "price": 531.375,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
+        "price": 482.5,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 528.075,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 588.0,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 607.5083,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.4366
+    "volumeRatio": 0.8147
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +15.10%。",
-    "本日成交量為前 20 日均量的 1.44 倍，交易較熱絡。",
-    "RSI(14) 為 47.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +13.69%。",
+    "本日成交量為前 20 日均量的 0.81 倍，量能接近平常。",
+    "RSI(14) 為 51.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1172,43 @@
       "ma5": 507.7,
       "ma20": 528.075,
       "ma60": 609.925
+    },
+    {
+      "date": "2026-12-21",
+      "close": 548.0,
+      "volume": 17608665,
+      "rsi": 51.0,
+      "ma5": 516.5,
+      "ma20": 531.375,
+      "ma60": 607.5083
     }
   ],
   "news": [
     {
-      "title": "3711 日月光投控- 一家打趴全台建商！日月光狂砸707 億買廠房比建商全年買... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92VmFVb0NFblpLMnkwb0lLeE5kRWM2cGNfVHk5N0NubV9MWnNQbUV5Tko0cXNFOVREcFNkZS1qR0tuQmpobHpOcW5nNnhUS1daUUdHVEdIWjY?oc=5",
-      "date": "2026-12-20T07:56:17+08:00"
+      "title": "3595 山太士- 日月光投控南北擴產，明年先進封測營收拚倍增- 台視財經- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QOERUYkgtak0tdnJsLURRNnZOSm9WczR6RUF4NDdLZ2ItRzNqRGdSSlV2aGdjRGREaS05MjliVmt4SlU2LUpHa3BTZ2dza2hTbWxveUxYM3o?oc=5",
+      "date": "2026-12-21T20:07:11+08:00"
     },
     {
-      "title": "《日月光投控》12/18 誰在倒貨？【台灣摩根士丹利】賣超 4,790 張居冠 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vdWQtbEtQM3FYM3lYX1NjcWpOVmpXRWxycTNZanBvbXBKMzFtVUM3ZUxKXzhFNEhKTDJ2b0xlbF9JNGFVcFhyM3ZwYV9PbmVfZGtNSHQ3WTk?oc=5",
-      "date": "2026-12-19T15:15:19+08:00"
+      "title": "日月光投控：矽品精密工業6/16~12/21向志聖取得營業用機器設備，計約17.6億元 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmExUkZ4WmZCTTNBa0o4RUFGVndtTjg3S1oyb1p3QzdIS0pEeUpWTVp1WXIwVFBoNlZITkl1ZWhwcWtXYVdHWHFrV3BYZE9zdl9scUYwYy1Xc2tieV9TNnpJVDlNY2U0NnU0RGFuNEQ2STdfSnRqTmxZQWNPVFh3ZHlQaloyemFudXZEcXE5UDlaQQ?oc=5",
+      "date": "2026-12-21T19:31:35+08:00"
     },
     {
-      "title": "AI晶片資金重新洗牌！創意、日月光投控撐場 10檔ASIC與封測股一次看 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zMTBLYTNWSWJQc3l5dEJHaDlaYzd2eF9TSjdkR2h0VElyS2V5S3drWDVBUzlGYzNDS3p2ZXF1NDhCX2xCMEhXTlhsamY?oc=5",
-      "date": "2026-12-18T17:09:33+08:00"
+      "title": "《半導體》日月光投控子公司砸17.58億 向志聖購買機器設備 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0pvS0tWbDNPVjUzM1locDVVNE1GRjduWkVqZVVldkJLNjg3QnhqNHREZVlQNHRjNjdIVXNHdnFTbGtQNTQ1M0F4WEN0cThKajRTcXo5c0tnYTZNSE9nZ2RXdk5hb202SzIxZnE0eDlYeHBYRG5kdVE4UEZBLWRkVVlvWFBhZWlJ?oc=5",
+      "date": "2026-12-21T17:22:00+08:00"
     },
     {
-      "title": "日月光投控ADR週四收33.84美元，飆漲8.74%，折合台幣每股約560.39元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOUl1dlVNaVEwN2k0RGRDOGc3UnJnXzgyVUg1YU5WLTFIT0RTZ2tUaWVlRVFXNnVWdTVKMnpsbDEzUjJGZXpmUlBXQ3Z0Wkh1WEd1Z1hzUkV3RFpGVFN0cHB3bjAyQ1AxMVB6VXR4VXcyNXpzT1dmWlhDa291RndVb2s2R2t5LV9C?oc=5",
-      "date": "2026-12-18T08:15:00+08:00"
+      "title": "3711 日月光投控- 殺尾盤- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzc2lMakY3TlFFazlORGxwZGFlVlZhdTlFR2tNR3NDVE50V3htYndXLTZmelNUeHpTNHhHWUFvU0F1RlllTDc2bXE4Sy1zNnp4UmkwcHpoV2Y?oc=5",
+      "date": "2026-12-21T13:46:54+08:00"
     },
     {
-      "title": "【即時新聞】美股科技類股齊揚帶動，日月光投控(ASX)強彈逾8%，先進封裝需求推升營收！-川爺講美股 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajItcWNDWkZEdEcxaVJaSFh6VVN5dktqTDBWZkNWNFJiNUlsSl9yUWw2YXl6bHpzX2NQY1k2WUdwZUt5QVJTdWxJQXFJeWNpOEV3NkduQWFyZGNRNHNMSEo5Q2tGMTljY0ZtUWN4X2tOVFB2MllnMmc2TWVBRk5hZHZUUQ?oc=5",
-      "date": "2026-12-18T01:56:34+08:00"
+      "title": "日月光投控南北擴產，明年先進封測營收拚倍增 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGF1Z24yNzFmXzIwZk9mT2wxREpYTjJNejh4alJGcWhyUnhLcEhYYjNkX3podi10bFNpY0x2VU5fUUdiTkNfRnI0T0tlMHNQMFRRcUt3RUQtSHBtVmtPb3lvTEozWjMwOVpuRlE0Uno1Rm1Zek1YeHJJTTZHMjduamdiN2xYSDNaUE9ZajlnV2tqQQ?oc=5",
+      "date": "2026-12-21T11:52:19+08:00"
     }
   ],
-  "updatedAt": "2026-12-21T01:25:01.312225+08:00"
+  "updatedAt": "2026-12-21T22:57:59.870551+08:00"
 }

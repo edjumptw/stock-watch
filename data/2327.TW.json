@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-18",
-  "dateTaipei": "2026-12-18T00:00:00+08:00",
-  "close": 346.5,
-  "change": -4.5,
-  "changePct": -1.2821,
-  "volume": 38484397,
+  "date": "2026-12-21",
+  "dateTaipei": "2026-12-21T00:00:00+08:00",
+  "close": 355.0,
+  "change": 8.5,
+  "changePct": 2.4531,
+  "volume": 20532441,
   "bias": "中性",
-  "performance20": 17.06,
-  "volumeRatio": 0.99,
+  "performance20": 14.52,
+  "volumeRatio": 0.55,
   "recommendation": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 353.35,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 309.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 351.1,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 399.5,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 451.1583,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9858
+    "volumeRatio": 0.5467
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +17.06%。",
-    "本日成交量為前 20 日均量的 0.99 倍，量能接近平常。",
-    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +14.52%。",
+    "本日成交量為前 20 日均量的 0.55 倍，量能較平淡。",
+    "RSI(14) 為 46.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1172,43 @@
       "ma5": 337.6,
       "ma20": 351.1,
       "ma60": 454.7583
+    },
+    {
+      "date": "2026-12-21",
+      "close": 355.0,
+      "volume": 20532441,
+      "rsi": 46.23,
+      "ma5": 343.8,
+      "ma20": 353.35,
+      "ma60": 451.1583
     }
   ],
   "news": [
     {
-      "title": "6683 雍智科技- 比國巨還慘之股（雍智） - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XRUxDS0ZySzlnVlFRZHlla2tkOGVzY2NJQWNzM1BDREtDM0hfTHFSMGJFOXFPdWM5UmhoQkJzcWlXU0ZpYXE4SHRadFpMU294dXdfR21pdEs?oc=5",
-      "date": "2026-12-20T17:30:02+08:00"
+      "title": "2327 國巨* - 不到一天3 集點名國巨*：3 集看多，獲利估連兩年成長67% - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUZ0U2VjZWMmtUWTBGQl92TmNBWHZPcEhKeW5UZHZGT0FFMDVGRzg1eVF1bFliR25VajA5N3BpdGpNcTZmbWxaMExYenFmQ0FvUm5GNG1uNm4?oc=5",
+      "date": "2026-12-21T20:03:27+08:00"
     },
     {
-      "title": "2327 國巨* - 新聞一天到晚說反彈彈到跌停嗎- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NZXV3VEhhUmFRejA3N2JOWjdLZEFsbnBuRUw1TnNINWtmQXdsSlJjX1hfOG1IeGwyOFNObXVxNG1xQnVlNFdVcHF5ZkcwVEZyY3ZhTFFIMjE?oc=5",
-      "date": "2026-12-20T16:47:26+08:00"
+      "title": "台股三日急彈4500點，操盤手搶反彈賺3000萬元、全年獲利2.4億元，仍栽在國巨 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OT1FsRTA3eUg0eTA5TFE2Sm9zY1dWUDVOWTFYQzlYcnZjSUxwM3NERVotdU9ZYWZxczBWTDlOdU5aMmpqLXNoQ2tFcmxKbHB2anhTcGRvNzlScEVLcHZ6QkRFSU9fVmNNZmdXODJSNGNSRC05dG5LeUdR?oc=5",
+      "date": "2026-12-21T19:05:00+08:00"
     },
     {
-      "title": "《一週外資買超50-5》國巨*(9399)、遠東銀(9204) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMnpXSmxnYUxPSzYtN2IwdHQ1bTk2ZGxmRGZ3Rmd1VEIxSU9uMnRvQ2RZTC1qX3Y0VFE4cG5uSVVxUlpNamhzSUFLTG5iYUJCX1ZMZDN0NVhNQXpKMk40SXl4b3Q1ZFBIZVFvSlZ5QUxaMWpSaVpZTURpUDVwUWh1SWNTRkhNUEhm?oc=5",
-      "date": "2026-12-20T08:59:00+08:00"
+      "title": "搶反彈就賺3000萬！邱沁宜：股市神人今年狂賺2.4億「 竟也栽在這1檔」 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96ZEh6VzFpNzVZbFFmTnZidS1JZ01ELXJPWGhCRExYaEhSSDlmTHFLUTR1a0FqRHVLRWRWdTVVSDUwN0hfT0drdUFmbw?oc=5",
+      "date": "2026-12-21T16:28:11+08:00"
     },
     {
-      "title": "2327 國巨* - 不知道哲哲看到股市投名狀有何感想? 我是快校暈了- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1Ni1MY0d4QUFvZUlNYUF5by1lNzRzRVpiN0VNNHFRUTltRlF3aG4zczgzcDE5Ym9nM3ZWTmVWdEM0ODB3VU9YaFo5bW45Ul9DR2lYOGVzdDk?oc=5",
-      "date": "2026-12-19T17:57:29+08:00"
+      "title": "年賺2.4億元卻被國巨、美時套牢！冠軍操盤手曝保命方法- 財經 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tMDdEemUyZzVTM3Bma2NVVGg2RHQ1czNKaGVwMjFxY3NZT1dsd1ZHb2ZMejlYQkczZl9aUlRNUEtFYjJWb1pJYzVLNUdJZi1Vd0dab284MHdjb1ZHVnhrX1hHOFo2ZU4wMjJiVVFR?oc=5",
+      "date": "2026-12-21T15:19:21+08:00"
     },
     {
-      "title": "2327 國巨* - https://youtube.com/shorts/mYc... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Z2NvU2VpZlQweTM1ZG04eVVyc3lUWWRqX1lIdUl3NmpUSWpLaXJHUHRrdU85b0w3VlNDY3NaUTF0MlJ0dE04bDJodWVYQlNGX1NVMTlkcXE?oc=5",
-      "date": "2026-12-19T13:44:15+08:00"
+      "title": "1303 南亞 - 🥰籌碼火熱股；台玻啟碁合勤控南亞新漢神達所羅門國巨華經資- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xWk9pTWdIOUtWYWdka0FZd29jNEk3TVZpMlAzSGdMbVdYVERYajllX21qNFZSQ1A3b2RocFpGa3c5WElxZ3JzenoyX3hpNmdhLUlNbGh3NEg?oc=5",
+      "date": "2026-12-21T14:20:42+08:00"
     }
   ],
-  "updatedAt": "2026-12-21T01:24:58.004673+08:00"
+  "updatedAt": "2026-12-21T22:57:56.429506+08:00"
 }
