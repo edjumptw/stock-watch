@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-21",
-  "dateTaipei": "2026-12-21T00:00:00+08:00",
-  "close": 355.0,
-  "change": 8.5,
-  "changePct": 2.4531,
-  "volume": 20218941,
-  "bias": "中性",
-  "performance20": 14.52,
-  "volumeRatio": 0.54,
+  "date": "2026-12-22",
+  "dateTaipei": "2026-12-22T00:00:00+08:00",
+  "close": 339.5,
+  "change": -15.5,
+  "changePct": -4.3662,
+  "volume": 21147438,
+  "bias": "偏弱",
+  "performance20": -0.44,
+  "volumeRatio": 0.61,
   "recommendation": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 353.35,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 309.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 399.5,
-        "source": "近 20 日最高收盤價"
+        "price": 353.275,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 451.1583,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 399.5,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5384
+    "volumeRatio": 0.6051
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +14.52%。",
-    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
-    "RSI(14) 為 46.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -0.44%。",
+    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
+    "RSI(14) 為 42.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1177,43 @@
       "ma5": 343.8,
       "ma20": 353.35,
       "ma60": 451.1583
+    },
+    {
+      "date": "2026-12-22",
+      "close": 339.5,
+      "volume": 21147438,
+      "rsi": 42.83,
+      "ma5": 345.7,
+      "ma20": 353.275,
+      "ma60": 447.2667
     }
   ],
   "news": [
     {
+      "title": "2327 國巨* - 殺戮國巨，一起掛。 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14anVZd0dHZ3NYeDZUaFc4NVhacjhmbzVXdDA3M2tuUlFtUnpTRVRhTlpfOFQxSEtaYnRnT003aDBjREIyMjJXdk53YVlucmVpX3ZIWHJvS3I?oc=5",
+      "date": "2026-12-22T13:23:25+08:00"
+    },
+    {
+      "title": "被動元件廠國巨重訊：部分雲端資料庫疑遭非法侵入，稱未發現個資外洩 - 鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tQnVkUE9LT0l5NDFLUGV0cWdyYXZnWktXbkJ6ZVBKTnROc2lwQk1JT0hRTUZxUUllM1hzeXFZbFVvVVdmWlZ6dWVQTmR1QXBQcC1JODN2WGJfaF9sU2F1YTNMclAxUk1p?oc=5",
+      "date": "2026-12-22T13:12:26+08:00"
+    },
+    {
+      "title": "國巨部分雲端資料庫疑遭入侵 未發現個資外洩估營運無重大影響 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxQblBtem1LTFpIWHM0V1BUbk0ydlNEMDdMdUlvMlJEMk5YejJWUW93QVU0cmIyZk1HaWxON1JuZFduRTZkZlJSY1hMcmRFVWJLRzBVZ0VNaXp0TDF4WWdKZ3hFNU1tSWhkNndHQ1NqMVhZNGJTY0RDYjNXRFJqZHdrZjc2bk5qem5sVW12NGNqOUdKejRtcFJCQ1l2Zjh0VG44cWQ4OGNNeC1KZ0VrTjItT1NvOHBtU2FiQU1xaW5mMEZCLWt1amxtSUgzT3ozXzFBMGpOWEp5X0toYXpWa3BUZ0RIZTg1bTdlbG0tTWlSeDRtWjNONVgyMW1neE9PSHF0cDl3VXY5QXEwZWh4SW1lcHg5ZGs1X0ZOQm80Yk5JQm0zdlN4TjlfdWs4Y0VqVVI4OEpXcXJsQ3BRTUhQVENxemFIWmg0T3FJNEhiOXhXLTRndDFRUnRHSWtnX1lFc1BJUUQtbU1oaWtfWng1cDdJQlZrNGdRVVk0WHBwbDRZTVd0X21QRDhlekxkd3N5b1QwVzBqY1JsZ3BsYlM2dW5iSFlLLVlxOWFNQ19xdA?oc=5",
+      "date": "2026-12-22T12:23:19+08:00"
+    },
+    {
+      "title": "國巨雲端資料庫驚傳遭駭！官方急發重訊：未發現個資外洩 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQNG82eUtZNlYyalpHbHlQRi1wVFNZVENUNXY3dGdKcC1sdUhYZnFwVFF1ZkZDWld2QktvdHh6UFJHeGs1VW5OV25fZWlSWnZwNUdlQkZqaFNKM0xLaFU3RG1DNEJyWGFsRi1VVTVoaEp2UVd2NGxTeVhrZVVSWmtHV0lUVTFza2VOczJnWExnZW5sWktxVmJ2UHhZX2d5aW5pZ1RxdVAwNUVFSXJhVkZQQlZtbzJxdnVkVmxoLXdtQ3pPOGJRRC02ZXMyN2dzVGFscXhhcnA0cUNuUTlHSGlkT1Y2Rjg4c0tjRmh2SjJtV05xMkdOSUxRdmpmQ25QN2g2S2xfNEZ4a2FfZHlJeXBJZ1lGeGlzd2ZMVlAyVUhLUkpVeHQyQ29EZjBQSlJPOXJvTEZoX2FOQ3B6cEs0UE5ENFp3TzhyZ2d5YVcwUVhfTWdQdjNyOVRhc0dydjVySExpUTMwUHBUTURWcmhOemozbkNOYmZ5RjdZSUVuXzdB?oc=5",
+      "date": "2026-12-22T12:15:26+08:00"
+    },
+    {
       "title": "國巨傳資安事件 部分雲端資料庫疑遭非法入侵 - 鏡新聞",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GT0lyTTFKWUhUNWZxZk9TNUFyalIwZ0s1X25UZDdXTm5DbGRadVdHanQxSkhVaEN5VktRSjNZSjJ1RmlEWnRQSzZ2UlJTRWhxYXpQYndXNVU?oc=5",
       "date": "2026-12-22T11:41:00+08:00"
-    },
-    {
-      "title": "國巨部分雲端資料庫疑遭入侵 未發現個資外洩估營運無重大影響 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3RTZJZGNqVFJaUFlpZGstc2dHLU91ZGd0R3Vqc0ZoVFoydUdMaXZfYWdHRnJfdnJqcmpYelNiNHBaVjRJdFB3ay1yNklLLTg?oc=5",
-      "date": "2026-12-22T11:28:29+08:00"
-    },
-    {
-      "title": "焦點股》國巨：爆網路資安攻擊 股價盤下震盪 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tMi1JRnU5SEV5OERtRERIdW04SUVIUFBXSGM3OXVlM2MwdG01R3VfZ0V3MWpDN2EwOXF2TkY2eGxMS2NUeVRVeUtYRHI?oc=5",
-      "date": "2026-12-22T11:20:02+08:00"
-    },
-    {
-      "title": "台灣國巨雲端資料庫疑遭入侵 未見個資外洩 - TechRitual",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oVTlHZ3hxeGNPRlJucWRnb2tISWpWMWpnT3hjSGpVM3JwLXI4bzlxdm1JN3p2SXVObEU3ZmV3TU00RG9tZlZRQlFUR2VqTzI0TXZrbGVINVpRUnFBMnNab2x3OXJ1X1JyOXF6WmVjNmotOHF3?oc=5",
-      "date": "2026-12-22T11:06:15+08:00"
-    },
-    {
-      "title": "被動元件大廠爆資安事件！今急發重訊：未發現個資外洩 | 財經 | CTWANT - CTWANT",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CN1I1V1BBbVZ4Sm04Z2hSSHF1XzNyblhDZzB1YWJNTE9DWDY1eHM2cWFGV1kwaWR6d19KOTdRNm8tSmhGcEVhN3p2X3ozczDSAVRBVV95cUxQV3hoMUN1Z0hJQXFQMk83TE1sWjcxTjlvd3NsVkVzTWMybnRjS045R2hSZzNSS1FTdnpDWFd4d3A0V3pwenBHQnVvckRNZW1idHVIamM?oc=5",
-      "date": "2026-12-22T10:57:37+08:00"
     }
   ],
-  "updatedAt": "2026-12-22T11:59:19.466758+08:00"
+  "updatedAt": "2026-12-22T14:59:59.014428+08:00"
 }

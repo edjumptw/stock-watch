@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-21",
-  "dateTaipei": "2026-12-21T00:00:00+08:00",
-  "close": 2195.0,
-  "change": 70.0,
-  "changePct": 3.2941,
-  "volume": 25810620,
+  "date": "2026-12-22",
+  "dateTaipei": "2026-12-22T00:00:00+08:00",
+  "close": 2145.0,
+  "change": -50.0,
+  "changePct": -2.2779,
+  "volume": 23032417,
   "bias": "中性",
-  "performance20": 8.13,
-  "volumeRatio": 0.7,
+  "performance20": -3.81,
+  "volumeRatio": 0.66,
   "recommendation": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 2157.0,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 2000.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 2298.9167,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 2152.75,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2315.0,
-        "source": "近 20 日最高收盤價"
+        "price": 2293.0,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7033
+    "volumeRatio": 0.6632
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +8.13%。",
-    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
-    "RSI(14) 為 52.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -3.81%。",
+    "本日成交量為前 20 日均量的 0.66 倍，量能較平淡。",
+    "RSI(14) 為 48.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1177,43 @@
       "ma5": 2086.0,
       "ma20": 2157.0,
       "ma60": 2298.9167
+    },
+    {
+      "date": "2026-12-22",
+      "close": 2145.0,
+      "volume": 23032417,
+      "rsi": 48.52,
+      "ma5": 2115.0,
+      "ma20": 2152.75,
+      "ma60": 2293.0
     }
   ],
   "news": [
     {
-      "title": "美晶片管制升級 股匯齊跌、台積電承壓 - Rti 中央廣播電臺",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LU045VndSVEdveUVUWFlUeGlMVUI5THhNVC1MaFZPOHllZHNVQ2xibnk5dHh5aV9yQUNLQlhFcnNUSndmUFR5RE1xUzNiMjd2S3FLSHRtajQ?oc=5",
-      "date": "2026-12-22T11:40:45+08:00"
+      "title": "台股下挫853點！台積電跌50元 網通「4檔」逆勢收漲停 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPbGYzSnRUYmd4ZVd6TEdUN1hjSHl2SGp3UU9oWTBBU2FERFN4SlVhanQ5dHVtSEF2ZVpIdkRzQ2JMVThPdTZiVkZkNzhoQlV0YjRtWHZPOXh5d29pbGh0dWlBQkRHNHRMTWt3bnZQT0k4UnV5Q3pjby1iTnE2UjlDN3UtMTI4Rnc0cnpQODZiRjZyVkU2TlkxVF9nN3ZQRUMtY09NTnlhR0lrbm5FQ3BITm84QnpWSlZ4QjRnZUttZF9xb2MtQlZVdEJUYWdOUUhnU21FNGVLdjU1Y0c1bU1pZmFiaTViYlZUTkdqWG04dlhFTU9qbjFlckZpT0xNZXBsR3JiZHVrX2w2azhiRTN1WmYyZUx2b3pqYlFRR1ZhZE1xalgxSkduRmRLb0VTRnJXc1hGOHZ2NlgyR1RweTJIcQ?oc=5",
+      "date": "2026-12-22T14:49:34+08:00"
     },
     {
-      "title": "00891受惠CoWoS需求攀升！摩根大通維持台積電3300元聯發科日月光入列| 存股族愛ETF | 股市 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03MHRVOXVYNGNRRDQ1SDdNWmp5djMyTmFIWE1ha1p2UUhuVFlGRnlRN1pUNER1c2FtbjYxaEpvYzBkVG01RmQ1MUVfTXZDQU1peVUw?oc=5",
-      "date": "2026-12-22T11:19:22+08:00"
+      "title": "台股收盤／台積電跌50元! 台股重挫853點 機器人這10強還有戲 - MSN",
+      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOLTBhb2twYi1jYTJGODRfVnIwUVROakpuLUNpYWVqdFRuVktSWDAwXy1RemlmRTRsTFdQcGZCdi1mMjVsZ1JBMG5WYkNsQWkzMmxoald5ckNtWUVQNUdYTXFpWnhEdVZWcjlNQ2h6V2VFajRpendncjJDbUtOMDE1V3dBSXRWVFRYcUdlYWxMRWVCMGpIYlBaSnhqWGVncWJydGpmNWNpaEhTYmNkcjNKclI3azRkYmNqa1RBanYyOGFLLVBkZVZma0FhdEVUTHJHZE1FSlNBU3QyaUJoY1pZeUQxZ1U0SXRTdVJPZUVJaEZlVWlINmcwWTlIdFMwY2VUWjNWcnJyMHRnOFRSbERVdVEtc2RYWjlTR3Q5RjlBbVlFcTFXaDFkOExaVEI1Tm0tN0dPdXlmWEh1X3g1NDhyaDF3Z2hwSzJFWGhBRWx4YS04MFk2Ym8xTmtZajJLdjhRS0hJNUVQVG5CTmRKMi1iNzN0Sy1RVHY3NUpJdlZ2S1Ftc2Q0c2pEdW5TMmQzRERiUGdKTEwyS0VRQmxzNUhmMlFVTHphZXcy?oc=5",
+      "date": "2026-12-22T14:34:16+08:00"
     },
     {
-      "title": "盤中速報／台積電一度跌40元 中磊、瑞昱逆勢再攻漲停 - 優分析 UAnalyze",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KSndKREN2WWt0VjBUWjBhRkx1aXg2VzI4dmtSeERsNjM3ZTY0Szdob21iVmUxUW9fZ0RBN3RGYzRBYi1fRVlFaWFaeDdXNk5jWGFQN01R?oc=5",
-      "date": "2026-12-22T11:11:18+08:00"
+      "title": "翻到26年前「專家最看好股票」台積電才第4 這檔昨已下市 - LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNYVhLNHFwVEtxS0xEbFRjWWNqZjhyRU04VGFiT1UwNl9YSWs0S2piX3duQVNjanoydUNzX1hSdmd1VGFqN2FrQng4WjNCaU5lc1RtbjBkS2xKUWwwRlN1ODlocE9nTGJiWHVmSWtqSUlYVTdXWWcxQklYQXVsMEU1OUY0aEVQdUVTUXhVbXVoeG9oYWxzUXFjN19HLTZuLWhEak4zY2tjM1RVLWIyUmZudVVsN24zdFE2dm9DSkRoSElfaVVlMTJGOUFFdFV1OUhSMDNaSThuY29qNTliRjVUQjJ3c0gzZGYzZ3pxMTJuckN1bi1IMDUxZjhXRDd1MEYyUXJoeFJDcGRnOFhBV0NBazE2U1ZESlBsWGJSNXZhZ2dtUExuQmZoUHlkSE1sR3JmNG53aUwwRUo0LVNrVkNzb2J1cVZWN1hiMFZsa3V4cnJEcDFHeTNN?oc=5",
+      "date": "2026-12-22T14:30:00+08:00"
     },
     {
-      "title": "台股盤中／殺逾500點後拉升！力守39K 台積電跌25元 - TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81N20tdm45M0cza0VhZkctVnJQdU1hNkhVREFjaFNJdy1LSk9VTzRTVG9PdVJ2d3B1a1h4WXRHbk9mQzhwM3ctS1BvekxvOEU?oc=5",
-      "date": "2026-12-22T11:06:00+08:00"
+      "title": "今日台股》台積電遇壓走低！台股終場跌853點 資安、低軌衛星族群表現強勁 - 卡優新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyX0V5VjlnWHd6TXh0UjV2Ul9kREJEM0g3c0s1RVVPOFptWVdfU2ctU1JmVHpUNkM3ZVUtU3BoY2JjdWxsaUpqME5TVkp1bGZiMkNRWnFhc3ZBV0pH?oc=5",
+      "date": "2026-12-22T14:25:10+08:00"
     },
     {
-      "title": "台積電3,300元有戲？小摩看AI商機擴散 00891一次布局三大龍頭 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNRDhyRUxBR1Y4T0ROVEFmOU5abEVIVFpPVTE2bS03R2w5Q2lVMGxUSmVxNnpEMGw1dS1fSUgyUUNsMHJRWmEzcUdFUHplNHNkbHV6TWhQX3XSAVhBVV95cUxQVFlqbHVMc3o4TjBlMndkNXFNdHYtaF9VcjBET1kwTHhsNWtIWVVSRXB5eU5OOHhGLTc1Vzg1b2ZTTUtseXRiS180WXVmNTh2M3hROS1mQ2NS?oc=5",
-      "date": "2026-12-22T11:00:46+08:00"
+      "title": "台股3萬9千點1日限定！終場下跌853點 台積電跌50元、台達電重挫4.5% - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOOWJPQW56TkJpOUdBNEZkNTZfVDByNnVNM2NKN2lfTHcycjJ3bmkzSHVKaDVnS1dYZGVIZWhRZU1XdGtHX0E3RkNlM0c3MmhZSVlCMENpMl9PenFCc0RhM3YwZC1jcmVXbUF0bDlmVkdJRjJQSnFWSEhEeWRpMlVkOXUzLURuM3NGU2I2MHZNR01CVmd4b3JrUE5zamFlSFAwLV9Ia1hUNTVZdGIwVlJYMjMwa3NmMk5MeXp3aTIwR3ZON3NYejJJLS1WVzVROHNmTng5b1NVejVhZDJFSGttVFA3aGRGaVhhNXJscUxsV3BMcnpQcHUwZUstX0VrZFF2c3FYLXJHX1ZEYlZQeXV1bVF1dk5HWGI2V2lXNTQ1VXNGc2w3WkgwNjdxZ1hIYmh3bzlFQUJpajliWjV3LUoxUXY1UlpfS2hpMmlYRHFGRW5jYVdnQTVnMTNYWm9DX2tEQWdiWEtWVUlVVTJxSGxERGRmRjZtbm84V1p3LWt4SkRSdw?oc=5",
+      "date": "2026-12-22T14:08:13+08:00"
     }
   ],
-  "updatedAt": "2026-12-22T11:59:21.313641+08:00"
+  "updatedAt": "2026-12-22T15:00:06.122554+08:00"
 }
