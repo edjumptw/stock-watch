@@ -13,6 +13,17 @@ from recommendation import recommend
 
 ROOT = Path(__file__).resolve().parents[1]
 TZ = ZoneInfo('Asia/Taipei')
+# Seconds to wait after the 1st and 2nd failed attempts. Worst case for 7 symbols
+# is about 9 minutes of waiting, within the workflow's 15-minute timeout.
+RETRY_DELAYS = (20, 60)
+STALE_KEYS = ('stale', 'staleReason')
+
+def error_text(exc):
+    return ' '.join(f'{type(exc).__name__}: {exc}'.split())
+
+def load_previous(symbol):
+    path = ROOT/'data'/(symbol+'.json')
+    return json.loads(path.read_text()) if path.exists() else None
 
 def rsi(values, n=14):
     result = [None] * len(values)
@@ -33,6 +44,7 @@ def news(query):
     url = 'https://news.google.com/rss/search?' + urlencode({'q':query, 'hl':'zh-TW','gl':'TW','ceid':'TW:zh-Hant'})
     with urlopen(Request(url, headers={'User-Agent':'Mozilla/5.0'}), timeout=40) as response:
         root = ET.fromstring(response.read())
+    if root.find('./channel') is None: raise ValueError('Google News did not return RSS')
     rows = []
     for item in root.findall('./channel/item'):
         date = parsedate_to_datetime(item.findtext('pubDate')).astimezone(TZ)
@@ -51,6 +63,15 @@ def news(query):
         if len(unique) == 5:
             break
     return unique
+
+def news_or_previous(stock):
+    # Only a failed fetch reuses published news; a successful empty result stays empty.
+    try:
+        return news(stock['query'])
+    except Exception as exc:
+        print(f"{stock['symbol']} news fetch failed: {error_text(exc)}", flush=True)
+    articles = (load_previous(stock['symbol']) or {}).get('news')
+    return articles if isinstance(articles, list) else []
 
 def fetch_text(url):
     headers = {'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json,text/csv,*/*',
@@ -113,7 +134,7 @@ def complete_us_history(df, symbol, local):
         try:
             candles = fetch(symbol, start, end)
         except Exception as exc:
-            print(f'{symbol} {source} unavailable: {exc}', flush=True)
+            print(f'{symbol} {source} unavailable: {error_text(exc)}', flush=True)
             continue
         for day, candle in sorted(candles.items()):
             if not start <= day <= end or not valid_candle(candle):
@@ -166,7 +187,7 @@ def build(stock):
     alignment = '短中長均線由上而下排列' if a>b>c else '短中長均線由下而上排列' if a<b<c else '均線交錯，方向尚未一致'
     caution = 'RSI 高於 70，留意短線過熱與拉回。' if strength[-1]>70 else 'RSI 低於 30，留意弱勢延續，低檔不等於止跌。' if strength[-1]<30 else 'RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。'
     commentary = [f'技術面{bias}：{alignment}，近 20 個交易日漲跌 {perf:+.2f}%。',f'本日成交量為前 20 日均量的 {volratio:.2f} 倍，'+('交易較熱絡。' if volratio>1.2 else '量能較平淡。' if volratio<0.8 else '量能接近平常。'),f'RSI(14) 為 {strength[-1]:.1f}。'+caution]
-    articles = news(stock['query'])
+    articles = news_or_previous(stock)
     return {**stock, **({'source':last['source']} if stock['currency']=='USD' else {}),'date':last['date'],'dateTaipei':closing_time_taipei(last['date'], stock['currency']) if stock['currency']=='USD' else df.index[-1].astimezone(TZ).isoformat(),'close':close[-1],
             'change':round(change,4),'changePct':round(change/prev*100,4),'volume':last['volume'],
             'bias':bias,'performance20':round(perf,2),'volumeRatio':round(volratio,2),
@@ -179,26 +200,34 @@ def keep_previous_close(result, previous):
         return previous
     return result
 
+def comparable(result):
+    return {k:v for k,v in result.items() if k not in ('updatedAt', *STALE_KEYS)}
+
 
 def main():
     stocks=json.loads((ROOT/'stocks.json').read_text())
     results=[]
     for stock in stocks:
-        for attempt in range(3):
+        for attempt in range(len(RETRY_DELAYS)+1):
             try:
                 result=build(stock)
-                previous_path=ROOT/'data'/(stock['symbol']+'.json')
-                previous=json.loads(previous_path.read_text()) if previous_path.exists() else None
+                previous=load_previous(stock['symbol'])
                 result=keep_previous_close(result, previous)
-                if previous and {k:v for k,v in result.items() if k != 'updatedAt'} == {k:v for k,v in previous.items() if k != 'updatedAt'}:
+                if previous and comparable(result) == comparable(previous):
                     result['updatedAt'] = previous['updatedAt']
                 results.append(result)
                 print(stock['symbol'], result['date'], result['close'], f"news={len(result['news'])}", flush=True)
                 break
-            except Exception:
-                if attempt==2: raise
-                time.sleep(5*(attempt+1))
-    # Publish only after every symbol succeeds; never replace data with partial output.
+            except Exception as exc:
+                print(f"{stock['symbol']} update failed (attempt {attempt+1}/{len(RETRY_DELAYS)+1}): {error_text(exc)}", flush=True)
+                if attempt < len(RETRY_DELAYS):
+                    time.sleep(RETRY_DELAYS[attempt])
+                    continue
+                previous=load_previous(stock['symbol']) if stock['currency']=='TWD' else None
+                if not previous: raise
+                results.append({**previous, 'stale':True, 'staleReason':error_text(exc)[:200]})
+                print(f"{stock['symbol']} using previous data from {previous['date']}", flush=True)
+    # Publish only after every symbol succeeds or falls back to its previous data; never replace data with partial output.
     target=ROOT/'data'; target.mkdir(exist_ok=True)
     for result in results:
         (target/(result['symbol']+'.json')).write_text(json.dumps(result,ensure_ascii=False,allow_nan=False,indent=2)+'\n')
