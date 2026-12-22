@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-22",
-  "dateTaipei": "2026-12-22T00:00:00+08:00",
-  "close": 1060.0,
-  "change": -50.0,
-  "changePct": -4.5045,
-  "volume": 9385257,
+  "date": "2026-12-21",
+  "dateTaipei": "2026-12-21T00:00:00+08:00",
+  "close": 1110.0,
+  "change": 60.0,
+  "changePct": 5.7143,
+  "volume": 12734225,
   "bias": "中性",
-  "performance20": -2.3,
-  "volumeRatio": 0.57,
+  "performance20": 12.12,
+  "volumeRatio": 0.74,
   "recommendation": {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 1074.75,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 919.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 1073.5,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 1235.0,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 1363.0833,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5724
+    "volumeRatio": 0.7366
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -2.30%。",
-    "本日成交量為前 20 日均量的 0.57 倍，量能較平淡。",
-    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +12.12%。",
+    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
+    "RSI(14) 為 50.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,27 +1181,23 @@
       "ma5": 1017.0,
       "ma20": 1074.75,
       "ma60": 1363.0833
-    },
-    {
-      "date": "2026-12-22",
-      "close": 1060.0,
-      "volume": 9385257,
-      "rsi": 46.4,
-      "ma5": 1045.2,
-      "ma20": 1073.5,
-      "ma60": 1349.0833
     }
   ],
   "news": [
+    {
+      "title": "台達電品牌價值飆增37%創新高！成長幅度居十大品牌之冠 - 壹蘋新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVd6OVBiUmpuMUhEWXd5TTlKOEJaMkwzS0F0Q3JCNUlESDdQOTZGMzB2RFFLUGtQSjhiWmFSSlVNLXIyVEFQeTFaTEQ4Ukl2WXFxQktEa0FwMlZ3WGdEUlJnYU4wMHR5SE9lOEgyVVZSM2NoSE9XcExkeVNmZHEzRW9n?oc=5",
+      "date": "2026-12-23T00:27:00+08:00"
+    },
     {
       "title": "台達電品牌價值首破10億美元 年增37%創新高 - BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZYmE4TUlkVkVRUE51TG4yY1RQMkt2UkVrUXAtYmxYQmNiRTZlaGJkZGpybWZZZDJncmg0S3E3U3JDTmMwbEVvdDZXY3lrMWJPNm9ubHd4VFpSRWJkazRCRU15ZW41MUlKbHl4UUtNZFRYRHRmX3RRYmRB?oc=5",
       "date": "2026-12-22T22:05:00+08:00"
     },
     {
-      "title": "品牌價值飆37％衝10.61億美元 台達電奪台灣前10大品牌成長王 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IWVI3akJfakJ0RXlHcTVjZlRfMWR4UkhOamVQdTh2TkVQTHFpaGFDWHJoTGstSkFJZ2VDbmZTNUIwX3BJSkdCeWg0UHhiVGZPZVRySjlsbDJmZHZ3N0Q5RzBMV3kxZk04eFlwY0tB?oc=5",
-      "date": "2026-12-22T21:47:42+08:00"
+      "title": "品牌價值飆37％衝10.61億美元 台達電奪台灣前10大品牌成長王 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQS2FGUXp0RGtZVC04UjB2TjFBcGd6ZXFMRmdKNk5QWXdHMXktS1pIdWVKZVo5U1FzS3ltdG1rZVpUdFRWbWpLVnM2RjRqTWRoZVpDYU9ObWVrZVZid1hkeV83d2dRTGFYVWRyUlZtNTlTMGhMWnEzUmx3RW9VSmk4NHJwblRwSnV6cU16T3NTdmpNTWk2LTVzWktXMElIVjJhNldnNlRZRW50YV9adHF6T19JWi0xTXc1NHZMNmJQYng4U1ZhTFczVjUzNHFGaE1DTDktSDJWWUpldi1zWW9RcS1TQVJheXVKYlVsd2g1U1AyRnFoakp3Tzh0OEhJZU5HRlNqSU9XMGlpSU4xUFpRNEtLWjNFVndiWFc2OEVCbS0ycVVmc0VYd1VURU1KcFFTdU5uMzMwNnpiUVdfWW9HODFXSTNSUzZWTW5vUGdpRFlZY3RtQXNLTmtYbWRrUmhYYTJaelJpOXRhQ21WeThEQ01n?oc=5",
+      "date": "2026-12-22T21:52:42+08:00"
     },
     {
       "title": "台達電入選台灣最佳國際品牌，品牌價值逾10億美元 - 台視全球資訊網",
@@ -1208,12 +1208,7 @@
       "title": "台達電品牌身價1年跳增37％ 首度跨過10億美元大關 - 鏡報",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03ZHFqVVZnYmxFeU42UHlsalZoaUpDR2htdWhJMjN5VC1yS3VHdUh6Q2I4YUhLVTY1SmlYdXpvUEx2TU5saEdnYk10MTRLYk5ULXg0?oc=5",
       "date": "2026-12-22T20:54:00+08:00"
-    },
-    {
-      "title": "2317 鴻海 - 對照聯發科、台達電與廣達分時節奏，學會 3 招避開盤中誘多- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tMjZsS1dZOThrdEFzempTQm9lTC0xYjFtdTUtOEtyVzUtbERMX05xaWxMam9nQlluNUxwbzZsM3I5ZUFXVDZZT0liSkVDZVJURWk3SE9ZbXg?oc=5",
-      "date": "2026-12-22T20:46:37+08:00"
     }
   ],
-  "updatedAt": "2026-12-22T23:56:54.100864+08:00"
+  "updatedAt": "2026-12-23T01:15:30.983875+08:00"
 }
