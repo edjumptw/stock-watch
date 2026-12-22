@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:53:33.327171+08:00",
+  "updatedAt": "2026-12-22T22:33:12.878021+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1194,18 +1194,18 @@
       "news": [
         {
           "title": "台灣國巨雲端資料庫疑遭入侵 未見個資外洩 - TechRitual",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hekxnTUgyWElrQzcwY3g1NWM1Y2xFX082WjZPZ3ZnZkZOMWVncFNtc0lkdXEwTXNFVURPcUhSQjJEamRvX3VDZzR6andrY2QyaDIyaWpTMkZmbjZINmd3X3hocEl6cFFNODlzNHFfbGJQejMxcTJsbg?oc=5",
-          "date": "2026-12-22T21:11:59+08:00"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhaVVwbWNHWTQ3WTZXelNnLWJ4ckhQTTk1SGRXaFlyMzZQdTdIamhmYWNUa3BSSEhiV3NoRlktWS1RRVdSbFN2NGd3bTFMaFoxV0M0elFubjJvWTUzX2JUODNvd01VLXVPb3VfYmpOQTBFUWtYYWViXw?oc=5",
+          "date": "2026-12-22T22:06:19+08:00"
+        },
+        {
+          "title": "被動元件大廠出事了！驚傳駭客入侵雲端資料庫 急發重訊曝現況 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NM1d4b0FPSlJHMkt0Zk1LZG54YjJtN1V1ZlNpdjFvb1VESFRpdG9LMmxoUW9WMDNfdGRyX3Uwem9xOXg4dW9maFk3MA?oc=5",
+          "date": "2026-12-22T20:01:14+08:00"
         },
         {
           "title": "被動元件大廠出事了！急發重訊曝現況 - 鏡週刊Mirror Media",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wWXVVVXB5ZUhEMFRzTFJkSTRtMVhicXVzNFNFbEpjbmpvQVpLWi1mZUt2anlJY3FNdU5xbS1nSjRhWDJaNkhOaW0zWi10MVcxQ3VLREJSMWNzckJ0?oc=5",
           "date": "2026-12-22T19:56:00+08:00"
-        },
-        {
-          "title": "2327 國巨* - 那一年追高的股票,你買了哪幾檔? 先探雜誌整理,避開高本益比- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXS3dJOUN1Q00wMUFrNHpRM3FQLWNyeXVYVDQ5RXVTeFExMDZlWEd3d3NWU0hWM3hWQ3p2Tlg5cmxVUjY5VDBJS3FLVGF4Yk04R0tyN19VZXg?oc=5",
-          "date": "2026-12-22T17:08:31+08:00"
         },
         {
           "title": "《自營商賣超27-15》國巨*(99)、金 寶(95)、燿 華(92) - 富聯網",
@@ -1218,7 +1218,7 @@
           "date": "2026-12-22T16:25:27+08:00"
         }
       ],
-      "updatedAt": "2026-12-22T21:52:26.496135+08:00"
+      "updatedAt": "2026-12-22T22:32:07.132936+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -7833,9 +7833,9 @@
           "date": "2026-12-22T17:52:00+08:00"
         },
         {
-          "title": "空間量測、AI 門衛到急診交接──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松決賽展現多場域應用潛力 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15NERuU1Bnc0twamZMNWJRcmxidFRKcERiaDBOS3luc0RsQkJ4bVNSUkE3TWhPYzZWOWJLcmM5bG02TDJYalVkMVo2OU5pdTdlSzBZQ2U0V2c1dXZzZkJLNWk1cWpzTzFNT216bHEzU2wwd2tu?oc=5",
-          "date": "2026-12-22T17:47:27+08:00"
+          "title": "資料不出廠、免 MES 也能導入──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松直指產業第一線實務營運痛點 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54SGtfSFlCaFZVem9LR0k4dk9ySmRnZmhma2Nldm1hWEtTLXlLcWYtQWxkc1NlLUpNdWFBbmoyRHl3dHFyZUJFRFdjamVsZGd3aGNSYkFB?oc=5",
+          "date": "2026-12-22T17:37:45+08:00"
         },
         {
           "title": "空間量測、AI 門衛到急診交接──NVIDIA 技術協辦2026 Agentic AI 邊緣黑客松決賽展現多場域應用潛力 - TechOrange 科技報橘",
@@ -7843,7 +7843,7 @@
           "date": "2026-12-22T17:28:20+08:00"
         }
       ],
-      "updatedAt": "2026-12-22T21:52:30.978265+08:00"
+      "updatedAt": "2026-12-22T22:32:10.606329+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9579,12 +9579,12 @@
           "date": "2026-12-22T16:56:03+08:00"
         },
         {
-          "title": "「一輛電動車，兩種命運」：泰國電動車市占破三成，台灣卻還在徘徊？ - TNL The News Lens 關鍵評論網",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iLVJqdHVwcnBmX08tRWpMWTRhSEVrNzJFQzExMGRYS254TS1Qd25uZThOVE52c1FmekQtTnczYkFxaUtUSHdLQ1Y0ckVVSVdVZU54Mw?oc=5",
-          "date": "2026-12-22T14:07:00+08:00"
+          "title": "【堅有片】半山Tesla飛墮羅便臣道後起火 司機被困反轉車身內當場不治 - 堅料網",
+          "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxNRVNmSnR6YVJiZWdfUU9hc0NnOUZRZnlnNnhFYVppMXJaNmM0dTBGV1ZTZndtSWJlcW1aemg1WXpYNkFnYnBkVS1yTFU1X0xqZTF5WV9OVmFhTDdqRmRtTk12VEJmbEI3ZW9uNFVVbnlFYy1NcUJ5eXNvdkcxWGhBRWZBQ3VpZTZyLXc4ei1wdG1IUGZQQVhfQmVDeUtLeEExc0szQ2lFSTI0RDU0QkZrT2F0anVPVnltMktaX2JsclpDY1MxMndpT3BwM0FhbVZjY2VUdnl0M0NBQWkzZmkyYXVHYXdHdE5fYVhJYjdiQ3hwTzZVS0d4S2F4bVZaSXlJYzRSOERsTFV2UmVxeG1iMm9nelFoM0hsRml3enRPY1JWWWFHYTZwQ1BTb3l0Tk50c2ktZE00a2tsMnZQV2FlRUg1NHNqem41WHBYZDQtWmhTdmQ3MmpoeDZUcldSUFJGVlFnd21sZmxJYi1YYVhxeVl2S2xnc21RWS1OOGhVRHMzM2Znejg4cXFOYndVUTB1cms0UnVTVlg0MEhySmw2R1NLT0M5cmEyX1NqMUNYdEVET3JCUG5QS2tiVmY3WTRDT0dDSFdGcy1Ic0h4YUhvcXJUZ1JuZ2FCbk5mNkdIVzVGYXpjRzZhYlcxd2xpcjV1RVgwdkRBNUJ0VFcxLVM4RTNLSWlHZjlPTWpJVmdjMWlCdzRfU1J0a1JuYw?oc=5",
+          "date": "2026-12-22T10:38:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-22T21:53:02.296796+08:00"
+      "updatedAt": "2026-12-22T22:32:41.736002+08:00"
     }
   ]
 }
