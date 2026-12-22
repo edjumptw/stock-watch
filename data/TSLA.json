@@ -4,17 +4,17 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-18",
-  "dateTaipei": "2026-12-19T05:00:00+08:00",
-  "close": 393.3299865722656,
-  "change": 17.3,
-  "changePct": 4.6007,
-  "volume": 57212900,
+  "date": "2026-12-21",
+  "dateTaipei": "2026-12-22T05:00:00+08:00",
+  "close": 391.5400085449219,
+  "change": -1.79,
+  "changePct": -0.4551,
+  "volume": 27044200,
   "bias": "中性",
-  "performance20": 5.05,
-  "volumeRatio": 1.59,
+  "performance20": 13.22,
+  "volumeRatio": 0.72,
   "recommendation": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "action": "續抱",
     "summary": "已有持股可續抱，盯住月線與下方支撐。",
     "reasons": [
@@ -23,11 +23,11 @@
     ],
     "support": [
       {
-        "price": 381.742,
+        "price": 384.028,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 379.2407,
+        "price": 379.5645,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.5862
+    "volumeRatio": 0.7191
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +5.05%。",
-    "本日成交量為前 20 日均量的 1.59 倍，交易較熱絡。",
-    "RSI(14) 為 55.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +13.22%。",
+    "本日成交量為前 20 日均量的 0.72 倍，量能較平淡。",
+    "RSI(14) 為 54.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1690,39 +1690,52 @@
       "low": 374.59,
       "date": "2026-12-18",
       "close": 393.33,
-      "volume": 57212900,
+      "volume": 57362400,
       "rsi": 55.33,
       "ma5": 372.334,
       "ma20": 381.742,
       "ma60": 379.2407
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 401.61,
+      "high": 406.2,
+      "low": 391.31,
+      "date": "2026-12-21",
+      "close": 391.54,
+      "volume": 27044200,
+      "rsi": 54.61,
+      "ma5": 378.128,
+      "ma20": 384.028,
+      "ma60": 379.5645
     }
   ],
   "news": [
     {
-      "title": "Tesla買下福遍縣千英畝地 百億太陽能廠仍待定 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DbFB2eGs4V1dscm0xdGFjSXgyUlRCU3lQa3lVaVhXNHZmTE5HVWFMMkJPM0hvMFhkTUt2VlAtNzY2blNYZmM2N1lvWGJzdGoxUDZIMWd5X2lsQVJHZ0piYXJ30gFnQVVfeXFMTm8wUXBzSUJhNVA3RV8za191Zlk0THFyOHF3cDNGcDJldFFpLW9mZ3ZlYlIzYUtlNlhkejJVbU1DQ29BZG1KeG5LMnJYSG00cHc2amJ5dG94RWQzNW10Z05zSnpyQlYxcw?oc=5",
-      "date": "2026-12-22T03:56:00+08:00"
+      "title": "【堅有片】半山Tesla飛墮羅便臣道後起火 司機被困反轉車身內當場不治 - 堅料網",
+      "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxNRVNmSnR6YVJiZWdfUU9hc0NnOUZRZnlnNnhFYVppMXJaNmM0dTBGV1ZTZndtSWJlcW1aemg1WXpYNkFnYnBkVS1yTFU1X0xqZTF5WV9OVmFhTDdqRmRtTk12VEJmbEI3ZW9uNFVVbnlFYy1NcUJ5eXNvdkcxWGhBRWZBQ3VpZTZyLXc4ei1wdG1IUGZQQVhfQmVDeUtLeEExc0szQ2lFSTI0RDU0QkZrT2F0anVPVnltMktaX2JsclpDY1MxMndpT3BwM0FhbVZjY2VUdnl0M0NBQWkzZmkyYXVHYXdHdE5fYVhJYjdiQ3hwTzZVS0d4S2F4bVZaSXlJYzRSOERsTFV2UmVxeG1iMm9nelFoM0hsRml3enRPY1JWWWFHYTZwQ1BTb3l0Tk50c2ktZE00a2tsMnZQV2FlRUg1NHNqem41WHBYZDQtWmhTdmQ3MmpoeDZUcldSUFJGVlFnd21sZmxJYi1YYVhxeVl2S2xnc21RWS1OOGhVRHMzM2Znejg4cXFOYndVUTB1cms0UnVTVlg0MEhySmw2R1NLT0M5cmEyX1NqMUNYdEVET3JCUG5QS2tiVmY3WTRDT0dDSFdGcy1Ic0h4YUhvcXJUZ1JuZ2FCbk5mNkdIVzVGYXpjRzZhYlcxd2xpcjV1RVgwdkRBNUJ0VFcxLVM4RTNLSWlHZjlPTWpJVmdjMWlCdzRfU1J0a1JuYw?oc=5",
+      "date": "2026-12-22T10:38:00+08:00"
     },
     {
-      "title": "拿掉「全自動」終於過關！Tesla TAD 獲歐盟 L2++ 核准，台灣苦等 2027 解禁 - SUPERMOTO8",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1YVp2SUhfZC1kTHJBZ2stTk50elF5UV9TVGkyLUNQMDVILUhSX2lJbndrUG9OUGFtd2kyTXJRRDI3elc2UmhCV1AzWkNVNWFvb0hr?oc=5",
-      "date": "2026-12-22T00:18:50+08:00"
+      "title": "新竹聖誕市集消費百元抽iPhone、機車！購物節登錄破62億 Tesla大獎明年1月揭曉 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GSnVmaWZjNG9CYkloRDdHN09oTW5kZEh5LTR3Y3lsRm5NSEZpREZqcDlEN1hYV0U4QWF4RzYwMlBNeldQZVdjWTM1X0NDTzZRWHc?oc=5",
+      "date": "2026-12-22T09:55:49+08:00"
     },
     {
-      "title": "車主快看！Tesla FSD最快明年來台 充電也交給AI、一年最多省8400元 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuUXhVVVVPU002TVNYcjF1QVZYaHEzTG90NmU3ZzNMRXFnSVJDYlpVcTRsZVNsVHlVQlQ0bmxFNjhBV2FJRzJTZXU5bw?oc=5",
-      "date": "2026-12-21T17:53:13+08:00"
+      "title": "舊山頂道Tesla停車場飛墮行車線 反轉起火司機被困當場身亡 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxORVdDemZfaGNESzZrb2U5M0ZRU083SlR3TnAwTzFjbHh1Q0JBM2tPelhMSVRrRVloUENJM2dncnc4NEZqZ0tEMjZBdTBIcHYxWDkyekpYakdNT3NINWZMMXdDOWN3Mk5OSzRlV0xTZ2dsTzI1MHpwdkFPWkgtRG1qMEhoamVIQ2pwTzFpYkFCbEFFcThjNEhVNm9JZXRLd0c0ZnVHWnJnYjlrdXlFZHRJakd2T2hIajNoNVQ2TXZQR3ZtZmlMS2t0OG45SUZzVDJqUUxpRzZESUNTZEtwWDcyXzUxTUVfcm9IS0xyVm0xZkw4VlRpSTZtbjdYZHBqb3FhZEJMLVJZdEZ0LXBHT2dSN18wQ1ZfLXRNak1IWUlCQk9peUNZSjVKYklhaGtIQ2JYS0V1dWxOMllMVFFRYXFZTHdBakdfd0s0amc4V3RfblIzVk9SMHRNVnl6M2NQY0xXa29RclNYUmdSeUxKU0wxakE0ZGFWUXNHZDY4?oc=5",
+      "date": "2026-12-22T09:38:07+08:00"
     },
     {
-      "title": "Tesla加碼80億美元德州建200萬呎芯片研發廠 獲批4000萬補貼、預算8個月內飈升1.67倍|香港經濟日報 - 香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORUJLZUdwclJ6ZEhHTXU0V293Zk9BeDhNQVdScXBHa2NzRUFUX3FRRXZneVJEb1hjeGlVOGVjY3RmdDRYbUdOSG51N2lOYk9fTlFkbThMR1hOSEdqUnk4ZE9rYWEybjNoUXJpdDhzcE94LVUzRlc1UFBOV21DZnZnWFJ1cmhoX1VRUVhyb0xCSkp6d2ZHTXc?oc=5",
-      "date": "2026-12-21T17:07:53+08:00"
+      "title": "【有片】半山Tesla撞冧停車場圍牆 飛墮20米下羅便臣道翻轉起火 司機當場不治 - ezone.hk",
+      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPRVl6VnBXMmEzTmM5LXdldC1uRFNROVUwNGU5SURYWFoyUDdLUl9uNUpkdU5ISGxKMXVCeGtONDhncm14cjhrdUlpRXBOSkhPck9kbnpsdDBkeWN6RXlRMnFSQzVSQzVkemFFZWxHbjZkXy1ITW4tQnVZYXU5N3ZRaHowMC1YekxWUTJIV1F5MnVZelgxZERtMWhJaXBtVFNZMWtBdmJlcFpLMWtBZXlvZXRWdkpqdFNjT2s4SldyanlIek9ncUx0UFVJZ09vbDdMM2lmREdWMkZuekptV091UFg1VUpoU3ZwREJaMHJQMk8tcjhlUjBIY3Q5NWgzZUFBblJYVGZnZHc3VzlFQ0JuUHU0N1E0R3d4NGJpZDNTaHo4V09jOFV2UF9mQ20tYjctLS01bjBuUW9jc2xOZEJ3cmwwLTdNYlFzUkZoQ3lQTk5nTHV2S2ZHVXA1dEFPUHB5N0dGMWotOTg1emlNcVRuZDFSOTRJcTlia0J3bXpRUUJfcUZrdU1xdFYxWUxRNUE0bGpHeUIzRGNWQWV4dnZ4R3AzbXhfWGZiY09LZUdDZ1Ridw?oc=5",
+      "date": "2026-12-22T09:32:00+08:00"
     },
     {
-      "title": "抱5年特斯拉卻沒賺錢！他盤點隱憂問「還有救？」 內行人曝：不都是靠信仰 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fQzIxblJ5SmNialhuZnYxSFhJdGhXRFRQU3hhU1hEd0NMX1RRdlpQX09uVkZGcXdNT3hpT2laWFNtNTlUUjZseTQ3TQ?oc=5",
-      "date": "2026-12-21T15:04:00+08:00"
+      "title": "羅便臣道Tesla如隕石從天而降 小巴司機急煞避禍：似電影特技 - 香港01",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNUWxlckZyWlRyQTJwSmNzSFZHeXg3WnBKcUJEdklkRXd0VGVQRzM1NU9iRnVFSGwwbl8wVklzeTRlUW5JaHV3LWZYRlRIQmVPck1ITjFsdFFJSDA4T2s2dGU5cTV4T2gwTkh4VG9mZXZBQmQxZFZ0X2ZjamI2bGo1aW02UDZ3TzR3SXRJZTZRYk1KSFBtS2JjY1g3YXk1ZUJwMHJpU3Rpb2lPTXIybExGNzdVMlljQnBhY1EzbmJDbTRYMXNEb1JsNUljckV3Q0NZRld0b3JBLTlRYVhoVDRLWm9rNDUwVmJRYnpuQ0FXaHczV054c3cxYW5McE4tZXBRc3VkbDZaS0p5bXF6MWZVVHJCS0ZRMWU2eGhzbUNCbVR5Yy1wd1hIZUtDa1BpR0Z4eC1wVWVBdWdyY1BxTXJKczVmV1pZUnhjQUdrNnNqb2FDcXQxV2JtMVVfbS10dG55WFhsaGxFa0JsTTBXRGRVSnFIcWg4RVdkdzZKbnFQYkNSMHB5QkFr?oc=5",
+      "date": "2026-12-22T09:11:35+08:00"
     }
   ],
-  "updatedAt": "2026-12-22T05:11:08.109120+08:00"
+  "updatedAt": "2026-12-22T10:53:26.319246+08:00"
 }

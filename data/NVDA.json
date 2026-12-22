@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-18",
-  "dateTaipei": "2026-12-19T05:00:00+08:00",
-  "close": 141.22000122070312,
-  "change": 3.45,
-  "changePct": 2.5042,
-  "volume": 377201600,
+  "date": "2026-12-21",
+  "dateTaipei": "2026-12-22T05:00:00+08:00",
+  "close": 141.44000244140625,
+  "change": 0.22,
+  "changePct": 0.1558,
+  "volume": 235451500,
   "bias": "中性",
-  "performance20": -3.26,
-  "volumeRatio": 1.14,
+  "performance20": 12.67,
+  "volumeRatio": 0.71,
   "recommendation": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -23,7 +23,7 @@
     ],
     "support": [
       {
-        "price": 139.3915,
+        "price": 140.187,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -37,16 +37,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 183.789,
+        "price": 182.3952,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.141
+    "volumeRatio": 0.7061
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -3.26%。",
-    "本日成交量為前 20 日均量的 1.14 倍，量能接近平常。",
-    "RSI(14) 為 46.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +12.67%。",
+    "本日成交量為前 20 日均量的 0.71 倍，量能較平淡。",
+    "RSI(14) 為 46.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1694,39 +1694,52 @@
       "low": 134.57,
       "date": "2026-12-18",
       "close": 141.22,
-      "volume": 377201600,
+      "volume": 380771500,
       "rsi": 46.08,
       "ma5": 129.022,
       "ma20": 139.3915,
       "ma60": 183.789
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 145.02,
+      "high": 145.93,
+      "low": 140.19,
+      "date": "2026-12-21",
+      "close": 141.44,
+      "volume": 235451500,
+      "rsi": 46.23,
+      "ma5": 132.586,
+      "ma20": 140.187,
+      "ma60": 182.3952
     }
   ],
   "news": [
     {
-      "title": "黃仁勳年終信向輝達員工致歉 並敦促在AI保持領先 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GbXNCV2NfR3dPVklUaHJoZ1BrcVl3LURuU2lselEybVNxNWttTm9CZWdLSlhCMXpVLU4xN2FJSFlSakRveUwteGxOS0tacWk2c3ZibGxPamlzd9IBX0FVX3lxTE5GeUZsblZRTVF1b1hlRUR0aEFCSHdJS2NjdFNMeWk0RWhQeTRBRGFKN0hsZ1VXNXp4OFRBb2dvT1dXWHFVcU8xbzJMd0RRVUUxZ2Nsb1FHRk4tNGdLNzJz?oc=5",
-      "date": "2026-12-22T04:54:31+08:00"
+      "title": "Michael Burry持Nvidia期權一周即沽 再度沽空Palantir 斥5000億美元估值「可笑」 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOQkVIZzd6eWN3LS14Y1g4amlJOEFranBQTnduTXJQczdiZmh0ZzJZR0U2MVRZWm90ckhCOURoVXhnSHkzN1VyWnU1M0FyR1k2cXBZWDA0bGJzUHJ5WVZza0NDX1VYN1FFc1ZFZGFyMjBud3R6T3ROckRLbnMwSWhtdEc1N1gyeU00ZW9vMzBXX2V6U3hhaFlMWWdmSS1mR1N3Q2k0dURuckFBRUUzT29SZHh1MWJzbFVzRVBRYzlkbUdHSnNvQ0JPWE5rSGJXb2hFWHFFSjFIc2kwTktDUFlGZnE2bHpRcGNJcTBYYXNmTzlYTmduWXRpTTVIR2pfMkJ6MExxNUJkUElfUzFnUzNhc3pQRDl5RnpEZm91VmJYVy1nZGdjWDluODZHb0V6MlZEQUpuWjFHYnVCOVVRbmhlQzBsV1RiWnFIOGxnM0ZYRWU5VTdtQUpwLXNPeEpuTUJYZ3hNQzA3UGVFMUY0ei1jenotMTVxNE9HVHRlZENZZXMxZ1lDUjBGZ253?oc=5",
+      "date": "2026-12-22T10:44:38+08:00"
     },
     {
-      "title": "【04:54 即時新聞】IREN 跌 5%／Nvidia 新「房東模式」恐壓縮海外雲端利潤 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzdkaTRnZDMwMmJrcFNnLU1KR0xUTEFTWElBWnJVaU5iMjVZVGhQRXVLQXB4dXd5U0tCanRXeTBHdXc3cGdzbVV3SGlXT09BQUs2SHU0cmp4azF3ZWtoRWpqQkwtQ3p3MWdoQy1BcGZ0TDk0OGd6VmJ1YmczV3lQYzdYdU0tRVFydzVWbTlR?oc=5",
-      "date": "2026-12-22T04:54:13+08:00"
+      "title": "黃仁勳年終致信 NVIDIA 全體員工！坦言讓大家失望了，承諾重新贏回信任 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0ptT0FkUmlqUm1hSFl5Mnd4QXoycGV3dk5vTVo1YVduZ2VrTFVwRjFfNTlpam55ejUtZW9yUjZJMFZGeG1OWWZScnZ5bHFmVWhSSFNXTU9oeHF3UmNUWGF3WF91TmE1Q3VmSmRrM21sV0JDUmhnYlNkTHZyeVRUV2hqdkRmSE9XeDRfOWFtRG0yTEt5OEtXdA?oc=5",
+      "date": "2026-12-22T10:43:20+08:00"
     },
     {
-      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DMzFXMmcyb0VoYzF3UmhBRjBoV1Iza2xnMl9TMDFLMW43LVlvcElHX0pRZlh3NUdPb0NFUHh4MnoyaEdWcVk0dmQ3d2pUMU9qcUFFNE55LXM?oc=5",
-      "date": "2026-12-22T04:45:54+08:00"
+      "title": "黃仁勳就Nvidia連串風波向員工道歉 公司將加強技術保護 (10:06) - 20261222 - 即時財經新聞 - 明報財經網",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQRUdUUVRDNlZuNlVVRHg1aWZvRnRxZGZmY3VvOVhaR3hKV1RiSXZVOTBBWk9QektWdEVoR3JkMlJ3UkVReE1aNG5DNkJjcHltR0hpNFlnMDV3cVhnaGhSbkdTc09ldUcyZkZhVlZYVG1pQXZweHNhS0szaVBUMVUzMmVTeEFwUFM5SUV2azNHWjFFa2VhRGl2eHJpRVd6MDdFSE1VTU1FUmNCc3NQc3hScHRsc2hSZmUwdmJ1REdjNGdBUkFxbEJhZWZNdjl6dUVWMzBtRjVRVnozR1dUVFFDYVZVZHYzSXBpOFRfVjlRNEpsWVZuUnlTZjFnLXpkVnRJVzlRdE4yWkZlNzk5SnBpZDAyd2Z2MGt0Ym9BN2VzR3Vmbmx4Z2ZxSDBoNzR5Y2JjdUE1aTA2RWNWRkRoeHJ2VG9lelNSZFZJbFhZalFZR0hkN3dwOVVTMXB5eWlkZUdzTWdtRTQ1eVhkem1MbjhWeUROMTVzbmtrVHg4X3MxUGsyUXM?oc=5",
+      "date": "2026-12-22T10:10:15+08:00"
     },
     {
-      "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3TG4yNUFKcG9LQTJIU25vYUpMNU1qSGphRVFfclY3cXg3OS1HbTZhWHJMbndBVk9XUm9UVEJ1aTJUNzBJcnpyTDk5N3dxZGo2U29OX3hSMl8?oc=5",
-      "date": "2026-12-22T04:29:18+08:00"
+      "title": "要 AI Agent 全天候上工，算力又要共享？麗臺NVIDIA RTX PRO AI 工作站，讓地端算力跟著團隊擴充 - TechOrange 科技報橘",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX3dkblNYR2lVa0IzVjJBTnA2cGo2Z3hMTWdvVEQwd3FuTm45QzZZMnZOSnJCWVZfUldWN0g1YXF6c29TTllvb0diU1RFWGhtWGNmRndWSGExVXdVQXZSVXltZDhmcUFLQjc5RDk1Rktpd2dyZ0hrV25fQVl3d0ZXay11aVJiQkJXeDVJ?oc=5",
+      "date": "2026-12-22T10:06:13+08:00"
     },
     {
-      "title": "【漫圖秒懂】中國軍方續求NVIDIA晶片 美方示警台灣為轉運中心 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3RsTmlweUdkTDF0a2czRnZhYUVHTTIwbTlWRTF3U1BiVFNGelJoYXBpcGI2Qmg1bHQ0TEREaUxHTlE4SDRYWmtDRUFJMUNVMDBDdGlBcHBYWUhjd2o4ZFRIRGVfbmwwZHJoaUlDRWdDYlVpUVNIN2hvbV9kNGhFWkhUdy1HX3FKTTBJRGNvcjdFSVlFNEVTUg?oc=5",
-      "date": "2026-12-22T02:32:00+08:00"
+      "title": "NVIDIA 黃仁勳發信向員工道歉 承諾重新贏回信任 - GameApps.hk",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMVkyYzNMcVR3QkhveEpWLUNMR01DUUczdTk2c1VNdU0ySnVRWkE0SmRpQWpLeFo2bl9xUlhfSG1jWktIb19jNGxWdjRGZzA4RkFfb0hiZEExV1kyc2N0MnlIUWxnb1RBUFF3VzVLTVdMdmttYVdkR1FfUkI4MkVqLS14Z2JHOV9Cc0Vz?oc=5",
+      "date": "2026-12-22T10:01:39+08:00"
     }
   ],
-  "updatedAt": "2026-12-22T05:09:37.039435+08:00"
+  "updatedAt": "2026-12-22T10:52:54.907699+08:00"
 }

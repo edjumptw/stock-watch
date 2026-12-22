@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-18",
-  "dateTaipei": "2026-12-18T00:00:00+08:00",
-  "close": 346.5,
-  "change": -4.5,
-  "changePct": -1.2821,
-  "volume": 38484397,
+  "date": "2026-12-21",
+  "dateTaipei": "2026-12-21T00:00:00+08:00",
+  "close": 355.0,
+  "change": 8.5,
+  "changePct": 2.4531,
+  "volume": 20218941,
   "bias": "中性",
-  "performance20": 17.06,
-  "volumeRatio": 0.99,
+  "performance20": 14.52,
+  "volumeRatio": 0.54,
   "recommendation": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 353.35,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 309.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 351.1,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 399.5,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 451.1583,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9858
+    "volumeRatio": 0.5384
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +17.06%。",
-    "本日成交量為前 20 日均量的 0.99 倍，量能接近平常。",
-    "RSI(14) 為 44.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +14.52%。",
+    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
+    "RSI(14) 為 46.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1172,43 @@
       "ma5": 337.6,
       "ma20": 351.1,
       "ma60": 454.7583
+    },
+    {
+      "date": "2026-12-21",
+      "close": 355.0,
+      "volume": 20218941,
+      "rsi": 46.23,
+      "ma5": 343.8,
+      "ma20": 353.35,
+      "ma60": 451.1583
     }
   ],
   "news": [
     {
-      "title": "股市神人竟也栽在國巨！邱沁宜揭「這句話」害慘散戶 點名2027兩大黑馬 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyUHpPMnZsbUtQazJ3VHhhcjVMYkFrV0N4Z05oSDlwLWg0RUFSRTl2VmFqNm1ic1NDczNaZXRoTFd5eFAwbWZxWW1BMA?oc=5",
-      "date": "2026-12-22T03:05:10+08:00"
+      "title": "國巨驚傳資安事件！部分雲端資料庫疑遭非法入侵 - 壹蘋新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc3NFMldkUlZ1Mlh3ZktYNjFUYTZyTjRSNW1MWW9LV25nRlF6LVo5TFNMVms2VjJ0Z1IyZ2ttVC1Qd0Z2ZnkxajZ6Yy1vRUpsV1RPRE9IVW11WTVETzVEdHNkTjlURUZpRS1zUWpKOTBKMGVNRXVvRTZNNEs0X2U4RkJ3?oc=5",
+      "date": "2026-12-22T10:42:00+08:00"
     },
     {
-      "title": "股神也栽在國巨！邱沁宜揭這句話害慘散戶 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Db3E2bUliM1dOWDllZjhiUU5BZVFlNnVlV0JBVnBWbFVjZnZHOFBtZW9yemMwLTdqSFU0bm1UNGxuMGNkX191QlFSYmsybWlwaThTcEJ5SGFJd3Zp?oc=5",
-      "date": "2026-12-22T03:00:00+08:00"
+      "title": "國巨爆資安事件！雲端資料庫疑遭非法入侵 公司：未發現個資外洩 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOeVpnZTUwYVFCbWpTeWdEVkRieW10Y3ZPWFNjQnZ5bHdBQzVKQjJ0QW91RS05RF9tOVNGTVJvZG1KazRYY1Uyb3FpQW10eWRyX3hjNE45bHU5VS16bnVwV1RmQnRUZFo3NGFOQzIyUmdfaDRTcUlNNkVsbWNTSGVNNTdNdFNqVXYzZlFUVVhzUTY2TVA3VEZZS3Z1cWJxVXhUY3p5V29jNE1ULWV2WmZzTUZzenhKX2RhZ0hRYVo2NkVLZnhfZU9hcllnay1oUjl5VXpaV0JEaHNtLTVlTlNWVnNIUVdRdkx3dW9VY1VyNzNpRWNfUF9SLWxSZ2JjSzdteGs3ODlzWi1zMXMwTDZPNm1kanVVOXVwNnltN0h1ZTRkbkE5UVB1VVFMcTZUUTNMOVZiVkZOaWNOUEhiR3ZIYVFrZGZlcy1zOGJWWHl0V0hSZkg5bzJPNnRkeHNBcWxlY2Q0LWFDdkZSZGJ5OXpDNkZfUkd1Mnowcm5wZzdkUGQybVh1aE94VkRZc2dwOUx3RHFDbUw3N3pydnc?oc=5",
+      "date": "2026-12-22T10:11:10+08:00"
     },
     {
-      "title": "2327 國巨* - 今晚電子盤小幅拉回，感覺明天又是買點了！ 「突破 668 元... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zeEI1NVN2ZnRRTW9fTUNibmloMGpVdGVmNWxUUVI3S29IZXI1TXh0NkdkdW92ZXlpTE5BUHdwQk5OaTZmZWgtT3JQdzRfMzBMbzdmdGlCdW0?oc=5",
-      "date": "2026-12-22T01:14:30+08:00"
+      "title": "國巨急發重訊！雲端系統疑遭駭客入侵 未發現個資外洩 - 中天新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kcDNZZUp3b3ZCaTJKb2J3cVdTdFVuVmI3ZC1Iekw0akRfcDVFakVpWUc4bHJIVG5uZ1pvekUwR3BkZDRmazhERHRMTmUyekZnYjk0?oc=5",
+      "date": "2026-12-22T09:56:30+08:00"
     },
     {
-      "title": "2330 台積電 - 皇翔停損國巨、聯發科血虧三億元- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wbDBBZUVNN21oWGpJeHAwUW8tUk9ad0VxVkFSeWFrWHFCcGF6UVI5UFBaRHB6Z1F1T1VNMlgwMFBoVUphWERaWlE5cWhWN2lPUkNjTjdWVDU?oc=5",
-      "date": "2026-12-21T21:55:09+08:00"
+      "title": "國巨爆資安攻擊！ 雲端資料庫疑遭入侵 官方全說了 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOM044dF9RaDJ6ZV9RS1REUjFwMmxDTUZqN1pZNFYyNHkzajg2cDJzMEJtR242VUpIQy1kSVg0Ukt2RVpBenllUlA4bW1ScUkzYmhFMHBnTEIxcFR4VWRXaGZTTzNDRGdybEI2cWJCbG1lRzlUTExvdzlBWVVsb3ZXQW9wOHlOZy1uU3dGdzZhUm5OaEo4bGNpeTFiY05TMnNjS3U2RlhiUXlGSF9HNGtfLTRyMGIxd3JGS0lvMVk3YmU5X2pZV1F6cElKZXlJeG1zVmNvWWNLblY1SVJ0N3NuVGcwYlVKNmxOMU1ZMFdoRTEzV2w1bVBOank2emRqZU9lNkQ1OTBnSGdwLXZHb051dC0yZlNlbUNTandZTWVoWGdlbzM0UjVlZ2xhMldlNW8yWEhLVTJyZUU1TTg2aG4zZ0lHMldVeWt6azZwaDVFeXNlbkdVMEoydjZn?oc=5",
+      "date": "2026-12-22T09:53:21+08:00"
     },
     {
-      "title": "2327 國巨* - 不到一天3 集點名國巨*：3 集看多，獲利估連兩年成長67% - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUZ0U2VjZWMmtUWTBGQl92TmNBWHZPcEhKeW5UZHZGT0FFMDVGRzg1eVF1bFliR25VajA5N3BpdGpNcTZmbWxaMExYenFmQ0FvUm5GNG1uNm4?oc=5",
-      "date": "2026-12-21T20:03:27+08:00"
+      "title": "冬至不平安！國巨公告部分雲端資料庫系統疑遭非法侵入、已啟動資安防禦機制 - 知新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5taklHTmVIUGx5YWEyOUNWekJmSE53VDdzUUZPaWlPcVZsRkFaZ2RKdm5YV0RiWWt1MHpqQTEyZnJaaUJvNkM3b3p3bF85UTVEYTk0MC05WU5BWEJPbHRGLXYyS3JiNDV6emJxMTF5WQ?oc=5",
+      "date": "2026-12-22T09:36:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-22T05:09:33.964910+08:00"
+  "updatedAt": "2026-12-22T10:52:51.283408+08:00"
 }

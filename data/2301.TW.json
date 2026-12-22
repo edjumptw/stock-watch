@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-18",
-  "dateTaipei": "2026-12-18T00:00:00+08:00",
-  "close": 211.0,
-  "change": -2.5,
-  "changePct": -1.171,
-  "volume": 21277063,
+  "date": "2026-12-21",
+  "dateTaipei": "2026-12-21T00:00:00+08:00",
+  "close": 215.5,
+  "change": 4.5,
+  "changePct": 2.1327,
+  "volume": 15028425,
   "bias": "中性",
-  "performance20": 20.23,
-  "volumeRatio": 1.34,
+  "performance20": 16.17,
+  "volumeRatio": 0.94,
   "recommendation": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,11 +22,11 @@
     ],
     "support": [
       {
-        "price": 204.3,
+        "price": 205.8,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 185.5,
+        "price": 186.0,
         "source": "近 20 日最低收盤價"
       }
     ],
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 236.7,
+        "price": 235.55,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 1.341
+    "volumeRatio": 0.9363
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +20.23%。",
-    "本日成交量為前 20 日均量的 1.34 倍，交易較熱絡。",
-    "RSI(14) 為 50.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +16.17%。",
+    "本日成交量為前 20 日均量的 0.94 倍，量能接近平常。",
+    "RSI(14) 為 52.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,34 +1172,43 @@
       "ma5": 199.8,
       "ma20": 204.3,
       "ma60": 236.7
+    },
+    {
+      "date": "2026-12-21",
+      "close": 215.5,
+      "volume": 15028425,
+      "rsi": 51.99,
+      "ma5": 204.1,
+      "ma20": 205.8,
+      "ma60": 235.55
     }
   ],
   "news": [
+    {
+      "title": "《外資賣超17-2》東台(6972)、光寶科(6877)、南亞科(5521) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTWd2blJhdmU4bngzWk9uMlJyTXgxNUtJUEdWU2IwQlpxUzJKR3pSVktCM1hTMjdnUHBaa1lyaEZQQkROcVg3Ym9FQ2xlTW8wVFhwTmxZb0ZaTHpTVFhOdTl4cWo3REZDV3lEY0UtUW1PRzVqQUpMcXM4S2RhTkEwOWJNYTV5OXNH?oc=5",
+      "date": "2026-12-22T07:34:00+08:00"
+    },
+    {
+      "title": "《投信買超8-2》國泰金(9016)、南亞科(7812)、光寶科(7277) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQS1QU3B4MnlPT3VVSzZaM0VLamRodGpKYjFBV055ZHB6V0lZY2pJMjhzMjZWSmxINGROa1JaWGNLSFNnaEUtb0RtWWZVR2pjeUpaNkFZMUhOc1NMaGJydF85a20tbWVhM2Q3aUZwZnlZMWVIR01weEM1elF6aVZ3Ml9OMnB6Wlpo?oc=5",
+      "date": "2026-12-22T07:34:00+08:00"
+    },
+    {
+      "title": "權證市場焦點－光寶科 拚獲利續創佳績 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ncnZZMFd0Y1dJVjRzTkQwdjl3ZFNZeU5WYWVwYW9Xd3BwY0dLdk5oQ2tUbjNMdDJFOEVNaEJ5Q2lHNzRaY0lTWWNqWUJqWkxkcHkycFpZeUI0WW9KOGhMaDBfOTBkWlI4U244?oc=5",
+      "date": "2026-12-22T04:10:00+08:00"
+    },
     {
       "title": "光寶科拚獲利續創佳績- 日報 - 工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tX3FOR2pUcS03b0IyWDA2MVdsRld2ZEJfdTNiTXAyNlJnaldPY0lFeE5xQ0ZzVFB5aVNBM3VvMGVjblFwRG1iS2VhNTRNc1NvZXBVQ1RmZlR1RkhqcTJN?oc=5",
       "date": "2026-12-22T03:00:00+08:00"
     },
     {
-      "title": "雄工6新生獲宋恭源獎學金各30萬 北上光寶總部領獎 - 中華新聞雲／中華日報",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15VFlOZ2VkMGJvYm0zcHM4SjRpWG5JUmJoWWpXZEtyanpfS29pZGMzejBfNXZjSTR6aDhaOHdGZFhfbVV4c1ZJX2x4cmQzb2pmQmc?oc=5",
-      "date": "2026-12-21T17:28:26+08:00"
-    },
-    {
       "title": "AI缺電成新戰場！台達電、光寶科、高力、宏致齊亮燈 - 聚財網",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82NWc3QmtnZE1yOVlpRXd0blY1c25iV3dFcEkwVGNIZFlNalZIazNPQzk3UEVoYUlHYk1iU0RDQ3BXbFZuN1cxclRhR28?oc=5",
       "date": "2026-12-20T21:57:19+08:00"
-    },
-    {
-      "title": "台達電（2308）做什麼？營收創歷史新高，股價卻上演千元保衛戰？從電源龍頭到 AI 資料中心布局一次看｜股市話題 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxPVjZES0tKTFVQaGc0eTM4cGJ1eE40OUp1RXNwOS1uQ2JwTnZpUzc5SFZsb1V5RzZZQ21RZnBCME5QcHcyM0xSR2RXV0pjTGJMaDFKNTNsRlRWZlNZcEZwWktjcEVHUUQxR2pyV0lBZDAxRlFGN3l3aDFTV3A4VVEzMkQzUnNXcElpb3l2cUdsZTdDRmxVQUJvUUFkdndDdjFMWEtnX05uWDltUGVUQ0Q2bzZXTmRrWi02QXlDd1VpdG95dVV0WWh3dTdhOUJsUEJsUnl4NG9RUmhzQjlGUDduNEZlNFBjTXhZSXhiOEIxV3lMNlQ4SWVoQ2ctekxBZ0RUOUt0SjRjR0MtWXhXc010U1NHYUJvQkJfZ1VLU3c4UDJKR2daMUZreFE5czI1dUxVVFlzY2haUjZZTjhhc1hmS0czWXgtdVFGSlBVREprS2FfLUpTRE9RM0x6UnU3ZEMydnVwcEZSbGNOZG4xdVZrWnhCZjI3UHpibXZXdWZxQWU0aC1DMEtkU2pBMUtGbEpadHh6cGpzaVFyeGZITmFfbXBJX3FxTjhfd0tMZUx1ZHE5RDRxSWZSSHpuRFR4YmhsYmtYbHdxanRCVEppTC1vWUM1NGx6ZjVKdXJobFdzaHNyV25qYWJ5Q2IwcVhsOGtVUkJCT21JOE1kUmNmX3dScXRNUjUwanBuOGpzVnNqdERQMDRzNWV2NHJ5cFo0aDN2dElWNGp4MDc5RW45QVlBSnpkYVlWbGRRQnpkTFFXcXQ5LTUzMHRhclo2Q29mYUtWbUJrSlctQ1pxcnROVHV6Q3hVSGRrUkItRVhtNEFBWHFuM2lpeUxyZktzNXkxSmdKVmVYbnYyTU8?oc=5",
-      "date": "2026-12-18T16:06:30+08:00"
-    },
-    {
-      "title": "【即時新聞】光寶科(2301)目標價遭下修，這「2 檔電源概念股」盤中賣壓湧現！ - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNjBYWkFDZWRGN1M1TkdfWlZVR2piQ3p6T3M5OTNReEJWODJSc1pDQWhhTldwa2pfRzA0QnpRNUstd3BsV3FyRFhXNWxJdDJWVmxYZm9nNjRaLTVsLTdtbVNPSGtDNkE?oc=5",
-      "date": "2026-12-18T11:39:04+08:00"
     }
   ],
-  "updatedAt": "2026-12-22T03:28:43.231377+08:00"
+  "updatedAt": "2026-12-22T10:52:53.484893+08:00"
 }
