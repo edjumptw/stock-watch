@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:53:51.279416+08:00",
+  "updatedAt": "2026-12-24T03:07:26.288046+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3604,6 +3604,16 @@
       ],
       "news": [
         {
+          "title": "【即時新聞】台股暴跌近1400點！台積電失守十日線，這「3檔概念股」同步遭調節！ - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdEJQYjdCcTM2clhrUDNvbWdHbzIzakdHZzB5NkZfNVRSLWNCdmJPZS1NSXJIYk81ODY4WUs0Y3hNaVo1bHFha1pDZ05GVWZJU2ppZlQ5SXBsM1FwSk96ckJZbXFNZHlpcTZKMDhkNXRnS3c4RWszYWoyMnpVYnIwMVN6LUlKYUZqMzdQLUdBT2c?oc=5",
+          "date": "2026-12-24T02:31:47+08:00"
+        },
+        {
+          "title": "專訪國家實驗研究院院長蔡宏營（上） 台積電捐贈美意不打折 TSRI 2.0計畫三原則續推動 - DIGITIMES",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRQmc3dmVOSkRkX1o3S2xBVUZaX2Zkdk5vY2V2SUc4ZDRJOU5UXzV3N1ZuWktVUEltaVVSbHR4cndyRlkzbEpnbUZwcnlGcS1XR2U0RTV0UDR1dnE0bkdwLUtqQUhVSnA3TXln?oc=5",
+          "date": "2026-12-24T02:03:00+08:00"
+        },
+        {
           "title": "快訊／市場期待耶誕老人行情！費半、台積電ADR走低 台指期漲397點 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOZ3BmZmQ0M01SZ2ZETVhnNWxBZm5KS1QzOHhXNkxLbmp4OTI1VmFuUVE0UldGRWFsdDJkOTZOTU5KZENneXBmdWJidVZhWUpWaXJPX180SVlkc3l3WWp3cFN0NWJpM2R5My1kcF91VU5qNDdiRUp5dUpJQ3hKNkFWOV9VamtQOWduclh5OVhYRUplTVRCVjR5WUJ3VHIyTG9LYnhnaHFGM2lvMjd4MFRVdDFMV1JUc010dFlyRWo0elFkbmwyRjlwWXFtUXlRYnFEblB5aTFraEVqYS01VGhOVUQzZGhOUC1nVTRaOXJ6Q1EyQmExMUtsenAxbWZnV2w5ZmNTMUtrNjQ5YlVXNDdjUkNjVmNlT1RBWXRaSVVFUEJmOV8yWEExaVFfRlR4amRNU0pKUTllWG03TUR3NGtfeHZoTk9Pckx1Zy1UaldiR1dmYl90WHYtYzRaa2NvWVBiT1h5bU9zUUxBX3ZaaUJfaDgxaDB5bGlfMTIwWVZpcUU?oc=5",
           "date": "2026-12-24T00:51:00+08:00"
@@ -3617,19 +3627,9 @@
           "title": "兩天跌9.01%！00406A砸逾5億買這檔6000張 轉身大砍台積電、臻鼎 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNMy10d1l6LWpQelRsUkJ0TG5iNUdIQW9xUVN1VFlMa3FjM2Q0N19tZGd4OXNNUGtVSG5xSEFXVVhVekZua0t4eFNjQVV6RXEzM0R5WldCcTFDR2NLbTlJLVJQMkZKS1hNUVJrN2d5aldwNDk5a181Wkdyblc2ODhPZTNpd19XV0QzbGhTakgxOERrdnphemFpdVduQVZUNVFzbnZMeDJHU3lRcW55VlFFcWhXSTZuS1Qxck9URWg4OWFiMVNBeGRhNUtnWUN3Qmtua05RM2c5WWhmRnFtWXI2VUstUkZrWVJrNi1LWjB2OWlWX2hWM1NlcTNLYlZyMTkxaE93WERDejFNNFdjUDFqZ2I3YTZWWmVnQ1QxLXdUNUN1STVwUnBuS3pWRXZsWC1YMXRxNXdnaHJ5bk5vRjBaQTdGaUQ3bERIRmh3SjVPWQ?oc=5",
           "date": "2026-12-24T00:20:00+08:00"
-        },
-        {
-          "title": "美股早盤／美11月核心PCE創3年以來新高！費半跌近1%、Anthropic反漲近5% 台積電ADR跌逾1%、夜盤漲175點 - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQa01peEZ6bVNxLVU4UEluY2JXdDlSbUNqVDltTW9YeGc0QUo5WEF3dW5vOUtHYVI0TFdnSWRqMzFnQnFsU1k3NlRMNExNM2pVQXRrSjgzSWVtQk5tS2lLWVhHajRWNzRTVnVkS1dYSFoyb2dUMWl0UXpyZHpIclVELUJuZkNmSGQ2OTM0UkVkZHJYSFdzWUlqVDNiVmtHMVR0WXpKQUxRNTFheUUtbVhMVDVUQlF6NkhFV1VNQXRfbXlxSmxHcU5ncXdxem05VDhvMHU0MGY2Mm96R2dxM1E5UFJmZG80R0lUa0EzV2JmWkI4SE9FQ2g5SG9xa2hlM0pmbkpWRktYc25FQXlRMlNFV3RfZlhMUDl3dmlsbEVUUi12RDFVNWlURjBvbGM0S2w4VmhNSnJCbXQ0VXczeUVheFpXTEFRNll2aDM4aHg5MWdoemlQY21GVkpSVFFydHl2SHpDcmZLUnBJRmVrRU1WM1h1ZTh2c2RuT08tU0JfdnZobkllaXpyMzNjdm1HSkdiQ1RMZlNzR3d3bkpmX3Y0TlJQNFppdVFwTUR4QjRINTJ0OGdS?oc=5",
-          "date": "2026-12-23T22:50:00+08:00"
-        },
-        {
-          "title": "2330 台積電 - 台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ESnlLcGdOTl9paVZjZG1sTGV1cndZZEEzYXEwVnRUUUdvWEhNU1QyYkVhTXhWdFR0dk1KY3NNaUlyZ3A1OEp3WFZfTndHcFdsc1Q0VUtKYzA?oc=5",
-          "date": "2026-12-23T22:27:19+08:00"
         }
       ],
-      "updatedAt": "2026-12-24T01:52:46.193696+08:00"
+      "updatedAt": "2026-12-24T03:06:21.606044+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -4818,6 +4818,11 @@
       ],
       "news": [
         {
+          "title": "光寶科、金興精密今起買回庫藏股- 日報 - 工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvZXBFVWltX1V5ajFEZnBWaF9QbmNrSXlhMF91VnJQd2ZQSDVzNnk1eGs4ZnM3c2NNTlJZVTlSdTdDS1hWcXpvaUpRQWRILUkxMnpqRi1IOUlhalhvTlFr?oc=5",
+          "date": "2026-12-24T03:00:00+08:00"
+        },
+        {
           "title": "光寶擬買1萬張庫藏 股價面臨200元保衛戰 | 集中市場 | 證券 - 經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GMWpCY1JSSy10VzY2X01FMWlIRl9qa1dnNlVzaUpSaHZIakF5YXA3MENkWWZHS3lMRzZTUzhkSEVkWVJlX19YTjF4S2lVaXY3X0x3amRrTWdUUQ?oc=5",
           "date": "2026-12-23T23:59:26+08:00"
@@ -4833,17 +4838,12 @@
           "date": "2026-12-23T18:44:59+08:00"
         },
         {
-          "title": "這次能買好買滿？光寶1萬張庫藏股明起實施 - 鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWR2swbUN5eUtkVjdrSmhRNml5VzFZVkZzT0doSTFvb0x0LUt4M0hpRmpmeFpIRHV5QlhMU0lfZHFkYmI4bXYwcEg5OFBnX2pISThiZUFmeE5uQm9HMDFUR0FHeUk?oc=5",
+          "title": "這次能買好買滿？光寶1萬張庫藏股明起實施 - 鏡報",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05SENyNW95UHUxRE9GUXR5TmVjSDRaNTJkTTJxQmRHbUJIcTY4QlBCOHNQTFl0Qk9aalY0Y09TVnAxay1DeXR6UFQ5VWZPd1FDekVN?oc=5",
           "date": "2026-12-23T18:40:00+08:00"
-        },
-        {
-          "title": "股價回檔近4成！光寶科宣布「買回1萬張庫藏股」 全數轉讓員工 - TVBS新聞",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1taHhDUDdLT1g2eVFYcGF0UEx0dVV1ZFdrNWptaE5HbU9lcTVWN0oxUnJIN3FmVVdNWUUxUElFQ2xTMW5naXBKZUUtWExOWkE?oc=5",
-          "date": "2026-12-23T17:45:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-24T01:52:46.912465+08:00"
+      "updatedAt": "2026-12-24T03:06:22.469712+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -7760,6 +7760,21 @@
       ],
       "news": [
         {
+          "title": "鴻海推進「半人形機器人」 子弟兵廣宇衝刺、軟體夥伴NVIDIA大奧援 - DIGITIMES",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aRF9OX01oX3dvN1JQRDNrQ2s0empwblhxMHN1bmxxandaM20xMXh1MVR3QkZXaXVSUzFuMGxHOVQxU3hxWmFFNzBGbFYxaTNCLWFLRUpmcXI2bFA4dmtXcmZhNlJYSnVJTV9z?oc=5",
+          "date": "2026-12-24T02:54:09+08:00"
+        },
+        {
+          "title": "輝達設臨時營運主管團隊 黃仁勳談接班自嘲「最近感覺像被車撞了」 - udn",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFdURMVlZMOVhvN0RiOWVSaHMtWjA1Z1M0ZG9NLVQ0bE40WEE4bjlOQldJWk1RQUxtVzZodllvb3RIa3A0amZvNVdUWXdfclMyLVJN?oc=5",
+          "date": "2026-12-24T02:41:35+08:00"
+        },
+        {
+          "title": "Tigress Financial維持NVIDIA「強力買進」評等，目標價從425美元調降至360美元 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWEVWUmxxNGhmbVp3ZUwtRXNfdGI3QVBrQVBWNWR5REE3ZmR0RGNzeFQxYzlnbmJxSzBDZ1Z4T1luSk5PTUc5RUFMQVRpSWp6Y2FidkFLQnN1RjRnb2tYSHJzbmpHbFZMTk5XcA?oc=5",
+          "date": "2026-12-24T02:33:46+08:00"
+        },
+        {
           "title": "Nvidia App 程式錯誤：5.3MB 索引檔被重寫 3 萬次，七週內累計寫入近 7TB - BigGo 財經",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nZ3FaaW40ZHgydUtqcXJ3RmYzSGFOMDB6b2l1R1JaNDU0aVU3bWlZeXozTGZ3aUdiajJaQ0dUUWxSXzRDZFo0UzVsWnRXQXQ1UDFycm5mYzFKazN0QmwzTXBFMVBkMC1HX2FMbVRlenJnTnF2V2FsQkl3?oc=5",
           "date": "2026-12-24T01:25:00+08:00"
@@ -7768,24 +7783,9 @@
           "title": "NVIDIA為何退出SBTi？解析提前達標背後隱含的總排放量膨脹危機 - mashdigi.com",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TMHl2NWVUNlhhenNpeDlzTHAzY3ZUZmh2eUNUZ1NkdmF1d3JHVTh0ZHhCYmIyMUlhazF4SzF1OG1weU9fQjRwNmszMF80RnMtTnlXd28ybHJ3R2N2R0toSWRrd1ZxamFHYkdpLWplbw?oc=5",
           "date": "2026-12-24T00:00:25+08:00"
-        },
-        {
-          "title": "NVIDIA Exits SBTi Climate Organization, Citing 2030 Emissions Targets Met Four Years Early - mashdigi.com",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtaUNpY19ickNvTFlFVGstZjNuWk5qb3FNemVxXy01cXR0ZGFnZFYydk11R0h6ZVpRMFRuZjBmMUlleEFLdG1BUkpQaUlpQldQN0VGOEJCczItejFQRWVISmlJbV9hR1JjNXY2ZGV4bGo5czFrNFdFR0VB?oc=5",
-          "date": "2026-12-24T00:00:25+08:00"
-        },
-        {
-          "title": "藍天要推輝達迷你工作站 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rT01jRVR2MVo5alNQUjAzeURtTi00emR2alR4YWw1Q00tVVh2LWhVNm82Zm4xU21NMDZHZVFzVmVFR29iYTdKZEp0WXhUeHZsSVhSVmRIendiZ9IBX0FVX3lxTE9pdzQ2WUtiRmY1aTM2bS1zX01yM3cyeHlHYkFoZVFSa1VrajVkX2VYaE9adnNrVGs1aXpTbTY4WWVTZWVoVkpwaFVzTzN3YnlZU3BPRXRzaUc3TnF0Q1F3?oc=5",
-          "date": "2026-12-23T23:56:02+08:00"
-        },
-        {
-          "title": "SpaceX 明年擬買 2,500 億美元輝達晶片，約占輝達營收三分之一 - 鏈新聞 ABMedia",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tSEZ5TkpZeXA1NG0yenlpZXpwVnp1dHpqU3o1UzA0Q0xiNTJPSUM3OFV1WFpicjZrWjdJQ1NUNl9pTlVKcHJ3cUJYSmUxX3MwMF8yVHdiZi13NC1CS0tNZ29QWTdybTdJNjBsNmRyOWtydw?oc=5",
-          "date": "2026-12-23T23:25:27+08:00"
         }
       ],
-      "updatedAt": "2026-12-24T01:52:48.311804+08:00"
+      "updatedAt": "2026-12-24T03:06:23.680823+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9488,6 +9488,16 @@
       ],
       "news": [
         {
+          "title": "Tesla L2歐盟豁免過關 賓士、BMW為何不跟？ - DIGITIMES",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ueVdrd211d25ZWk9iQVB3NkQ4Q0l4U0VqNGJacm9PZnJwMHk4V2o3cHcxY19WRFNSVlRGVjU2M0tvTUk2Y1JBNzJTaTV3c1BBeGZzU00zT1hYdEhLTmNDa3NNVF9aV3N2WkhZ?oc=5",
+          "date": "2026-12-24T02:23:00+08:00"
+        },
+        {
+          "title": "特斯拉首輛Cybercab交付個人買家 自駕每月收費299美元 - 優分析 UAnalyze",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xV3kwZEZHODN0Y2Nld3NOTDNmWlMydF9aT1JYbDYyeVhIS2FsMlRQUHdNWnVXNTRYSW12aHhzN3RUOEtHYXE5NTJvd0dJdGZPVkJOdkJB?oc=5",
+          "date": "2026-12-24T02:13:00+08:00"
+        },
+        {
           "title": "觀看 Tesla Cybercab 自動交付給首位車主 - Business Insider Taiwan",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JRGJTeWQwWFdNM2NUMTJ0WUFDZUdfM213dTRBYUZRWWFxY3RkNVVFZFdIMlFQcXRiVWt0Ulo4QlV0eWdzRWFYYldGOEpicmdYTGtGZVlIRQ?oc=5",
           "date": "2026-12-24T01:07:28+08:00"
@@ -9501,19 +9511,9 @@
           "title": "特斯拉 Robotaxi 推薦計畫上線！好友首趟免費，每月最高領 150 美元乘車金 - electrify.tw",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tZ3JFMk03R2stMlk3T0NFVl8xOHhWNDhkaTNOakw4RFh2Zm9TeVB1YWt2bVV2eG1OSlF3MXo1RjRFUGFmRU82cThtazBtcEJJcXJ2cjROZ1p1VXgweW8wX0hYUQ?oc=5",
           "date": "2026-12-23T22:03:13+08:00"
-        },
-        {
-          "title": "Tesla終於能供電給家電？Model 3/Y歐洲開通V2L 3.7kW，舊車卻升不了 - CARLINK鏈車網",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iaUczLVg0U1FMRFFJQzNGZUFJbU1JR19vVHRCdXh0a2ZBNnA1MnFIcUZNa3BXYXhNbmFNMF9PQ3lXbTVZV3lHMkZfQWQ4V1ZsVjdlYXo2NWd2RE9FLWZVWUxIX1R4ZURsM3pfYkVB?oc=5",
-          "date": "2026-12-23T21:16:39+08:00"
-        },
-        {
-          "title": "Tesla 歐洲電動車將支持車載運輸 - Root-Nation.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmZYT0tVYW1BM21xOWc4ejhoOEczZDFqaDA4TnR0MkJ5dDVlQlRwNFpaZXVjbm9ZUGdkQ29IRkVkLUdaWnFaTTFhTVhESW5ZeTN5NEg3MnFnOG9Mc3ZwT2ZscjJnNzZvcnlwbHRfQmZOemc3SDhHWVB5ZjlEVS14Vlk3dVlyUTYwSTNOTDU3WDRJRFBzQ0MyTGl1Z0U3dw?oc=5",
-          "date": "2026-12-23T20:10:04+08:00"
         }
       ],
-      "updatedAt": "2026-12-24T01:53:19.751114+08:00"
+      "updatedAt": "2026-12-24T03:06:55.045099+08:00"
     }
   ]
 }
