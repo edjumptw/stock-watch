@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-22",
-  "dateTaipei": "2026-12-22T00:00:00+08:00",
-  "close": 211.0,
-  "change": -4.5,
-  "changePct": -2.0882,
-  "volume": 14034053,
+  "date": "2026-12-23",
+  "dateTaipei": "2026-12-23T00:00:00+08:00",
+  "close": 201.0,
+  "change": -10.0,
+  "changePct": -4.7393,
+  "volume": 13099610,
   "bias": "中性",
-  "performance20": 3.43,
-  "volumeRatio": 0.89,
+  "performance20": 6.35,
+  "volumeRatio": 0.8,
   "recommendation": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 206.15,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 186.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 230.0,
-        "source": "近 20 日最高收盤價"
+        "price": 206.75,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 234.3417,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 230.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.8853
+    "volumeRatio": 0.799
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +3.43%。",
-    "本日成交量為前 20 日均量的 0.89 倍，量能接近平常。",
-    "RSI(14) 為 50.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +6.35%。",
+    "本日成交量為前 20 日均量的 0.80 倍，量能較平淡。",
+    "RSI(14) 為 45.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1190,18 +1186,27 @@
       "ma5": 209.1,
       "ma20": 206.15,
       "ma60": 234.3417
+    },
+    {
+      "date": "2026-12-23",
+      "close": 201.0,
+      "volume": 13099610,
+      "rsi": 45.81,
+      "ma5": 210.4,
+      "ma20": 206.75,
+      "ma60": 232.9083
     }
   ],
   "news": [
     {
+      "title": "光寶創辦人宋恭源回饋母校 頒180萬元獎學金力挺技職教育 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lMlI1YW1OdjU1bTlRZWkyT1gyYUFYY0UwRXVBQlJHN0ZRbmE2ZTE4dmJVV1FHTzB5N1ZGX20zeFV5Y2x5SlB2cVhMODdXZ19UZ0E?oc=5",
+      "date": "2026-12-23T13:42:20+08:00"
+    },
+    {
       "title": "《投信買超8-2》光寶科(7754)、中再保(5727)、京元電(5268) - 富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUU4OThrdXNsT1daQnJoRnJnMHp3RmkzY3V4d216dklYa09ud0VDeEJlV2JHZFM0ZXBjX3BpQW5vdENhWkl0NHVWYW9LUGVqaWJUYlYtQkpRZGVnZmNQOFNfZ2E5TWQ1S05mUzZTeGZUYnYyLUY0VzBZOEdISVFJb3YyWVhHLVBq?oc=5",
       "date": "2026-12-23T07:35:00+08:00"
-    },
-    {
-      "title": "法人喊目標價280元！「這檔AI電源股」2028年EPS估飆25.7元 獲利兩年翻倍 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwZ1lZRkRncXdvdVhCU2xxaGMwZ3VGeFlyR1FFZWZJaUFvQjZQbzI5WTRWdG45U1VSYmlFQzFqRjNHMlU3TmFkSFdkWQ?oc=5",
-      "date": "2026-12-22T13:10:00+08:00"
     },
     {
       "title": "光寶科拚獲利續創佳績- 日報 - 工商時報",
@@ -1214,10 +1219,10 @@
       "date": "2026-12-20T21:57:19+08:00"
     },
     {
-      "title": "台達電（2308）做什麼？營收創歷史新高，股價卻上演千元保衛戰？從電源龍頭到 AI 資料中心布局一次看｜股市話題 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxPVjZES0tKTFVQaGc0eTM4cGJ1eE40OUp1RXNwOS1uQ2JwTnZpUzc5SFZsb1V5RzZZQ21RZnBCME5QcHcyM0xSR2RXV0pjTGJMaDFKNTNsRlRWZlNZcEZwWktjcEVHUUQxR2pyV0lBZDAxRlFGN3l3aDFTV3A4VVEzMkQzUnNXcElpb3l2cUdsZTdDRmxVQUJvUUFkdndDdjFMWEtnX05uWDltUGVUQ0Q2bzZXTmRrWi02QXlDd1VpdG95dVV0WWh3dTdhOUJsUEJsUnl4NG9RUmhzQjlGUDduNEZlNFBjTXhZSXhiOEIxV3lMNlQ4SWVoQ2ctekxBZ0RUOUt0SjRjR0MtWXhXc010U1NHYUJvQkJfZ1VLU3c4UDJKR2daMUZreFE5czI1dUxVVFlzY2haUjZZTjhhc1hmS0czWXgtdVFGSlBVREprS2FfLUpTRE9RM0x6UnU3ZEMydnVwcEZSbGNOZG4xdVZrWnhCZjI3UHpibXZXdWZxQWU0aC1DMEtkU2pBMUtGbEpadHh6cGpzaVFyeGZITmFfbXBJX3FxTjhfd0tMZUx1ZHE5RDRxSWZSSHpuRFR4YmhsYmtYbHdxanRCVEppTC1vWUM1NGx6ZjVKdXJobFdzaHNyV25qYWJ5Q2IwcVhsOGtVUkJCT21JOE1kUmNmX3dScXRNUjUwanBuOGpzVnNqdERQMDRzNWV2NHJ5cFo0aDN2dElWNGp4MDc5RW45QVlBSnpkYVlWbGRRQnpkTFFXcXQ5LTUzMHRhclo2Q29mYUtWbUJrSlctQ1pxcnROVHV6Q3hVSGRrUkItRVhtNEFBWHFuM2lpeUxyZktzNXkxSmdKVmVYbnYyTU8?oc=5",
-      "date": "2026-12-18T16:06:30+08:00"
+      "title": "【即時新聞】光寶科(2301)目標價遭下修，這「2 檔電源概念股」盤中賣壓湧現！ - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UNjBYWkFDZWRGN1M1TkdfWlZVR2piQ3p6T3M5OTNReEJWODJSc1pDQWhhTldwa2pfRzA0QnpRNUstd3BsV3FyRFhXNWxJdDJWVmxYZm9nNjRaLTVsLTdtbVNPSGtDNkE?oc=5",
+      "date": "2026-12-18T11:39:04+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T10:36:03.287005+08:00"
+  "updatedAt": "2026-12-23T14:29:57.817466+08:00"
 }

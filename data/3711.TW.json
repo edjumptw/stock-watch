@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-22",
-  "dateTaipei": "2026-12-22T00:00:00+08:00",
-  "close": 530.0,
-  "change": -18.0,
-  "changePct": -3.2847,
-  "volume": 13439159,
-  "bias": "中性",
-  "performance20": 0.0,
-  "volumeRatio": 0.65,
+  "date": "2026-12-23",
+  "dateTaipei": "2026-12-23T00:00:00+08:00",
+  "close": 496.5,
+  "change": -33.5,
+  "changePct": -6.3208,
+  "volume": 16091753,
+  "bias": "偏弱",
+  "performance20": 1.74,
+  "volumeRatio": 0.76,
   "recommendation": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 531.375,
+        "price": 531.8,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6468
+    "volumeRatio": 0.7619
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +0.00%。",
-    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
-    "RSI(14) 為 48.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 +1.74%。",
+    "本日成交量為前 20 日均量的 0.76 倍，量能較平淡。",
+    "RSI(14) 為 43.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1186,13 +1186,22 @@
       "ma5": 526.0,
       "ma20": 531.375,
       "ma60": 604.7917
+    },
+    {
+      "date": "2026-12-23",
+      "close": 496.5,
+      "volume": 16091753,
+      "rsi": 43.05,
+      "ma5": 526.9,
+      "ma20": 531.8,
+      "ma60": 601.4167
     }
   ],
   "news": [
     {
       "title": "日月光投控馬來西亞子公司9/8~12/22取得廠務工程，計約33.44億元 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWJUQ3dRNTd4Mm1lOXlnNlpZSkR5Z3NkWDFDRWtSOEdfVndvZ0ZCcnNZaW5WWElkbkMxZ0l3b2kzUDBxRkVXMXhhcGVLbjFsNHFLN0J5UzRKcE53TzY4eFRrbGt1R0lTQ0VKVnpGdFI5aUJQOGZqMl9JcWZNdGpVdWxTLUg5dGtPbl9PelpaYTIzUQ?oc=5",
-      "date": "2026-12-23T11:04:58+08:00"
+      "date": "2026-12-23T11:05:35+08:00"
     },
     {
       "title": "日月光投控：矽品精密工業8/26~12/22取得營業用機器設備10批，計約10.85億元 - 台視全球資訊網",
@@ -1215,5 +1224,5 @@
       "date": "2026-12-22T18:37:33+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T11:26:33.224746+08:00"
+  "updatedAt": "2026-12-23T14:29:58.461927+08:00"
 }
