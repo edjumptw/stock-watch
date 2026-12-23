@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:37:54.055877+08:00",
+  "updatedAt": "2026-12-23T22:16:35.901243+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1202,11 +1202,6 @@
       ],
       "news": [
         {
-          "title": "2327 國巨* - 被動垃圾真他媽的垃圾陽痿股~ - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yN1pTRTl3dlhvLTlYdW1EdzlISGVuSzd6RFlJWVlmMjJnTUlqYVg1TG43NmxGMmNzcGdUVVZQUXBJSWktUnlvZm9UNlg0SlJSNkFDM3k1V0w?oc=5",
-          "date": "2026-12-23T19:45:11+08:00"
-        },
-        {
           "title": "TWA00 加權指數- 資安現在，在走國巨跟ABF的走法嗎？ - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IemptVmltaV8waEtpM04zLVJLOWRrNWEteDNxSHlDRnBwcWFicThiNjNKY0I5clJuTEtzNnltY1JQeEx6YmdQc3ZQVjRkZEFTSGNjS01pU0I?oc=5",
           "date": "2026-12-23T17:16:57+08:00"
@@ -1225,9 +1220,14 @@
           "title": "2327 國巨* - 一樣沒賣就沒賠 - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZTTQ1aTh2UXVmREtacnQ3SlEza05ZenMtUWV5QWx0M3BZM1kzck5FMUlWUmU0ampxdDFldUxRREtuM1lIUGV6dHpGMThMZ2pvUEZWbHQ2QVA?oc=5",
           "date": "2026-12-23T09:30:51+08:00"
+        },
+        {
+          "title": "台股弱中透強、神龍擺尾？郭哲榮喊買4族群6檔「這2被動元件」最看好：股價會還他公道 - FTNN 新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnR1oxeFJGOFhXTFZkai1WMVpnNGliYVItZXRZTEZEZGo3enZ3TGNvbldZbUo1U3I2WWFTZzJacWNuR1Z5WTBKSzRwSQ?oc=5",
+          "date": "2026-12-23T09:25:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T21:36:47.376042+08:00"
+      "updatedAt": "2026-12-23T22:15:28.464859+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -3658,14 +3658,14 @@
       ],
       "news": [
         {
+          "title": "台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVEdUNFNZZFQ0MTRhLXdJT3hDdXZtNE9iOWlvMTItSUFmWTZLbTlpdDI1YXBMX2tja0FyU0l0MmJtVUpXZ2llR2x3a2MwXy1VWVlIVWNQcU9vREZpZFNqTVVlbEVfSmd2SFlINHJVMHpTSWhHZmItSFlmelFUeG9sRVV0ZWl2NEJBVEhwS2cwOTnSAV9BVV95cUxNSFhlVmMwUE5jaTFHWVBmQm5MRkJaXzMzeHlwdEIwWTltWGJHelZ1WDFWNXl5RlhlN1lEMmJGTUkyQXlOZFJnekxfeEJIM2N2RXNIN1NPMWd1eGJJMnlJNA?oc=5",
+          "date": "2026-12-23T22:04:20+08:00"
+        },
+        {
           "title": "台積電鳳凰城廠效應擴散 10家供應商布局 - 大紀元",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sbGhCc1RBNTlxeDRjenQybGJSX2pIRmxjWENKTXVXZ2p3R3ZIOUpOVTNpeU4zYXdPRDJlSVpBdVMwN1ZoYkJFN0pyQXFJTDJVeFNLeHRib1p3MnJEU0hCc19R0gFnQVVfeXFMTVNCRndmNW9NdEZ2YlR0TjJucUpCNXN2d3E4dTZCakdTWEpoM3d0TGRoUERDcXB4MUxZQkxHLTF4anBEWUMxQnpGUmNjOTNzRkI4bVN1VVVpWENrVFNBNDVCeVJDN1hpdw?oc=5",
           "date": "2026-12-23T21:13:00+08:00"
-        },
-        {
-          "title": "2330 台積電 - 23-Dec.-2026 當日個股 – 三大法人合計賣超... - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZQXI0N0dRd2hSRlVpcXdwSFpBVHh6LVZscG04Wmt1eHFLWW1sUUVLQUlNUEdZcnRSVnZFQ0FxcjBZa19mSGhKaWFoNUtBWnR0czMzeEpFN1Y?oc=5",
-          "date": "2026-12-23T21:06:37+08:00"
         },
         {
           "title": "2330 台積電 - 台股慘跌逾1400點外資反手轉買103億元、大舉加碼金融股- 股市爆料同學會 - CMoney",
@@ -3683,7 +3683,7 @@
           "date": "2026-12-23T20:08:43+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T21:36:49.182148+08:00"
+      "updatedAt": "2026-12-23T22:15:30.466714+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7870,13 +7870,13 @@
         },
         {
           "title": "美國收緊Nvidia晶片管制 彭博：中企加速轉用國產晶片 - 世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42OFc5ekpVRktUYjVraFBGOVJIVVZqNEJDOHJlZFpZX3h4aWliSGNQRGZFbklDZW4zLWRoQjV5NmVXNjZ3MFFYMHNRalVQQ2ZQWWh3eDduQkYyTDRCVFo3QmZR0gFnQVVfeXFMTjhoZEh3OUVlSEtLbU1VTTR6TjhXa0dOTzhJRTFNV25XWkJaT1MzbUxySzFPdmp5em9BNF9scVRaaGI4MkpGRnJYTFgtTF9CTHEtQld0elNOdng3cEd6eUlvNEI3RTdjVQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42OFc5ekpVRktUYjVraFBGOVJIVVZqNEJDOHJlZFpZX3h4aWliSGNQRGZFbklDZW4zLWRoQjV5NmVXNjZ3MFFYMHNRalVQQ2ZQWWh3eDduQkYyTDRCVFo3QmZR?oc=5",
           "date": "2026-12-23T20:30:24+08:00"
         },
         {
-          "title": "Nvidia：今日投資1萬美元 華爾街指到2027年底會值這麼多 - HK MoneyClub",
-          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNUlpyTnlNbWd3WGNSWmJ5enJKbEZtTDJJRnNvUllxeUkzZmVCQi1yczFMbTRNV2NqQW1MMG9PR21pSE52bzZfaTJHQ0hBbGNBNkd5Q2ZSVXRYN0lzbzU1R052NGw3V0ZKTy1qZkRfeHlhYnFfYjhHdi1CbGQtYUJhU0h1dmdqemFVVHFBSGhiUnMtbW9FR0RhQmNfTnM1YVNNbWUtcjcyZGtLa0tiTGtSZ3JGRHNlUmJtWG4xeWdqVUVDZWsyblVKRFpjUG8tWHVRQUF0cmJ4RjNXXzAybTh2TUNmMWlsd2toSk4zNld0OFBBYU1oQmYwUjY5SlhUeUdlS2V6WXhIRHRFOGJmVWNSUjhqd00tOHd1ZEZlbTE1VHdXV3FuclpHMmEyZ1dNUlNRX29ORjMzcW5KenZJOGNuQUdxbE5wUXlsSTB3clROSWx5UQ?oc=5",
-          "date": "2026-12-23T19:39:39+08:00"
+          "title": "Nvidia：今日投資1萬美元 華爾街指到2027年底會值這麼多 - Yahoo 財經",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNQXIzWUhIQ242d2NmUlMySFNvTFVnZlNRRDl3Z3VEamY3anZwRkdYd1VreGxBdEhaUldtdU9LZVpZMmN4YWJFeEtmcGloOGZTd3dLYzBGS2lncTN0RF90ZGhKcGwtS01ENllsbFpVbXBlcEhYRXRyWm9jQXdlSFJQcGE0ZmNDUGp2a3JaaVE0QnE4c0szbVhhRkdSQW1uRjZ5MzBVb2cxT2VwZUlqci1CQlBsNVVSWXBwVkVpQ2Z3R0xWMlBfR1dKVnBiTGJKbUo2MmpRcmh0X1VCSVRhVklJRlFPM0g4Q1JlOUk4ZGFMQ0U5eXFmbmJQVXVyWG9UbFFxME54cU5EV3ZLcWhCZ0pwdEJXZUlyMUdVZHlHYkdfLVVqOHRxVlVNMDlZZS1sem53Y2dfbWZaTWxJbkEtcTNtRi04dTYzVW1vbEp6cnhQcjZvcms?oc=5",
+          "date": "2026-12-23T19:35:00+08:00"
         },
         {
           "title": "整理包／黃仁勳與Nvidia的法律風險有多大？彭博盤點六道關卡 - 世界新聞網",
@@ -7884,7 +7884,7 @@
           "date": "2026-12-23T19:30:43+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T21:36:51.561591+08:00"
+      "updatedAt": "2026-12-23T22:15:32.851830+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9602,7 +9602,7 @@
         {
           "title": "Tesla終於能供電給家電？Model 3/Y歐洲開通V2L 3.7kW，舊車卻升不了 - CARLINK鏈車網",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iaUczLVg0U1FMRFFJQzNGZUFJbU1JR19vVHRCdXh0a2ZBNnA1MnFIcUZNa3BXYXhNbmFNMF9PQ3lXbTVZV3lHMkZfQWQ4V1ZsVjdlYXo2NWd2RE9FLWZVWUxIX1R4ZURsM3pfYkVB?oc=5",
-          "date": "2026-12-23T20:51:11+08:00"
+          "date": "2026-12-23T21:16:39+08:00"
         },
         {
           "title": "Tesla 歐洲電動車將支持車載運輸 - Root-Nation.com",
@@ -9615,9 +9615,9 @@
           "date": "2026-12-23T18:51:01+08:00"
         },
         {
-          "title": "我原以為Tesla與SpaceX會在聖誕前合併 我錯了 2027年我會這樣處理這兩隻股票 - HK MoneyClub",
-          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNMXV3NzNqOE5ub0ZGQm5SNm04MEVrTzhHNzlKRUxieDM4UTVaY2t2Mjh0Rm0yRzlvR0lLLTNEbWlqMEZGZmlsOXE5dE1zT0ktTzhycjRkaDd2ZmFpY3hyZksxZUFvMU5tTFYwZzFmVHNHUjFCM0F2UVNfSE9IVkpXT0xSbXh3UEtOZElOak90RDZEZFNuQUtIZTA3QVhTcWk5NXY1dkh6cjJkd2MxSE5qYkZ2cU1yTVZGTFcyXzJ5VzRCMUR3TldfaEtpaXlNN3lXWklnQkNYMzZsRzFybHJBR2tsQTVPMVFkRXh4VnA4OVpqc1Y3TkFEYWtqTXlJMkZGWnM2TGd3U3hnb0VkM1FJckR6RWxmUGZPWW8tS0VBQkFKUTBFZUF4eFRNMGNWakYwdjFIcUxFbjJiWHZXbDRrYnNFOGIxbDhjSm1vUjVJbUU3QnBNNVEtTQ?oc=5",
-          "date": "2026-12-23T17:39:37+08:00"
+          "title": "我原以為Tesla與SpaceX會在聖誕前合併 我錯了 2027年我會這樣處理這兩隻股票 - Yahoo 財經",
+          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNbGN6aXBybWRzUzZpTk9xMmwzckVIalNvdUZWdHpGeHpwWDhuSVcxaXBxOFRLTGhmTWxJcW5mS3liOU5lR0djajEtWURBVk9WTnRzT1RvWDdReHRCLVFjZWpxbE56Y0tvVkQ3d0NraUhvZzZ6blcxRmNDOC0wUlVCTmFvSXZsS2U4bDduOWg0WWZfenlqR0ZubmRnWC1EaUdnbU5qbTg0NWlpSUxQUnR5Nzh4U24wVThoRG41SWdDbjhqWDJINHhBY3AtZ3dfRndYZktBX0JPR0tFNnV5RmcyV0FHclJsZE10VllaV0Q0YkdPXzV0eno4M1RIVGxlTkVhWG5oQ2JTQTBDWXF5OWF2ekVFRnJjbnJNTUZKVHBHT29RdHlhdkk2dEhmX1AwQllJeldwajlaakFadmdRM29PTTlKMG1MakZ3Wkd2UmRQTWZKOFYzZlFoT0tmcnBVbTNLRUVMNXVzNnlrdXNvbTYwSml0Rl9PaU10V2YxYmdKVTZaaW4tTEp5a3lkdHhjOVlwUkJEUDJnejlvbDB1bzlfdldsb3c0REI3bXdtVjVoQ0t6d0VkOXc0Zw?oc=5",
+          "date": "2026-12-23T17:35:00+08:00"
         },
         {
           "title": "特斯拉宣布歐洲 Model Y、Model 3 導入 V2L 功能、輸出最高 3.7kW！轉接器下月開賣 - 蘋果仁",
@@ -9625,7 +9625,7 @@
           "date": "2026-12-23T16:42:47+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T21:37:22.828163+08:00"
+      "updatedAt": "2026-12-23T22:16:04.271869+08:00"
     }
   ]
 }
