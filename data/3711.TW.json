@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-21",
-  "dateTaipei": "2026-12-21T00:00:00+08:00",
-  "close": 548.0,
-  "change": 22.0,
-  "changePct": 4.1825,
-  "volume": 17246433,
+  "date": "2026-12-22",
+  "dateTaipei": "2026-12-22T00:00:00+08:00",
+  "close": 530.0,
+  "change": -18.0,
+  "changePct": -3.2847,
+  "volume": 13439159,
   "bias": "中性",
-  "performance20": 13.69,
-  "volumeRatio": 0.8,
+  "performance20": 0.0,
+  "volumeRatio": 0.65,
   "recommendation": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 531.375,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 482.5,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 588.0,
-        "source": "近 20 日最高收盤價"
+        "price": 531.375,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 607.5083,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 588.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.798
+    "volumeRatio": 0.6468
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +13.69%。",
-    "本日成交量為前 20 日均量的 0.80 倍，量能較平淡。",
-    "RSI(14) 為 51.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +0.00%。",
+    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
+    "RSI(14) 為 48.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1177,23 @@
       "ma5": 516.5,
       "ma20": 531.375,
       "ma60": 607.5083
+    },
+    {
+      "date": "2026-12-22",
+      "close": 530.0,
+      "volume": 13439159,
+      "rsi": 48.05,
+      "ma5": 526.0,
+      "ma20": 531.375,
+      "ma60": 604.7917
     }
   ],
   "news": [
+    {
+      "title": "日月光投控ADR週二收31.48美元，大跌1.51美元或4.58%，折合台幣每股約521.3元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa1BKNGFlOGtwMTVxMVB2QkYyZ19YeVN5RElNRjNIaGp4UmF4ZC0tUWRPY1BjQ2Z1aWx4bGU5RkhBQzF6ajlrS2l0dGFUYmNETGRJRzZjY3BKQ2lITEZMamZ4ejVuNWVPb2dLdzdrd1VxVjlrSEpMbzJHRVRWU1VIWFBMcmNTd0lL?oc=5",
+      "date": "2026-12-23T08:15:00+08:00"
+    },
     {
       "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 - 聚財網",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwQUZxRjdQd2pXZVpsMFBUTVFCeWM1S0RRdjhrckFaV3Q2d1ZWUjNjZ2xFUzVIR0tzNXpyWUxiTVloSV9oTEc5czlVOHo?oc=5",
@@ -1203,12 +1213,7 @@
       "title": "《日月光投控》三大法人買超 4,114 張，AI 盤中同步發出起漲訊號 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xRjlwMThqZThPdkh1eG5CcUlGcW9VQkdfTmNaVDBOeHZ3STFPVndfdWt6bnltcnV4TV9taE1JazVaaEg0RFpMdmtVMVgwTmdTNy1leV9RcVY?oc=5",
       "date": "2026-12-22T08:19:16+08:00"
-    },
-    {
-      "title": "日月光投控ADR週一收32.99美元，下跌0.47美元或1.4%，折合台幣每股約544.86元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0dmclUtdmg3ZW81RmthRHVLM19TeW1hd241ZGdUcDZsMG0wZExLUV91Sll0cmxjZjFhVkVvUnVkX1FyVG1NREI2X3F0OXBnT1A4M01TaDRGZHZlYS00Y2kxZmZVQ3I5eU5GNlNkSmpURHoxTURrXzVpRzl0azh1VUt6VUVZUXZ6?oc=5",
-      "date": "2026-12-22T08:15:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T03:26:29.252726+08:00"
+  "updatedAt": "2026-12-23T09:46:04.232302+08:00"
 }

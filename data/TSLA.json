@@ -9,7 +9,7 @@
   "close": 391.5400085449219,
   "change": -1.79,
   "changePct": -0.4551,
-  "volume": 27044200,
+  "volume": 27114600,
   "bias": "中性",
   "performance20": 13.22,
   "volumeRatio": 0.72,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7191
+    "volumeRatio": 0.7209
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +13.22%。",
@@ -1703,7 +1703,7 @@
       "low": 391.31,
       "date": "2026-12-21",
       "close": 391.54,
-      "volume": 27044200,
+      "volume": 27114600,
       "rsi": 54.61,
       "ma5": 378.128,
       "ma20": 384.028,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
-      "title": "機場停車場3車相撞 Tesla男司機疑車內抽搐 腳傷清醒送院 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPOFZCQl9IS0RETmRzREVDUTN1dERUN3F3RVc3VWEwNkpxQUlZdmRKdnFqR2lpeUpGeEFpaG8xVm5QX05xZmRtVjY4Tm00b0Y1aVA3QllKWUlyQVpPTnNOTHdTMTJDNW9lcWJkcTZxaUJDbG1tMlJzMnpXNVZZa3hLTFljTDF6bGJ5eWFSQ1FLenpXUk5jaDR5bDdkNWEyeWtZS0JTNWlyeWNBV1g5dHFDVzFsNUYzanZxVzhseWNSZDc3NW0zUmRMNzdsLVVMYVRaNnhYRzBLYndCTmR1amlDNTlmV1QzRmV4VDJUdUs3d2c4OGczWXAzTWxPRGlMU3VHd29GQXRiY3BtTzFHTnZ5VDdmUTVlbl9CZEcyZDc5YjR2Z0lXM1V2TVRvakFBVi0xY0VaOFNfbEkxQ3Atblo3UXNNYWg0NWpSXzlsX1FzZnN6eGo4VDFqYk51bGpxQWROcktNMlNFazFIUmRBb09ILQ?oc=5",
-      "date": "2026-12-23T03:06:15+08:00"
+      "title": "Tesla Model 3 隔熱紙選擇評估 - Mobile01",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwdGlBZ1JyY2c2bzM2MklCcFRqQVVkTTFNd3RGSlN2REY4UjJEbndzX19fWUR1aFp0MU5ERzdQaVpyTjJpd042UDJQSlJTUjduT3FpOVlTR2RGbkZsYVV0MERENjlKRnc?oc=5",
+      "date": "2026-12-23T08:30:38+08:00"
     },
     {
-      "title": "【動物農莊】歐盟通過Tesla輔助駕駛 2027年1月可望全境上路 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2UmZGMWtUNHp0allHU0xWZjRZSDhKbm1sN3lMS2lXYnlObGhVdU81Uk9vNHk1MXdIQXpCWWFEaS1Rd3BPQ0RBQ2ZJbmNremFBcnktMmctRUpwM2kzUU1VSFJRQ0RuTEpGSndZ?oc=5",
-      "date": "2026-12-23T02:18:00+08:00"
+      "title": "（有片）機場3車相撞釀2傷 Tesla男司機疑車內抽搐腳傷送院- 港聞 - dotdotnews",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aV2hzNzEta2xpQUZOUXpRVndnQTFFeEo1bFdsZWpjM3drMjBvYVIyRTFrOWZGUnFtSThzOVZidU1WVXYydk11eTJ6VGRWY0h4QTFaSFJDUmRYLTg0ZWFyQUV6STZHMFAteW9fZG5HQVctSERiWktFUE9B?oc=5",
+      "date": "2026-12-23T08:27:35+08:00"
     },
     {
-      "title": "機場Tesla司機駕車疑發羊吊失控 3車串燒相撞 2人受傷｜有片 - 香港01",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNSVdzb1JYWXNCWDRMQ2Q1NEkwZG5VdnUtVllWQjNJMW9GRWFwZkVwZF9fTUxIUjVtSjNNVWFGUDZhNEdtY0JqSWptLXI3MTU2MmdXV2pOckJjR2xlR3M5S212eHVwOGVVSGZNd1I5QkV0bkd4X2ZTdGN4cUZsZE1NMGV0Qm9ZRG5TT3o4YjBkUmxHbUpDM3JjdzdHQnFCVVF2R3NjQkZ6elB5SkxsTEZNNTVMbE5reWpCNUdBU05kTkVuRnJtN2hlVW8zVFNPZ0ZQYm5uY3pQMmEwX2FIWEdZQUp0bjBXcDBnbWxPQ1NkVE11Mk0wREtnY29nTHZ2WXBtblgxQXVFTGhvdUtJcVRyZFNDMFpQRVk0elkyZy16SzdVTjVib3U2RjZoTUg0Z2lTbWs3eUJwVHdJX3B0RWVIZUlscHNSdnU5ai0zYkM5dFI5MVhFNXNFOE4zU1VFaE8xUlJ2YjJ2Y1l2OVdFemliZmpsSQ?oc=5",
-      "date": "2026-12-23T02:10:01+08:00"
+      "title": "特斯拉輔助駕駛獲歐盟放行！瑞士開推、台灣路測待核定！ - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYSTM3WTJwVXJud015ejZCbjBuaDV1Ykh3d2w3TWp3ZTV6Q3hLdTNHUG0yNGFMUmtIZl9wb0Q0YzUzeFlfSC1EdTROZHc?oc=5",
+      "date": "2026-12-23T06:16:05+08:00"
     },
     {
-      "title": "派傑投資維持Tesla「加碼」評等，目標價從475美元調升至490美元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KTmozVDk1N1dPaGZzbWp0Z0xkb2JuZ2tUc0J1ZHhVYzBKNGRERHVmajJwelkxaGoxRlpUTG9SQnFtcXNDTnEtZ1NHdlhiaWRnU3h5M1ZOM3M5cEZCNzFtVXEzSmNlMUdkVGxwbw?oc=5",
-      "date": "2026-12-22T22:55:51+08:00"
+      "title": "貨車越線撼Tesla一死5傷 司機被捕 - 20261223 - 港聞 - 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOb20zWlBSbW5xN3g3QUtsMC1WTWVlMHdnVFQzbWR2OXZDaTQ3a2NmM05ZWGVFWHg3ZHBmM1RaYU16aDI5OURrNHR2ZEJYWF9WcjViZlZvV3UyY2F1bWh1ZUt3dTZNWXJRM1ZheUZ1eC1UV1E3Tk1nOW1FaWNmOHJjRlZOLW5ha1NjOV9CVVpfRzVsYmNtczJza0JXenhMZDJ5MjE4MHZBRTVrblFHZWJHNnpoWHpONk82bnhUQlJ6N1QwTktDdlNIaFRULWhxbU9TZjJPcGZ0QnV1Rng0REVnazRrQ3NuYjhyNnFvYmc4elAwNWV0MHNBSEFnck1ISFA2TUJpWE5Tc1pCR2t2LTNZZlUyRnR4OEw5ejUyRVZIYWZFdW5JRFdqMw?oc=5",
+      "date": "2026-12-23T04:30:00+08:00"
     },
     {
-      "title": "東涌道車禍｜貨van越線撼Tesla 女乘客身亡 司機涉危駕致死被捕 - 香港01",
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPOTdTSjhmMlhBc2xLN1lraU9yd1Q2NVp1Z0Q4NFRNOVl2WTVSOG5wRkZpNkdZMFJhSUctM1JRaEFmalBrMWE0Ymt3dkN4UzhZT3BrMmprWkVCdXdram50WWNraXJHUXRUNnp1WXNBbmRGVHZpMEYwVjVQX3VxcmZ5TVNTbmVrOHFsTlhnVXJnVTlCcXd0NHhISDd5bDBSbFJBcEJXd2FUMklZNURWTHJpbjExZWJ0UE1PNlZUVENuMkdzM1FUa1dPWThpenVkMWQ0b0M0dlZ5eTNzRHlCclVTcFZJbzR1LTJRSXV4alB5UUtwcjBKZHlUdVU1aTNwTWFyUXE1SVdGaUtrVU1McWZyc2dXeDJaN040NWxLR0I1VXU3WG9hQzhvRjA5dExmeEw1VHRwTHhYTlJkaEUzN3NSY2xnb3VHWHpUalVGcksxZlU3ZmtSXy1KMnhNT29VM2VkYUlxMk1FdjhSeXdvUndFSlNxYm16em5lSXlmV0hVMmQ?oc=5",
-      "date": "2026-12-22T19:47:11+08:00"
+      "title": "機場停車場3車相撞 Tesla男司機疑車內抽搐 腳傷清醒送院 - singtao.ca",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOZVVaRDltZ1BCSEtWQ1dhYW1hb2JxRkFpVEZiczBRb05Cb3U0LVNNOGEzRVBQRXdGb0hya1FGcWtwbm5ta19wcHlTRTBNVzBPblFXR3dzZmxfWmotZUdVQlgwNmFFYXhvc01vekZQNWF0VkJtOUJPblJKOXJ6RW1QSkVwcEZSbjJHQUZ5QXc3LXdUYUFvaGJhYkZKNUF1cVFXMU10NktMR3dESkZPUHNzXzlKa1hETV8yQk8zZ28yVGt1R3VpRkVFdHZ3UHoxVTQwbkxzTEFuZElvTzZuemxnbGN2UHVXOTlYRU5kcDZoYkdNbkw4NklNSGhrV1duckYxT1pacjJWQWV3aTdPak1nOHdETGVtNGY3SnpVVGhrT2o4ZUthclZpZDVaazNabGZXcThONFBfX1lvYTA0eFBiRlhvQ291TkdfRGVBbHY2b2VpdVVSb3BKUnZFVXRtdlhwMGdjSVlwbFQweVprWnJV0gGKAUFVX3lxTE94cDdDZzlpSkt0ZTQ4VHRDNlNqT1Q0RXkyVTF1MHJWNTJRaGR3QW1xTWwxUldTSi1kcFNVVlVEU3AwdXQxU2I0TTBCQXRKdnU1NHhNMllZUkVaTGhrVllWQVE4YWp5QUlkVzk1R2dmRE1hRmczX1VEdFlDRDY2cEROYXpWUk9uejdoUQ?oc=5",
+      "date": "2026-12-23T03:18:45+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T03:27:01.225558+08:00"
+  "updatedAt": "2026-12-23T09:46:36.169768+08:00"
 }

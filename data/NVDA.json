@@ -9,10 +9,10 @@
   "close": 141.44000244140625,
   "change": 0.22,
   "changePct": 0.1558,
-  "volume": 235451500,
+  "volume": 239648200,
   "bias": "中性",
   "performance20": 12.67,
-  "volumeRatio": 0.71,
+  "volumeRatio": 0.72,
   "recommendation": {
     "date": "2026-12-21",
     "action": "觀望",
@@ -41,11 +41,11 @@
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7061
+    "volumeRatio": 0.7187
   },
   "commentary": [
     "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +12.67%。",
-    "本日成交量為前 20 日均量的 0.71 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.72 倍，量能較平淡。",
     "RSI(14) 為 46.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1707,7 +1707,7 @@
       "low": 140.19,
       "date": "2026-12-21",
       "close": 141.44,
-      "volume": 235451500,
+      "volume": 239648200,
       "rsi": 46.23,
       "ma5": 132.586,
       "ma20": 140.187,
@@ -1716,30 +1716,30 @@
   ],
   "news": [
     {
-      "title": "NVIDIA RTX Spark筆記型電腦新增多款模型、代理工具與遊戲 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmlIZi1VZTN4anBXdjRFTmdKTWpzYW5TWjNta1ZEMVBCb1hySDdYYmZlLWRDMVRNRk5GTUdTUmdTbmtzWHB5eHRzTFRRcHk4Nl92UHN5eVJWOUNGWjc0Ym9rNEx4Nm5YeE9VZEZjZHNtM3hka0YxbnUzWVhqaEtybXNMdTRPbzQ3b2c3M1NEa2s4N05tVUdyUkw5UFZ2TkQycGw4?oc=5",
-      "date": "2026-12-23T03:07:30+08:00"
+      "title": "公司治理風暴未散 輝達遭標普降評至「AA-」 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0JPeEs2R1MwSUpqWHBWRzVPZ2hQOUJwdGJPMmw1Sk5VVnA2X0FCMG5xZ28zamsyaDFacGZkMjJod01RTXJwanI1WFVmdTVxOFg5VlYwQzFTRXN0NjY1X3UteEZzZHBySEtRekJyTjVWU216T09Jc2NjNlJuQVRycnBvVEJ6YWJNeGNJc0E5NHl6c1I3?oc=5",
+      "date": "2026-12-23T09:26:36+08:00"
     },
     {
-      "title": "半導體出口管制法案過關、Nvidia信評遭降，紐約股市5個交易日來首度翻黑 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tWHNjaE01ckgwUVNkdlllWFc3dkJXdVB5U0x4cDB5VktRNkl4LXFRRTZtdXlRc3JiSlZOUTdTVGRHa09kZkR1MGljcGVub0FSTFpCeWQxM2U5TDRfRHhEbnlNY0pnMjA2TVBaYS04UVZEblVEVWNrcFdB?oc=5",
-      "date": "2026-12-23T02:55:00+08:00"
+      "title": "黃仁勳自嘲像被公車撞 揭Nvidia接班計畫、解釋為何不指定接班人 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VNDN2SThBX0QwbnhQRGdJUHoyaGp2R2ltZFVSdmdnMTZFX3hFWjJocTVPZ2pDczRsRjR2TEs1VEYxdHVQWHdVelMyTWd4SEFQNjNPSkZaMkNxRjBqb01qdF9R0gFnQVVfeXFMTmJRY1VSZzJqVm8xTmtvdnNpM25zb0I4V0gwX1NRRExud2ZWRjBWeTAtZ0paeDdHQzBVZ0VGXzdjU1BBa1dtbXNnMUxwaExGUVdadWRqY1J6Y1oyV08wNUJXNUEzaHdvaw?oc=5",
+      "date": "2026-12-23T09:00:00+08:00"
     },
     {
-      "title": "Nvidia信評遭S&P由「AA」降至「AA-」，出口管制違規疑慮與內控漏洞使展望轉「負向」 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QYzRhQkNsTGNYSXR0eHBDRVBQV0V5S2JGVGNOcjVoRVRPZVc4SWpZaTYyZU9weHZEcWc4OG9NN1pXUnFSczEzb2h4N3czcXZ5NDFBVnJjZGJEWVNnMHFFOHV1d1ZVdGZXbnVhaWxpQUNzR2Y0S1ZWbk53?oc=5",
-      "date": "2026-12-23T02:55:00+08:00"
+      "title": "輝達暴跌又遭降評！反向ETF逆賺40% 達人揭未爆彈 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lUXhrR0RtNm5WbTRnWjdxdFA3TDVUTE1NQnJwaXBqaWdvZEZadWlWb1haWWdFaTZYOVRuR2pERFRrX3kwSE5tMS1mRjlPUGNPTGfSAVBBVV95cUxQeVRNR2FBX1ZUb3NWN2VwRmVWR1NYTXlUNFBaUnQ3OEthM092QVUzYS11SmlONzFNaXhRU0dYZTJ0U1N4YlhxeUpBVWVXNFZqMg?oc=5",
+      "date": "2026-12-23T08:50:00+08:00"
     },
     {
-      "title": "更新：Nvidia等晶片製造商拖累科技股遭拋售 美股中段下跌 - AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52d1JLNjdMVHAtbXBXQkdxMzNteDNHYjZjS2FEQ3dNT2pMY0hyT01UU014TkFQZzNhMzVyOGdZSE1Yd2lmUldjbXo0blYwang1cEFNQzJpQnZEc0NSWHVFOUZKZ2dHeF9uYWl0OFVWZ2Y?oc=5",
-      "date": "2026-12-23T02:42:00+08:00"
+      "title": "黃仁勳：Nvidia(NVDA.US)已制定接班安排 設臨時營運團隊應對突發情況 - AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU29XZWJlejFtQlB1c1R6QmNGc3YzUmFxTGticHFWUkJWdlg0V2g1STBmQkhsTTBicVdGRzFKY0cyR0ZPZUhhTVJKcXZJdVlBbEtNdnp6eVdfdGZVeFZiYXlvTmNOSURMLU1zX2F4enI3MjljNzBFUUZVOWJJRXZQZ21oUHJPWG9hYnZZb2xBMXRMV29PdW5yUDB2aklNaTlmN1E?oc=5",
+      "date": "2026-12-23T08:43:00+08:00"
     },
     {
-      "title": "Nvidia遭標普下調信用評級 股價一度跌逾5% - 香港01",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNYlA5X0hmSEUzZXRhZFdqWWlZR05VZ0MtcmEzM1ptM0VNMmtPckFCU1RhaW1jUHR2YWJtazA1QjZfS05NRml4LUZWRXBiTGlzaGx4c29SdUFlRzQ4eTBTQkczWlFTQlFwWFVWa0NoQkgxVXNTWldvTjNtaUh2dG1xaXJ5TDhTUkstY25TU2htdmJrV3BnOUtwamF4WGp1U2xhTzZtU1R6MUJTcjYzbDNic2RDa1N1SmVBVmhkUzlOSzEwTTY5emt5VHlzeVE5dFZFemRGa1VNVFBvUXpIcW5DNHJZQm9zS2pQRkRlSzBrSzN0bzNPWVE3dGkwTkExb1pVYUtlZkIyQ21rMHdvUk13b2F4VUJrR01FS0lPYWgyV2J5UnZJU01IcVVVUWJDUnQtS1VDSQ?oc=5",
-      "date": "2026-12-23T02:26:57+08:00"
+      "title": "Nvidia黃仁勳籌備接班計劃 擬設臨時營運團隊確保公司運作 (08:25) - 20261223 - 即時財經新聞 - 明報財經網",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNRlhPcGlPd25MTC12UDMzbTRUMEVqNl9lajR0MzNHV2JRVzlSdm1fRHhJWWxZaFBZS1lWMmtOYTZaRE1IbDJFSUhUOEU4R3k1T1FCZHdYMDJoaGNQQXFDbUUwejBYRjhibzFJLTJqVERmRlZ5cWVHMlBfZlVabFZsVEUwNUdfaWlZY0V2MmVzcHJrN2pQekMtYWpvYTVNR3RFa29CbnkyTS1DSi02VFZxZmd0Q0cxUm5xc3l5ZWpocktHLWFIbGMtNUFnazFFa3J5MU50NzNmN0hkdU9FSXFEV0pqRk13UVVjbEtvMVllc0VyellTNWs1WV9sdmhsLVlTVWIzNV9Pd1VGblBIREJ5VlJVUUlGOVk1bDk0bGhWaHVXQUFPSGV0b19HYWVCQUhKazVFVjk0eVEwdGF4SjY3Z2hlNW9FMWxUZlVzRmxKdUp3U1NVcmI1NWdTdVk0cFNDTWlOaVRKVFR3RjZJbkVIbGtRblZqN2lDSFg3Q2l2MlBTenRoMHlWc09hT3E0MTQ?oc=5",
+      "date": "2026-12-23T08:34:41+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T03:26:29.771528+08:00"
+  "updatedAt": "2026-12-23T09:46:04.755791+08:00"
 }

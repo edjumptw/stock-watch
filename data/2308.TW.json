@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-21",
-  "dateTaipei": "2026-12-21T00:00:00+08:00",
-  "close": 1110.0,
-  "change": 60.0,
-  "changePct": 5.7143,
-  "volume": 12734225,
+  "date": "2026-12-22",
+  "dateTaipei": "2026-12-22T00:00:00+08:00",
+  "close": 1060.0,
+  "change": -50.0,
+  "changePct": -4.5045,
+  "volume": 8994317,
   "bias": "中性",
-  "performance20": 12.12,
-  "volumeRatio": 0.74,
+  "performance20": -2.3,
+  "volumeRatio": 0.55,
   "recommendation": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 1074.75,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 919.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 1235.0,
-        "source": "近 20 日最高收盤價"
+        "price": 1073.5,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 1363.0833,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 1235.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7366
+    "volumeRatio": 0.5485
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +12.12%。",
-    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
-    "RSI(14) 為 50.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -2.30%。",
+    "本日成交量為前 20 日均量的 0.55 倍，量能較平淡。",
+    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,9 +1177,23 @@
       "ma5": 1017.0,
       "ma20": 1074.75,
       "ma60": 1363.0833
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1060.0,
+      "volume": 8994317,
+      "rsi": 46.4,
+      "ma5": 1045.2,
+      "ma20": 1073.5,
+      "ma60": 1349.0833
     }
   ],
   "news": [
+    {
+      "title": "郭哲榮喊台股「神龍擺尾」明年衝6萬點 點名飆股五虎將 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GTzkySWtvQVUzdWs3ckU5R1BMdHp4QTJnVmg1Y1p1aHhlMW15QWNfeFdEMHVYazZXMG5jYUJnUFF5a05QYV8yWGRseHhuRkh5LVHSAVBBVV95cUxOMzZGVks2d0dVbUNqTEYwdk42SlpPdVM2elNfOVhIb3JGWkQyYWM3aFF6c2d4eHp0cDA2NjVSLWxpUGFBNUhuVjhiT2NseTNyTw?oc=5",
+      "date": "2026-12-23T06:30:00+08:00"
+    },
     {
       "title": "台達電品牌價值飆增37%創新高！成長幅度居十大品牌之冠 - 壹蘋新聞網",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVd6OVBiUmpuMUhEWXd5TTlKOEJaMkwzS0F0Q3JCNUlESDdQOTZGMzB2RFFLUGtQSjhiWmFSSlVNLXIyVEFQeTFaTEQ4Ukl2WXFxQktEa0FwMlZ3WGdEUlJnYU4wMHR5SE9lOEgyVVZSM2NoSE9XcExkeVNmZHEzRW9n?oc=5",
@@ -1203,12 +1213,7 @@
       "title": "台達電入選台灣最佳國際品牌，品牌價值逾10億美元 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjhIVE9ubmpYVHFvY1dPcjBHOWJUUElVNElZQXpndEprU01ZNG42MlZkM1Y2OHo1bm5nblUzVWtQU0QyY2NCXzNXWGZ1T29xOEdqYU1lOWFSZHVpOWVuRGg1N3k4ZU5rYjN6dTlOREltQ2NEZjZ5ZUNzZTRraUFoT0pMNDB4b09sSXF5cFpjREFIUQ?oc=5",
       "date": "2026-12-22T21:20:26+08:00"
-    },
-    {
-      "title": "台達電品牌身價1年跳增37％ 首度跨過10億美元大關 - 鏡報",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03ZHFqVVZnYmxFeU42UHlsalZoaUpDR2htdWhJMjN5VC1yS3VHdUh6Q2I4YUhLVTY1SmlYdXpvUEx2TU5saEdnYk10MTRLYk5ULXg0?oc=5",
-      "date": "2026-12-22T20:54:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T01:57:09.100508+08:00"
+  "updatedAt": "2026-12-23T09:46:02.500167+08:00"
 }
