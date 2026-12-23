@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:16:35.901243+08:00",
+  "updatedAt": "2026-12-23T22:56:11.488149+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -2430,6 +2430,11 @@
       ],
       "news": [
         {
+          "title": "砍在阿呆谷別退場！專家喊「轉進這兩檔」至少睡得著覺 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BNWdYWW9FSWJuMlRZLUUtVjRXZUMtcGV2NGZHYlFlNU1YTXJnVUdXSXQ3MTk3NTFRT0R6LXUzV29qdHRISFIxNmRhUQ?oc=5",
+          "date": "2026-12-23T22:54:11+08:00"
+        },
+        {
           "title": "2308 台達電 - 準備破前低！ - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVld1NDhNb3BNWWJiY1VER0EtVDg3OWQ4b1k2N09SRXk5ZHZDLXh1ekF4cE1jdF9lY0VrVVZaVUZFNk4xemJCUGhOUUlueV9NVDRJQlFqZmY?oc=5",
           "date": "2026-12-23T20:30:53+08:00"
@@ -2448,14 +2453,9 @@
           "title": "台股暴跌1396點！信驊一張蒸發118萬 外資逆勢買超百億 - 民報",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40SWhBaVZpNzhLRjIxQWIwU1BDWVFhOEVyUVJBUG1ibWZhZGU1R2prN2RrODV0RmtJVk1HbFdobEs3c3RpSkFYY3JvaXhBTzZUVWNFUnBvVnhlbVREVVhqbFR3ZWFiX0s2T1JMYVEzOHl1aFE?oc=5",
           "date": "2026-12-23T17:40:15+08:00"
-        },
-        {
-          "title": "台達電 (2308) 估值分析：跌到990元，我的區間卻比券商低4成 - vocus.cc",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16TzFJN1g0bE8wZklLcncyOHZuQnN1Z3c5aU1xbWRGRDRmYUhqQ3RoOU5PTDg2TmVQR2RpeVNnVnktRnEzMjRuZjJLSnhLd2dFc1Fwb20xWWUtczJBWlHSAWNBVV95cUxNUHoxV3I1cUhUTXlROHBPRlBoN3dRUlVUZ3BDV1phMGRZanlzeHdVWWlSWC15NzFxbzU5bE96Y3RIVnlxT0NJbDJkTTlOMzhraEh3aENURUsyWTNDOWxGeXd5Uzg?oc=5",
-          "date": "2026-12-23T16:18:11+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T21:36:48.512105+08:00"
+      "updatedAt": "2026-12-23T22:55:06.327819+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -3658,8 +3658,18 @@
       ],
       "news": [
         {
-          "title": "台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVEdUNFNZZFQ0MTRhLXdJT3hDdXZtNE9iOWlvMTItSUFmWTZLbTlpdDI1YXBMX2tja0FyU0l0MmJtVUpXZ2llR2x3a2MwXy1VWVlIVWNQcU9vREZpZFNqTVVlbEVfSmd2SFlINHJVMHpTSWhHZmItSFlmelFUeG9sRVV0ZWl2NEJBVEhwS2cwOTnSAV9BVV95cUxNSFhlVmMwUE5jaTFHWVBmQm5MRkJaXzMzeHlwdEIwWTltWGJHelZ1WDFWNXl5RlhlN1lEMmJGTUkyQXlOZFJnekxfeEJIM2N2RXNIN1NPMWd1eGJJMnlJNA?oc=5",
+          "title": "2330 台積電 - 台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ESnlLcGdOTl9paVZjZG1sTGV1cndZZEEzYXEwVnRUUUdvWEhNU1QyYkVhTXhWdFR0dk1KY3NNaUlyZ3A1OEp3WFZfTndHcFdsc1Q0VUtKYzA?oc=5",
+          "date": "2026-12-23T22:27:19+08:00"
+        },
+        {
+          "title": "台股收盤暴跌1396點失守3萬8！台積電重挫80元 兩天狂跌2249點 - newsdaily.tw",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04d1pJNlZTeWgxLUxOaWtCZHpHbk9WclV2ZlhMaFB4bGg4TW9jcEZGdlY3aVF0YmYzem1rMnhUbFNmTXVfWHY2OVU1SWpqUQ?oc=5",
+          "date": "2026-12-23T22:05:08+08:00"
+        },
+        {
+          "title": "台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機 | 產業熱點 | 產業 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uVGFKbVZrUE83U1pfNzNhWXZPOEtvRTIzT1AyZ1M3VG56elowTC1LUkJQejEtcGRraGtJVm5NSTdIWlgycmNoM0FjNUtqU3hMdnJrek5vVklWdw?oc=5",
           "date": "2026-12-23T22:04:20+08:00"
         },
         {
@@ -3671,19 +3681,9 @@
           "title": "2330 台積電 - 台股慘跌逾1400點外資反手轉買103億元、大舉加碼金融股- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rQkFGLUN6SlJyRG1YOXN0c0RNWS1zbTlqMmRuZ25XNHJHbVYzWjVmanlEY0ZTZG80ZXRxN3JJUFhOVTdCZWZsbEdyT3ZMYVEyUGJQclVOclQ?oc=5",
           "date": "2026-12-23T20:43:57+08:00"
-        },
-        {
-          "title": "台積電供應商Qnity再投3,800萬美元 擴大竹科先進封裝材料布局 - 優分析 UAnalyze",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LeFJfLTJJbWRPdXlmak5rOXctVHF3eGdwTEhZcS1DZlhaT2VrQkdqV3hYYnhCdVlzOUV4UUlIaGwxV21ZaWh1QUJhcURUM3dlb3pZWW5B?oc=5",
-          "date": "2026-12-23T20:34:00+08:00"
-        },
-        {
-          "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXZ1Y1k0UV9TaG1zN2lMMTBmQXo1cUNidTFxRUtmazVHWXo1OElMOHFUamRMcEZTZkxTZUV1WjFEM0VNLWFNYkhmcy1KUnRPbXBtY01GUTZOaS1tODlHV3BhWkxxZ3lOTGhDLTdrZW1HY0owQ21JWEZtbEwzOEJKeVZjcGZVRzlFQ3AydExSSlY?oc=5",
-          "date": "2026-12-23T20:08:43+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T22:15:30.466714+08:00"
+      "updatedAt": "2026-12-23T22:55:07.052348+08:00"
     },
     {
       "symbol": "2301.TW",
