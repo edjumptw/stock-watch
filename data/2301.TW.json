@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-23T00:00:00+08:00",
-  "close": 201.0,
-  "change": -10.0,
-  "changePct": -4.7393,
-  "volume": 13099610,
+  "date": "2026-12-22",
+  "dateTaipei": "2026-12-22T00:00:00+08:00",
+  "close": 211.0,
+  "change": -4.5,
+  "changePct": -2.0882,
+  "volume": 14034053,
   "bias": "中性",
-  "performance20": 6.35,
-  "volumeRatio": 0.8,
+  "performance20": 3.43,
+  "volumeRatio": 0.89,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,37 +22,32 @@
     ],
     "support": [
       {
+        "price": 206.15,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 186.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 206.75,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 230.0,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 234.3417,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.799
+    "volumeRatio": 0.8853
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +6.35%。",
-    "本日成交量為前 20 日均量的 0.80 倍，量能較平淡。",
-    "RSI(14) 為 45.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +3.43%。",
+    "本日成交量為前 20 日均量的 0.89 倍，量能接近平常。",
+    "RSI(14) 為 50.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-22",
-      "close": 231.5,
-      "volume": 44405482,
-      "rsi": 57.99,
-      "ma5": 213.5,
-      "ma20": 225.85,
-      "ma60": 192.4417
-    },
     {
       "date": "2026-06-23",
       "close": 223.5,
@@ -1186,18 +1181,14 @@
       "ma5": 209.1,
       "ma20": 206.15,
       "ma60": 234.3417
-    },
-    {
-      "date": "2026-12-23",
-      "close": 201.0,
-      "volume": 13099610,
-      "rsi": 45.81,
-      "ma5": 210.4,
-      "ma20": 206.75,
-      "ma60": 232.9083
     }
   ],
   "news": [
+    {
+      "title": "光寶擬買1萬張庫藏 股價面臨200元保衛戰 | 集中市場 | 證券 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GMWpCY1JSSy10VzY2X01FMWlIRl9qa1dnNlVzaUpSaHZIakF5YXA3MENkWWZHS3lMRzZTUzhkSEVkWVJlX19YTjF4S2lVaXY3X0x3amRrTWdUUQ?oc=5",
+      "date": "2026-12-23T23:59:26+08:00"
+    },
     {
       "title": "AI電源大廠光寶科祭庫藏股 148元至255元買回1萬張轉讓員工 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZmplbWlCOFlpY0hKNnVkcTFlRy1MdlF4M3REZjRZU0ZWNTVhNm9lRlMyOWNiUWlwM0FiUG9GYklJbnRnOFJlaVZiTWJRazNvbmQ4ZDZSZ0g3TGJsT3FiaTY0T3g0MF9temsyaXo0dVRyRGR4dUxvTS1tbHhldnlnT1RBbUwxcDFZY0JwLVFuSl9ITmoyNE9WSTFxX3ExVkZlVE05cE9BWHRmMjhXSUVRdHpaRWlrc3FCWWVKZlp0S0JUR3I1VlBzZm5RN2JuMW5IczJzQjhxU3F0WXVWWVAxcHVnQTBidUlGQXZ5dm45QmFEcWZXQkFGSVA1LThIeFYwWVgybHRhMmd3RG0tYzYxOHExTWdHSTdrTXpsTC0xaktvTjZmWTZLNU5TcXZrZzc0ODhLOVNSaWFobUdaN3lERU1RVi1fUWlyVVlGQ0JBRzdWSnl6TDJWcjFOQzh3eGpOZmh6d3FZd1g?oc=5",
@@ -1209,20 +1200,15 @@
       "date": "2026-12-23T18:44:59+08:00"
     },
     {
-      "title": "這次能買好買滿？光寶1萬張庫藏股明起實施 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWR2swbUN5eUtkVjdrSmhRNml5VzFZVkZzT0doSTFvb0x0LUt4M0hpRmpmeFpIRHV5QlhMU0lfZHFkYmI4bXYwcEg5OFBnX2pISThiZUFmeE5uQm9HMDFUR0FHeUk?oc=5",
+      "title": "這次能買好買滿？光寶1萬張庫藏股明起實施 - 鏡報",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05SENyNW95UHUxRE9GUXR5TmVjSDRaNTJkTTJxQmRHbUJIcTY4QlBCOHNQTFl0Qk9aalY0Y09TVnAxay1DeXR6UFQ5VWZPd1FDekVN?oc=5",
       "date": "2026-12-23T18:40:00+08:00"
     },
     {
       "title": "股價回檔近4成！光寶科宣布「買回1萬張庫藏股」 全數轉讓員工 - TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1taHhDUDdLT1g2eVFYcGF0UEx0dVV1ZFdrNWptaE5HbU9lcTVWN0oxUnJIN3FmVVdNWUUxUElFQ2xTMW5naXBKZUUtWExOWkE?oc=5",
       "date": "2026-12-23T17:45:00+08:00"
-    },
-    {
-      "title": "光寶科啟動庫藏股！ 擬買回萬張 價格區間148～255元 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTGY5ZnkwQURDZjNaUm1lTWJnWVdVcnk0bjZTQjgxbUoxMDNqNlYzX3BHdFJMZ1B5bFZhZjlONHY3OWxZUmtIY3I3MGFBWmJweExad0d6QlIza29fLUNVXzhDQTc2ZGhtWF9MVGdPazU4SmtJRUIwd1FhbVY2bS1MNXAydWFCQWJrdVNaTnlSYkRLX2xqRVVXS0FEdlR6MWxEcGx6eThkQmFIUUl5TFkzY0wzVjFoaXJRRzlwdzRySUVjVUpMeHlXVmp1QmFpRVZFRlF1VHBZdm0tXzNwMWdsY2ViZFYtSlVNSHpzeHJtTjVNanZvcVBVNllUT0pwNDhiVF9WRHV3cHAySURwRkpkcTJoZDhiZzdaZmVteFpjaXlpYktKUkxwODFERm5iV24wWVFLd0cwaEp5LWw4TzQw?oc=5",
-      "date": "2026-12-23T17:44:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T23:51:18.535762+08:00"
+  "updatedAt": "2026-12-24T00:52:40.803148+08:00"
 }

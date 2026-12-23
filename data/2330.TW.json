@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-23T00:00:00+08:00",
-  "close": 2065.0,
-  "change": -80.0,
-  "changePct": -3.7296,
-  "volume": 25710345,
-  "bias": "偏弱",
-  "performance20": -3.95,
-  "volumeRatio": 0.73,
+  "date": "2026-12-22",
+  "dateTaipei": "2026-12-22T00:00:00+08:00",
+  "close": 2145.0,
+  "change": -50.0,
+  "changePct": -2.2779,
+  "volume": 21969193,
+  "bias": "中性",
+  "performance20": -3.81,
+  "volumeRatio": 0.63,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,31 +28,22 @@
     ],
     "resistance": [
       {
-        "price": 2148.5,
+        "price": 2152.75,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2286.1667,
+        "price": 2293.0,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7287
+    "volumeRatio": 0.6326
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -3.95%。",
-    "本日成交量為前 20 日均量的 0.73 倍，量能較平淡。",
-    "RSI(14) 為 43.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -3.81%。",
+    "本日成交量為前 20 日均量的 0.63 倍，量能較平淡。",
+    "RSI(14) 為 48.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-22",
-      "close": 2510.0,
-      "volume": 39272494,
-      "rsi": 69.03,
-      "ma5": 2416.0,
-      "ma20": 2346.75,
-      "ma60": 2176.1667
-    },
     {
       "date": "2026-06-23",
       "close": 2490.0,
@@ -1186,18 +1177,24 @@
       "ma5": 2115.0,
       "ma20": 2152.75,
       "ma60": 2293.0
-    },
-    {
-      "date": "2026-12-23",
-      "close": 2065.0,
-      "volume": 25710345,
-      "rsi": 43.13,
-      "ma5": 2124.0,
-      "ma20": 2148.5,
-      "ma60": 2286.1667
     }
   ],
   "news": [
+    {
+      "title": "快訊／市場期待耶誕老人行情！費半、台積電ADR走低 台指期漲397點 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sLWNwUW9LNTh1Q0NYQ2g4RDdZM3RhYVNsUUJHUzdnTlo4ZzRoZjhZcTJuZUxnendEWjd2cmhmS2RMUGRhT1FES1Q1MA?oc=5",
+      "date": "2026-12-24T00:48:50+08:00"
+    },
+    {
+      "title": "兩天跌9.01%！00406A砸逾5億買這檔6000張 轉身大砍台積電、臻鼎 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNMy10d1l6LWpQelRsUkJ0TG5iNUdIQW9xUVN1VFlMa3FjM2Q0N19tZGd4OXNNUGtVSG5xSEFXVVhVekZua0t4eFNjQVV6RXEzM0R5WldCcTFDR2NLbTlJLVJQMkZKS1hNUVJrN2d5aldwNDk5a181Wkdyblc2ODhPZTNpd19XV0QzbGhTakgxOERrdnphemFpdVduQVZUNVFzbnZMeDJHU3lRcW55VlFFcWhXSTZuS1Qxck9URWg4OWFiMVNBeGRhNUtnWUN3Qmtua05RM2c5WWhmRnFtWXI2VUstUkZrWVJrNi1LWjB2OWlWX2hWM1NlcTNLYlZyMTkxaE93WERDejFNNFdjUDFqZ2I3YTZWWmVnQ1QxLXdUNUN1STVwUnBuS3pWRXZsWC1YMXRxNXdnaHJ5bk5vRjBaQTdGaUQ3bERIRmh3SjVPWQ?oc=5",
+      "date": "2026-12-24T00:20:00+08:00"
+    },
+    {
+      "title": "2330 台積電 - 該來的還是來了！中國準備禁稀土⋯⋯ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SWkZ4Tjd1a21vZG1iQUtjUzExdy1SRUpDOGRGT0xsc3A2c1pqTDM3R0o2Nks1eThEOVlfSG9BOVpkdHpFZV9ZZHZwWGR5UEZkT2FkbGNfNkg?oc=5",
+      "date": "2026-12-23T23:52:52+08:00"
+    },
     {
       "title": "美股早盤／美11月核心PCE創3年以來新高！費半跌近1%、Anthropic反漲近5% 台積電ADR跌逾1%、夜盤漲175點 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQa01peEZ6bVNxLVU4UEluY2JXdDlSbUNqVDltTW9YeGc0QUo5WEF3dW5vOUtHYVI0TFdnSWRqMzFnQnFsU1k3NlRMNExNM2pVQXRrSjgzSWVtQk5tS2lLWVhHajRWNzRTVnVkS1dYSFoyb2dUMWl0UXpyZHpIclVELUJuZkNmSGQ2OTM0UkVkZHJYSFdzWUlqVDNiVmtHMVR0WXpKQUxRNTFheUUtbVhMVDVUQlF6NkhFV1VNQXRfbXlxSmxHcU5ncXdxem05VDhvMHU0MGY2Mm96R2dxM1E5UFJmZG80R0lUa0EzV2JmWkI4SE9FQ2g5SG9xa2hlM0pmbkpWRktYc25FQXlRMlNFV3RfZlhMUDl3dmlsbEVUUi12RDFVNWlURjBvbGM0S2w4VmhNSnJCbXQ0VXczeUVheFpXTEFRNll2aDM4aHg5MWdoemlQY21GVkpSVFFydHl2SHpDcmZLUnBJRmVrRU1WM1h1ZTh2c2RuT08tU0JfdnZobkllaXpyMzNjdm1HSkdiQ1RMZlNzR3d3bkpmX3Y0TlJQNFppdVFwTUR4QjRINTJ0OGdS?oc=5",
@@ -1207,22 +1204,7 @@
       "title": "2330 台積電 - 台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ESnlLcGdOTl9paVZjZG1sTGV1cndZZEEzYXEwVnRUUUdvWEhNU1QyYkVhTXhWdFR0dk1KY3NNaUlyZ3A1OEp3WFZfTndHcFdsc1Q0VUtKYzA?oc=5",
       "date": "2026-12-23T22:27:19+08:00"
-    },
-    {
-      "title": "台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機 | 產業熱點 | 產業 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uVGFKbVZrUE83U1pfNzNhWXZPOEtvRTIzT1AyZ1M3VG56elowTC1LUkJQejEtcGRraGtJVm5NSTdIWlgycmNoM0FjNUtqU3hMdnJrek5vVklWdw?oc=5",
-      "date": "2026-12-23T22:04:20+08:00"
-    },
-    {
-      "title": "台積電鳳凰城廠效應擴散 10家供應商布局 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sbGhCc1RBNTlxeDRjenQybGJSX2pIRmxjWENKTXVXZ2p3R3ZIOUpOVTNpeU4zYXdPRDJlSVpBdVMwN1ZoYkJFN0pyQXFJTDJVeFNLeHRib1p3MnJEU0hCc19R0gFnQVVfeXFMTVNCRndmNW9NdEZ2YlR0TjJucUpCNXN2d3E4dTZCakdTWEpoM3d0TGRoUERDcXB4MUxZQkxHLTF4anBEWUMxQnpGUmNjOTNzRkI4bVN1VVVpWENrVFNBNDVCeVJDN1hpdw?oc=5",
-      "date": "2026-12-23T21:13:00+08:00"
-    },
-    {
-      "title": "2330 台積電 - 台股慘跌逾1400點外資反手轉買103億元、大舉加碼金融股- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rQkFGLUN6SlJyRG1YOXN0c0RNWS1zbTlqMmRuZ25XNHJHbVYzWjVmanlEY0ZTZG80ZXRxN3JJUFhOVTdCZWZsbEdyT3ZMYVEyUGJQclVOclQ?oc=5",
-      "date": "2026-12-23T20:43:57+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T23:51:18.010459+08:00"
+  "updatedAt": "2026-12-24T00:52:39.800172+08:00"
 }

@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-23T23:52:22.398276+08:00",
+  "updatedAt": "2026-12-24T00:53:45.456917+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
       "name": "國巨",
       "query": "國巨",
       "currency": "TWD",
-      "date": "2026-12-23",
-      "dateTaipei": "2026-12-23T00:00:00+08:00",
-      "close": 319.0,
-      "change": -20.5,
-      "changePct": -6.0383,
-      "volume": 19184312,
+      "date": "2026-12-22",
+      "dateTaipei": "2026-12-22T00:00:00+08:00",
+      "close": 339.5,
+      "change": -15.5,
+      "changePct": -4.3662,
+      "volume": 20772962,
       "bias": "偏弱",
-      "performance20": 3.24,
-      "volumeRatio": 0.53,
+      "performance20": -0.44,
+      "volumeRatio": 0.59,
       "recommendation": {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "action": "觀望",
         "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
         "reasons": [
@@ -25,13 +25,13 @@
         ],
         "support": [
           {
-            "price": 319.0,
+            "price": 309.0,
             "source": "近 20 日最低收盤價"
           }
         ],
         "resistance": [
           {
-            "price": 353.775,
+            "price": 353.275,
             "source": "MA20（近 20 日收盤均價）"
           },
           {
@@ -39,23 +39,14 @@
             "source": "近 20 日最高收盤價"
           }
         ],
-        "volumeRatio": 0.535
+        "volumeRatio": 0.5944
       },
       "commentary": [
-        "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 +3.24%。",
-        "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
-        "RSI(14) 為 38.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+        "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -0.44%。",
+        "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
+        "RSI(14) 為 42.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "close": 1065.0,
-          "volume": 59102597,
-          "rsi": 82.03,
-          "ma5": 1003.8,
-          "ma20": 830.65,
-          "ma60": 509.075
-        },
         {
           "date": "2026-06-23",
           "close": 1020.0,
@@ -1189,15 +1180,6 @@
           "ma5": 345.7,
           "ma20": 353.275,
           "ma60": 447.2667
-        },
-        {
-          "date": "2026-12-23",
-          "close": 319.0,
-          "volume": 19184312,
-          "rsi": 38.76,
-          "ma5": 342.2,
-          "ma20": 353.775,
-          "ma60": 442.9167
         }
       ],
       "news": [
@@ -1227,24 +1209,24 @@
           "date": "2026-12-23T09:25:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T22:15:28.464859+08:00"
+      "updatedAt": "2026-12-24T00:52:38.035062+08:00"
     },
     {
       "symbol": "2308.TW",
       "name": "台達電",
       "query": "台達電",
       "currency": "TWD",
-      "date": "2026-12-23",
-      "dateTaipei": "2026-12-23T00:00:00+08:00",
-      "close": 990.0,
-      "change": -70.0,
-      "changePct": -6.6038,
-      "volume": 11435597,
-      "bias": "偏弱",
-      "performance20": -6.16,
-      "volumeRatio": 0.68,
+      "date": "2026-12-22",
+      "dateTaipei": "2026-12-22T00:00:00+08:00",
+      "close": 1060.0,
+      "change": -50.0,
+      "changePct": -4.5045,
+      "volume": 8994317,
+      "bias": "中性",
+      "performance20": -2.3,
+      "volumeRatio": 0.55,
       "recommendation": {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "action": "觀望",
         "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
         "reasons": [
@@ -1259,7 +1241,7 @@
         ],
         "resistance": [
           {
-            "price": 1070.25,
+            "price": 1073.5,
             "source": "MA20（近 20 日收盤均價）"
           },
           {
@@ -1267,23 +1249,14 @@
             "source": "近 20 日最高收盤價"
           }
         ],
-        "volumeRatio": 0.6807
+        "volumeRatio": 0.5485
       },
       "commentary": [
-        "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -6.16%。",
-        "本日成交量為前 20 日均量的 0.68 倍，量能較平淡。",
-        "RSI(14) 為 41.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+        "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -2.30%。",
+        "本日成交量為前 20 日均量的 0.55 倍，量能較平淡。",
+        "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "close": 2150.0,
-          "volume": 13464755,
-          "rsi": 46.6,
-          "ma5": 2179.0,
-          "ma20": 2304.75,
-          "ma60": 2038.4167
-        },
         {
           "date": "2026-06-23",
           "close": 2080.0,
@@ -2417,18 +2390,14 @@
           "ma5": 1045.2,
           "ma20": 1073.5,
           "ma60": 1349.0833
-        },
-        {
-          "date": "2026-12-23",
-          "close": 990.0,
-          "volume": 11435597,
-          "rsi": 41.76,
-          "ma5": 1049.0,
-          "ma20": 1070.25,
-          "ma60": 1333.75
         }
       ],
       "news": [
+        {
+          "title": "2308 台達電- 《台達電》12/23 誰在倒貨？【永豐金-匯立】賣超1,232 張居冠 - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LcFExdEltbEJuV05sNVdPSzc5OVZmSmg3WFdqb2ZaMk9IWmhBUVZOZzl4c2o1NTlYSjZNT2w1TW0tckE4UFBLb1JaN2hFSFF0aWc2WUpRbVE?oc=5",
+          "date": "2026-12-24T00:00:55+08:00"
+        },
         {
           "title": "砍在阿呆谷別退場！專家喊「轉進這兩檔」至少睡得著覺 - 三立新聞",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BNWdYWW9FSWJuMlRZLUUtVjRXZUMtcGV2NGZHYlFlNU1YTXJnVUdXSXQ3MTk3NTFRT0R6LXUzV29qdHRISFIxNmRhUQ?oc=5",
@@ -2448,31 +2417,26 @@
           "title": "【即時新聞】台達電跌破千元大關，權值股殺盤股價收990元！ - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjQ5QkI1ajFRTEg0cWVGVjAwVi1vQk5QVmQzMzdPRUxjWDJET0RKT3lRVi0tQ0tuUkYxU2c3dkd4dmxtZ0huUEVtSmhQcVBzNjNfa0RlRW0zZTYtcTBkcUpEYUhOd19DWjR3ZXNCampvVVRveGFlWUJuVlhKTmFLZUJScUJpa1pnbkFpd1g2Ulg?oc=5",
           "date": "2026-12-23T19:38:59+08:00"
-        },
-        {
-          "title": "台股暴跌1396點！信驊一張蒸發118萬 外資逆勢買超百億 - 民報",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40SWhBaVZpNzhLRjIxQWIwU1BDWVFhOEVyUVJBUG1ibWZhZGU1R2prN2RrODV0RmtJVk1HbFdobEs3c3RpSkFYY3JvaXhBTzZUVWNFUnBvVnhlbVREVVhqbFR3ZWFiX0s2T1JMYVEzOHl1aFE?oc=5",
-          "date": "2026-12-23T17:40:15+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T23:51:17.459601+08:00"
+      "updatedAt": "2026-12-24T00:52:39.093568+08:00"
     },
     {
       "symbol": "2330.TW",
       "name": "台積電",
       "query": "台積電",
       "currency": "TWD",
-      "date": "2026-12-23",
-      "dateTaipei": "2026-12-23T00:00:00+08:00",
-      "close": 2065.0,
-      "change": -80.0,
-      "changePct": -3.7296,
-      "volume": 25710345,
-      "bias": "偏弱",
-      "performance20": -3.95,
-      "volumeRatio": 0.73,
+      "date": "2026-12-22",
+      "dateTaipei": "2026-12-22T00:00:00+08:00",
+      "close": 2145.0,
+      "change": -50.0,
+      "changePct": -2.2779,
+      "volume": 21969193,
+      "bias": "中性",
+      "performance20": -3.81,
+      "volumeRatio": 0.63,
       "recommendation": {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "action": "觀望",
         "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
         "reasons": [
@@ -2487,31 +2451,22 @@
         ],
         "resistance": [
           {
-            "price": 2148.5,
+            "price": 2152.75,
             "source": "MA20（近 20 日收盤均價）"
           },
           {
-            "price": 2286.1667,
+            "price": 2293.0,
             "source": "MA60（近 60 日收盤均價）"
           }
         ],
-        "volumeRatio": 0.7287
+        "volumeRatio": 0.6326
       },
       "commentary": [
-        "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -3.95%。",
-        "本日成交量為前 20 日均量的 0.73 倍，量能較平淡。",
-        "RSI(14) 為 43.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+        "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -3.81%。",
+        "本日成交量為前 20 日均量的 0.63 倍，量能較平淡。",
+        "RSI(14) 為 48.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "close": 2510.0,
-          "volume": 39272494,
-          "rsi": 69.03,
-          "ma5": 2416.0,
-          "ma20": 2346.75,
-          "ma60": 2176.1667
-        },
         {
           "date": "2026-06-23",
           "close": 2490.0,
@@ -3645,18 +3600,24 @@
           "ma5": 2115.0,
           "ma20": 2152.75,
           "ma60": 2293.0
-        },
-        {
-          "date": "2026-12-23",
-          "close": 2065.0,
-          "volume": 25710345,
-          "rsi": 43.13,
-          "ma5": 2124.0,
-          "ma20": 2148.5,
-          "ma60": 2286.1667
         }
       ],
       "news": [
+        {
+          "title": "快訊／市場期待耶誕老人行情！費半、台積電ADR走低 台指期漲397點 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sLWNwUW9LNTh1Q0NYQ2g4RDdZM3RhYVNsUUJHUzdnTlo4ZzRoZjhZcTJuZUxnendEWjd2cmhmS2RMUGRhT1FES1Q1MA?oc=5",
+          "date": "2026-12-24T00:48:50+08:00"
+        },
+        {
+          "title": "兩天跌9.01%！00406A砸逾5億買這檔6000張 轉身大砍台積電、臻鼎 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNMy10d1l6LWpQelRsUkJ0TG5iNUdIQW9xUVN1VFlMa3FjM2Q0N19tZGd4OXNNUGtVSG5xSEFXVVhVekZua0t4eFNjQVV6RXEzM0R5WldCcTFDR2NLbTlJLVJQMkZKS1hNUVJrN2d5aldwNDk5a181Wkdyblc2ODhPZTNpd19XV0QzbGhTakgxOERrdnphemFpdVduQVZUNVFzbnZMeDJHU3lRcW55VlFFcWhXSTZuS1Qxck9URWg4OWFiMVNBeGRhNUtnWUN3Qmtua05RM2c5WWhmRnFtWXI2VUstUkZrWVJrNi1LWjB2OWlWX2hWM1NlcTNLYlZyMTkxaE93WERDejFNNFdjUDFqZ2I3YTZWWmVnQ1QxLXdUNUN1STVwUnBuS3pWRXZsWC1YMXRxNXdnaHJ5bk5vRjBaQTdGaUQ3bERIRmh3SjVPWQ?oc=5",
+          "date": "2026-12-24T00:20:00+08:00"
+        },
+        {
+          "title": "2330 台積電 - 該來的還是來了！中國準備禁稀土⋯⋯ - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SWkZ4Tjd1a21vZG1iQUtjUzExdy1SRUpDOGRGT0xsc3A2c1pqTDM3R0o2Nks1eThEOVlfSG9BOVpkdHpFZV9ZZHZwWGR5UEZkT2FkbGNfNkg?oc=5",
+          "date": "2026-12-23T23:52:52+08:00"
+        },
         {
           "title": "美股早盤／美11月核心PCE創3年以來新高！費半跌近1%、Anthropic反漲近5% 台積電ADR跌逾1%、夜盤漲175點 - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQa01peEZ6bVNxLVU4UEluY2JXdDlSbUNqVDltTW9YeGc0QUo5WEF3dW5vOUtHYVI0TFdnSWRqMzFnQnFsU1k3NlRMNExNM2pVQXRrSjgzSWVtQk5tS2lLWVhHajRWNzRTVnVkS1dYSFoyb2dUMWl0UXpyZHpIclVELUJuZkNmSGQ2OTM0UkVkZHJYSFdzWUlqVDNiVmtHMVR0WXpKQUxRNTFheUUtbVhMVDVUQlF6NkhFV1VNQXRfbXlxSmxHcU5ncXdxem05VDhvMHU0MGY2Mm96R2dxM1E5UFJmZG80R0lUa0EzV2JmWkI4SE9FQ2g5SG9xa2hlM0pmbkpWRktYc25FQXlRMlNFV3RfZlhMUDl3dmlsbEVUUi12RDFVNWlURjBvbGM0S2w4VmhNSnJCbXQ0VXczeUVheFpXTEFRNll2aDM4aHg5MWdoemlQY21GVkpSVFFydHl2SHpDcmZLUnBJRmVrRU1WM1h1ZTh2c2RuT08tU0JfdnZobkllaXpyMzNjdm1HSkdiQ1RMZlNzR3d3bkpmX3Y0TlJQNFppdVFwTUR4QjRINTJ0OGdS?oc=5",
@@ -3666,41 +3627,26 @@
           "title": "2330 台積電 - 台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ESnlLcGdOTl9paVZjZG1sTGV1cndZZEEzYXEwVnRUUUdvWEhNU1QyYkVhTXhWdFR0dk1KY3NNaUlyZ3A1OEp3WFZfTndHcFdsc1Q0VUtKYzA?oc=5",
           "date": "2026-12-23T22:27:19+08:00"
-        },
-        {
-          "title": "台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機 | 產業熱點 | 產業 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uVGFKbVZrUE83U1pfNzNhWXZPOEtvRTIzT1AyZ1M3VG56elowTC1LUkJQejEtcGRraGtJVm5NSTdIWlgycmNoM0FjNUtqU3hMdnJrek5vVklWdw?oc=5",
-          "date": "2026-12-23T22:04:20+08:00"
-        },
-        {
-          "title": "台積電鳳凰城廠效應擴散 10家供應商布局 - 大紀元",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sbGhCc1RBNTlxeDRjenQybGJSX2pIRmxjWENKTXVXZ2p3R3ZIOUpOVTNpeU4zYXdPRDJlSVpBdVMwN1ZoYkJFN0pyQXFJTDJVeFNLeHRib1p3MnJEU0hCc19R0gFnQVVfeXFMTVNCRndmNW9NdEZ2YlR0TjJucUpCNXN2d3E4dTZCakdTWEpoM3d0TGRoUERDcXB4MUxZQkxHLTF4anBEWUMxQnpGUmNjOTNzRkI4bVN1VVVpWENrVFNBNDVCeVJDN1hpdw?oc=5",
-          "date": "2026-12-23T21:13:00+08:00"
-        },
-        {
-          "title": "2330 台積電 - 台股慘跌逾1400點外資反手轉買103億元、大舉加碼金融股- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rQkFGLUN6SlJyRG1YOXN0c0RNWS1zbTlqMmRuZ25XNHJHbVYzWjVmanlEY0ZTZG80ZXRxN3JJUFhOVTdCZWZsbEdyT3ZMYVEyUGJQclVOclQ?oc=5",
-          "date": "2026-12-23T20:43:57+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T23:51:18.010459+08:00"
+      "updatedAt": "2026-12-24T00:52:39.800172+08:00"
     },
     {
       "symbol": "2301.TW",
       "name": "光寶科",
       "query": "光寶科",
       "currency": "TWD",
-      "date": "2026-12-23",
-      "dateTaipei": "2026-12-23T00:00:00+08:00",
-      "close": 201.0,
-      "change": -10.0,
-      "changePct": -4.7393,
-      "volume": 13099610,
+      "date": "2026-12-22",
+      "dateTaipei": "2026-12-22T00:00:00+08:00",
+      "close": 211.0,
+      "change": -4.5,
+      "changePct": -2.0882,
+      "volume": 14034053,
       "bias": "中性",
-      "performance20": 6.35,
-      "volumeRatio": 0.8,
+      "performance20": 3.43,
+      "volumeRatio": 0.89,
       "recommendation": {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "action": "觀望",
         "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
         "reasons": [
@@ -3709,37 +3655,32 @@
         ],
         "support": [
           {
+            "price": 206.15,
+            "source": "MA20（近 20 日收盤均價）"
+          },
+          {
             "price": 186.0,
             "source": "近 20 日最低收盤價"
           }
         ],
         "resistance": [
           {
-            "price": 206.75,
-            "source": "MA20（近 20 日收盤均價）"
-          },
-          {
             "price": 230.0,
             "source": "近 20 日最高收盤價"
+          },
+          {
+            "price": 234.3417,
+            "source": "MA60（近 60 日收盤均價）"
           }
         ],
-        "volumeRatio": 0.799
+        "volumeRatio": 0.8853
       },
       "commentary": [
-        "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +6.35%。",
-        "本日成交量為前 20 日均量的 0.80 倍，量能較平淡。",
-        "RSI(14) 為 45.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+        "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +3.43%。",
+        "本日成交量為前 20 日均量的 0.89 倍，量能接近平常。",
+        "RSI(14) 為 50.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "close": 231.5,
-          "volume": 44405482,
-          "rsi": 57.99,
-          "ma5": 213.5,
-          "ma20": 225.85,
-          "ma60": 192.4417
-        },
         {
           "date": "2026-06-23",
           "close": 223.5,
@@ -4873,18 +4814,14 @@
           "ma5": 209.1,
           "ma20": 206.15,
           "ma60": 234.3417
-        },
-        {
-          "date": "2026-12-23",
-          "close": 201.0,
-          "volume": 13099610,
-          "rsi": 45.81,
-          "ma5": 210.4,
-          "ma20": 206.75,
-          "ma60": 232.9083
         }
       ],
       "news": [
+        {
+          "title": "光寶擬買1萬張庫藏 股價面臨200元保衛戰 | 集中市場 | 證券 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GMWpCY1JSSy10VzY2X01FMWlIRl9qa1dnNlVzaUpSaHZIakF5YXA3MENkWWZHS3lMRzZTUzhkSEVkWVJlX19YTjF4S2lVaXY3X0x3amRrTWdUUQ?oc=5",
+          "date": "2026-12-23T23:59:26+08:00"
+        },
         {
           "title": "AI電源大廠光寶科祭庫藏股 148元至255元買回1萬張轉讓員工 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOZmplbWlCOFlpY0hKNnVkcTFlRy1MdlF4M3REZjRZU0ZWNTVhNm9lRlMyOWNiUWlwM0FiUG9GYklJbnRnOFJlaVZiTWJRazNvbmQ4ZDZSZ0g3TGJsT3FiaTY0T3g0MF9temsyaXo0dVRyRGR4dUxvTS1tbHhldnlnT1RBbUwxcDFZY0JwLVFuSl9ITmoyNE9WSTFxX3ExVkZlVE05cE9BWHRmMjhXSUVRdHpaRWlrc3FCWWVKZlp0S0JUR3I1VlBzZm5RN2JuMW5IczJzQjhxU3F0WXVWWVAxcHVnQTBidUlGQXZ5dm45QmFEcWZXQkFGSVA1LThIeFYwWVgybHRhMmd3RG0tYzYxOHExTWdHSTdrTXpsTC0xaktvTjZmWTZLNU5TcXZrZzc0ODhLOVNSaWFobUdaN3lERU1RVi1fUWlyVVlGQ0JBRzdWSnl6TDJWcjFOQzh3eGpOZmh6d3FZd1g?oc=5",
@@ -4896,39 +4833,34 @@
           "date": "2026-12-23T18:44:59+08:00"
         },
         {
-          "title": "這次能買好買滿？光寶1萬張庫藏股明起實施 - 鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWR2swbUN5eUtkVjdrSmhRNml5VzFZVkZzT0doSTFvb0x0LUt4M0hpRmpmeFpIRHV5QlhMU0lfZHFkYmI4bXYwcEg5OFBnX2pISThiZUFmeE5uQm9HMDFUR0FHeUk?oc=5",
+          "title": "這次能買好買滿？光寶1萬張庫藏股明起實施 - 鏡報",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05SENyNW95UHUxRE9GUXR5TmVjSDRaNTJkTTJxQmRHbUJIcTY4QlBCOHNQTFl0Qk9aalY0Y09TVnAxay1DeXR6UFQ5VWZPd1FDekVN?oc=5",
           "date": "2026-12-23T18:40:00+08:00"
         },
         {
           "title": "股價回檔近4成！光寶科宣布「買回1萬張庫藏股」 全數轉讓員工 - TVBS新聞",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1taHhDUDdLT1g2eVFYcGF0UEx0dVV1ZFdrNWptaE5HbU9lcTVWN0oxUnJIN3FmVVdNWUUxUElFQ2xTMW5naXBKZUUtWExOWkE?oc=5",
           "date": "2026-12-23T17:45:00+08:00"
-        },
-        {
-          "title": "光寶科啟動庫藏股！ 擬買回萬張 價格區間148～255元 - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTGY5ZnkwQURDZjNaUm1lTWJnWVdVcnk0bjZTQjgxbUoxMDNqNlYzX3BHdFJMZ1B5bFZhZjlONHY3OWxZUmtIY3I3MGFBWmJweExad0d6QlIza29fLUNVXzhDQTc2ZGhtWF9MVGdPazU4SmtJRUIwd1FhbVY2bS1MNXAydWFCQWJrdVNaTnlSYkRLX2xqRVVXS0FEdlR6MWxEcGx6eThkQmFIUUl5TFkzY0wzVjFoaXJRRzlwdzRySUVjVUpMeHlXVmp1QmFpRVZFRlF1VHBZdm0tXzNwMWdsY2ViZFYtSlVNSHpzeHJtTjVNanZvcVBVNllUT0pwNDhiVF9WRHV3cHAySURwRkpkcTJoZDhiZzdaZmVteFpjaXlpYktKUkxwODFERm5iV24wWVFLd0cwaEp5LWw4TzQw?oc=5",
-          "date": "2026-12-23T17:44:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T23:51:18.535762+08:00"
+      "updatedAt": "2026-12-24T00:52:40.803148+08:00"
     },
     {
       "symbol": "3711.TW",
       "name": "日月光投控",
       "query": "日月光投控",
       "currency": "TWD",
-      "date": "2026-12-23",
-      "dateTaipei": "2026-12-23T00:00:00+08:00",
-      "close": 496.5,
-      "change": -33.5,
-      "changePct": -6.3208,
-      "volume": 16091753,
-      "bias": "偏弱",
-      "performance20": 1.74,
-      "volumeRatio": 0.76,
+      "date": "2026-12-22",
+      "dateTaipei": "2026-12-22T00:00:00+08:00",
+      "close": 530.0,
+      "change": -18.0,
+      "changePct": -3.2847,
+      "volume": 13439159,
+      "bias": "中性",
+      "performance20": 0.0,
+      "volumeRatio": 0.65,
       "recommendation": {
-        "date": "2026-12-23",
+        "date": "2026-12-22",
         "action": "觀望",
         "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
         "reasons": [
@@ -4943,7 +4875,7 @@
         ],
         "resistance": [
           {
-            "price": 531.8,
+            "price": 531.375,
             "source": "MA20（近 20 日收盤均價）"
           },
           {
@@ -4951,23 +4883,14 @@
             "source": "近 20 日最高收盤價"
           }
         ],
-        "volumeRatio": 0.7619
+        "volumeRatio": 0.6468
       },
       "commentary": [
-        "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 +1.74%。",
-        "本日成交量為前 20 日均量的 0.76 倍，量能較平淡。",
-        "RSI(14) 為 43.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+        "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +0.00%。",
+        "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
+        "RSI(14) 為 48.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "close": 674.0,
-          "volume": 34148594,
-          "rsi": 68.15,
-          "ma5": 612.8,
-          "ma20": 596.65,
-          "ma60": 505.125
-        },
         {
           "date": "2026-06-23",
           "close": 662.0,
@@ -6101,15 +6024,6 @@
           "ma5": 526.0,
           "ma20": 531.375,
           "ma60": 604.7917
-        },
-        {
-          "date": "2026-12-23",
-          "close": 496.5,
-          "volume": 16091753,
-          "rsi": 43.05,
-          "ma5": 526.9,
-          "ma20": 531.8,
-          "ma60": 601.4167
         }
       ],
       "news": [
@@ -6139,7 +6053,7 @@
           "date": "2026-12-22T18:37:33+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T14:29:58.461927+08:00"
+      "updatedAt": "2026-12-24T00:52:41.664383+08:00"
     },
     {
       "symbol": "NVDA",
@@ -6192,19 +6106,6 @@
         "RSI(14) 為 46.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "source": "Yahoo Finance",
-          "open": 211.44,
-          "high": 213.99,
-          "low": 207.72,
-          "date": "2026-06-22",
-          "close": 208.65,
-          "volume": 122041400,
-          "rsi": 48.74,
-          "ma5": 208.77,
-          "ma20": 211.2515,
-          "ma60": 204.0585
-        },
         {
           "source": "Yahoo Finance",
           "open": 202.17,
@@ -7859,14 +7760,19 @@
       ],
       "news": [
         {
+          "title": "NVIDIA為何退出SBTi？解析提前達標背後隱含的總排放量膨脹危機 - mashdigi.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TMHl2NWVUNlhhenNpeDlzTHAzY3ZUZmh2eUNUZ1NkdmF1d3JHVTh0ZHhCYmIyMUlhazF4SzF1OG1weU9fQjRwNmszMF80RnMtTnlXd28ybHJ3R2N2R0toSWRrd1ZxamFHYkdpLWplbw?oc=5",
+          "date": "2026-12-24T00:00:25+08:00"
+        },
+        {
+          "title": "藍天要推輝達迷你工作站 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rT01jRVR2MVo5alNQUjAzeURtTi00emR2alR4YWw1Q00tVVh2LWhVNm82Zm4xU21NMDZHZVFzVmVFR29iYTdKZEp0WXhUeHZsSVhSVmRIendiZ9IBX0FVX3lxTE9pdzQ2WUtiRmY1aTM2bS1zX01yM3cyeHlHYkFoZVFSa1VrajVkX2VYaE9adnNrVGs1aXpTbTY4WWVTZWVoVkpwaFVzTzN3YnlZU3BPRXRzaUc3TnF0Q1F3?oc=5",
+          "date": "2026-12-23T23:56:02+08:00"
+        },
+        {
           "title": "SpaceX 明年擬買 2,500 億美元輝達晶片，約占輝達營收三分之一 - 鏈新聞 ABMedia",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tSEZ5TkpZeXA1NG0yenlpZXpwVnp1dHpqU3o1UzA0Q0xiNTJPSUM3OFV1WFpicjZrWjdJQ1NUNl9pTlVKcHJ3cUJYSmUxX3MwMF8yVHdiZi13NC1CS0tNZ29QWTdybTdJNjBsNmRyOWtydw?oc=5",
           "date": "2026-12-23T23:25:27+08:00"
-        },
-        {
-          "title": "美股開市｜3大指數個別發展特朗普憂晶片法案觸發貿易戰SpaceX傳向Nvidia落2500億美元大刁 - 星島頭條",
-          "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQQndvaWYwSnRKVHBrb3FxOTJXejNNTDBJcFRkWWNKVDgtbG1kc3FrakFvSGZvYkV1aUxyc19ia3dQbjItN1BSREhoQ1p3TzVoWTF3ZE01S2VvTEcybEZwQkhCUWF4T2ZoSndwaThWUTlwMlA4U1FhSlVwOTJyLTh3TVYzTjhrWVVmUGotOU5BMnVpU0xaelRtSnZJanNRMGNxU0N5d2VPVjRYcVJmYVRDZXJMUlU1WDFFTEpjUDZFVmYzN25zZ1Y4a3BqbWcyR0Q1bUhkcVNHaEM0S2I5UXlSWWVoMld5Q3VYd3JSTXJ6VGFCQUU1LUdTNWdaTEZXb2VaTzJmdDc3UU83S0ktQzNjc21HbXlBak5jWEllaGE5WjlJUDhBVjk5WDM0VWJkOXo0c3JaV25yQ3cyNUozTFlPNzVSNTV0OFJHS2FNYmxlQzJyR19OTFN1eGJ4aVo2NURhYTlPV3QtalNXTlROYjlOLTFuNzNiam5rMkw0UUQ1S2tES2ljLWlvakRTeUZuVVM3c1JoMTVGcWdULWFOaExDRXJISTBMVE80NzdzeE1hTTJLd25PSWFHMUVRZWo0X0ZOaXNYSGFBTUJBWXFNSnBCcjlDdmhUcTE1VV9SdHIwVmtxaWdLYVlzelFtdmNxbkt5MElQVWF3?oc=5",
-          "date": "2026-12-23T22:37:20+08:00"
         },
         {
           "title": "美晶片管制升級 Nvidia短期衝擊有限、美光可望受惠 誰最傷？ - 世界新聞網",
@@ -7875,16 +7781,11 @@
         },
         {
           "title": "NVIDIA遭標普降評 再遭爆晶片現蹤伊朗無人機 - 新唐人亞太電視台",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORXZFMTh4N3doYkdweGxROWg0aXlVQlJXZWtXOGthRDdTR09QUDNoMXJKczE3SjFXV19XN2pLWHRCekZwcWF1TE53eVBlUmt5WkVxTFUtdldMcFJXNWpMeUZ4NHBwTC1QUWZNV2N0ZGZyeHlEdXc0bGlRUXZCT01NdnpRV2NXR3Q5bGttWV94cFo2a19lM2tGOTZBZjdzOUhnWXFyQ2xsRi1NbGtwWktsQ1JlQVYyNkx3NGIxRFF2cl9oRWx5bm9BdFBqUGhQajJwanFpYWg2dGZiMUYxb3g3WTFhN19URU9Ea2ZRUXZMV2sxYVJqUEFmcHFvbl8zSjZLVi12bnQxM0tQWi1kZlZWb0U1LWxiT1lYOHVTSVZHOFIyLVhfZDVwSlJIdWg2RzJGUDk5LU5PQXV4NU5zWFE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VTEFZZWdJVnRIRlpPSDlGZ3dwWDZZTGRSS0pjNTUySmdQNE01S3hIREF0ZUpMSndKYjF0cmRUX0Y0ZWsxMHdzb1lmdWxWcUVxUlVVd0tKc182ejFjMklmbG1fbWQ?oc=5",
           "date": "2026-12-23T20:50:45+08:00"
-        },
-        {
-          "title": "美國收緊Nvidia晶片管制 彭博：中企加速轉用國產晶片 - 世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42OFc5ekpVRktUYjVraFBGOVJIVVZqNEJDOHJlZFpZX3h4aWliSGNQRGZFbklDZW4zLWRoQjV5NmVXNjZ3MFFYMHNRalVQQ2ZQWWh3eDduQkYyTDRCVFo3QmZR0gFnQVVfeXFMTjhoZEh3OUVlSEtLbU1VTTR6TjhXa0dOTzhJRTFNV25XWkJaT1MzbUxySzFPdmp5em9BNF9scVRaaGI4MkpGRnJYTFgtTF9CTHEtQld0elNOdng3cEd6eUlvNEI3RTdjVQ?oc=5",
-          "date": "2026-12-23T20:30:24+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T23:51:19.645072+08:00"
+      "updatedAt": "2026-12-24T00:52:42.407833+08:00"
     },
     {
       "symbol": "TSLA",
@@ -7933,19 +7834,6 @@
         "RSI(14) 為 54.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "source": "Yahoo Finance",
-          "open": 394.85,
-          "high": 414.75,
-          "low": 394.4,
-          "date": "2026-06-22",
-          "close": 405.05,
-          "volume": 47819500,
-          "rsi": 48.91,
-          "ma5": 403.546,
-          "ma20": 413.0575,
-          "ma60": 396.2493
-        },
         {
           "source": "Yahoo Finance",
           "open": 392.61,
@@ -9600,6 +9488,11 @@
       ],
       "news": [
         {
+          "title": "Travis Kalanick：Cybercab「正成為我的日常座駕」且他已排隊等候購買一輛 - Business Insider Taiwan",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VSEkyTG1UWHZpREl6S3Nva0VIdk1XZGVMMUNkem84NWlaNm5sY3hjanYwc1ZOY1hvbDN1UlczbFpsaGVJOHZVT2FJeGdhNGdFenIza1hmWQ?oc=5",
+          "date": "2026-12-24T00:15:36+08:00"
+        },
+        {
           "title": "特斯拉 Robotaxi 推薦計畫上線！好友首趟免費，每月最高領 150 美元乘車金 - electrify.tw",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tZ3JFMk03R2stMlk3T0NFVl8xOHhWNDhkaTNOakw4RFh2Zm9TeVB1YWt2bVV2eG1OSlF3MXo1RjRFUGFmRU82cThtazBtcEJJcXJ2cjROZ1p1VXgweW8wX0hYUQ?oc=5",
           "date": "2026-12-23T22:03:13+08:00"
@@ -9618,14 +9511,9 @@
           "title": "MKBHD的頭髮岌岌可危 特斯拉加速交付首批Cybercabs - Business Insider Taiwan",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sX01lUHBwV09CRFBUZ2szeTNQOS1WTTVvTnhmQ0RMSktZellIM2U5dFRrSjl4bjNRRHlEdUdfM042ZG1zR3NhRUFtSFJfeG9kSmdoVGNTTQ?oc=5",
           "date": "2026-12-23T18:51:01+08:00"
-        },
-        {
-          "title": "我原以為Tesla與SpaceX會在聖誕前合併 我錯了 2027年我會這樣處理這兩隻股票 - Yahoo 財經",
-          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNbGN6aXBybWRzUzZpTk9xMmwzckVIalNvdUZWdHpGeHpwWDhuSVcxaXBxOFRLTGhmTWxJcW5mS3liOU5lR0djajEtWURBVk9WTnRzT1RvWDdReHRCLVFjZWpxbE56Y0tvVkQ3d0NraUhvZzZ6blcxRmNDOC0wUlVCTmFvSXZsS2U4bDduOWg0WWZfenlqR0ZubmRnWC1EaUdnbU5qbTg0NWlpSUxQUnR5Nzh4U24wVThoRG41SWdDbjhqWDJINHhBY3AtZ3dfRndYZktBX0JPR0tFNnV5RmcyV0FHclJsZE10VllaV0Q0YkdPXzV0eno4M1RIVGxlTkVhWG5oQ2JTQTBDWXF5OWF2ekVFRnJjbnJNTUZKVHBHT29RdHlhdkk2dEhmX1AwQllJeldwajlaakFadmdRM29PTTlKMG1MakZ3Wkd2UmRQTWZKOFYzZlFoT0tmcnBVbTNLRUVMNXVzNnlrdXNvbTYwSml0Rl9PaU10V2YxYmdKVTZaaW4tTEp5a3lkdHhjOVlwUkJEUDJnejlvbDB1bzlfdldsb3c0REI3bXdtVjVoQ0t6d0VkOXc0Zw?oc=5",
-          "date": "2026-12-23T17:35:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-23T23:51:51.071037+08:00"
+      "updatedAt": "2026-12-24T00:53:14.014115+08:00"
     }
   ]
 }

@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 394.85,
-      "high": 414.75,
-      "low": 394.4,
-      "date": "2026-06-22",
-      "close": 405.05,
-      "volume": 47819500,
-      "rsi": 48.91,
-      "ma5": 403.546,
-      "ma20": 413.0575,
-      "ma60": 396.2493
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 392.61,
       "high": 392.87,
       "low": 379.06,
@@ -1712,6 +1699,11 @@
   ],
   "news": [
     {
+      "title": "Travis Kalanick：Cybercab「正成為我的日常座駕」且他已排隊等候購買一輛 - Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VSEkyTG1UWHZpREl6S3Nva0VIdk1XZGVMMUNkem84NWlaNm5sY3hjanYwc1ZOY1hvbDN1UlczbFpsaGVJOHZVT2FJeGdhNGdFenIza1hmWQ?oc=5",
+      "date": "2026-12-24T00:15:36+08:00"
+    },
+    {
       "title": "特斯拉 Robotaxi 推薦計畫上線！好友首趟免費，每月最高領 150 美元乘車金 - electrify.tw",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tZ3JFMk03R2stMlk3T0NFVl8xOHhWNDhkaTNOakw4RFh2Zm9TeVB1YWt2bVV2eG1OSlF3MXo1RjRFUGFmRU82cThtazBtcEJJcXJ2cjROZ1p1VXgweW8wX0hYUQ?oc=5",
       "date": "2026-12-23T22:03:13+08:00"
@@ -1730,12 +1722,7 @@
       "title": "MKBHD的頭髮岌岌可危 特斯拉加速交付首批Cybercabs - Business Insider Taiwan",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sX01lUHBwV09CRFBUZ2szeTNQOS1WTTVvTnhmQ0RMSktZellIM2U5dFRrSjl4bjNRRHlEdUdfM042ZG1zR3NhRUFtSFJfeG9kSmdoVGNTTQ?oc=5",
       "date": "2026-12-23T18:51:01+08:00"
-    },
-    {
-      "title": "我原以為Tesla與SpaceX會在聖誕前合併 我錯了 2027年我會這樣處理這兩隻股票 - Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNbGN6aXBybWRzUzZpTk9xMmwzckVIalNvdUZWdHpGeHpwWDhuSVcxaXBxOFRLTGhmTWxJcW5mS3liOU5lR0djajEtWURBVk9WTnRzT1RvWDdReHRCLVFjZWpxbE56Y0tvVkQ3d0NraUhvZzZ6blcxRmNDOC0wUlVCTmFvSXZsS2U4bDduOWg0WWZfenlqR0ZubmRnWC1EaUdnbU5qbTg0NWlpSUxQUnR5Nzh4U24wVThoRG41SWdDbjhqWDJINHhBY3AtZ3dfRndYZktBX0JPR0tFNnV5RmcyV0FHclJsZE10VllaV0Q0YkdPXzV0eno4M1RIVGxlTkVhWG5oQ2JTQTBDWXF5OWF2ekVFRnJjbnJNTUZKVHBHT29RdHlhdkk2dEhmX1AwQllJeldwajlaakFadmdRM29PTTlKMG1MakZ3Wkd2UmRQTWZKOFYzZlFoT0tmcnBVbTNLRUVMNXVzNnlrdXNvbTYwSml0Rl9PaU10V2YxYmdKVTZaaW4tTEp5a3lkdHhjOVlwUkJEUDJnejlvbDB1bzlfdldsb3c0REI3bXdtVjVoQ0t6d0VkOXc0Zw?oc=5",
-      "date": "2026-12-23T17:35:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T23:51:51.071037+08:00"
+  "updatedAt": "2026-12-24T00:53:14.014115+08:00"
 }

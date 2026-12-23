@@ -51,19 +51,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 211.44,
-      "high": 213.99,
-      "low": 207.72,
-      "date": "2026-06-22",
-      "close": 208.65,
-      "volume": 122041400,
-      "rsi": 48.74,
-      "ma5": 208.77,
-      "ma20": 211.2515,
-      "ma60": 204.0585
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 202.17,
       "high": 203.77,
       "low": 200.0,
@@ -1716,14 +1703,19 @@
   ],
   "news": [
     {
+      "title": "NVIDIA為何退出SBTi？解析提前達標背後隱含的總排放量膨脹危機 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TMHl2NWVUNlhhenNpeDlzTHAzY3ZUZmh2eUNUZ1NkdmF1d3JHVTh0ZHhCYmIyMUlhazF4SzF1OG1weU9fQjRwNmszMF80RnMtTnlXd28ybHJ3R2N2R0toSWRrd1ZxamFHYkdpLWplbw?oc=5",
+      "date": "2026-12-24T00:00:25+08:00"
+    },
+    {
+      "title": "藍天要推輝達迷你工作站 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rT01jRVR2MVo5alNQUjAzeURtTi00emR2alR4YWw1Q00tVVh2LWhVNm82Zm4xU21NMDZHZVFzVmVFR29iYTdKZEp0WXhUeHZsSVhSVmRIendiZ9IBX0FVX3lxTE9pdzQ2WUtiRmY1aTM2bS1zX01yM3cyeHlHYkFoZVFSa1VrajVkX2VYaE9adnNrVGs1aXpTbTY4WWVTZWVoVkpwaFVzTzN3YnlZU3BPRXRzaUc3TnF0Q1F3?oc=5",
+      "date": "2026-12-23T23:56:02+08:00"
+    },
+    {
       "title": "SpaceX 明年擬買 2,500 億美元輝達晶片，約占輝達營收三分之一 - 鏈新聞 ABMedia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tSEZ5TkpZeXA1NG0yenlpZXpwVnp1dHpqU3o1UzA0Q0xiNTJPSUM3OFV1WFpicjZrWjdJQ1NUNl9pTlVKcHJ3cUJYSmUxX3MwMF8yVHdiZi13NC1CS0tNZ29QWTdybTdJNjBsNmRyOWtydw?oc=5",
       "date": "2026-12-23T23:25:27+08:00"
-    },
-    {
-      "title": "美股開市｜3大指數個別發展特朗普憂晶片法案觸發貿易戰SpaceX傳向Nvidia落2500億美元大刁 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQQndvaWYwSnRKVHBrb3FxOTJXejNNTDBJcFRkWWNKVDgtbG1kc3FrakFvSGZvYkV1aUxyc19ia3dQbjItN1BSREhoQ1p3TzVoWTF3ZE01S2VvTEcybEZwQkhCUWF4T2ZoSndwaThWUTlwMlA4U1FhSlVwOTJyLTh3TVYzTjhrWVVmUGotOU5BMnVpU0xaelRtSnZJanNRMGNxU0N5d2VPVjRYcVJmYVRDZXJMUlU1WDFFTEpjUDZFVmYzN25zZ1Y4a3BqbWcyR0Q1bUhkcVNHaEM0S2I5UXlSWWVoMld5Q3VYd3JSTXJ6VGFCQUU1LUdTNWdaTEZXb2VaTzJmdDc3UU83S0ktQzNjc21HbXlBak5jWEllaGE5WjlJUDhBVjk5WDM0VWJkOXo0c3JaV25yQ3cyNUozTFlPNzVSNTV0OFJHS2FNYmxlQzJyR19OTFN1eGJ4aVo2NURhYTlPV3QtalNXTlROYjlOLTFuNzNiam5rMkw0UUQ1S2tES2ljLWlvakRTeUZuVVM3c1JoMTVGcWdULWFOaExDRXJISTBMVE80NzdzeE1hTTJLd25PSWFHMUVRZWo0X0ZOaXNYSGFBTUJBWXFNSnBCcjlDdmhUcTE1VV9SdHIwVmtxaWdLYVlzelFtdmNxbkt5MElQVWF3?oc=5",
-      "date": "2026-12-23T22:37:20+08:00"
     },
     {
       "title": "美晶片管制升級 Nvidia短期衝擊有限、美光可望受惠 誰最傷？ - 世界新聞網",
@@ -1732,14 +1724,9 @@
     },
     {
       "title": "NVIDIA遭標普降評 再遭爆晶片現蹤伊朗無人機 - 新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORXZFMTh4N3doYkdweGxROWg0aXlVQlJXZWtXOGthRDdTR09QUDNoMXJKczE3SjFXV19XN2pLWHRCekZwcWF1TE53eVBlUmt5WkVxTFUtdldMcFJXNWpMeUZ4NHBwTC1QUWZNV2N0ZGZyeHlEdXc0bGlRUXZCT01NdnpRV2NXR3Q5bGttWV94cFo2a19lM2tGOTZBZjdzOUhnWXFyQ2xsRi1NbGtwWktsQ1JlQVYyNkx3NGIxRFF2cl9oRWx5bm9BdFBqUGhQajJwanFpYWg2dGZiMUYxb3g3WTFhN19URU9Ea2ZRUXZMV2sxYVJqUEFmcHFvbl8zSjZLVi12bnQxM0tQWi1kZlZWb0U1LWxiT1lYOHVTSVZHOFIyLVhfZDVwSlJIdWg2RzJGUDk5LU5PQXV4NU5zWFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VTEFZZWdJVnRIRlpPSDlGZ3dwWDZZTGRSS0pjNTUySmdQNE01S3hIREF0ZUpMSndKYjF0cmRUX0Y0ZWsxMHdzb1lmdWxWcUVxUlVVd0tKc182ejFjMklmbG1fbWQ?oc=5",
       "date": "2026-12-23T20:50:45+08:00"
-    },
-    {
-      "title": "美國收緊Nvidia晶片管制 彭博：中企加速轉用國產晶片 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42OFc5ekpVRktUYjVraFBGOVJIVVZqNEJDOHJlZFpZX3h4aWliSGNQRGZFbklDZW4zLWRoQjV5NmVXNjZ3MFFYMHNRalVQQ2ZQWWh3eDduQkYyTDRCVFo3QmZR0gFnQVVfeXFMTjhoZEh3OUVlSEtLbU1VTTR6TjhXa0dOTzhJRTFNV25XWkJaT1MzbUxySzFPdmp5em9BNF9scVRaaGI4MkpGRnJYTFgtTF9CTHEtQld0elNOdng3cEd6eUlvNEI3RTdjVQ?oc=5",
-      "date": "2026-12-23T20:30:24+08:00"
     }
   ],
-  "updatedAt": "2026-12-23T23:51:19.645072+08:00"
+  "updatedAt": "2026-12-24T00:52:42.407833+08:00"
 }
