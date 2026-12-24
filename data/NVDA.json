@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-22",
-  "dateTaipei": "2026-12-23T05:00:00+08:00",
-  "close": 134.92999267578125,
-  "change": -6.51,
-  "changePct": -4.6027,
-  "volume": 206874000,
-  "bias": "偏弱",
-  "performance20": -18.25,
-  "volumeRatio": 0.66,
+  "date": "2026-12-23",
+  "dateTaipei": "2026-12-24T05:00:00+08:00",
+  "close": 140.80999755859375,
+  "change": 5.88,
+  "changePct": 4.3578,
+  "volume": 198289500,
+  "bias": "中性",
+  "performance20": -9.38,
+  "volumeRatio": 0.7,
   "recommendation": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -23,26 +23,30 @@
     ],
     "support": [
       {
+        "price": 137.9525,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 119.22,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 138.681,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 156.67,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 179.3897,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6593
+    "volumeRatio": 0.6958
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -18.25%。",
-    "本日成交量為前 20 日均量的 0.66 倍，量能較平淡。",
-    "RSI(14) 為 42.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -9.38%。",
+    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
+    "RSI(14) 為 46.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1708,34 +1712,47 @@
       "ma5": 135.728,
       "ma20": 138.681,
       "ma60": 180.8297
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 133.91,
+      "high": 141.33,
+      "low": 133.61,
+      "date": "2026-12-23",
+      "close": 140.81,
+      "volume": 198289500,
+      "rsi": 46.68,
+      "ma5": 139.234,
+      "ma20": 137.9525,
+      "ma60": 179.3897
     }
   ],
   "news": [
     {
-      "title": "NVIDIA App 又出事！截圖功能疑有 Bug，網友 7 週累積 7TB 寫入量，還吃掉 CPU 資源 - 電腦王阿達",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USVJYV3ZudGJXcVVLOVgxZ2UyVkNraWxxSGZvWnlocnF5Q1VQeVMxWkNJU3ZxQTZVbU9weUZ4dW0tSlZuZF85SFVVcHJqTmJQOUE?oc=5",
-      "date": "2026-12-24T09:53:44+08:00"
+      "title": "台灣股市：早盤一度漲逾2%，Nvidia反彈走高帶動科技股揚升 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xWHFrU2dhTXR0d09FcHhrQWdwNXhaVVRLZE5MNlFST2hhLTlBcnlGUUVraE9qWmthRHNzSFA0YWhuc1JwV25PSU1GTDZCWXJxUDl1Z2MwQjdZN2N5NE9IMkdqM3d0T0d6WEVZQVRrbHZpZkFMZDM4?oc=5",
+      "date": "2026-12-24T10:18:22+08:00"
+    },
+    {
+      "title": "CBS查台灣、中國900萬頁文件 驚見洗衣機商賣Nvidia Blackwell - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80OTNmS2JKX2ZMRGFYYVpHTEVkT2ZuQVE4bERZQ2M2WGphM3h5dndpOHEzel96WDZVMHZRT3A4Rk5kVTB3a2dKcVQydWJyZWxpR29Qd3BGc1FLMDJER1hjZy1n0gFnQVVfeXFMUGZSM0l5eDJ5VnI4MHdoeS12Q3NkLWRuRVhGemxBelhZbEg3YkJ1N3EtMng2S2tDMHVnNXZhNVpOX09kem5RN2I0UmlwX1BDZjBEQkJqdXRsVDFlQXc3eDh4Zl9QbVdzVQ?oc=5",
+      "date": "2026-12-24T10:10:23+08:00"
+    },
+    {
+      "title": "開源AI陣營華府集結！Hugging Face、Mozilla等組聯盟，迎戰國會監管與閉源巨頭遊說 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfMlk1d2xIZUFyNjlNLU1pOHhLQWpwSFhsM3VjM3FkZzFFN0dNN190aU5jMzVtOWUtUHdDUmJubTZpUnl6WFZvdDc0TU52YXhRbURnaWNuOC04bENjYUVkSjJ1TEpjTjVrVjZ3TGRvZDdGZEk?oc=5",
+      "date": "2026-12-24T10:00:06+08:00"
     },
     {
       "title": "AI代理人發現阿里巴巴模型文件中，包含美國禁止出口至中國的Nvidia高階晶片 - iThome",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vZkM3dFhoYWlfUG51Q09FMHpxTjhEVTNZNm10TjlEQVQ5VENLTFVjZVNxUEpKSlozejVFYTJZUTlsdEw2YU5xVnhzQTFSQQ?oc=5",
-      "date": "2026-12-24T09:52:10+08:00"
+      "date": "2026-12-24T09:54:41+08:00"
     },
     {
-      "title": "沒有NVIDIA旗艦晶片怎麼辦？中國AI產業轉向國產算力、實體資料與個人代理求生 - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLZWFBTEdiQXg4SDNKcFRiSHhoQmlybDk0TnZhcXZaMWhXNlFIcFF1cnRPcXRWOGF0OVYyQjRmaFFjZ0lHbl8zQ01UOW9zR2VlZVo0UDZDVTU2Y1QtZVdKVmVLQjhfS3JjY3Zr?oc=5",
-      "date": "2026-12-24T09:00:23+08:00"
-    },
-    {
-      "title": "SpaceX 傳明年砸 2,500 億美元買輝達晶片，享價格及供貨優惠 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZZk1tVzlLTGhrSjZnZnVYSzZQWVYxMUsxVUR0Y3pCVUtfQ3FhaUF3cGtEVVhtYmNqQnFqZWxDbHMzZDNaVnZVaUF5V1FyX1hMTzBDaGc2SERWM3BfWndYT29vS3JQb0dEREt6MmxEUWN2VWxtM1RtX3JKaHkwX2c?oc=5",
-      "date": "2026-12-24T08:27:15+08:00"
-    },
-    {
-      "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」 - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pWnJDM05TUU9XazhsRjVPYjktUVlzLUxjSGNzMXBYU2xNZkFSak5NcHUxcjZkZnZqcUpvcHVhOWlBT0RLZXBQdTlaeWZHM196b0djc0hFdWJEQ005dkVVaElrS3VRYXPSAWxBVV95cUxPWWlYTnBFS3Q1NmtLdE91SlloaThxVjJRMWd4QlQ2eWJFSXhjd1RPcFZJVEFIVXpGY19DR2N4SmZQZ2UybzQ4TGhCenZXLWdiYmpuMkVXOHUxUmlaaVNJSXBibXJ1Mi1uMTJNVVE?oc=5",
-      "date": "2026-12-24T08:26:55+08:00"
+      "title": "NVIDIA App 又出事！截圖功能疑有 Bug，網友 7 週累積 7TB 寫入量，還吃掉 CPU 資源 - 電腦王阿達",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USVJYV3ZudGJXcVVLOVgxZ2UyVkNraWxxSGZvWnlocnF5Q1VQeVMxWkNJU3ZxQTZVbU9weUZ4dW0tSlZuZF85SFVVcHJqTmJQOUE?oc=5",
+      "date": "2026-12-24T09:53:44+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T09:56:17.234582+08:00"
+  "updatedAt": "2026-12-24T10:45:49.519388+08:00"
 }

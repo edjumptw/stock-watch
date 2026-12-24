@@ -4,17 +4,17 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-22",
-  "dateTaipei": "2026-12-23T05:00:00+08:00",
-  "close": 392.1600036621094,
-  "change": 0.62,
-  "changePct": 0.1583,
-  "volume": 18430300,
-  "bias": "中性",
-  "performance20": 1.74,
-  "volumeRatio": 0.5,
+  "date": "2026-12-23",
+  "dateTaipei": "2026-12-24T05:00:00+08:00",
+  "close": 394.0199890136719,
+  "change": 1.86,
+  "changePct": 0.4743,
+  "volume": 20822700,
+  "bias": "偏強",
+  "performance20": 2.43,
+  "volumeRatio": 0.59,
   "recommendation": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "action": "續抱",
     "summary": "已有持股可續抱，盯住月線與下方支撐。",
     "reasons": [
@@ -23,11 +23,11 @@
     ],
     "support": [
       {
-        "price": 384.363,
+        "price": 384.83,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 380.143,
+        "price": 380.8293,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5028
+    "volumeRatio": 0.5912
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +1.74%。",
-    "本日成交量為前 20 日均量的 0.50 倍，量能較平淡。",
-    "RSI(14) 為 54.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +2.43%。",
+    "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
+    "RSI(14) 為 55.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1708,34 +1708,47 @@
       "ma5": 383.324,
       "ma20": 384.363,
       "ma60": 380.143
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 391.64,
+      "high": 394.99,
+      "low": 385.16,
+      "date": "2026-12-23",
+      "close": 394.02,
+      "volume": 20822700,
+      "rsi": 55.52,
+      "ma5": 389.416,
+      "ma20": 384.83,
+      "ma60": 380.8293
     }
   ],
   "news": [
+    {
+      "title": "美國電動車補貼退場變局 特斯拉市占逆升、二手車銷量估增26% - 民報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0eFBRVi1Tdlh6cWRiYmxJYmdaRlVKa2lYU1QzRVZWZzJwdFdlYUJod01RZlRwWGMtLVBsOXlzWGZZZHFsSHQ2a1RmMFc3QXVoZ2YzaGRGUzY1cVc5cU4w?oc=5",
+      "date": "2026-12-24T10:20:30+08:00"
+    },
+    {
+      "title": "馬斯克料已停產Tesla AI4版Model S/X 未來二手價或貴過當年原價 - 香港01",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOVGdBRmVOZ2lpU20zUXYxS3ZhbzEwSlEwalNDSnZFMGZLcEdOY3ZFOGRMNGJPM3pHcW9QcElsNVpoQlVldXBiUEd6NGh1Sm9Sc3lySllNRlg3M2hnRkJfX0NZMEZid2xkQll2OFRlSTdfSDY0QWVHcW5DTlNWdnNtbmtDOEJabmpBTGdxa3FmWl9DWGhIc3JzM1RWSnhiVzMtRnVFZ3k0cGlObVNySHJ1YUpuNENzcGVLT1ZzVGZReEViUFE5cXpBMnNZNGJJSzEyZHU4bVEtOVZUcVBFYm96ME1LbTJnNGpxUVZqcnVITE9fblFlTlFpMXBVV1RqRXBvTk9JS08yX0ZsR2V4dFI3N0pMWGo4X2I1R09yUEJzRFZyT3FCVl82WnpEUk1pOTVFQmk0Ym9jbmxDbER2djJ1bTY1bXNNTVFHaUpBODgteVFxTzh1VUc4LThSd3NQQ2dxbGdXWVF5Umd1b1d1MDZqX3JhQ3N3eHo2ZjlCTWQwOA?oc=5",
+      "date": "2026-12-24T10:00:55+08:00"
+    },
     {
       "title": "Tesla 無軚盤 Cybercab 首交私人買家 載客賺錢須授權 - unwire",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc3JPSktBNmo2bkFwcVpKTmlILTVzX0lHVFJjemRCQldiTFMzZjNiYkxkVEk3ZmpGVDllZTZHTjMwTHVsMFNQcnNBWGJpRmdkSW1nR2tDTm1ZYzZ5a3dWS2pWOUVvRXEyaGhDMG1wcElhN2ZiRko0OXRsVm9UNVpfdm9R?oc=5",
       "date": "2026-12-24T09:21:34+08:00"
     },
     {
-      "title": "Tesla(TSLA.US)首次向外部客戶交付Cybercab - AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUtoYlhjVmI1LXhmcmo4UG95RldaYUJhbWpLRVRwQ2hHUkRneE4zeEllOHpuajI0dFpIajVNdlBBcmtjdGxVZGtFLTBRXzFiWW5oWEFqX21pMEllRnllU2pVOF9zY29EdVQ1U2dlTk43V1NBTXhoclpWWmkzMEJYT1M2VQ?oc=5",
+      "title": "Tesla(TSLA.US)首次向外部客戶交付Cybercab財經新聞Financial News - AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZDVKVF9sUGQyTTB5V2JsR3dueWNxWGp3clNKT2ZuUkdPTjQ3THdzelhjSjR5cVM5ekZGN3ZyMWJCLXd6U3pRUS1qQW02T1NNSWtuUE5sdV9ZZXNTc3RTbnZlSXRqQVdObFZaMFVSWDZMN21mbXJ2TzlaQVFjRGxuMzNhSVZTQQ?oc=5",
       "date": "2026-12-24T09:12:00+08:00"
     },
     {
-      "title": "44歲醫生開特斯拉Autopilot慘死！撞擊前11.2秒就偵測到貨車，竟然完全沒反應？ - Singtaousa",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU3hObXBYZlhaNFlBVkVjbDVOczV1em5jUkZtUUhSMklTSWNrLXIyRUEtVkV4NElTSWJqODBicEd0UWxzSHhtbkR6R0lrZjQwNVV0aFRqR0tQQ1pvS2xLQlJyMDZ0TTRCU2sxYk43NE1ySkFNMVRsaGlfTUtGMWNyU29pLXd2TmVWQWkxWE9FclhvTzR1S2tSVUo2WC1WVUhBQXk5Si1Qd2ZVVDhZRDFXeDVTY2tGMkhjTjlybElZNUJQbHJ3Q2tMR0o0RnRiLTQ?oc=5",
-      "date": "2026-12-24T08:27:58+08:00"
-    },
-    {
-      "title": "沒方向盤、沒煞車踏板！特斯拉無人計程車開賣 私人Cybercab首交車 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwOWpfdXl6ZXJJMFBKMUdpSFpTUUhDTnl5RTh4MFlaUE9YNk5wa056VlgzUnoxeDBDWlg1X3k3b3pPRUxKWkNMbjNCeEhiSFhaY3lKX2dvUUhPU0FOdHNFTDF3ZEkxZ9IBa0FVX3lxTFAySldRZUdpUVhoRWpUXzAyUlBfbEZONHViM2lUZEp6WmZkUWswNk5xRmpRWXkyY2VIaHlCa095V2dNLUlEc3hRemt1cXRaZ1FmVFNPcmwwUDhHdkczUXN6d183dHlDZUNEZ3hV?oc=5",
-      "date": "2026-12-24T08:16:48+08:00"
-    },
-    {
-      "title": "SpaceX 認了在烏克蘭限速Starlink｜Altman 提議設AI 聯邦機構｜Tesla 首輛Cybercab 交車｜產業精選12.24 - https://cyberq.tw/",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1URm5qUHJnVTRJRU5lOVNlQnZramNWQTVRQmloWXc4UnN5YkM0Z3JCLVF4cmNaQ1IxWUlPQjNkemNFRTc0clRuQk5iY2ljN0VMY05lNFptN05zTTQyaG9JdHBGYTNkTmhMSklrUndpWQ?oc=5",
-      "date": "2026-12-24T08:10:00+08:00"
+      "title": "Tesla(TSLA.US)首次向外部客戶交付Cybercab美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlZTVV9vQXRiUm9VSjFGT2RkNkw3djNueHRlaDlCTDhNcmp4eTUyOFp2WVNUaWdlYXV5Nnpob1o0RnExV3dnNHRJQlpFVHZpa3VBYlJMd0g3Ml9zc056RFBtSGdBSWJjZGFVMGJpNzc2YUVoVWZ1bXUwRUtNcnJDc2N2cWlqM1hLYkVv?oc=5",
+      "date": "2026-12-24T09:12:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T09:57:48.064324+08:00"
+  "updatedAt": "2026-12-24T10:46:20.933071+08:00"
 }
