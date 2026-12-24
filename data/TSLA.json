@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 392.61,
-      "high": 392.87,
-      "low": 379.06,
-      "date": "2026-06-23",
-      "close": 381.61,
-      "volume": 50420200,
-      "rsi": 40.86,
-      "ma5": 397.638,
-      "ma20": 410.8375,
-      "ma60": 396.4077
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 380.08,
       "high": 384.58,
       "low": 373.05,
@@ -1725,6 +1712,16 @@
   ],
   "news": [
     {
+      "title": "沒有方向盤卻藏了虛擬搖桿！Tesla Cybercab 首度全自動交車，但不能在家充還得月付訂閱 - SUPERMOTO8",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16dlFYQ0hRWW0wT2l3aTkwWmhFOXpMYUdjZWg4eWRReHhRcXdfU010Q1VkSGRRRjRrY2NBclVoM0JaQldRYjBhRVc4ZmpkVmJieG13?oc=5",
+      "date": "2026-12-25T00:15:42+08:00"
+    },
+    {
+      "title": "Tesla 向私人買家交付了第一輛 Cyber​​cab - Root-Nation.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjNVZUthQkkzamdrUmI0ZmNXLVp5OHBmTzhCVDZZNjAwUmhsQXNHRGVtU040TkUtRTI2SnhfeTB2UEdUQVZMQlloY2lzdUw3RmJFSTNoQU05enJ0RTZveTNiZ3VxWVNleWxLLUVTNWRqb1psd2hHLXNpeERwNWM4RFNtMXNsVUZrUnR1cjFWR2dZMlVXSTJONlVIZ2VyamliQ3c?oc=5",
+      "date": "2026-12-24T23:15:39+08:00"
+    },
+    {
       "title": "特斯拉 FSD 台灣路測 12/28 啟動！交通部核准、更名 TAD 智慧輔助駕駛 | electrify.tw - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54ZFE4VllkYjFqN253QkJxZGowRmhPWE5UQ21LbzdpckNJUVd5QmZoX1VDZTI3czFIdEdaWUE3WmFNZjdpbG0wLThzVHdoOWVqeVk4Uk9n?oc=5",
       "date": "2026-12-24T21:38:23+08:00"
@@ -1738,17 +1735,7 @@
       "title": "交通部核定特斯拉在台自駕測試 要求先完成5600公里路測 - Yahoo 財經",
       "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQT3ZjWjdvU3cyTDk3cVZxRXRlM0oteE9HSjdVRlk1Ni0zVU5BeXdwZ04xWDI1REY4LTNRLVJVQ0hROTIwME1IdHRXbU8xXzdJVVJ6NlhWTlRkdlVJZC02Z1dRTW1xVnB0Q3I5RWtlcF9LVmlEYjZiWDQ2X2NSVzFiVGV5UXFYVUpvTUNOMUNydXFkR2phN016dEgtdHZ3bnpJN2ZlN0V6YVZrM05wWTZmVEJfR2VvR0NscmlJRDVyUzNoblpQOXNyV2VRcUhVU2RmbGNqb0gwalBxdzIwa0JtS0w0M2ttbzd2R0tZcmdVNWtjbGhCT3ExNUFCWUxLVnN5WE1RRE5UUWVEVFpUY2dWd1NQbkkzOW5Pc1QzTnVjV3RQa3Z5cy1NbG5mOXozOFlKS0FnUllBampvZUdJT0s4VlBOMXgwV1Jjb0ZlMFhVSkJUS0hCd3NiNXgtbHlSWlg4OWFLUkFZd0Z5S0I5dThhdXBSOGZEbkFr?oc=5",
       "date": "2026-12-24T21:12:51+08:00"
-    },
-    {
-      "title": "Tesla FSD在台改名TAD 12/28路測跑5600公里 - CARLINK鏈車網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVExIVFZBeWNTclJzTTVWSGZnbUpLNEl4R0V4bmV4eDlKUW94UVRfMUd2bUtQN3FPRjNnQ3I5b2hOT2hsRkhDZndNVHNGRmFnRE5XNHdVNzRNaXJlcGxzYkI3NTNGUQ?oc=5",
-      "date": "2026-12-24T20:11:10+08:00"
-    },
-    {
-      "title": "用 Tesla Autopilot 撞貨車「削頂」 遺孀入稟控告 Tesla 系統失效兼誤導 - 電腦領域HKEPC Hardware",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPSWFXTXEzMkpYYkNSWlc1RklFVEhSZ004QldhWVhpUWRXQ2Z4eEVnY2YzdnI0djFDeG1FLUxZUzlra2twT0R4LWhRd3pIOGF0aW10WEFmVnlMXzFmQjFXNkN0ZElSMS1LQlhlLVRRRzFyOWVlMkd6TTVVanR0NVlWbERhNzFuNlNqTmdjX0IwZXE4QjJtVkVLaWstdHBveFV4LVNOZ1FIdHV0ZDk4SUVmS0FJZXZLLTdQd3czNmdqYTNmUzhIWmxVVU5FSEkwZEhlRlBJc1VhQV8wSVVGYkVXYmNNSnRYVWFnRUdQNGRGOTZFZFJqSDY2eVhncS0tSFNQYXJzZ2N0b3Uwd3JlelFVVWpCWUJxZHQ5Y0p1aVNqMVUwXzhyMnVVckRQeGJYNGl3d0xqSkVRbXo2UmdRQ2R0UXJOVUtFX28?oc=5",
-      "date": "2026-12-24T18:15:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T23:45:47.874352+08:00"
+  "updatedAt": "2026-12-25T00:53:40.048963+08:00"
 }

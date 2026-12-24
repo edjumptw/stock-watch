@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-24",
-  "dateTaipei": "2026-12-24T00:00:00+08:00",
-  "close": 215.0,
-  "change": 14.0,
-  "changePct": 6.9652,
-  "volume": 17917658,
+  "date": "2026-12-23",
+  "dateTaipei": "2026-12-23T00:00:00+08:00",
+  "close": 201.0,
+  "change": -10.0,
+  "changePct": -4.7393,
+  "volume": 13001433,
   "bias": "中性",
-  "performance20": 8.31,
-  "volumeRatio": 1.11,
+  "performance20": 6.35,
+  "volumeRatio": 0.79,
   "recommendation": {
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,41 +22,28 @@
     ],
     "support": [
       {
-        "price": 207.575,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 186.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 230.0,
-        "source": "近 20 日最高收盤價"
+        "price": 206.75,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 231.8083,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 230.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 1.1146
+    "volumeRatio": 0.793
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +8.31%。",
-    "本日成交量為前 20 日均量的 1.11 倍，量能接近平常。",
-    "RSI(14) 為 51.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +6.35%。",
+    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
+    "RSI(14) 為 45.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-23",
-      "close": 223.5,
-      "volume": 57190792,
-      "rsi": 53.78,
-      "ma5": 216.7,
-      "ma20": 225.65,
-      "ma60": 193.5417
-    },
     {
       "date": "2026-06-24",
       "close": 216.5,
@@ -1190,15 +1177,6 @@
       "ma5": 210.4,
       "ma20": 206.75,
       "ma60": 232.9083
-    },
-    {
-      "date": "2026-12-24",
-      "close": 215.0,
-      "volume": 17917658,
-      "rsi": 51.89,
-      "ma5": 210.7,
-      "ma20": 207.575,
-      "ma60": 231.8083
     }
   ],
   "news": [
@@ -1213,11 +1191,6 @@
       "date": "2026-12-24T17:59:02+08:00"
     },
     {
-      "title": "《自營商買超34-25》長榮航(684)、中 纖(41)、光寶科(268) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGEyQzhtU2xzNTRfa1VUUTBLV093VHk4VC13eE9MRW1xV2Z3Q0NXWnJGWmFtY1lyMmpJX0lWeFJnMDV1UjhlemJtQlE2bVBSYURiaEhCeWxidUxZeFE3My1mY3NRT09EZFdham9reTJhS0J5eFVSY1o2V2RDR1VzMXFYa3lPLTB2?oc=5",
-      "date": "2026-12-24T16:46:00+08:00"
-    },
-    {
       "title": "聖誕庫藏股大禮包！可成擬砸52.5億買回4.93%股本、光寶科飆6.97% - 台灣好新聞",
       "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQdGg0em52TU1zYUhMdkZWdUUwZlp6SDRyLThtYWVxdEFYUHllUU9teTB1YnZJX0E1UVpZUnJNT3FLeWZYMHRVLVRZcWl0OU1waGZxVWg4b2w5NjhpN3A1Y0VpME9HMlYwVkczTUJTSXFpcWw3U1dIWHNEUF9JNk1qU2lCWi1KYmxvWWIxRkdMdE9TMjFIdzREZ2pWSU9NNF9HQlRNQ2x2UERob1NSTDAybkpKQ3V1ZmhkUUN2Nm53clhwZGdkYzFwTEFqVV80aDRlWWpVejQzOFRUNGJKS2RKVFFyazNURnBDdUpUTnNfVFBmR1MwdmF2UGRfeXpvMk1pTzlxd2Z0ckwyWUM4a0otSmxIUFRPcDhsX2JzRTNldWxTcl9ZQW9BaEJvdldLeEM2cjdCaVR4NldsNkFOQ3dQdGdERE1pS01Bc2VaMGNUdkpWZ1FmWmE1TVg2Qk9PZFFQUm5Bem1HeEZVczk4dXcxWE1VZ2xXYnNhVVJ3YQ?oc=5",
       "date": "2026-12-24T15:01:42+08:00"
@@ -1226,7 +1199,12 @@
       "title": "宇智（6470）鎖定邊緣運算與次世代網通應用 光寶綜效加營收回溫成焦點 - 理財周刊",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yWDNROGZBRE54WTliVFNGYkt5REhwd0dOeWEwcXFyRld4S0lCVm5LR0c5RkJDeWctMUcyRE1IZm1DaFlDc3U0dXlPWU4wR25nMUNVWExjMmQtaGlYZVBVRF9NcS1rZkVaWDFXREFwOA?oc=5",
       "date": "2026-12-24T14:54:40+08:00"
+    },
+    {
+      "title": "庫藏股護盤誰玩真的？欣興砸17億100％火速買足、光寶科首日飆7％ 專家最推「這1檔」買回就註銷- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDRFN1WGhVRDltbWJvY0NpcGVVcFR6dEVIMnhEY3VzdHhLUnR3clI2MkRfdVVWQ3c0dWlyV0NadE55UGYzdzNYY191SHpiNzRuVGR1aW5SQVFHblBQX3ZEMjVyTTRnU2huNFE?oc=5",
+      "date": "2026-12-24T13:28:10+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T21:42:13.395429+08:00"
+  "updatedAt": "2026-12-25T00:52:07.890566+08:00"
 }

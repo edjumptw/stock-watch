@@ -51,19 +51,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 202.17,
-      "high": 203.77,
-      "low": 200.0,
-      "date": "2026-06-23",
-      "close": 200.04,
-      "volume": 153496200,
-      "rsi": 42.48,
-      "ma5": 206.288,
-      "ma20": 210.487,
-      "ma60": 204.5385
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 200.12,
       "high": 201.67,
       "low": 196.58,
@@ -1734,13 +1721,13 @@
       "date": "2026-12-24T23:00:22+08:00"
     },
     {
-      "title": "散戶把NVIDIA當信仰狂買底，專業機構卻調降曝險、押注Micron—AI熱潮是機會還是陷阱？ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkJXSFhDaG44aXBGYTBvR1psQ1EtMkU4dFZ3U3RvbEhzSXdySndIdk1PN0xtSnJrbUlCY3BEVVNBcUp1em1sMmQzSVFndG9yamFEbjRfNV9MZGRCUHF4eFByWlRJWlRjYTZfX0JSakpDWDF1R1pEbTBHT0lOODc5eGJVU1lueVhpUHZBdml3?oc=5",
+      "title": "散戶把NVIDIA當信仰狂買底，專業機構卻調降曝險、押注Micron—AI熱潮是機會還是陷阱？ - 美股放大鏡",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzNFLUNSWlFjaGhtQUVTNUhsaWdtU2gyZUlEOWlMSlIyRkctQWhPbnF4NnlCSXEyLWE2bVpldFVrTWVjaE5NZExFUDlFUDhMYmZMVUgyVmRYQ1BTbjFBZ3lkZ2Z3MXNROENaNTV0Wmo0RHB6c1FXcVRHN2JmNE9FTzBkYUdaaGlOeS1pRUZXV3lvZzRZ?oc=5",
       "date": "2026-12-24T22:38:10+08:00"
     },
     {
-      "title": "Nvidia 黃仁勳稱將成前沿 AI 模型公司 涵蓋語言與物理 AI - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPdzNRZDQyMkE1Q2FZcVZXc09PT25sQ3pfUFZuT0RkbUVSUUpuZ0JWMXZDa1pzREotVHU2WFVCclFydnRYRWlSeHJPMXFhLWNTMkluaGtQc0IwR2hYbWdzRGN3R3pMZE9vM3E4YmdTcGpWOHQxQnl0WTJrQ3JPd3ZMWkstLXZDenFiaUcwRG1yU1g3czZPUFo2R19PenNyZVJYX0s3TThNRmN6UHpjX29oWEZ5OU9LM2xvNnZTU0xrRF9OR29BRFBhZXZIVG5EbF91NmgyZVNVNHBJUFlHaHZwdkoxZ1loRldpZEM5RTNoNXdLS2ptNmRWNUFUMFNqVHdTQm1SdWthazJWcTdod0dvaS1DYXlocnZBSGlSWXBHbERoQnVXTXdpNy1nU1lYbkhWZlhlS2kwdHF1ck5USGo2aUlMX1JYc3c?oc=5",
+      "title": "Nvidia 黃仁勳稱將成前沿 AI 模型公司 涵蓋語言與物理 AI - 流動日報",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tNk52VG5EVGZLZ1h6Vm1tRXJNS1ExV0VzZnpQWTRIVlNWUWhfQWRXN0NHS0NiazNuOUVvWENJa01Vd0VkelN5R3lWbGtjQUZOQlc0aVhxVWhjN3FHLVB4VGpRYjBMYmdkSVBqRmpUdmtFY0dFbFpjNV9Vcw?oc=5",
       "date": "2026-12-24T22:02:16+08:00"
     },
     {
@@ -1754,5 +1741,5 @@
       "date": "2026-12-24T21:26:49+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T23:45:16.495242+08:00"
+  "updatedAt": "2026-12-25T00:52:09.302411+08:00"
 }
