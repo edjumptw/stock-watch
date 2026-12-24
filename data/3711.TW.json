@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-22",
-  "dateTaipei": "2026-12-22T00:00:00+08:00",
-  "close": 530.0,
-  "change": -18.0,
-  "changePct": -3.2847,
-  "volume": 13439159,
-  "bias": "中性",
-  "performance20": 0.0,
-  "volumeRatio": 0.65,
+  "date": "2026-12-23",
+  "dateTaipei": "2026-12-23T00:00:00+08:00",
+  "close": 496.5,
+  "change": -33.5,
+  "changePct": -6.3208,
+  "volume": 15667798,
+  "bias": "偏弱",
+  "performance20": 1.74,
+  "volumeRatio": 0.74,
   "recommendation": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 531.375,
+        "price": 531.8,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6468
+    "volumeRatio": 0.7418
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 +0.00%。",
-    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
-    "RSI(14) 為 48.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 +1.74%。",
+    "本日成交量為前 20 日均量的 0.74 倍，量能較平淡。",
+    "RSI(14) 為 43.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,9 +1177,28 @@
       "ma5": 526.0,
       "ma20": 531.375,
       "ma60": 604.7917
+    },
+    {
+      "date": "2026-12-23",
+      "close": 496.5,
+      "volume": 15667798,
+      "rsi": 43.05,
+      "ma5": 526.9,
+      "ma20": 531.8,
+      "ma60": 601.4167
     }
   ],
   "news": [
+    {
+      "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0U5a1ZwbHhBRUtjZUdQSHRMa1BZcC1tdng0WGhIVlFtYno3VHVqUWxhQnczRHFUZjFiWGNjY1gtYk83Y0ZNWGdFeHIwSTVjaUU0Z2txem0tdDBZVDF5WC01T0t4WUlJZXpVT1E1MlpPMUdtOHRXWXdzVW1LczVXaXNENDJGaC1KZ29pVFN3?oc=5",
+      "date": "2026-12-24T09:30:32+08:00"
+    },
+    {
+      "title": "日月光投控ADR週三收31.45美元，下跌0.03美元或0.1%，折合台幣每股約520.43元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTUzTTZ6cGhlcVdvWW1KeTB6cnJ0UVRzOTh0SzU4SUVlSnBFSGFkenduQ3J6Z0NiVkhvQ0tYZHoxbjZ6cDFib3Z6RVQ3T2lmUERGOFl0a2Y5bzRQM1NxRWI0eGVPXzl4SnZVVkVZQndpUXBZMlFhUGoyOHdWd0lpZEsxb0FhRkoz?oc=5",
+      "date": "2026-12-24T08:15:00+08:00"
+    },
     {
       "title": "日月光投控馬來西亞子公司9/8~12/22取得廠務工程，計約33.44億元 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWJUQ3dRNTd4Mm1lOXlnNlpZSkR5Z3NkWDFDRWtSOEdfVndvZ0ZCcnNZaW5WWElkbkMxZ0l3b2kzUDBxRkVXMXhhcGVLbjFsNHFLN0J5UzRKcE53TzY4eFRrbGt1R0lTQ0VKVnpGdFI5aUJQOGZqMl9JcWZNdGpVdWxTLUg5dGtPbl9PelpaYTIzUQ?oc=5",
@@ -1194,17 +1213,7 @@
       "title": "日月光投控ADR週二收31.48美元，大跌1.51美元或4.58%，折合台幣每股約521.3元 - 富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa1BKNGFlOGtwMTVxMVB2QkYyZ19YeVN5RElNRjNIaGp4UmF4ZC0tUWRPY1BjQ2Z1aWx4bGU5RkhBQzF6ajlrS2l0dGFUYmNETGRJRzZjY3BKQ2lITEZMamZ4ejVuNWVPb2dLdzdrd1VxVjlrSEpMbzJHRVRWU1VIWFBMcmNTd0lL?oc=5",
       "date": "2026-12-23T08:15:00+08:00"
-    },
-    {
-      "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwQUZxRjdQd2pXZVpsMFBUTVFCeWM1S0RRdjhrckFaV3Q2d1ZWUjNjZ2xFUzVIR0tzNXpyWUxiTVloSV9oTEc5czlVOHo?oc=5",
-      "date": "2026-12-23T02:38:32+08:00"
-    },
-    {
-      "title": "3711 日月光投控- Siliconware Precision Malaysia - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpY0NONFUyLW1tMGwxV0Q3WGp0ZjlsVmFweXZKSDJuaUtKM3FLMlFEcHRnRWxqazhBdVZtazYtTHVEZUhSZnFTa3B6WXRBZWhtWjNHX3J1UEM?oc=5",
-      "date": "2026-12-22T18:37:33+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T00:52:41.664383+08:00"
+  "updatedAt": "2026-12-24T09:56:16.742948+08:00"
 }

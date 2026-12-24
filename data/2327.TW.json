@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-22",
-  "dateTaipei": "2026-12-22T00:00:00+08:00",
-  "close": 339.5,
-  "change": -15.5,
-  "changePct": -4.3662,
-  "volume": 20772962,
+  "date": "2026-12-23",
+  "dateTaipei": "2026-12-23T00:00:00+08:00",
+  "close": 319.0,
+  "change": -20.5,
+  "changePct": -6.0383,
+  "volume": 18707507,
   "bias": "偏弱",
-  "performance20": -0.44,
-  "volumeRatio": 0.59,
+  "performance20": 3.24,
+  "volumeRatio": 0.52,
   "recommendation": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,13 +22,13 @@
     ],
     "support": [
       {
-        "price": 309.0,
+        "price": 319.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 353.275,
+        "price": 353.775,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5944
+    "volumeRatio": 0.5217
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -0.44%。",
-    "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
-    "RSI(14) 為 42.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 +3.24%。",
+    "本日成交量為前 20 日均量的 0.52 倍，量能較平淡。",
+    "RSI(14) 為 38.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,9 +1177,28 @@
       "ma5": 345.7,
       "ma20": 353.275,
       "ma60": 447.2667
+    },
+    {
+      "date": "2026-12-23",
+      "close": 319.0,
+      "volume": 18707507,
+      "rsi": 38.76,
+      "ma5": 342.2,
+      "ma20": 353.775,
+      "ma60": 442.9167
     }
   ],
   "news": [
+    {
+      "title": "美中貿易戰休半年＋川普打槍晶片管制法！台指期夜盤暴衝798點台積電、聯發科、台達電、奇鋐、南亞科、國巨...誰錯殺誰該殺？老手總盤點- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wWThsZWV1VjhTNlgydFowQTdIOUp0ZHVLWlFMVE1oV1RWZXBwR0JRclNJUnlNZDl4LVRxcWNzcWtlejZqM0pYaDgyS3lzUlM1dmgxWWN0eXpOaEd3MlhNNS04N0l1UEVEX2c?oc=5",
+      "date": "2026-12-24T08:17:21+08:00"
+    },
+    {
+      "title": "買營建股變「開代操帳戶」？皇翔賣聯發科、國巨認賠3.08億 吃掉前三季淨利近3成！達人揭選股1關鍵指標：賺再多也不碰 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tNnpoY1hXZnFFNUVCQ3MzdGlUd1gyU2h1RjJOejAtZ0xic0NPbHc2ZkNieWFhbW1DQUt1NGw2Rm55TDVoTG5sVmhnMmVaZDR3OHRiMElBZ1JEU1V1a2dvckhnSnU2NjZ0NEE?oc=5",
+      "date": "2026-12-24T05:17:51+08:00"
+    },
     {
       "title": "TWA00 加權指數- 資安現在，在走國巨跟ABF的走法嗎？ - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IemptVmltaV8waEtpM04zLVJLOWRrNWEteDNxSHlDRnBwcWFicThiNjNKY0I5clJuTEtzNnltY1JQeEx6YmdQc3ZQVjRkZEFTSGNjS01pU0I?oc=5",
@@ -1191,20 +1210,10 @@
       "date": "2026-12-23T13:33:59+08:00"
     },
     {
-      "title": "國巨部分雲端資料庫疑遭入侵公司稱未發現個資外洩前次子公司KEMET遇駭延遲公告曾被罰5萬元 - 報新聞 Mega News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGNsTWZ6SnY3UjRaUDdYbWxmTU1hRGtGYWxJbzVwd001dTZLbDl3SzFiUEJ5OTZQamstbS1XWjlVR3I4cDZOcUVXTjU4eWhUcHJGZWV3RFZyR1FPdVV1U1BrYnM5UDlUbHo0MGJ6UE11QUNndTBGbjBTRjIzbmZwWlJGWVotenhLS09WQ1k2VkRHczdnS3duVVJQODRxNl9OR3BN?oc=5",
-      "date": "2026-12-23T09:39:00+08:00"
-    },
-    {
-      "title": "2327 國巨* - 一樣沒賣就沒賠 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZTTQ1aTh2UXVmREtacnQ3SlEza05ZenMtUWV5QWx0M3BZM1kzck5FMUlWUmU0ampxdDFldUxRREtuM1lIUGV6dHpGMThMZ2pvUEZWbHQ2QVA?oc=5",
-      "date": "2026-12-23T09:30:51+08:00"
-    },
-    {
-      "title": "台股弱中透強、神龍擺尾？郭哲榮喊買4族群6檔「這2被動元件」最看好：股價會還他公道 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnR1oxeFJGOFhXTFZkai1WMVpnNGliYVItZXRZTEZEZGo3enZ3TGNvbldZbUo1U3I2WWFTZzJacWNuR1Z5WTBKSzRwSQ?oc=5",
-      "date": "2026-12-23T09:25:00+08:00"
+      "title": "國巨*雲端資料庫疑遭駭客入侵 四年兩度爆資安事件 資安再迎商機 - 南部最大聲",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13RllRR3RHLUp2X1RYZDd5U0tsZEZ3U3VSNC01QmxSYUcwVDhuZFNfR0xYakNqSy1XR1RWS0t1RXctV0dYb1BJNVlXQ09oWFNYVmJSOGMwMlN4Y3dtV1ow?oc=5",
+      "date": "2026-12-23T12:03:07+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T00:52:38.035062+08:00"
+  "updatedAt": "2026-12-24T09:56:14.127346+08:00"
 }

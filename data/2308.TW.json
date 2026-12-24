@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-22",
-  "dateTaipei": "2026-12-22T00:00:00+08:00",
-  "close": 1060.0,
-  "change": -50.0,
-  "changePct": -4.5045,
-  "volume": 8994317,
-  "bias": "中性",
-  "performance20": -2.3,
-  "volumeRatio": 0.55,
+  "date": "2026-12-23",
+  "dateTaipei": "2026-12-23T00:00:00+08:00",
+  "close": 990.0,
+  "change": -70.0,
+  "changePct": -6.6038,
+  "volume": 10954383,
+  "bias": "偏弱",
+  "performance20": -6.16,
+  "volumeRatio": 0.65,
   "recommendation": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1073.5,
+        "price": 1070.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5485
+    "volumeRatio": 0.6521
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -2.30%。",
-    "本日成交量為前 20 日均量的 0.55 倍，量能較平淡。",
-    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -6.16%。",
+    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
+    "RSI(14) 為 41.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,9 +1177,33 @@
       "ma5": 1045.2,
       "ma20": 1073.5,
       "ma60": 1349.0833
+    },
+    {
+      "date": "2026-12-23",
+      "close": 990.0,
+      "volume": 10954383,
+      "rsi": 41.76,
+      "ma5": 1049.0,
+      "ma20": 1070.25,
+      "ma60": 1333.75
     }
   ],
   "news": [
+    {
+      "title": "美中休戰延長半年！輝達漲4.4% 台股AI供應鏈添利多、重電股有轉單商機| 全球財經| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWMDk2clVBUGEtblJ0eWJOZEVfcjhYczNlcjNUeHBBU0RBZ0xudjU0R1dPWV8yckhiYUxVS2VkbFVuM3pJOThGU2FNdjk1TFdC?oc=5",
+      "date": "2026-12-24T08:25:06+08:00"
+    },
+    {
+      "title": "美中貿易戰休半年＋川普打槍晶片管制法！台指期夜盤暴衝798點台積電、聯發科、台達電、奇鋐、南亞科、國巨...誰錯殺誰該殺？老手總盤點- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wWThsZWV1VjhTNlgydFowQTdIOUp0ZHVLWlFMVE1oV1RWZXBwR0JRclNJUnlNZDl4LVRxcWNzcWtlejZqM0pYaDgyS3lzUlM1dmgxWWN0eXpOaEd3MlhNNS04N0l1UEVEX2c?oc=5",
+      "date": "2026-12-24T08:17:21+08:00"
+    },
+    {
+      "title": "台灣25大品牌價值衝上170億美元 華碩蟬聯榜首台達電增幅奪冠 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQUG9uZkJUdkVMU1pvQ2h2bVZMaWxzbk12Y2hVSEpYUE9URmx6TVdrOXNJNWwxNHRfMGc3d2gyMVl2ajM2Z3M3WDctS3JpZ2VnQWF2WFBYYUdiSjdGakl0SmNJdEIzeE1BV2w2Qjd2dXpXQ0V4dlFsaHo1WTZ2WUJkeUdINUc4S1plMWs0Qmk2Z0N6LTQtZlY0UnVfTV9VSjB0THR5OVVoUm85ZzJ5T2FGTGdyblFlQnVmclIySEl0YjdzVHRfVFB2V2xrS0pwdVp6WU8xZElwVmN1RXVpZFEwZ2hsRmNYSlR0SGQxem80Ym5fQjQ1aVh2Y2MzMWsyS3RkZS01cG9DRm9oWER1elpsdENSS2t3d0hnb2lhaDNXTy1fekpOUGhJcEpzXzFCXzh0NDAtUERBTWVxTTNPNDZWZ2ZaN2lqd3F3MjBGaVlqMHNRX0JqUlMzZHJabnpfeXRoME4yMmY0bmIwZ21TaklIRlJaUzM1OWJzemI0eWNybWRubXYxQ29CaWFrWTJ1bUE?oc=5",
+      "date": "2026-12-24T05:52:58+08:00"
+    },
     {
       "title": "2308 台達電- 《台達電》12/23 誰在倒貨？【永豐金-匯立】賣超1,232 張居冠 - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LcFExdEltbEJuV05sNVdPSzc5OVZmSmg3WFdqb2ZaMk9IWmhBUVZOZzl4c2o1NTlYSjZNT2w1TW0tckE4UFBLb1JaN2hFSFF0aWc2WUpRbVE?oc=5",
@@ -1189,22 +1213,7 @@
       "title": "砍在阿呆谷別退場！專家喊「轉進這兩檔」至少睡得著覺 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BNWdYWW9FSWJuMlRZLUUtVjRXZUMtcGV2NGZHYlFlNU1YTXJnVUdXSXQ3MTk3NTFRT0R6LXUzV29qdHRISFIxNmRhUQ?oc=5",
       "date": "2026-12-23T22:53:34+08:00"
-    },
-    {
-      "title": "2308 台達電 - 準備破前低！ - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwVld1NDhNb3BNWWJiY1VER0EtVDg3OWQ4b1k2N09SRXk5ZHZDLXh1ekF4cE1jdF9lY0VrVVZaVUZFNk4xemJCUGhOUUlueV9NVDRJQlFqZmY?oc=5",
-      "date": "2026-12-23T20:30:53+08:00"
-    },
-    {
-      "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjdodGtnNE4wM0U3M3lKc0hUWEotOWZkS1ZhZjBYWHBmRGstd1NMbnVmNHpMOUlzNXN0NGNYcFRZRmpmVTJpemhJT2VJR1dLN3h2NmdQbTVOZnRqS0k5QWZya2dKQnFMRlF6NXl1NW1FcThyVDlMbWdEVUVkNG02V2N6N2lIRlZHUXlxTktRaW4?oc=5",
-      "date": "2026-12-23T20:05:08+08:00"
-    },
-    {
-      "title": "【即時新聞】台達電跌破千元大關，權值股殺盤股價收990元！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjQ5QkI1ajFRTEg0cWVGVjAwVi1vQk5QVmQzMzdPRUxjWDJET0RKT3lRVi0tQ0tuUkYxU2c3dkd4dmxtZ0huUEVtSmhQcVBzNjNfa0RlRW0zZTYtcTBkcUpEYUhOd19DWjR3ZXNCampvVVRveGFlWUJuVlhKTmFLZUJScUJpa1pnbkFpd1g2Ulg?oc=5",
-      "date": "2026-12-23T19:38:59+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T00:52:39.093568+08:00"
+  "updatedAt": "2026-12-24T09:56:14.894683+08:00"
 }
