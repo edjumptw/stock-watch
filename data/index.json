@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:18:50.653748+08:00",
+  "updatedAt": "2026-12-24T22:53:16.341882+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3658,6 +3658,11 @@
       ],
       "news": [
         {
+          "title": "川普稱台積電德州廠投資上看 4,500 億美元，台積電公布的是 226 億 - 鏈新聞 ABMedia",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LMmVHNFB1YmtsYXlSWU5acDBWemxiU2JtYkprXzE2cHJmT1MzNDJ3d1o5V2JnMTVNV3NRajNuWVoyQmJ5SDUyM1hhUkVsWlN0M083ZHdldFdIRGRvM1BoWWRYWQ?oc=5",
+          "date": "2026-12-24T22:37:15+08:00"
+        },
+        {
           "title": "三大法人口袋名單曝光！連13天狂買這「電子廠」 台積電單日買超近4千張僅排第十 - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQbS1FWmpHeEJoaW5PZWJ3eEwtQVlhTHF2bHRJRExTdjNYRjJFUlJoNlYyN09hUDdvUTM4M0xKTF9keUI4cURKYklCMjRaRzVvbE1DSTNwcHo5Y3MweFl5NV9obkNybE9QSEFFR0tVeUctLUZGMEFqYWw5Mmg3VXZyTHZ0NDl5czV0Wjg1UFFmVE5zb0EySTdQS2VBTjBjZ185a0hkREpzUFQwakY3UGVaNTc2VEVIUVZLUGpvczhOUVhLc0lvSmd4dGxpa2J1OVlGcHBvUmYxXzVvOFUxYkpmTGs1YWNNdm5HTm1IR2Q3TEZOWlU4eFRkQUY3aWVmQ3lESkg4OFEtd3BIbG5sQzlkdUZveXNmVHpiUnRKZ0t0NDFtY2J3eGNzbTQwcm1wNkZiWGdzZ3JMRlRYRnN3TFZEdEIwdFRhSEJHbWRpbWF0MmxMeDJlZ01VVWNzdnJfYWpXSFVOMUQzeGZ0NkF2a1o0Unc0LXBFcXgxd3puYXJTMUFrZVh6Q1hSR3RNVEprUXd0YVR6Vy1FdnBlR3BNZjVRX1hhYW1FdWhoaGFjNmRQRDNWVEJRY0F4NzlUVHlUQkJhd2pqR2lncW1JN1BHLXJqZlFBb0NtWGNkSTlIQ0tGQUJLY28?oc=5",
           "date": "2026-12-24T21:30:00+08:00"
@@ -3676,14 +3681,9 @@
           "title": "2330 台積電 - AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股2027 挑戰 47,000 點 - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Qa3ZBbXZnbU9RTDg4M2VxMzZRTnQ4c2tKYW9KUFBpM2lsLW4zNlVIbUdmOVd1bm10S0M1OHJMSWFaUWw1Tm1YT1FheHl6UkJRbURBZzVfRlo?oc=5",
           "date": "2026-12-24T20:42:41+08:00"
-        },
-        {
-          "title": "胡瓜看好台積電 對記者發豪語 若明年賠錢「一人發一萬」 - 聯合影音",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtWklDX1MySXZGTHRhTW9tTTVrNkVJY05VQlZoQnNBaGxMdW03VE1QTWhvSDB0SHhQY2FJNGFjSm1Wa2tlRUMwcXFR?oc=5",
-          "date": "2026-12-24T20:30:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-24T22:17:46.383919+08:00"
+      "updatedAt": "2026-12-24T22:52:11.191708+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -6124,7 +6124,7 @@
         },
         {
           "title": "《半導體》日月光投控子公司 矽品精密簽5.04億元廠務工程契約 - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR041MWIzeFVJOEhBdkdyM3B4ZXI2U3I3eDFwRS1RWG1Ebm9SNWw2YmJKWVhKMFItcE5PRWhPNkdwUTdUeEhaMkRTdmlvbUxXVTl0MWVSOVFhVm9LQ3RxR0tBZjdHMHZzYzJ6RHpqVU9yaXpVU2g2ZGNhb2lDdVFTS2JnNlhKckFG?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcU9JUUlmQTNfckRrQ3ZBdFRpbElyMGRYQ1RhczdIZWpsMGlIQk5JekZSdFR3ejlNdDNmQVZGUDU4MnpVMV9VT1RqZlRiMkZ1eGNfRzgzczVXRDdzaE96NDllNElBbVp0MlpOaVl5WDRRU2FreV9sc2Fia0hnaEZJSW9UeGZ0Q182?oc=5",
           "date": "2026-12-24T16:33:00+08:00"
         },
         {
@@ -6143,7 +6143,7 @@
           "date": "2026-12-24T09:30:32+08:00"
         }
       ],
-      "updatedAt": "2026-12-24T22:17:47.472373+08:00"
+      "updatedAt": "2026-12-24T22:52:12.532886+08:00"
     },
     {
       "symbol": "NVDA",
@@ -7876,6 +7876,11 @@
       ],
       "news": [
         {
+          "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkJXSFhDaG44aXBGYTBvR1psQ1EtMkU4dFZ3U3RvbEhzSXdySndIdk1PN0xtSnJrbUlCY3BEVVNBcUp1em1sMmQzSVFndG9yamFEbjRfNV9MZGRCUHF4eFByWlRJWlRjYTZfX0JSakpDWDF1R1pEbTBHT0lOODc5eGJVU1lueVhpUHZBdml3?oc=5",
+          "date": "2026-12-24T22:38:10+08:00"
+        },
+        {
           "title": "Nvidia 黃仁勳稱將成前沿 AI 模型公司 涵蓋語言與物理 AI - Yahoo",
           "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPdzNRZDQyMkE1Q2FZcVZXc09PT25sQ3pfUFZuT0RkbUVSUUpuZ0JWMXZDa1pzREotVHU2WFVCclFydnRYRWlSeHJPMXFhLWNTMkluaGtQc0IwR2hYbWdzRGN3R3pMZE9vM3E4YmdTcGpWOHQxQnl0WTJrQ3JPd3ZMWkstLXZDenFiaUcwRG1yU1g3czZPUFo2R19PenNyZVJYX0s3TThNRmN6UHpjX29oWEZ5OU9LM2xvNnZTU0xrRF9OR29BRFBhZXZIVG5EbF91NmgyZVNVNHBJUFlHaHZwdkoxZ1loRldpZEM5RTNoNXdLS2ptNmRWNUFUMFNqVHdTQm1SdWthazJWcTdod0dvaS1DYXlocnZBSGlSWXBHbERoQnVXTXdpNy1nU1lYbkhWZlhlS2kwdHF1ck5USGo2aUlMX1JYc3c?oc=5",
           "date": "2026-12-24T22:02:16+08:00"
@@ -7894,14 +7899,9 @@
           "title": "二手Nvidia AI晶片供過於求 衛報揭融資隱憂 - 世界新聞網",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qdnZpTW5ZaWZZV3ZHYTB5blRhSkxVb21hRGRVekFzSktaOTN4VjdGODBac0FhNVBkblhBbFl5SGtzc0hqSWZLbjRvWl9qQ2w3VFBMbUVxWmtGYm9nLWFJeDFB0gFnQVVfeXFMUHFpcUV5bGJ5SWt0M2I0VFZ5SXpCOWJha3U4SXA1THJfeW82WTR6N1FpVm9PTThkUlVDeU5XNGFNWEN3WjBpNlExaXRCeXkxTHVrTVVWdWQwenY1Rzdrb2ZFc3pid3BKRQ?oc=5",
           "date": "2026-12-24T19:10:07+08:00"
-        },
-        {
-          "title": "AI 找出 NVIDIA 外流晶片去處 阿里巴巴程式碼洩漏 B300 化名 L20D 規避出口管制 - 網路資訊雜誌",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmRfbXMtWEc5OGNqYU5QRFh2RVRPUGp5Z1d0cjlEaEU4UnJUM2V6R1Nta09DSENJLU14Z3k0Tm5FTnZYN2lLX2E0MG9PU24yRzB1UnB3ZU40dGhTM1A4UlY2SmRPV0RsZnpQaUpmSlBEd0ZRXzhOczdhSVc1SlkzYUFqTTVEWWE4RUh3Tg?oc=5",
-          "date": "2026-12-24T19:06:13+08:00"
         }
       ],
-      "updatedAt": "2026-12-24T22:17:47.984652+08:00"
+      "updatedAt": "2026-12-24T22:52:13.304859+08:00"
     },
     {
       "symbol": "TSLA",
