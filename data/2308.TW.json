@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-23T00:00:00+08:00",
-  "close": 990.0,
-  "change": -70.0,
-  "changePct": -6.6038,
-  "volume": 10954383,
+  "date": "2026-12-24",
+  "dateTaipei": "2026-12-24T00:00:00+08:00",
+  "close": 1035.0,
+  "change": 45.0,
+  "changePct": 4.5455,
+  "volume": 9394787,
   "bias": "偏弱",
-  "performance20": -6.16,
-  "volumeRatio": 0.65,
+  "performance20": -7.59,
+  "volumeRatio": 0.61,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1070.25,
+        "price": 1066.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6521
+    "volumeRatio": 0.6085
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -6.16%。",
-    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
-    "RSI(14) 為 41.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.59%。",
+    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
+    "RSI(14) 為 45.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1186,34 +1186,43 @@
       "ma5": 1049.0,
       "ma20": 1070.25,
       "ma60": 1333.75
+    },
+    {
+      "date": "2026-12-24",
+      "close": 1035.0,
+      "volume": 9394787,
+      "rsi": 45.53,
+      "ma5": 1049.0,
+      "ma20": 1066.0,
+      "ma60": 1320.4167
     }
   ],
   "news": [
     {
-      "title": "【11:04 即時新聞】台達電(2308)股價走強，市場聚焦AI電源需求 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeTFENEk2ZTNpekF1WFVGRjRJWDUtSkpWZHZxM0lDUVEyOEhqaHY5LWMyM3dDUTlaaExIMHJobV9KQXdMSFZOT3hoUkZCRlBKNG54Y0tJUFhtRDZpTXB6dk1GbXZOcGxJcTliXzRMRy0tR1oxUVVQRU5mc3NsOEs5ZDZUNVAtUE1fd3V1Vlpn?oc=5",
-      "date": "2026-12-24T11:04:26+08:00"
+      "title": "台股勁揚768點重返38K！台達電飆4.55%歸隊千金俱樂部 台積電、鴻海、日月光齊漲逾2% - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPdjM4NGhsTnpJdVc2aXZIdnVReThpZThHOW8wZGExMjZkdXNQYkl2M0RleV9FcGlMWnQzZHZZMVRIT3ZtZ3hsNHo0R3ZiUmNJTElEeXN2M2l3T1NhaU9ESkRPWEtYYnMxLTduQnNSd2NZeHpibzN6Ujg3d3RoR3hpaGU4Z2dMczJEOEZXZGo1Rno0a2NVLVNuSjN5ME5tX1I1Nm1tM0xwV21rRjRJNXpaUTlPcFZFa29tekhQeWFmOWdmdi1PMHctcW51SHhTSjNRMUZjZUFYRnVRVFNmQ1hER0w0eTh1MEpadnNSX3Bab1RoTWRLYjNhSG1Nb21uVFJ2TmVYT2NoZkhZWnNlSHJXd0daWUc4RllubVFPR2FlM2ZwRl9TSVZqempOTW5yanlLTndOYnhaYjFoTHY0RldsVENBNmZ2WHUtQ0ozeEJoYkNJbVVGdEpEbG02dHNPdUJkRmtvNjRKTUg?oc=5",
+      "date": "2026-12-24T13:57:14+08:00"
     },
     {
-      "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFFMelNzVjgycjFxZjJOMm1YN2ZFbVNIQlpIVW9QV0o0cHdrWnpxaTZOX0M1MDZUNXdoVFlnU3FLR1VielJ1RjVNZGY2WUdGNFZBbHZRZXBqUjN0alAyU2pYT0VENkNBM0NuOGNjTktVNDk2Z1FzNjRTdGl5QXFuZFBHQXFJMW1NQXJpWHhB?oc=5",
-      "date": "2026-12-24T10:01:01+08:00"
+      "title": "台股上沖下洗壓力大？施昇輝教「砍在阿呆谷」自救 1張台達電可換22張0056 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rUktwcm5temU2Zy1WSnFtQ21ERUlFY2NRVThZQkdaNEs1ZXVXcUwwMDEzMnJ5WDJGanpvbDlkdmdqWEp0azZXN1VyUQ?oc=5",
+      "date": "2026-12-24T13:12:00+08:00"
+    },
+    {
+      "title": "【即時新聞】台達電入列台灣50強ETF成分股，11月營收爆發年增逾42%引發關注！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNDNjOEFoUkRZSVowYkJoeUtEWTcxQVE3NklsZjJwQzBMYUdZeVY3Z3F5SFRMVmd2eWs3S3BSUXFwR0p3aWFlX1FqdUo4XzFlb0sweGlhRVhFb0ZIcWh0WGJPT0JMQUZIZG41YTR2emJ3NFJRSUpjanV5TXdVOF9kVTBpSFlyUW4yalRJLWJzTHo?oc=5",
+      "date": "2026-12-24T12:43:16+08:00"
     },
     {
       "title": "美中貿易戰休半年＋川普打槍晶片管制法！台指期夜盤暴衝798點台積電、聯發科、台達電、奇鋐、南亞科、國巨...誰錯殺誰該殺？老手總盤點- 上市櫃 - 旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wWThsZWV1VjhTNlgydFowQTdIOUp0ZHVLWlFMVE1oV1RWZXBwR0JRclNJUnlNZDl4LVRxcWNzcWtlejZqM0pYaDgyS3lzUlM1dmgxWWN0eXpOaEd3MlhNNS04N0l1UEVEX2c?oc=5",
-      "date": "2026-12-24T08:17:21+08:00"
+      "date": "2026-12-24T11:57:57+08:00"
     },
     {
-      "title": "台灣25大品牌價值衝上170億美元 華碩蟬聯榜首台達電增幅奪冠 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQUG9uZkJUdkVMU1pvQ2h2bVZMaWxzbk12Y2hVSEpYUE9URmx6TVdrOXNJNWwxNHRfMGc3d2gyMVl2ajM2Z3M3WDctS3JpZ2VnQWF2WFBYYUdiSjdGakl0SmNJdEIzeE1BV2w2Qjd2dXpXQ0V4dlFsaHo1WTZ2WUJkeUdINUc4S1plMWs0Qmk2Z0N6LTQtZlY0UnVfTV9VSjB0THR5OVVoUm85ZzJ5T2FGTGdyblFlQnVmclIySEl0YjdzVHRfVFB2V2xrS0pwdVp6WU8xZElwVmN1RXVpZFEwZ2hsRmNYSlR0SGQxem80Ym5fQjQ1aVh2Y2MzMWsyS3RkZS01cG9DRm9oWER1elpsdENSS2t3d0hnb2lhaDNXTy1fekpOUGhJcEpzXzFCXzh0NDAtUERBTWVxTTNPNDZWZ2ZaN2lqd3F3MjBGaVlqMHNRX0JqUlMzZHJabnpfeXRoME4yMmY0bmIwZ21TaklIRlJaUzM1OWJzemI0eWNybWRubXYxQ29CaWFrWTJ1bUE?oc=5",
-      "date": "2026-12-24T05:52:58+08:00"
-    },
-    {
-      "title": "2308 台達電- 《台達電》12/23 誰在倒貨？【永豐金-匯立】賣超1,232 張居冠 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LcFExdEltbEJuV05sNVdPSzc5OVZmSmg3WFdqb2ZaMk9IWmhBUVZOZzl4c2o1NTlYSjZNT2w1TW0tckE4UFBLb1JaN2hFSFF0aWc2WUpRbVE?oc=5",
-      "date": "2026-12-24T00:00:55+08:00"
+      "title": "【11:04 即時新聞】台達電(2308)股價走強，市場聚焦AI電源需求 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeTFENEk2ZTNpekF1WFVGRjRJWDUtSkpWZHZxM0lDUVEyOEhqaHY5LWMyM3dDUTlaaExIMHJobV9KQXdMSFZOT3hoUkZCRlBKNG54Y0tJUFhtRDZpTXB6dk1GbXZOcGxJcTliXzRMRy0tR1oxUVVQRU5mc3NsOEs5ZDZUNVAtUE1fd3V1Vlpn?oc=5",
+      "date": "2026-12-24T11:04:26+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T11:30:15.666039+08:00"
+  "updatedAt": "2026-12-24T14:40:20.573100+08:00"
 }

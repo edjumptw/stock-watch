@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-23T00:00:00+08:00",
-  "close": 2065.0,
-  "change": -80.0,
-  "changePct": -3.7296,
-  "volume": 24032203,
+  "date": "2026-12-24",
+  "dateTaipei": "2026-12-24T00:00:00+08:00",
+  "close": 2120.0,
+  "change": 55.0,
+  "changePct": 2.6634,
+  "volume": 14446983,
   "bias": "偏弱",
-  "performance20": -3.95,
-  "volumeRatio": 0.68,
+  "performance20": -1.17,
+  "volumeRatio": 0.44,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2148.5,
+        "price": 2147.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2286.1667,
+        "price": 2280.25,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6811
+    "volumeRatio": 0.4447
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -3.95%。",
-    "本日成交量為前 20 日均量的 0.68 倍，量能較平淡。",
-    "RSI(14) 為 43.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -1.17%。",
+    "本日成交量為前 20 日均量的 0.44 倍，量能較平淡。",
+    "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1186,34 +1186,43 @@
       "ma5": 2124.0,
       "ma20": 2148.5,
       "ma60": 2286.1667
+    },
+    {
+      "date": "2026-12-24",
+      "close": 2120.0,
+      "volume": 14446983,
+      "rsi": 47.45,
+      "ma5": 2130.0,
+      "ma20": 2147.25,
+      "ma60": 2280.25
     }
   ],
   "news": [
     {
-      "title": "台積電進駐嘉義縣 迎轉型黃金十年 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BazdFeEdOOTZYQnZqWWt6TTlwaVg1eHdHSl9IeG9rcWpGT0lSOTN1REdieTFVbnZDOHl3MFppLXl6MkZoN1lvcndITEZsNjRVU1Z3?oc=5",
-      "date": "2026-12-24T11:29:15+08:00"
+      "title": "台股連假前反彈站回3萬8 台積電收復2100元 - 非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96RTZ6djh4REtkT01DMFlpdndTSHdYSk1iM2FYWk44aVlSQ0dRYno0MjluT3Y2ZlU3YkRCUVJEbDNBZFR1WTd5eHRsOE10aXNTWTdIYXRGdDl0LWVxUktqR3AzU2tKQ2p4Zll6ZjZpa3NPMy1Jc09WcjhROA?oc=5",
+      "date": "2026-12-24T14:33:00+08:00"
     },
     {
-      "title": "台積電擴大委外 這些台灣封測廠將受惠！ - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRHIzdzJrcG5KRFBSMHh1eTZ2STJiRThibGMyRVR2RFROejNvVFZ4LUpKaF9PV2FMeV83SzlxVmYwUHcxTHdhWWVvRXhZT3ZMSGJuN2tHbWJ1eUtBM1Z4c2UwTWpwZDdWd0RJUFFYenN2UkJXSDlvMWNKTVphNmRDUzNKXzhWbGJCR2JtOHRiRlNSeG9aZTV1UnZpMkRJRmJNeDdaX1ZybnQxcVpobzM1ekJ3eTNHcmN4VmpDZ0cyazhRcmtxVUtJSTlvZmFPenFqM05WN05BQTNSc0FWRTU0WTR2eHF6R2NBQkVZX21LU2tfc2UyWE5kaURKaWh1N0dqY3hQQjkzelJfLXItVWxRSWhhTFoxUFNRRzNWTy14UlZfTHpXWUM2Ng?oc=5",
-      "date": "2026-12-24T11:28:14+08:00"
+      "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、2330 台積電、0056 元大高股息、00631L 元大台灣50正2 (1224)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxPSUVVaUhLWDFKVko0VVlDUFgxOFdIb3ZDd3dGbDZCWTFrLXFGc2l4b3VpaVJtLTN3T1dzVHY0dWVleno4cWRFYWNGWXVKb2VZb2xzT2xEWmpZUFFGa3NJblhNMUlCLTZaeVJnT052VXhkR1VlQ3FJd2I1R0E2d2dGa0FaZGlNSnh2aU1OenZvdHN1MXBkN002R0tDaFhzcDFtallkSVRLUEg0MkctU0VmeGtkNXdybjRKTVIxVER1ZEVrZ1ZxV1NGVHhlcmdCVGhJRnhWWTR6ZmV3aTR2U25zSk9DcllTeTQ3bVk2VnNFZHNnWmtOSms2dGNMU1ZuRndhTlZyZHN3STdjbUJObHJfNEp0UGFLVVBQTHRfVm1mLXFSYVF2cXBzM21rbHVCcFIxbXBlOE9NQ0xpbkcwSzlFd3FzXzlzRDd1YU1PT2VWd2I1d0dRSXBYVjVsdk1YZjAyQlNULV8xaVBCN0lJTVA3OGZZTUc1RlNtcUV0TDVzUmU0UTFpeUowU2lTMGJwaHRFc0doQnhScU5qV24xb1dPUTJ6TWFRY2FLWTRNNXZ3MG5weGRkcUJVbng2N29yREdqbGRnODNIY2wyaElFY2ppTkRYOHhZdVBuR2xTbkYwMmQ4eC01NVI5UkdPaTdzbGlfeWdraUFtZG1fY1k4M3lseEVUMUNDUlNSTE1VbjZlQ1Z5czBFM2g0UGdkY2huakVlVTViRFpjWENTZlBrd3VmUHlubHNEYWRFZXlRMEdDZFBxVUdIazJDY2tzWGpwSTdLaEJwMUFxNF9PNm1GQmozVDZmZmt1WlB2UlZkblJ1WndTS2s5OXNwV1g1bGI4RHBIX0kxSWRIMA?oc=5",
+      "date": "2026-12-24T14:25:07+08:00"
     },
     {
-      "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjByLXdKbDJpVm5ScGt3ZERaZVVGTTBzOEFFeWYtS1QyaVRTUXJLMERVZjA1Ung1aVpqOC1QdFZDUW43MU45c0FSMFR2M21KeDEtNlZzRDZqUExlRVg2WTY3cGFxdFVVNDBqeGU1SjVuMHBNVEpsbnFjaFpCQ21ydE9LSmx2RXVyM3JodEdJY2M?oc=5",
-      "date": "2026-12-24T11:12:38+08:00"
+      "title": "台灣股市：台積電領漲大盤收升逾2%，Nvidia走高且中美貿易戰暫時休兵 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kNEhJZ1NldHk2MDhGSXM3dzRBOUxQbktIbl9yRFozQ2plWGR3TTZiaU5rekhaeHpWRmRoOTZoQU03WEVGNEd4UkNreDczblVhVkk5SWhuNlI5Sk9wdVlldEpWMExXLS13U3FTNl9QN2t6emxzS040?oc=5",
+      "date": "2026-12-24T14:24:13+08:00"
     },
     {
-      "title": "矽光子漲跌互見！「這檔」連3跌20.3%拖波若威摔6%、華星光挫5% 智邦卻衝6%、台積電漲3% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNUWY1N3BweXRvb0lSTHFlS2wxcWVaMFVscDJvdlB5YWJ4enFYS1h5REpHTEh5bF9FYzNaeTJPdm9sTzBnM1plbFNYUHJjVi1KN0Jta0I1MlU1enBDVE15Ry1UTlNIaTk0NS1jWmhyQnlqTW1HblQxS2VQY24tSlFkNVI4ajlBMmZFZDRxN3FhUUpYTXV5ZjNLc2kxb29CUkxqODNlX2RfZThWeXB5Qy1Gamo4ZHJ1Yms4ZEpoTGFSemNkdUdPQ2o1VGczdDhyQy05VFFXOU1VdTQ0NVNzcXUwa25zYWtYSjlZblNLREhlc1hlSjU4ampLeGY3ajhKSFBOMXV3TVZQYlEta3NyUHU0cG5ZVzZyUUZadnRWU3poUHZsVVd4SEs4?oc=5",
-      "date": "2026-12-24T11:12:17+08:00"
+      "title": "台股吹響反攻號角！終場飆768點、收復3萬8 台積電收2120元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNYXVVeElHMndFc3RQdFFTY003UG1tQVI4aW81d3laSTJiRWJEVW0zVnJ5TU1pSTY1SGNIYTg0OE5yQnNjM194SGxtVXFtdnppSC1sUW9GMDBPSVFzVTQwZXRtV3puY0tUQUpyU3hDekdzY3UyM293R3NxRGZySUJIM2NoTzkzeHlpSUcydnVkT1hhMkVaX2Jsc0ZNLUxkQ1BURzdtYlNRREdER29FZDdDWE8wRVJkSlJSMFZMajJXdGRudTZDZ01kaC03V1JSVHJTbldtUUlMZkxWNnlYa0psaURUQUNfQ05CMHlNRHZFczd2aklCQW9kbGFudzBYdXM0SHQzTk9CSVhIT2NjYlpVd0JQQ3FrSHREalJwQ2VxSVhEQzE5MzJrZVlOdDgzZnVfOGtMTnpmZHNqVUpRdS1wZldnbm1PUWRuN0NQaURfS0FESXVoLVRuLW9SVQ?oc=5",
+      "date": "2026-12-24T14:12:24+08:00"
     },
     {
-      "title": "台股盤中站上38000點 台積電漲75元 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbFhKWHJldDc4RU1qTkwwZ3M1S2NXcGVvNjJtenJEU2E4ZFgzNXNac2dnSHBCSFZ0YS1JakZRa0xfY0R6ZkIzSTB3ZmZKdDZXYldGQ2ZaNGxWdDNab1ZfZUZhZklyc25HdjgyWGhRcDFQM25Bb3l6TVhfSGQ1bHZtVTdSemRCVFB6Ym5OTU5TUVBzOGxkVE5UbFFzeVFDYUpZaV9vWDJLZWFWRm1Dc2RRTjd0X1VtMlJqS3Q5blBTc2JMNW9fVVF6OFVCSDlFNF84MXB5cUN3YUdmaHNISnUzVDBMdnhUMUUtdUdraV9B?oc=5",
-      "date": "2026-12-24T11:11:38+08:00"
+      "title": "智通最高2,800萬美元投資大馬AIDC，獲威剛簽約承租-財經焦點情報站 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjdhbU1xZGFMdDBUV2F2b1BBZmZZSGVDeFBaanZvUURrcHdHcUd3d2o3UWV5RGZZaGdFYXY3Qk5kc1dFRGo5WV9aUWJybVg3cHFQSE9xY0tIekdjTUhXY3lRUkpacVVpaVRublRZSV9XTThSZnJiMFJ3a3U2cmJ0aGhR?oc=5",
+      "date": "2026-12-24T14:06:54+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T11:30:16.396209+08:00"
+  "updatedAt": "2026-12-24T14:40:21.113477+08:00"
 }

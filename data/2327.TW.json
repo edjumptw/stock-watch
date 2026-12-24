@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-23T00:00:00+08:00",
-  "close": 319.0,
-  "change": -20.5,
-  "changePct": -6.0383,
-  "volume": 18707507,
+  "date": "2026-12-24",
+  "dateTaipei": "2026-12-24T00:00:00+08:00",
+  "close": 323.0,
+  "change": 4.0,
+  "changePct": 1.2539,
+  "volume": 15857795,
   "bias": "偏弱",
-  "performance20": 3.24,
-  "volumeRatio": 0.52,
+  "performance20": -4.86,
+  "volumeRatio": 0.46,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 353.775,
+        "price": 352.95,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5217
+    "volumeRatio": 0.4598
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 +3.24%。",
-    "本日成交量為前 20 日均量的 0.52 倍，量能較平淡。",
-    "RSI(14) 為 38.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -4.86%。",
+    "本日成交量為前 20 日均量的 0.46 倍，量能較平淡。",
+    "RSI(14) 為 40.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1186,13 +1186,27 @@
       "ma5": 342.2,
       "ma20": 353.775,
       "ma60": 442.9167
+    },
+    {
+      "date": "2026-12-24",
+      "close": 323.0,
+      "volume": 15857795,
+      "rsi": 39.96,
+      "ma5": 336.6,
+      "ma20": 352.95,
+      "ma60": 439.1667
     }
   ],
   "news": [
     {
-      "title": "皇翔這次賠大了！賣「這2檔」認賠3.08億...又公告砸3.21億買聯發科 達人揭選股警訊 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ETXdLMWp0RTRjOU90akE1VDNZMDFrUGk5UkFqN05rc1ViRzMtVkdqdDJ1YWtKaDgtOW5hNzF6OE9lUVFxTVBVZjZYRQ?oc=5",
-      "date": "2026-12-24T10:35:00+08:00"
+      "title": "美中貿易戰休半年＋川普打槍晶片管制法！台指期夜盤暴衝798點台積電、聯發科、台達電、奇鋐、南亞科、國巨...誰錯殺誰該殺？老手總盤點- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wWThsZWV1VjhTNlgydFowQTdIOUp0ZHVLWlFMVE1oV1RWZXBwR0JRclNJUnlNZDl4LVRxcWNzcWtlejZqM0pYaDgyS3lzUlM1dmgxWWN0eXpOaEd3MlhNNS04N0l1UEVEX2c?oc=5",
+      "date": "2026-12-24T11:57:57+08:00"
+    },
+    {
+      "title": "皇翔這次賠大了！賣「這2檔」認賠3.08億...又公告砸3.21億買聯發科 達人揭選股警訊 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTldxR2tCaDNhbmN0QTQxZnVJS2gydTBwUndMNm14aXUxTGtWcGFKMnh5MDBEMjFCZzU3VFFHMVlHVFEwOExWZUhrZVFQSE9kQUJKVVVUT3JyLXRUbHdnMndxVzBiTWhycGFHa09Ja0dsMmp1QjdSR3RyNTBVLWY4R002bmo4OGV1Zi1yWlNOdi1INGc5amtEWUdZcjdMaDc2YVZvZUN5UHU5UzdMYkJlYXZuNUJHTjFJV29vdlFSRVdab09KM0NGVi12TzJpTWpmTXVKOVVlQ0Q4SzMwcHFuUXI3UGxQNTNVc0xyQXlxQXd3RmEtSE9hREVwZ3lkRVNKZFE?oc=5",
+      "date": "2026-12-24T10:40:54+08:00"
     },
     {
       "title": "皇翔變大韭菜？賣國巨、聯發科認賠3億 達人示警：千萬別碰 - TVBS新聞",
@@ -1205,15 +1219,10 @@
       "date": "2026-12-24T09:14:08+08:00"
     },
     {
-      "title": "美中貿易戰休半年＋川普打槍晶片管制法！台指期夜盤暴衝798點台積電、聯發科、台達電、奇鋐、南亞科、國巨...誰錯殺誰該殺？老手總盤點- 上市櫃 - 旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wWThsZWV1VjhTNlgydFowQTdIOUp0ZHVLWlFMVE1oV1RWZXBwR0JRclNJUnlNZDl4LVRxcWNzcWtlejZqM0pYaDgyS3lzUlM1dmgxWWN0eXpOaEd3MlhNNS04N0l1UEVEX2c?oc=5",
-      "date": "2026-12-24T08:17:21+08:00"
-    },
-    {
       "title": "買營建股變「開代操帳戶」？皇翔賣聯發科、國巨認賠3.08億 吃掉前三季淨利近3成！達人揭選股1關鍵指標：賺再多也不碰 - 旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tNnpoY1hXZnFFNUVCQ3MzdGlUd1gyU2h1RjJOejAtZ0xic0NPbHc2ZkNieWFhbW1DQUt1NGw2Rm55TDVoTG5sVmhnMmVaZDR3OHRiMElBZ1JEU1V1a2dvckhnSnU2NjZ0NEE?oc=5",
       "date": "2026-12-24T05:17:51+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T11:30:14.832938+08:00"
+  "updatedAt": "2026-12-24T14:40:19.821523+08:00"
 }

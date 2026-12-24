@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-23T00:00:00+08:00",
-  "close": 201.0,
-  "change": -10.0,
-  "changePct": -4.7393,
-  "volume": 13001433,
+  "date": "2026-12-24",
+  "dateTaipei": "2026-12-24T00:00:00+08:00",
+  "close": 215.0,
+  "change": 14.0,
+  "changePct": 6.9652,
+  "volume": 17917658,
   "bias": "中性",
-  "performance20": 6.35,
-  "volumeRatio": 0.79,
+  "performance20": 8.31,
+  "volumeRatio": 1.11,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 207.575,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 186.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 206.75,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 230.0,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 231.8083,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.793
+    "volumeRatio": 1.1146
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +6.35%。",
-    "本日成交量為前 20 日均量的 0.79 倍，量能較平淡。",
-    "RSI(14) 為 45.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +8.31%。",
+    "本日成交量為前 20 日均量的 1.11 倍，量能接近平常。",
+    "RSI(14) 為 51.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1186,34 +1190,43 @@
       "ma5": 210.4,
       "ma20": 206.75,
       "ma60": 232.9083
+    },
+    {
+      "date": "2026-12-24",
+      "close": 215.0,
+      "volume": 17917658,
+      "rsi": 51.89,
+      "ma5": 210.7,
+      "ma20": 207.575,
+      "ma60": 231.8083
     }
   ],
   "news": [
     {
-      "title": "【11:07 即時新聞】光寶科(2301)股價走強，庫藏股啟動成盤中焦點 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0tuWmt4REg5X3NUS3l4bVhyS0xuQUF2TVpyUFY1TGd0M1Jfbld3cC1WZGFvbW91dTAxNU85WGVYbjlxRnltUkhXV0RMcmYtQVdXVEVsZkdFcGtEWTFVSHV3emhaSGpzZ2hGY0t5SEl1UTU3R2w2SDk4ajJDZU1VYmxsVzJyc0dDSkpOZzlB?oc=5",
-      "date": "2026-12-24T11:07:46+08:00"
+      "title": "聖誕庫藏股大禮包！可成擬砸52.5億買回4.93%股本、光寶科飆6.97% - 理財周刊",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93NHhlYXp5VENKZ2V5eWNOX3NlS2NiRGhrMlUxZTRVZy1Gc3JuSzYyUkZjcm1WalFhNXgtTi1UaWItclo2YkxpTnVQeUtzOVU1eGNUZ25teERXOW9GTDBqNDJ1RFJ5NHd6Ym9sMVRpTQ?oc=5",
+      "date": "2026-12-24T14:34:58+08:00"
     },
     {
-      "title": "焦點股》光寶科：實施庫藏股 買盤點火衝鋒 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBncm45TWNEZllqVW02Q2NHcmowXzduRVVKX2FGNXE1ZExiUHo1VGtyOExKbHlESjlWZ1lYSEFTdU5fQUVRckxXOGd4Tmc1dDd6OVVKdFFsYmU?oc=5",
-      "date": "2026-12-24T10:36:34+08:00"
+      "title": "庫藏股護盤誰玩真的？欣興砸17億100％火速買足、光寶科首日飆7％ 專家最推「這1檔」買回就註銷 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDRFN1WGhVRDltbWJvY0NpcGVVcFR6dEVIMnhEY3VzdHhLUnR3clI2MkRfdVVWQ3c0dWlyV0NadE55UGYzdzNYY191SHpiNzRuVGR1aW5SQVFHblBQX3ZEMjVyTTRnU2huNFE?oc=5",
+      "date": "2026-12-24T13:23:38+08:00"
     },
     {
-      "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFFMelNzVjgycjFxZjJOMm1YN2ZFbVNIQlpIVW9QV0o0cHdrWnpxaTZOX0M1MDZUNXdoVFlnU3FLR1VielJ1RjVNZGY2WUdGNFZBbHZRZXBqUjN0alAyU2pYT0VENkNBM0NuOGNjTktVNDk2Z1FzNjRTdGl5QXFuZFBHQXFJMW1NQXJpWHhB?oc=5",
-      "date": "2026-12-24T10:01:01+08:00"
+      "title": "這4檔庫藏股助攻行情 平安夜股價衝了！ - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41ajljMmM3QmxLWGxWMUhGRVNkUXhZcGxkZjNHaUJYR1d4WHRaV2d5dFMzRm1fWTVvVEU5NER5NXlnMkNWMDBjSm13emRhVTFYam5ISmpvNTQ5ZEh6?oc=5",
+      "date": "2026-12-24T13:19:00+08:00"
     },
     {
-      "title": "個股：光寶科今起實施庫藏股，盤中股價漲逾5.47%，估Q4低軌衛星電源出貨倍增 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPclVMRHhWb3cwa1RTY3JxbmtsMG5GaDlSNEppRW9JYktDSGhsMmNldGJPNG1JY0RpbEdrckZpeUhuenhRX3hUd19qNXlLTV9pWnBQZm96NXFtVDlDdV8yaFVqRnItYkQxU0pyWldqT25OLXlFS042cUVMQ2REaERKVFlIckdOM2dO?oc=5",
-      "date": "2026-12-24T09:51:00+08:00"
+      "title": "從高點一路摔近4成！光寶科出手砸最高25.5億「買回1萬張庫藏股」 今勁揚逾6% - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQLWhCYnBJeWw5M1B3R1g0T2FUUURpVE5uT0Q3enZudlltajlLdzc5S05LTC1YR085X2ZFRGE2U2phNkVhZVNTeGZ6c1N6dzhCYWhOTmhFLUVaOXB6Yjl2MndmWWdyWVhlMUt4eEY2clBEeE1NVFVoS0Q0TmRidnRoSXN1UmI2OERHamlpWHVCVVNkYkgzRjJYdHBkLTV6U250U2QzdHpHQjhYMnByRXRzMDZhLVRaUjRKanFtdUNSd3N6OHdKbndfZW5lVU10SWVNTGFBZkZteWJmUTc0bDJfcnJqU21OVzdURHpUUGZXVzF3TnpHb0NIRkFRVUJJWk5KTFQ0cTBEdkVSOXc5QWlDSlFJMDFCUUhJVHZNNFRfNUVxSllXZ3V0Nkktd2o0ZE5QZXFVNWs1LU5va3RQXzJaT3J1cElDLWpfXzhkQWZCbFJTNW5UY3AycnRTT1p1QnRpNkVzY3M3Y3pDUWFqZDdTd0xOWmdJNHNIWW9F?oc=5",
+      "date": "2026-12-24T12:40:30+08:00"
     },
     {
-      "title": "台泥庫藏股買回4.3萬張！股價跌到23元最高砸15.94億，光寶科也出手1萬張！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NVUJjSThJR3VsM1Q3VC16bURQOTJndllxTXlNS1lxeXNNd3FsLWNpOGQ4aVlNR2llSWhfUTlMbHJ3azZsWDBmTWNNS3Q?oc=5",
-      "date": "2026-12-24T08:47:15+08:00"
+      "title": "光寶科砸25億元買回萬張庫藏股 盤中飆漲7%重返210元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPQW1mM2FwdU5xUDJ1TnBmaUk0eFQ1NVBsLUhicUthbFg4NHh0NnJuTThSZGluQVhSWm96ckd4MzJrTlRKV0VFdEY4ZDZPMUZua3BNVFlHaHF2ekZHRVJsRWxTNHNEdlVSanZKSlNQTllBZElhbHJ0WEZDSlZPU2ZxMXZWZ1F4aVVISmtteGlrcWNBQ1JsWi1CTHE3V2dWTnRuNzV1ZXBMZDRqQUxHUTVIY0J5YnB5ZjRORVhsTWIxQ3pncjVWeWtuLTVqRlVFSnVCejZ4OWRXZnpmQjFoVmR2MVRlbGFBOFM0S28tMmM1TV9xemJKUlE0RmN2X0c4eDByWXdSdlc5VS15aUVFY1FUbGFjUjEweFlMY3o5MDhjcFFGRmhFbkdabnhFVGtaRVUwVXhveGUzemxWaXBNME5GNGIwYnZLZzFYdnhBYzQxTjlMRk5y?oc=5",
+      "date": "2026-12-24T11:47:40+08:00"
     }
   ],
-  "updatedAt": "2026-12-24T11:30:17.021209+08:00"
+  "updatedAt": "2026-12-24T14:40:21.703990+08:00"
 }
