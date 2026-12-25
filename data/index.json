@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:15:45.238098+08:00",
+  "updatedAt": "2026-12-25T22:48:54.641109+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3631,32 +3631,32 @@
       ],
       "news": [
         {
+          "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wd2JSVk9lR1Z3YlhPUjVWWC1YWm11dzNWQkVNQVgzNGZwYzI5X3dmQUZ2ZWdDMWp0ZzJtRF82eHBSLVExUFAwaHNzUzVQWFh5OVJLQ3RrMEU?oc=5",
+          "date": "2026-12-25T21:50:50+08:00"
+        },
+        {
+          "title": "中國竊台灣晶片技術「3大手法」曝光！紐時揭不只台積電遭殃：間諜、走私樣樣來 | 張大任 | 新聞 - 風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15UjhBN2dwbXp2ZzRRLUZTM1FWYlBBeS16LTlOTDRkTGJpdDJFSzJQeHNycjUyN1k1Tk9KdnMxckxTWVNmSUZOdFZtNGxJUQ?oc=5",
+          "date": "2026-12-25T21:47:00+08:00"
+        },
+        {
           "title": "世界上最牛的晶片代工企業！台積電在南京的工廠，居然長這樣！ - 鉅亨號",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmN4MWU2M2ZWYWVpQmhvMHdOOWFZamtwYllCRkpZYnZlTVBOWE52UURkbU9SbzdrdWFQY0RMMzFZbnhNQ1BOR2Z4VjVXYThQdzU2LS1hbUdWWHctOG1JeXB1SXBTMDR2V3JQeDVhUzNBV1A1TERHY0IwTi1Qa1BJTTVTZXdaQ1pGUU9DNEEwQQ?oc=5",
           "date": "2026-12-25T21:45:00+08:00"
         },
         {
-          "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RalBHZU92clR5SkRJQ3p6eUpJT3pLXzRzVDh5aEZTeTdJbEhiN0RyQTVGeEZ5LVc3SmI2bmUwMEowRjRNUEFGUEV1WWYzTjg?oc=5",
-          "date": "2026-12-25T21:35:20+08:00"
+          "title": "2330 台積電 - 關稅底定台積電帶供應鏈赴美工具機與機械大廠全看好北美市場- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WU21FY1BGMExPcjNMR2J6QjVTLWlHdFNOSWcxSjRJa0hueTlrYTFpa2lab0ktOEhJb3BQLVBtcjZWTHY0QkdVM3dnUUFxZUt1OHYwYTFFNlA?oc=5",
+          "date": "2026-12-25T20:57:27+08:00"
         },
         {
           "title": "2330 台積電 - 三大法人同買日報1224 - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QaUpTMVpDV2dpc01sb21NWWswZGdRdTVuSmJoQXlBbmNnNk05eFpyWGZEdjVSTmZRSk1vcXA4ZFowRnZVdjlmNkdRbklJb0NaRzRnWGhTenk?oc=5",
           "date": "2026-12-25T20:38:20+08:00"
-        },
-        {
-          "title": "2330 台積電 - 輝達B200、B300算力租金創30日新低，台灣AI供應鏈的- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHZm5kc05ja1VrUUhrRExiajd5RUhPRllIRGpnQTFLVVFGcDgwNWU4YUVBcHZMQTg1Wm5vMVk4emtNdWVsVDdxbklpbnBDeTNCdGhuY1JaZ2c?oc=5",
-          "date": "2026-12-25T20:13:54+08:00"
-        },
-        {
-          "title": "從用電改用光！台積電COUPE矽光子白話拆解：2027真能接棒CoWoS嗎？ - vocus.cc",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rZEVZZTlaVnY2QzgzVTBLWGwyWjNDTW11U19QdG1qUDdhdktIaGxibFpwVEg2YkI4MlV2ODk0UVN5MERJM2R5WllocXpYVlpmMTIyQlBVQnNjaTIxcXfSAWNBVV95cUxPbWFXVDA4Y2lxcWNtNFMtWFZKNVBUNDhfcVFsNWROc1JzQVhMQzF0TDVMM0FVeHlfYjlsOFVuWUVwdnRiblpjekdqOE1SMUZoVG80M1h2eTlpMG5pcWtuWWxIMDA?oc=5",
-          "date": "2026-12-25T20:03:05+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T22:14:40.807456+08:00"
+      "updatedAt": "2026-12-25T22:47:50.330294+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -9585,6 +9585,11 @@
       ],
       "news": [
         {
+          "title": "特斯拉智慧輔助駕駛獲准在台實測、40項道路情境驗證行車安全 - 蕃新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzd0tlSUhPYkRfV1ZQZnBBUHRFWDN5aHFJRFIwWkFfaXhpOVpaVl8zTEpzNHhMb2UtQlBVazMwUkhqa1RCZzhDY2gzbWJhdTlEelE?oc=5",
+          "date": "2026-12-25T22:22:48+08:00"
+        },
+        {
           "title": "Tesla Taiwan提出道路測試計劃，且FSD全自動輔助駕駛，改成TAD特斯拉智慧輔助駕駛。 - SiCAR 愛車酷",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UTm9LRjAyLVlCNXRBQmQ4V0RrTUNMUzBUSDVJVThwQl9BWU1sOWtURlFvUkZrREVvXzZuMktYTjUzY3ozTTNxNTZhUjhjT0h6YWxrNHpGWk81STQ2?oc=5",
           "date": "2026-12-25T20:19:32+08:00"
@@ -9603,14 +9608,9 @@
           "title": "Tesla 特斯拉TAD 智慧輔助駕駛預計12/28 啟動路測！挑戰約40 種台灣交通情境、至少要跑5,600 公里，拚 2027 年第一季完成 - 三嘻行動哇 Yipee!",
           "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxObkNhVzhVSERiX1hlNXNIeGRCbjBHc1QxMVlWaXdfZlkzb0w4Y2xXOGxjVkh3cnBsampoM1NEVUZGWlExZGFiVElHdG5ydV9uOHMzcEZZWHQ0bDFkS29IQ1RwOUE4bmNHM3VsT1JDbEFDRzAxcHdycVRLaXJvUmtSZ0hLQmhtWjZpLWZGN0FIMnExWkVWTzNndDF4R0NPZHdmRmFWZlVyM1ZIUmV3dGlwUURDNkY1OGhCc240V1l1WDVNVVBsTHE4QVRmYlRsOGVaZGNkZER6d1Q2R3VLcjFzMGZRRUtDN21DelFTdl9DQ1JudUtaUnYxb2d5Y2hwLWdtM21vRlhPVjFTRlE1bWprNjN3SWJnakMzOThESkZybVNCMlFJblJjcnpCTDdLbVBWR3pDUzJUZjlvYmFSdlBFZWFR?oc=5",
           "date": "2026-12-25T08:55:32+08:00"
-        },
-        {
-          "title": "2026年11月台灣新車市場分析：進口車佔比衝上55.2％，全年成長近九成來自Tesla｜CARNEWS - www.carnews.com",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5seDZEMFM3QnBaOURlRk0tc0E0d0Mwa3FjTzROeFllYmNXaWhfTjdYalpHSGthTWVIejhRTld6UVZJNmZqNDBicUxqa3ppbVoxZzhTbG9jVmFLYzN5WDBOeUdwSjd1UHpXM1ZzTA?oc=5",
-          "date": "2026-12-25T08:14:08+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T22:15:13.899553+08:00"
+      "updatedAt": "2026-12-25T22:48:23.512730+08:00"
     }
   ]
 }
