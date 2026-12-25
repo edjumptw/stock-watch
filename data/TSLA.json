@@ -4,17 +4,17 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-24T05:00:00+08:00",
-  "close": 394.0199890136719,
-  "change": 1.86,
-  "changePct": 0.4743,
-  "volume": 20909500,
+  "date": "2026-12-24",
+  "dateTaipei": "2026-12-25T05:00:00+08:00",
+  "close": 393.5199890136719,
+  "change": -0.5,
+  "changePct": -0.1269,
+  "volume": 13762900,
   "bias": "偏強",
-  "performance20": 2.43,
-  "volumeRatio": 0.59,
+  "performance20": 3.52,
+  "volumeRatio": 0.4,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "action": "續抱",
     "summary": "已有持股可續抱，盯住月線與下方支撐。",
     "reasons": [
@@ -23,11 +23,11 @@
     ],
     "support": [
       {
-        "price": 384.83,
+        "price": 385.499,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 380.8293,
+        "price": 381.4745,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5937
+    "volumeRatio": 0.3952
   },
   "commentary": [
-    "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +2.43%。",
-    "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
-    "RSI(14) 為 55.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +3.52%。",
+    "本日成交量為前 20 日均量的 0.40 倍，量能較平淡。",
+    "RSI(14) 為 55.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1708,6 +1708,19 @@
       "ma5": 389.416,
       "ma20": 384.83,
       "ma60": 380.8293
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 399.25,
+      "high": 399.5,
+      "low": 393.0,
+      "date": "2026-12-24",
+      "close": 393.52,
+      "volume": 13762900,
+      "rsi": 55.27,
+      "ma5": 392.914,
+      "ma20": 385.499,
+      "ma60": 381.4745
     }
   ],
   "news": [
@@ -1722,11 +1735,6 @@
       "date": "2026-12-25T08:14:08+08:00"
     },
     {
-      "title": "Tesla智慧輔助駕駛系統獲准在台路測，從在地驗證看智慧駕駛監理新階段 - 車未來Auto Future",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RVEhodS1KMWhQN01YZjNvV2U0Y2ZlRjZVZW85RnhTUnZaQmVzc09UdDh3cXo0cVNYVFlvejQwMFhqdEhRUnZmQ21KbmtLNmpRNVEyMlpoaFJweG9W?oc=5",
-      "date": "2026-12-25T06:52:30+08:00"
-    },
-    {
       "title": "Tesla Renames FSD to \"TAD\" in Taiwan! Ministry of Communications Approves Real-World Road Tests Starting December 28 - mashdigi.com",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2NEk2R1ZkblNRREs1TmhHaUhHUjBkNDkwaFVKRDF0TDA2dWp4Um03eDI4eEhkcGFtQVhrSmtlWmtYYjJwTlhfUDdzU3lxSjlUbGZVOVA0V29TX05oYzBBWWVtYlEybFpGemMtQjJfUG5sR3ZLUGhv?oc=5",
       "date": "2026-12-25T04:38:17+08:00"
@@ -1735,7 +1743,12 @@
       "title": "我始終無法釋懷的 Cybercab 奇怪客戶細節 - Business Insider Taiwan",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wMTdZQXgzYzk1QXl4ZFQtZ0FhZFJZMm95M0NkeTZHYi16VFJFTHlmbHJCb0FSNW1Kck9EREw0ZEtULUJYOG8zMkZWaHhwREROZnZHVnduUQ?oc=5",
       "date": "2026-12-25T04:10:55+08:00"
+    },
+    {
+      "title": "Tesla智慧輔助駕駛系統獲准在台路測，從在地驗證看智慧駕駛監理新階段 - 車未來Auto Future",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RVEhodS1KMWhQN01YZjNvV2U0Y2ZlRjZVZW85RnhTUnZaQmVzc09UdDh3cXo0cVNYVFlvejQwMFhqdEhRUnZmQ21KbmtLNmpRNVEyMlpoaFJweG9W?oc=5",
+      "date": "2026-12-25T00:58:51+08:00"
     }
   ],
-  "updatedAt": "2026-12-25T09:52:13.389733+08:00"
+  "updatedAt": "2026-12-25T10:40:12.117717+08:00"
 }

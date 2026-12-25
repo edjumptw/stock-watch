@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-24T05:00:00+08:00",
-  "close": 140.80999755859375,
-  "change": 5.88,
-  "changePct": 4.3578,
-  "volume": 200314100,
+  "date": "2026-12-24",
+  "dateTaipei": "2026-12-25T05:00:00+08:00",
+  "close": 141.8300018310547,
+  "change": 1.02,
+  "changePct": 0.7244,
+  "volume": 116821500,
   "bias": "中性",
-  "performance20": -9.38,
-  "volumeRatio": 0.7,
+  "performance20": -5.0,
+  "volumeRatio": 0.42,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -23,7 +23,7 @@
     ],
     "support": [
       {
-        "price": 137.9525,
+        "price": 137.579,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -37,16 +37,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 179.3897,
+        "price": 177.9472,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.7029
+    "volumeRatio": 0.4237
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -9.38%。",
-    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
-    "RSI(14) 為 46.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -5.00%。",
+    "本日成交量為前 20 日均量的 0.42 倍，量能較平淡。",
+    "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1712,13 +1712,31 @@
       "ma5": 139.234,
       "ma20": 137.9525,
       "ma60": 179.3897
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 140.02,
+      "high": 143.57,
+      "low": 139.88,
+      "date": "2026-12-24",
+      "close": 141.83,
+      "volume": 116821500,
+      "rsi": 47.39,
+      "ma5": 140.046,
+      "ma20": 137.579,
+      "ma60": 177.9472
     }
   ],
   "news": [
     {
+      "title": "美國出口管制衝擊，輝達 AI 晶片湧入二手市場供過於求 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUlhS3RFVzdPVEQ5bFlFLVoxejZhaFg0S05ZaVFoSGtULXNXLTRtWk04dFVYS2NsR0l5YVZHQ0JsMXNFWmNsUHJyWGtHWEZETlhIQ0h5ZGVVY0NxdUNJNmRWMUx3WWU1MXhzUk1Yd01KTHhXQ1BtZHlBaGRWZ3kyd2lyOFJMd0JNQ1NOY3FmekZEcDJtMlV2YUE3ODc2U1RoZlNtLUxCSQ?oc=5",
+      "date": "2026-12-25T10:26:15+08:00"
+    },
+    {
       "title": "偽裝成「電子廢料」闖關！外媒揭輝達 AI 伺服器走私中國新手法，黑市加價 50% 轉賣 - TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmI1dmlnekxjTkN2MVp5Y3lrMFZsa21Sd3U4UFRSa0txMldfTFFiTzA0dF84OTBoN0J5OHBDd3NGS3BXYWhXX2twNGJoUlFpTFdxYUJzWG5BOXlRQm9aemt5OEZYNVljR2F2N2FnbGp4anFEa0t2c0lXNVB6YUJrLWtBYXVtczE2YTkxZ2JLYVlqRzA4THp3dldMSlM?oc=5",
-      "date": "2026-12-25T09:41:57+08:00"
+      "date": "2026-12-25T09:47:43+08:00"
     },
     {
       "title": "「大賣空」本尊押注博通 看衰Nvidia霸主地位 預言博通營收將高速成長 - 世界新聞網",
@@ -1734,12 +1752,7 @@
       "title": "川普將簽晶片管制法案 Nvidia會受惠？四大措施一次看 - 世界新聞網",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45T0xDYmJsbU01U1k1R3MwUUV6LWs1aGcyRTBuOGxneVlxQWdXcF9OSFhpdHNaUnVSUG1kbTVCWGc0Zk5RMTBvYXlZTkY2YnNPN1pnN0ppblZzdnpWOUVQNHZn0gFnQVVfeXFMTlhwOEFpclRrVzJ4dkRLQTlMcEpScERrMzYtc3kxNURPMkdTT2JjM3lFMV9wd2NuSFBrTzVxcE1MeEJIWXo4M09nLWMtdDBmYy1kcnRNR3N2MUZFOWt2TDRiclJ0R1FDTQ?oc=5",
       "date": "2026-12-25T08:30:56+08:00"
-    },
-    {
-      "title": "鴻海推進「半人形機器人」 子弟兵廣宇衝刺、軟體夥伴NVIDIA大奧援 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHBSU2paVGhNVUdjZTlidGdnUDZTcGJBS05EbDBZVUxxVzAteEV1b3pzbmpQdGhDakxmTk1tT3RVUWVBOWc3QzVyRmx3SkdXYTliVHNHbGNDWDd6U3ZLeXBOUWtfWnpSUGdKbi0tWnA3SWhHUEpla0w5VUNBTDJ0aE9EY25oOE92TDVvczNB?oc=5",
-      "date": "2026-12-25T05:59:58+08:00"
     }
   ],
-  "updatedAt": "2026-12-25T09:51:41.955252+08:00"
+  "updatedAt": "2026-12-25T10:39:41.030739+08:00"
 }
