@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:49:13.472870+08:00",
+  "updatedAt": "2026-12-26T00:52:59.816711+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -47,15 +47,6 @@
         "RSI(14) 為 40.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-24",
-          "close": 1050.0,
-          "volume": 47711122,
-          "rsi": 76.23,
-          "ma5": 1039.8,
-          "ma20": 866.55,
-          "ma60": 534.875
-        },
         {
           "date": "2026-06-25",
           "close": 1125.0,
@@ -1218,7 +1209,7 @@
           "date": "2026-12-24T17:17:12+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T21:34:50.972583+08:00"
+      "updatedAt": "2026-12-26T00:51:53.120313+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -1266,15 +1257,6 @@
         "RSI(14) 為 45.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-24",
-          "close": 2000.0,
-          "volume": 20264727,
-          "rsi": 39.15,
-          "ma5": 2107.0,
-          "ma20": 2276.75,
-          "ma60": 2055.3333
-        },
         {
           "date": "2026-06-25",
           "close": 1980.0,
@@ -2437,7 +2419,7 @@
           "date": "2026-12-24T17:42:05+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T22:14:40.219051+08:00"
+      "updatedAt": "2026-12-26T00:51:54.261306+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -2485,15 +2467,6 @@
         "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-24",
-          "close": 2390.0,
-          "volume": 55667954,
-          "rsi": 55.11,
-          "ma5": 2437.0,
-          "ma20": 2361.75,
-          "ma60": 2196.0833
-        },
         {
           "date": "2026-06-25",
           "close": 2390.0,
@@ -3631,6 +3604,16 @@
       ],
       "news": [
         {
+          "title": "何麗梅手握逾4千張台積電股票耗時13年只做一件事- 財經 - 中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyaWpqSGpmN3VVckRxTDg3c1Rxd1B5anUxdTQ2SWhSMTg1QnV6N3pOR3p0bHE5dzBuQzhTMDQ0Vlhfb1E3WlF3QllkbXhqYUU4V09rODVwVzlXU28tbUpUSXlJaGs2QWZhN3B4aXFR?oc=5",
+          "date": "2026-12-25T23:48:49+08:00"
+        },
+        {
+          "title": "中國竊台灣晶片技術「3大手法」曝光！紐時揭不只台積電遭殃：間諜、走私樣樣來 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNQlQ3Z2hFQUd4UzZpTEhzUE12NUhKTWpKS2pUbjRfMkp0eFlTQ19zTElnVHdTZ3d5bFE1OTI5UFhZaHFBZm0zNjNrLUhTNThPYWVqV0czblltd1pTUldnNFN3R2E0N1M1dlFYZ2RRc3MyemVnekpmc0pFNG5WZkVLaHpXOVhlRVQxNDBQZi1IUFBZbjExeEdSRFNOS0gtRmRURy1nS0psWUdBWVVzS2xQeEZXVHNleThhdlY5elh5NlRSekN2UlZRblJGNFhxNXc4ajFtb2VHZURiWWlDalljMllhZzVHdVJOX1VlT0dOeml5UUMteks5V2RyZ0FXMzVwVk4xak9icEZjelhYQ3JyOEdmTWdod3RkU29uOWRyYVFQaldkdVFPajB1V2tuN3c2ZGVhaTVKXzNGT3dBVnRfQWVKMC1Lei1OSF9RZzZ4VEVzN2RrT2ZLeWdKTTdmUW9fdVFTWEtlVFNnNHRRNlNfR3R5ZF9PdmJzN3ZNclJvaWNBZkdjOUQ4UnpyZjAwZFVUZXc?oc=5",
+          "date": "2026-12-25T23:47:19+08:00"
+        },
+        {
           "title": "2330 台積電 - 走過幾輪大跌才留住本金：這4個盤中細節，少犯一次省幾十萬- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBONWVDMmpyakJmQ3lQU2wyMUZiSHdyaktadzg1Y1ZjZW9ZQjV1QktxZ2t0MzVDbTdocHI2a19pWXJVSmR5ajE2TnJrX2RvTERYWFFTT0U3M2E?oc=5",
           "date": "2026-12-25T23:07:53+08:00"
@@ -3644,19 +3627,9 @@
           "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wd2JSVk9lR1Z3YlhPUjVWWC1YWm11dzNWQkVNQVgzNGZwYzI5X3dmQUZ2ZWdDMWp0ZzJtRF82eHBSLVExUFAwaHNzUzVQWFh5OVJLQ3RrMEU?oc=5",
           "date": "2026-12-25T21:50:50+08:00"
-        },
-        {
-          "title": "中國竊台灣晶片技術「3大手法」曝光！紐時揭不只台積電遭殃：間諜、走私樣樣來 | 張大任 | 新聞 - 風傳媒",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15UjhBN2dwbXp2ZzRRLUZTM1FWYlBBeS16LTlOTDRkTGJpdDJFSzJQeHNycjUyN1k1Tk9KdnMxckxTWVNmSUZOdFZtNGxJUQ?oc=5",
-          "date": "2026-12-25T21:47:00+08:00"
-        },
-        {
-          "title": "2330 台積電 - 【12/25 休市觀察】彈了769點，築底要看第2腳 - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qU19JRFJ4UWdQdVJvOTdqYVA1WE5tOFRkUjFMS0F1aVJwU2VnX1RPazhyNEFObHd4b2R1MF95SjRFNWUzZzc4WVRoWTctR2FxMExyZFhQaTU?oc=5",
-          "date": "2026-12-25T21:34:55+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T23:48:07.966149+08:00"
+      "updatedAt": "2026-12-26T00:51:55.086766+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -3708,15 +3681,6 @@
         "RSI(14) 為 51.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-24",
-          "close": 216.5,
-          "volume": 33542841,
-          "rsi": 50.35,
-          "ma5": 218.4,
-          "ma20": 224.5,
-          "ma60": 194.5833
-        },
         {
           "date": "2026-06-25",
           "close": 215.0,
@@ -4879,7 +4843,7 @@
           "date": "2026-12-25T00:59:04+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T21:34:52.624060+08:00"
+      "updatedAt": "2026-12-26T00:51:55.783494+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -4927,15 +4891,6 @@
         "RSI(14) 為 45.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-06-24",
-          "close": 653.0,
-          "volume": 34625995,
-          "rsi": 63.22,
-          "ma5": 639.4,
-          "ma20": 601.0,
-          "ma60": 515.1917
-        },
         {
           "date": "2026-06-25",
           "close": 641.0,
@@ -6098,7 +6053,7 @@
           "date": "2026-12-24T16:33:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T23:48:09.579928+08:00"
+      "updatedAt": "2026-12-26T00:51:56.444260+08:00"
     },
     {
       "symbol": "NVDA",
@@ -6151,19 +6106,6 @@
         "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "source": "Yahoo Finance",
-          "open": 200.12,
-          "high": 201.67,
-          "low": 196.58,
-          "date": "2026-06-24",
-          "close": 199.0,
-          "volume": 151810700,
-          "rsi": 41.78,
-          "ma5": 204.606,
-          "ma20": 209.694,
-          "ma60": 205.0632
-        },
         {
           "source": "Yahoo Finance",
           "open": 200.08,
@@ -7831,6 +7773,11 @@
       ],
       "news": [
         {
+          "title": "伊朗無人機裡驚現NVIDIA晶片 | 德國之聲 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5V3NFcnhRX0hfZVdsQnp3U1FVaHI1Qkh5SDQxbDVlM2dwdnlyRVNpWEJSMFZvRDlkRHBmZXdmOU9IOHNfSWRJOFRVMWZvaHJ4UmNSNUFB?oc=5",
+          "date": "2026-12-25T23:07:48+08:00"
+        },
+        {
           "title": "伊朗無人機裡驚現NVIDIA晶片 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDY3QWFPcTM1ekxTNHprUVhoNElRd3hKUFl6QTAtSUk5MmplSFpmMXpwMXNkSmJtOFRGOTFMYkpWS3NRdHBSXzkyRGhoNVJTcEE4T1JqQ0JrcTNqcGVUSEZpYXRoS2ViWWZkMm9MTVc1aWpZM3NTZ1hUS3RBRk1JV0NyWnpDM1I4bmZ0Zm40U1FNaktscm1OcmdXRUlQSDdoM0JkaEFCZTFiZGFTTTZpeFFtZFNlNFg0WkRnalRSdWVENmlrYnppYTduanlvZUkwVmpr?oc=5",
           "date": "2026-12-25T23:07:00+08:00"
@@ -7849,14 +7796,9 @@
           "title": "輝達晶片走私中國 美超微遭爆董事會早獲警告 - 新唐人亞太電視台",
           "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNWEx3alVxSWJ5OHpFX3FEb1VUbEI1alo4RElQeFJKM0ZnaldtNGJOMWlwSGpBMlEwU3hxaHFWQWFMZU5WMG1hWlVtVHZnSmQ4TDFsNnJjazQ0OGw4clRQZnpiSnhkdzRNS2Nyd0RQUGotaHlvanBLTXFHeUxDMVEtU0lqSVBjOVJTYWl3LUNPR1hrZ20tYmxLZzh0Qk1vS0hWXy04Z2N4SkJXVi1kcEtEX3d3d1RHNXFyM2ZrWjdSV2QtYVFVY3p3ZG9SRmtwOEdLd1diaWY5NUdxWEs0bWhWVkI4M1djQ0F3Yk9rZEg0eFJ4UElUVmpjOVJvT2MwLVlub1YwTW9UdmxWd3dIVHVWR3ZWWnBWd3dFR3hsbF8ybng1bTd4UWN2VThKOWw2VTgtQXhzaVJYY18wNFROYlNXWUpLN2V4UWR4SDNVR1ZxMGJyMzJxTi1yVUJB?oc=5",
           "date": "2026-12-25T20:25:07+08:00"
-        },
-        {
-          "title": "Nvidia晶片走私路徑曝光 中國家電商扮要角 新加坡28日起訴Megaspeed - UDN",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yQjh0bEcweUZ3Zmp4UzJ5WEF6cFV5RVM0UEI0amtDbG42UzRkLUExVEkwRmtfWVhSZkNhbFVaS1JacHRtdEt5WXJxZjhTMWtkN0J4b2FpNVZ2enNHbXFSRng5MEtpWmFhS04yTWl3eGdPNk5SSk5jYW0tMmHSAVZBVV95cUxQNjNtOU84TlJYUXM0YThpcE9hQkY4VkVHVnZleDg3V05Xc0V0QW5LcC1qM1kzc081VjY2WGhieXhCeDFJamJoUWVHMlFFMFhmNmhIME9IQQ?oc=5",
-          "date": "2026-12-25T18:19:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T23:48:10.329623+08:00"
+      "updatedAt": "2026-12-26T00:51:57.036776+08:00"
     },
     {
       "symbol": "TSLA",
@@ -7905,19 +7847,6 @@
         "RSI(14) 為 55.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "source": "Yahoo Finance",
-          "open": 380.08,
-          "high": 384.58,
-          "low": 373.05,
-          "date": "2026-06-24",
-          "close": 375.53,
-          "volume": 37081400,
-          "rsi": 39.06,
-          "ma5": 391.812,
-          "ma20": 407.9345,
-          "ma60": 396.636
-        },
         {
           "source": "Yahoo Finance",
           "open": 375.27,
@@ -9610,7 +9539,7 @@
           "date": "2026-12-25T08:55:32+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T22:48:23.512730+08:00"
+      "updatedAt": "2026-12-26T00:52:28.423938+08:00"
     }
   ]
 }
