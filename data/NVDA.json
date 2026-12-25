@@ -9,7 +9,7 @@
   "close": 140.80999755859375,
   "change": 5.88,
   "changePct": 4.3578,
-  "volume": 198289500,
+  "volume": 200314100,
   "bias": "中性",
   "performance20": -9.38,
   "volumeRatio": 0.7,
@@ -41,7 +41,7 @@
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6958
+    "volumeRatio": 0.7029
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -9.38%。",
@@ -1707,7 +1707,7 @@
       "low": 133.61,
       "date": "2026-12-23",
       "close": 140.81,
-      "volume": 198289500,
+      "volume": 200314100,
       "rsi": 46.68,
       "ma5": 139.234,
       "ma20": 137.9525,
@@ -1716,30 +1716,30 @@
   ],
   "news": [
     {
-      "title": "AI帝國的裂痕？Nvidia風暴下，機器人與腦機介面正悄悄改寫未來勞動樣貌 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc25IVWtqSDQ4bENvNk5sOVNaYmhhWlBoMzQ0S2FmT3A1azhOV3hrX2RXa21fN0FlaVJFT2RfS1RQYVF2UXdlNEh2cTdvOVBudnhvNEdWWDl5bHhxOHZudjh0a0UwYVo1ZmY3SjhCT0ZmQ1FGb3d1ZTA0UkFPb2xBQ0l0QmpsLTY0MVRtYzdR?oc=5",
-      "date": "2026-12-25T01:00:22+08:00"
+      "title": "偽裝成「電子廢料」闖關！外媒揭輝達 AI 伺服器走私中國新手法，黑市加價 50% 轉賣 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmI1dmlnekxjTkN2MVp5Y3lrMFZsa21Sd3U4UFRSa0txMldfTFFiTzA0dF84OTBoN0J5OHBDd3NGS3BXYWhXX2twNGJoUlFpTFdxYUJzWG5BOXlRQm9aemt5OEZYNVljR2F2N2FnbGp4anFEa0t2c0lXNVB6YUJrLWtBYXVtczE2YTkxZ2JLYVlqRzA4THp3dldMSlM?oc=5",
+      "date": "2026-12-25T09:41:57+08:00"
     },
     {
-      "title": "NVIDIA App的NVIDIA迷你窗疑似引發圖庫反覆索引導致CPU占用及SSD頻繁寫入#機制漏洞(255124) - Cool3c",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fSkU3eUxYVWhWdmNPMjZRQklXaUlZM3NFeU1aaVRySWNmYUdaNzZuUmlMc21UZkZIY0ZvR3NEMGxBd0RId2ozN2ZNSlRZUQ?oc=5",
-      "date": "2026-12-25T00:45:44+08:00"
+      "title": "「大賣空」本尊押注博通 看衰Nvidia霸主地位 預言博通營收將高速成長 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1dmRPbVVwem1YaXBmaG43OThybWhfd0ZadHNrUXhuV3hHT3lfclU4c2xrZTk0ZUo2dXVjQ0ZqLWtFZXdyRkY5aEdBaFRXeGxFekJRdm05eHhIeG5OamE5Wmxn0gFnQVVfeXFMTVByRm5QWExVTXlWMkhIbk90WS1rQ2FOd2U5b0lRM3ZpVzhxcEpRQkpzRE9sV0g0VFZ4a2Y2am5hSFEtYjNGWVJ1MHJmbFpGQkxfbFA1ZEhMekptU3hsb3lXYVNzYzFSOA?oc=5",
+      "date": "2026-12-25T09:20:34+08:00"
     },
     {
-      "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0daNXB0OTNNdk9nVmJRVjhkMTZQSGI3bl91a1NlNzc3NHdsYnZ3R3N3ZGJ0ZWNBN3BISDVJRkdNYk52NUN5R0pBY3NKMVpBTnFkZDdvTkN6WXUxeGUxemlUNjhNbElCUDNsLWFPT1hodG1YQkRIR0ZkSE1ZVWtfT0dUZjVVdk9La2ZNVVZR?oc=5",
-      "date": "2026-12-24T23:00:22+08:00"
+      "title": "美國擴大晶片出口管制，輝達中國業務添變數 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkx0REdscFQyN285X3pDOGxfMk83cVB5aGpiamZnSUJJTl9xY2JfeWxxX1V4bkNDdTgzZ0tPa0dadWFpdzFqSEJUV0hLZ2dsZl9RU20zQ2xrbkpvUXFmR0padklXWUpFYllQNGdTRTM2dmJYazZNYkNrZWVRUXV2VjRhVlBTT3c?oc=5",
+      "date": "2026-12-25T08:52:42+08:00"
     },
     {
-      "title": "散戶把NVIDIA當信仰狂買底，專業機構卻調降曝險、押注Micron—AI熱潮是機會還是陷阱？ - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzNFLUNSWlFjaGhtQUVTNUhsaWdtU2gyZUlEOWlMSlIyRkctQWhPbnF4NnlCSXEyLWE2bVpldFVrTWVjaE5NZExFUDlFUDhMYmZMVUgyVmRYQ1BTbjFBZ3lkZ2Z3MXNROENaNTV0Wmo0RHB6c1FXcVRHN2JmNE9FTzBkYUdaaGlOeS1pRUZXV3lvZzRZ?oc=5",
-      "date": "2026-12-24T22:38:10+08:00"
+      "title": "川普將簽晶片管制法案 Nvidia會受惠？四大措施一次看 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45T0xDYmJsbU01U1k1R3MwUUV6LWs1aGcyRTBuOGxneVlxQWdXcF9OSFhpdHNaUnVSUG1kbTVCWGc0Zk5RMTBvYXlZTkY2YnNPN1pnN0ppblZzdnpWOUVQNHZn0gFnQVVfeXFMTlhwOEFpclRrVzJ4dkRLQTlMcEpScERrMzYtc3kxNURPMkdTT2JjM3lFMV9wd2NuSFBrTzVxcE1MeEJIWXo4M09nLWMtdDBmYy1kcnRNR3N2MUZFOWt2TDRiclJ0R1FDTQ?oc=5",
+      "date": "2026-12-25T08:30:56+08:00"
     },
     {
-      "title": "Nvidia 黃仁勳稱將成前沿 AI 模型公司 涵蓋語言與物理 AI - 流動日報",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tNk52VG5EVGZLZ1h6Vm1tRXJNS1ExV0VzZnpQWTRIVlNWUWhfQWRXN0NHS0NiazNuOUVvWENJa01Vd0VkelN5R3lWbGtjQUZOQlc0aVhxVWhjN3FHLVB4VGpRYjBMYmdkSVBqRmpUdmtFY0dFbFpjNV9Vcw?oc=5",
-      "date": "2026-12-24T22:02:16+08:00"
+      "title": "鴻海推進「半人形機器人」 子弟兵廣宇衝刺、軟體夥伴NVIDIA大奧援 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHBSU2paVGhNVUdjZTlidGdnUDZTcGJBS05EbDBZVUxxVzAteEV1b3pzbmpQdGhDakxmTk1tT3RVUWVBOWc3QzVyRmx3SkdXYTliVHNHbGNDWDd6U3ZLeXBOUWtfWnpSUGdKbi0tWnA3SWhHUEpla0w5VUNBTDJ0aE9EY25oOE92TDVvczNB?oc=5",
+      "date": "2026-12-25T05:59:58+08:00"
     }
   ],
-  "updatedAt": "2026-12-25T01:41:56.145067+08:00"
+  "updatedAt": "2026-12-25T09:51:41.955252+08:00"
 }

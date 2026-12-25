@@ -9,7 +9,7 @@
   "close": 394.0199890136719,
   "change": 1.86,
   "changePct": 0.4743,
-  "volume": 20822700,
+  "volume": 20909500,
   "bias": "偏強",
   "performance20": 2.43,
   "volumeRatio": 0.59,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5912
+    "volumeRatio": 0.5937
   },
   "commentary": [
     "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +2.43%。",
@@ -1703,7 +1703,7 @@
       "low": 385.16,
       "date": "2026-12-23",
       "close": 394.02,
-      "volume": 20822700,
+      "volume": 20909500,
       "rsi": 55.52,
       "ma5": 389.416,
       "ma20": 384.83,
@@ -1712,30 +1712,30 @@
   ],
   "news": [
     {
+      "title": "Tesla 特斯拉TAD 智慧輔助駕駛預計12/28 啟動路測！挑戰約40 種台灣交通情境、至少要跑5,600 公里，拚 2027 年第一季完成 - 三嘻行動哇 Yipee!",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxObkNhVzhVSERiX1hlNXNIeGRCbjBHc1QxMVlWaXdfZlkzb0w4Y2xXOGxjVkh3cnBsampoM1NEVUZGWlExZGFiVElHdG5ydV9uOHMzcEZZWHQ0bDFkS29IQ1RwOUE4bmNHM3VsT1JDbEFDRzAxcHdycVRLaXJvUmtSZ0hLQmhtWjZpLWZGN0FIMnExWkVWTzNndDF4R0NPZHdmRmFWZlVyM1ZIUmV3dGlwUURDNkY1OGhCc240V1l1WDVNVVBsTHE4QVRmYlRsOGVaZGNkZER6d1Q2R3VLcjFzMGZRRUtDN21DelFTdl9DQ1JudUtaUnYxb2d5Y2hwLWdtM21vRlhPVjFTRlE1bWprNjN3SWJnakMzOThESkZybVNCMlFJblJjcnpCTDdLbVBWR3pDUzJUZjlvYmFSdlBFZWFR?oc=5",
+      "date": "2026-12-25T08:55:32+08:00"
+    },
+    {
+      "title": "2026年11月台灣新車市場分析：進口車佔比衝上55.2％，全年成長近九成來自Tesla｜CARNEWS - www.carnews.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5seDZEMFM3QnBaOURlRk0tc0E0d0Mwa3FjTzROeFllYmNXaWhfTjdYalpHSGthTWVIejhRTld6UVZJNmZqNDBicUxqa3ppbVoxZzhTbG9jVmFLYzN5WDBOeUdwSjd1UHpXM1ZzTA?oc=5",
+      "date": "2026-12-25T08:14:08+08:00"
+    },
+    {
       "title": "Tesla智慧輔助駕駛系統獲准在台路測，從在地驗證看智慧駕駛監理新階段 - 車未來Auto Future",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RVEhodS1KMWhQN01YZjNvV2U0Y2ZlRjZVZW85RnhTUnZaQmVzc09UdDh3cXo0cVNYVFlvejQwMFhqdEhRUnZmQ21KbmtLNmpRNVEyMlpoaFJweG9W?oc=5",
-      "date": "2026-12-25T00:58:50+08:00"
+      "date": "2026-12-25T06:52:30+08:00"
     },
     {
-      "title": "沒有方向盤卻藏了虛擬搖桿！Tesla Cybercab 首度全自動交車，但不能在家充還得月付訂閱 - SUPERMOTO8",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16dlFYQ0hRWW0wT2l3aTkwWmhFOXpMYUdjZWg4eWRReHhRcXdfU010Q1VkSGRRRjRrY2NBclVoM0JaQldRYjBhRVc4ZmpkVmJieG13?oc=5",
-      "date": "2026-12-25T00:15:42+08:00"
+      "title": "Tesla Renames FSD to \"TAD\" in Taiwan! Ministry of Communications Approves Real-World Road Tests Starting December 28 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2NEk2R1ZkblNRREs1TmhHaUhHUjBkNDkwaFVKRDF0TDA2dWp4Um03eDI4eEhkcGFtQVhrSmtlWmtYYjJwTlhfUDdzU3lxSjlUbGZVOVA0V29TX05oYzBBWWVtYlEybFpGemMtQjJfUG5sR3ZLUGhv?oc=5",
+      "date": "2026-12-25T04:38:17+08:00"
     },
     {
-      "title": "Tesla 向私人買家交付了第一輛 Cyber​​cab - Root-Nation.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjNVZUthQkkzamdrUmI0ZmNXLVp5OHBmTzhCVDZZNjAwUmhsQXNHRGVtU040TkUtRTI2SnhfeTB2UEdUQVZMQlloY2lzdUw3RmJFSTNoQU05enJ0RTZveTNiZ3VxWVNleWxLLUVTNWRqb1psd2hHLXNpeERwNWM4RFNtMXNsVUZrUnR1cjFWR2dZMlVXSTJONlVIZ2VyamliQ3c?oc=5",
-      "date": "2026-12-24T23:15:39+08:00"
-    },
-    {
-      "title": "特斯拉 FSD 台灣路測 12/28 啟動！交通部核准、更名 TAD 智慧輔助駕駛 | electrify.tw - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54ZFE4VllkYjFqN253QkJxZGowRmhPWE5UQ21LbzdpckNJUVd5QmZoX1VDZTI3czFIdEdaWUE3WmFNZjdpbG0wLThzVHdoOWVqeVk4Uk9n?oc=5",
-      "date": "2026-12-24T21:38:23+08:00"
-    },
-    {
-      "title": "Tesla 智慧輔助駕駛獲准在台道路測試！12 月 28 日啟動驗證，須完成5,600 公里、40 種交通情境 - kuruma-x",
-      "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPTmZaMW13YlpjSnRxUU4ycjZtX0lpSFcxNE9nQmNBRXhVM0dMRVJrSmpkaHpXcTJzMDJ0SklhT0k2VmJ3RmthM2FMSy02Z2JqNVl2SWZUNGVxaWlDWlVvU1YyWW8zd29UVVR6R2VJTVA4cTQ2T2F1ekJqZnBWbHR2OTFYUENsdHdVcTNqTjVxZENzQ21ZNERmcXdRRTk2RHhRek9LWUtQMHpiVkppMEJWQlJVN0MwYTdrMy0xR2JMTDIwdmoweE8ya0dlemRUek9vZGRyR2NhdDZmTTNQZHRVd2RUTjNvYl81VE9nOEdqOGNVUWs1eUdUc2thek8talFxWVBMNUoxYktfVnBoNG5ZeHdoR1hOckNVSHdJZlBvU19qMy1MeHotMWtIZFE3REdMYjFSdDNGMkxtWl9FODZSZjkwdEkzeWtuVFdWclVVX0JqM3BmZ0ljN05aUjNUR1U5NDNnVWZqT0I0MU9SbVdNV29ZTzU2Nm1QNlk5SEh6OWluc1RsZWhyUE1vb0VkUGdYM2FYTHFVQXk5VWh4cUZadm9Va2ZLQXMwNUh0SkY0VzJSSGhjTkhoZWNWb1N3Q211VDFDSERESG05UnlCU29OZzNDbzVZd2RIWnpmN05ReVo0NEctZ1JMNVJnMl81bHB1WmJj?oc=5",
-      "date": "2026-12-24T21:16:36+08:00"
+      "title": "我始終無法釋懷的 Cybercab 奇怪客戶細節 - Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wMTdZQXgzYzk1QXl4ZFQtZ0FhZFJZMm95M0NkeTZHYi16VFJFTHlmbHJCb0FSNW1Kck9EREw0ZEtULUJYOG8zMkZWaHhwREROZnZHVnduUQ?oc=5",
+      "date": "2026-12-25T04:10:55+08:00"
     }
   ],
-  "updatedAt": "2026-12-25T02:54:59.943634+08:00"
+  "updatedAt": "2026-12-25T09:52:13.389733+08:00"
 }

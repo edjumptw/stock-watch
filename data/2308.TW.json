@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-23T00:00:00+08:00",
-  "close": 990.0,
-  "change": -70.0,
-  "changePct": -6.6038,
-  "volume": 10954383,
+  "date": "2026-12-24",
+  "dateTaipei": "2026-12-24T00:00:00+08:00",
+  "close": 1035.0,
+  "change": 45.0,
+  "changePct": 4.5455,
+  "volume": 9096609,
   "bias": "偏弱",
-  "performance20": -6.16,
-  "volumeRatio": 0.65,
+  "performance20": -7.59,
+  "volumeRatio": 0.59,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1070.25,
+        "price": 1066.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6521
+    "volumeRatio": 0.5892
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -6.16%。",
-    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
-    "RSI(14) 為 41.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.59%。",
+    "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
+    "RSI(14) 為 45.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,9 +1177,23 @@
       "ma5": 1049.0,
       "ma20": 1070.25,
       "ma60": 1333.75
+    },
+    {
+      "date": "2026-12-24",
+      "close": 1035.0,
+      "volume": 9096609,
+      "rsi": 45.53,
+      "ma5": 1049.0,
+      "ma20": 1066.0,
+      "ma60": 1320.4167
     }
   ],
   "news": [
+    {
+      "title": "2308 台達電- 劍指中俄！外國製電網設備美擬納入國安審查台廠迎轉單- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xOVdLMnh1MXVNcXVuM1ZvZ0RXZERsSTlJejNFX2JQUkFLZ0diVVQwRF9ZMFJRWnI0WnpTajJnTGxWdExQb0UyQWgyUUlDUmtmb1F1TkhyUF8?oc=5",
+      "date": "2026-12-25T04:19:04+08:00"
+    },
     {
       "title": "【最新消息】低軌衛星訂單到手，「CCL廠」大漲重返500元！-起漲K線 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeTJtdERaZ0ZoS2FaR2ljWXdBT0o0TTNHNTlNRVRjZTlWZGMzSS1fZkFESWY5N19GalloNlpYTnlxZExvVjRTckJVZmNkT3o1bFY4N3pkQl80aFhtcmpFdWN4R3BxbV9hOUtiSklVeWhQMEpoOGUxMDk3azNtVk9PM19Gajc?oc=5",
@@ -1196,15 +1210,10 @@
       "date": "2026-12-24T17:42:05+08:00"
     },
     {
-      "title": "台股反彈768點收復3萬8 台積電上漲55元 - 美麗島電子報",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnSlRDMGpnMHpWUnZUbGNSV1pwUERnNWZzZGlrODV3ZUJqWUpVUkRVMnQ0X2NHMGRCV2hsUDFOMWJRelF6bERQdG9kUFRXdlQ1SEs3SjRyUDc0NVJ0OEdrV3dzSFd1UHlqeEdYV0g3ZGI2aGhad3JkUC1B?oc=5",
-      "date": "2026-12-24T14:31:20+08:00"
-    },
-    {
       "title": "台股勁揚768點重返38K！台達電飆4.55%歸隊千金俱樂部 台積電、鴻海、日月光齊漲逾2% - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPdjM4NGhsTnpJdVc2aXZIdnVReThpZThHOW8wZGExMjZkdXNQYkl2M0RleV9FcGlMWnQzZHZZMVRIT3ZtZ3hsNHo0R3ZiUmNJTElEeXN2M2l3T1NhaU9ESkRPWEtYYnMxLTduQnNSd2NZeHpibzN6Ujg3d3RoR3hpaGU4Z2dMczJEOEZXZGo1Rno0a2NVLVNuSjN5ME5tX1I1Nm1tM0xwV21rRjRJNXpaUTlPcFZFa29tekhQeWFmOWdmdi1PMHctcW51SHhTSjNRMUZjZUFYRnVRVFNmQ1hER0w0eTh1MEpadnNSX3Bab1RoTWRLYjNhSG1Nb21uVFJ2TmVYT2NoZkhZWnNlSHJXd0daWUc4RllubVFPR2FlM2ZwRl9TSVZqempOTW5yanlLTndOYnhaYjFoTHY0RldsVENBNmZ2WHUtQ0ozeEJoYkNJbVVGdEpEbG02dHNPdUJkRmtvNjRKTUg?oc=5",
       "date": "2026-12-24T13:57:14+08:00"
     }
   ],
-  "updatedAt": "2026-12-25T00:52:06.229839+08:00"
+  "updatedAt": "2026-12-25T09:51:39.038495+08:00"
 }

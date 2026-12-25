@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-23",
-  "dateTaipei": "2026-12-23T00:00:00+08:00",
-  "close": 2065.0,
-  "change": -80.0,
-  "changePct": -3.7296,
-  "volume": 24032203,
+  "date": "2026-12-24",
+  "dateTaipei": "2026-12-24T00:00:00+08:00",
+  "close": 2120.0,
+  "change": 55.0,
+  "changePct": 2.6634,
+  "volume": 13556200,
   "bias": "偏弱",
-  "performance20": -3.95,
-  "volumeRatio": 0.68,
+  "performance20": -1.17,
+  "volumeRatio": 0.42,
   "recommendation": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 2148.5,
+        "price": 2147.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2286.1667,
+        "price": 2280.25,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6811
+    "volumeRatio": 0.4172
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -3.95%。",
-    "本日成交量為前 20 日均量的 0.68 倍，量能較平淡。",
-    "RSI(14) 為 43.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -1.17%。",
+    "本日成交量為前 20 日均量的 0.42 倍，量能較平淡。",
+    "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 2124.0,
       "ma20": 2148.5,
       "ma60": 2286.1667
+    },
+    {
+      "date": "2026-12-24",
+      "close": 2120.0,
+      "volume": 13556200,
+      "rsi": 47.45,
+      "ma5": 2130.0,
+      "ma20": 2147.25,
+      "ma60": 2280.25
     }
   ],
   "news": [
     {
-      "title": "台股連假前反彈站回3萬8 台積電收復2100元 - 非凡新聞台",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11YzVpMmY3V1NLMlN5dl9Ja2xYeWdud1pQSWxJXy1YWDB0RUJVWFFGSWNVRWgyOVUtVUwyUlNKZGRQZjNTR3FDamJrMlFySEpvMzRQVzdUNFNvOF92?oc=5",
-      "date": "2026-12-25T02:33:46+08:00"
+      "title": "看到4644張台積電 小編已無法思考那是代表什麼天文數字了.... - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQc3lpcmM2S3NoU2gyNjdwVU5OejVEMnNIdjVRcTVWcjJzX1FkM0luczAwNVp6alBxTzd0YlVJVC0xY2YzYmRZNUY5UTBuQU5yTnRORlpnVUNWeHRFRkllQ3czTjVUcG1TTHAtLXlJOU1FQi1UTzFja05VYnU5RVBTU2d0aWtyZlpkSkgyZHo2bWhrVklERUtXYmlBcS05cGktWks5M1ZRTHowbXlwUUZPNEdIWmc4R3dlZ1dTM2g4ZTFWNVBsX2lLUkQ4YkU2clJacHoxSEg2UVY2aFRLVGZrcVo4VGdMV0dNYUc0WkpMRjA3Ymoyb3BkQzRKY1JoalpFd2FiUHpHT3QwRGg2MXhqQnV2VklqMnZuSWN2UjJnc21lcHREeDI0V2dPOFBwZVVzbTRDLTJ3SExGQVB3LVR4NzRUTm1XMURzSnhrQ0F0VW9Fb190NHhJUEJzcmdweWE5NVFtMW42YW1nWUJrcFQySThERDlwZmFFUnp1enNUZDdpQ21oUmRsVVdCdW13U3FwVmJJ?oc=5",
+      "date": "2026-12-25T09:42:19+08:00"
     },
     {
-      "title": "台股「耶誕紅」重返38K 台積電漲55元 - 東森新聞",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIS1Nvc3Jnek16b2Z2ZDg1c3Y1XzUxY2o1TDJ6X3FpQVROQ1JTTXpoajJBQjFYdEw1UEQ0WE1uS3g3U2w3c2NZZ3hxZmNhNDZadU9DNFg4QQ?oc=5",
-      "date": "2026-12-25T00:09:00+08:00"
+      "title": "台股反彈768點還沒安全？陳昆仁曝「止跌3訊號」：不能只靠台積電 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNNDNCaGM0R0dRZmhmTWVRNnBfVjdUSTdxdUgxSjM4cVJ6TTRGaDFwTk5pd01paWlKUXB2djBvODFneTl3eWc4NGpTSlEwRlc1S1lYRno5N3h5YWd6Ym5MRVNUbzB3a3c0cDNWQUFjd1gydUJyajhYSjNjWFBEUjlTUTJuTkgzRGF4c0J6UUNISUVfWU5EZml4bkZOQ284TktnSnVTWTFja09lTHVSVHRMNVl6VmlHMXdwQ3Z0akFpS0pNZFQyOFNnUElEUElKdG9KUUhCNGQ0ODR1ZEZ6aWU3bmhqTFVGeTd4OWlzOE10dTRFM2VNa2VQU3BiMmlNejFmSkU0aDk0U2drak42a2Z4eUlfenhGa282eDYwUGlCQkVNc2FaaGIzZzlZS0hraFZpRnN0bmJyWmtDOHItcVhVelBZUnpGX3RZTDh5UUZLSDZaZExDTkJQM0E1U2xCUFo1eGtBTi14dGNPOENyMVc0WkNsZHBMSzhMNTg4LWFzWUxnVENm?oc=5",
+      "date": "2026-12-25T09:41:15+08:00"
     },
     {
-      "title": "美中延長貿易休戰啟動「耶誕行情」 美股早盤走高台積電ADR漲0.4％ - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0b2NiUW1jOGE3MnQtSUx0RnJfMXlmR01EemV5ZU4xMUQ4SDA3Yjhwb2VXMnFsemJ1c1NXR3paQ3R0czZFNGpUbnRZeUJzY3Z5MThxZDF5Um9aaTZQTVpB0gFkQVVfeXFMT3VMaF96dHRwd29rYzBrYkVNeFlvNFhObjcyS1RhZ1doUElUMF9GVERiQnRYMVFyVXRsUXh5YzdtR2tBMUNnWmRqbl95dzRyNDhROU9kUC1EaXM0UVU4bnZrdzJWVQ?oc=5",
-      "date": "2026-12-24T23:46:03+08:00"
+      "title": "《自營商買超34-16》台積電(653)、精金(54)、冠 德(22) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVI5d3NtbUhMYWdHTG9TRkR3VW8wX2hVQm5JSEZOX2ppLVMzN1NOOGt4SFJ1TjcxUGhGNU83blBxd0xVX2FnRDlTcnBsR3FUSmp3bDAzWHlrNHdVV3dhN1JfTmFuZVM1OGg1ZVhMYzNMaV9RTnpJWUF1S1FacFJpNUhDSHNDMnU4?oc=5",
+      "date": "2026-12-25T09:18:00+08:00"
     },
     {
-      "title": "【即時新聞】台積電AI效應吸納市場資金！帶動台股市值暴增逾30兆元 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdmMGFJYlc1bWphMXIyM2VpQ08wMnEzck84UnZIcWRwYldBUjRqdUhXQUdUaTBhNTl3S1laUmdqZ2kzdS1xaHpYUGoxdWNlelV4VDJ4aU55RUp4ZUgzNVlDaGxtUWF2aWdzSHAzTV9NQkJRdHJWSlFqbWY1bEl2RExIVVJoMVIwNnhVQlpZUGI?oc=5",
-      "date": "2026-12-24T23:42:21+08:00"
+      "title": "博通傳驗證三星次世代面板級封裝 抗衡台積電產能爭取議價籌碼 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNWkE5c0NkV3dGUDhCN2lodVppQ283Y2JsTVFSNTdhTDJFX1UxcXIyc2pqaGJmV1pQXzBOZWlzV1dsaHFlS25pYlRoLUF0aXRId0l5X0xqRW9DbUxNTmFZOVdZbzJfVDJrRllOdkZyeVJuX1dfSmtmOWl4bHNJRVZvLXZnbTF3TUxmcDM3amVSNDFCRUlaVUp2M2ltQkxyNjl6X0tIQUV2QkFiTkhiT3FJMExDS2tpS0FidVBad2NKNkFnVGl6WGh3aUVEeHFZMW85U0ZMSndwcFFGV21QQ3hON05qVTZyYUQ1eFh0V2lUYWRvWmVmZ2pIRXFyVkM2MXJkSHg2RU05TjJVWTM5X3dYQ1dUN0lHRjBTWWxfWGlidUlCdXV4cUQ0dVI2TnB6enF3V3VZY3EwdE1ETW9EdmY5MFNzYTJNY0t1Yko4ZnprZ1ZxemxNRjdERmF2OFd6cDhjc1pXczVXRnEzTXZ0SkRLaU5MV1dCY3l3MElFV2lPcDRuZXVIeC1zeGl4ZTBuZ2tEMFNwUURuZ194N25ySnpDTTdUeWtUYWluaUxoVm12SjZxN29JbHdF?oc=5",
+      "date": "2026-12-25T09:03:34+08:00"
     },
     {
-      "title": "國安基金只拉台積電不夠？他提議「直接點火ETF」 網一面倒喊：買到溢價散戶追更高套更慘 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPT1JkbVNSaGFKcUFtRWdxSmdva2xEa2hHUkRuOUVQWEU4cjlWRWNiVUF5M1hZTUM4bmw0VmFLR3pqemhKd3A2QW1MZEQ5Wm9rRFdMRklnMWhRTC1yRVRXSUNyWUtvUnVBSVZoc1pUd2pzalBHTUNxUk82UkhISUx5R3F1N0JXRzJiUmJOR2xPbF9fR3VDaHlOU0lXUUFWQ0ZmamptUW1hZ3BFTzd5WEM3WTUtMFZIMjVjRHhfa3BIZEVvZWI4bWZLaTR5NnRial9qM0EwY0MtUWJxRWlCMUFCMUowalJyWHBDZUIzWmdqR25oQk1PMkk3cHpFNkdtOXE2UXdnMHAyLS00dWh1aTZpTEZnRDV5ZnNLNnBORWdmRXNxdFFtZjFFVmh6cHpwcHJjWkoxT3IxdEwwZHVBT3AtZ1ZJMDBVUWtLODFLNGkzMUJQUFMzbVczWW5lUEo1d2tOWXZFZVVrRGlFc3ND?oc=5",
-      "date": "2026-12-24T23:15:00+08:00"
+      "title": "圖解》Anthropic股價創新高！市值破2兆美元超越台積電 排全球第7 大上市公司 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LUHp0R3hMQ2F3aDFyRXlWVF9PdFdacWIyRHh1dlpHX0xXbC0xcEMxNnlaVUlzRWViaG1YRjUwSzBDMHhTMzhfQnFLenFRWTBU?oc=5",
+      "date": "2026-12-25T09:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-25T02:54:26.583163+08:00"
+  "updatedAt": "2026-12-25T09:51:39.856073+08:00"
 }
