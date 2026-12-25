@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:48:54.641109+08:00",
+  "updatedAt": "2026-12-25T23:49:13.472870+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3631,6 +3631,16 @@
       ],
       "news": [
         {
+          "title": "2330 台積電 - 走過幾輪大跌才留住本金：這4個盤中細節，少犯一次省幾十萬- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBONWVDMmpyakJmQ3lQU2wyMUZiSHdyaktadzg1Y1ZjZW9ZQjV1QktxZ2t0MzVDbTdocHI2a19pWXJVSmR5ajE2TnJrX2RvTERYWFFTT0U3M2E?oc=5",
+          "date": "2026-12-25T23:07:53+08:00"
+        },
+        {
+          "title": "2330 台積電 - 年底封關怕變盤？持股先過這幾關檢查！ - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KWmd0QklBei0wU3BQM1VoZFdJOUxrcFc5anNmY3lFZXlyQzdUbllPT3k5azR4UElTcVNYNmp4UHpibzZGVlJ6TnZJVXZUbWE2Z25iOTRfUjU?oc=5",
+          "date": "2026-12-25T21:53:53+08:00"
+        },
+        {
           "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wd2JSVk9lR1Z3YlhPUjVWWC1YWm11dzNWQkVNQVgzNGZwYzI5X3dmQUZ2ZWdDMWp0ZzJtRF82eHBSLVExUFAwaHNzUzVQWFh5OVJLQ3RrMEU?oc=5",
           "date": "2026-12-25T21:50:50+08:00"
@@ -3641,22 +3651,12 @@
           "date": "2026-12-25T21:47:00+08:00"
         },
         {
-          "title": "世界上最牛的晶片代工企業！台積電在南京的工廠，居然長這樣！ - 鉅亨號",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmN4MWU2M2ZWYWVpQmhvMHdOOWFZamtwYllCRkpZYnZlTVBOWE52UURkbU9SbzdrdWFQY0RMMzFZbnhNQ1BOR2Z4VjVXYThQdzU2LS1hbUdWWHctOG1JeXB1SXBTMDR2V3JQeDVhUzNBV1A1TERHY0IwTi1Qa1BJTTVTZXdaQ1pGUU9DNEEwQQ?oc=5",
-          "date": "2026-12-25T21:45:00+08:00"
-        },
-        {
-          "title": "2330 台積電 - 關稅底定台積電帶供應鏈赴美工具機與機械大廠全看好北美市場- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WU21FY1BGMExPcjNMR2J6QjVTLWlHdFNOSWcxSjRJa0hueTlrYTFpa2lab0ktOEhJb3BQLVBtcjZWTHY0QkdVM3dnUUFxZUt1OHYwYTFFNlA?oc=5",
-          "date": "2026-12-25T20:57:27+08:00"
-        },
-        {
-          "title": "2330 台積電 - 三大法人同買日報1224 - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QaUpTMVpDV2dpc01sb21NWWswZGdRdTVuSmJoQXlBbmNnNk05eFpyWGZEdjVSTmZRSk1vcXA4ZFowRnZVdjlmNkdRbklJb0NaRzRnWGhTenk?oc=5",
-          "date": "2026-12-25T20:38:20+08:00"
+          "title": "2330 台積電 - 【12/25 休市觀察】彈了769點，築底要看第2腳 - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qU19JRFJ4UWdQdVJvOTdqYVA1WE5tOFRkUjFMS0F1aVJwU2VnX1RPazhyNEFObHd4b2R1MF95SjRFNWUzZzc4WVRoWTctR2FxMExyZFhQaTU?oc=5",
+          "date": "2026-12-25T21:34:55+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T22:47:50.330294+08:00"
+      "updatedAt": "2026-12-25T23:48:07.966149+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -6085,7 +6085,7 @@
         {
           "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 - 經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNzl1ODBuWmtyRzJVUWFFeUxBb1lJWWhPdTlneE9LUjE3dGlzdmptS0FwRWtVeGRTSURRaHZ1RXhvV3l2SHJubWFqR0hoYktNdFFuZXhUSUhKZ9IBX0FVX3lxTE1UTFNTYjEzcm9UdmJTVm9GX0ctc214MVE1d1I2c0l6T1lBaUJzdnh0OXJnVzlRZkszaDVpTTZEbmF4LVhOOFN0aDRPb1dPX3NKNVhMXy10VFBFMGV1cVJj?oc=5",
-          "date": "2026-12-25T04:00:00+08:00"
+          "date": "2026-12-25T07:00:00+08:00"
         },
         {
           "title": "日月光投控：矽品精密工業12/17~24取得廠務工程，計約5.04億元 - 台視全球資訊網",
@@ -6098,7 +6098,7 @@
           "date": "2026-12-24T16:33:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T21:34:53.248383+08:00"
+      "updatedAt": "2026-12-25T23:48:09.579928+08:00"
     },
     {
       "symbol": "NVDA",
@@ -7831,32 +7831,32 @@
       ],
       "news": [
         {
+          "title": "伊朗無人機裡驚現NVIDIA晶片 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDY3QWFPcTM1ekxTNHprUVhoNElRd3hKUFl6QTAtSUk5MmplSFpmMXpwMXNkSmJtOFRGOTFMYkpWS3NRdHBSXzkyRGhoNVJTcEE4T1JqQ0JrcTNqcGVUSEZpYXRoS2ViWWZkMm9MTVc1aWpZM3NTZ1hUS3RBRk1JV0NyWnpDM1I4bmZ0Zm40U1FNaktscm1OcmdXRUlQSDdoM0JkaEFCZTFiZGFTTTZpeFFtZFNlNFg0WkRnalRSdWVENmlrYnppYTduanlvZUkwVmpr?oc=5",
+          "date": "2026-12-25T23:07:00+08:00"
+        },
+        {
+          "title": "華爾街「追星族」大崩潰：從 Nvidia 到 American Express，CEO 變偶像正讓投資人付出沈重代價 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2t2cC02M21kQ1lPdkVaTnYwTEFMakExTDdoU2d5cnY1TmJYcU0tRWVMY2pWemJXT0l4YzFRYUlMMWlrc0FaY2lnQjZpbTJOWV9SYzRWaTJIRVlkV2lzMEE1VXF6ZElaXzg5ZldDRmdpSHZSa2lLNkVIUm5LUFBScXRIajh3UEh0ZnQ3ci13?oc=5",
+          "date": "2026-12-25T23:00:24+08:00"
+        },
+        {
           "title": "NVIDIA App 遭回報過量寫入 SSD 7 週累計約 7TB 占應用程式寫入量 62% - Ludens Media",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNRDNtcEx2bjI5QVNOdVB1WHNNY3ZCUlg1YTNzQVJ2MDBMdjNtYjFWdGQyUHh6cERTbXJoSHptdDdIUzFtblh3Nnc4bWkxRjJFaDAzeUJPd3RnZzM3UFpxRUVqRHBMdlF4bEFUN1dmbFA?oc=5",
           "date": "2026-12-25T21:07:00+08:00"
         },
         {
+          "title": "輝達晶片走私中國 美超微遭爆董事會早獲警告 - 新唐人亞太電視台",
+          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNWEx3alVxSWJ5OHpFX3FEb1VUbEI1alo4RElQeFJKM0ZnaldtNGJOMWlwSGpBMlEwU3hxaHFWQWFMZU5WMG1hWlVtVHZnSmQ4TDFsNnJjazQ0OGw4clRQZnpiSnhkdzRNS2Nyd0RQUGotaHlvanBLTXFHeUxDMVEtU0lqSVBjOVJTYWl3LUNPR1hrZ20tYmxLZzh0Qk1vS0hWXy04Z2N4SkJXVi1kcEtEX3d3d1RHNXFyM2ZrWjdSV2QtYVFVY3p3ZG9SRmtwOEdLd1diaWY5NUdxWEs0bWhWVkI4M1djQ0F3Yk9rZEg0eFJ4UElUVmpjOVJvT2MwLVlub1YwTW9UdmxWd3dIVHVWR3ZWWnBWd3dFR3hsbF8ybng1bTd4UWN2VThKOWw2VTgtQXhzaVJYY18wNFROYlNXWUpLN2V4UWR4SDNVR1ZxMGJyMzJxTi1yVUJB?oc=5",
+          "date": "2026-12-25T20:25:07+08:00"
+        },
+        {
           "title": "Nvidia晶片走私路徑曝光 中國家電商扮要角 新加坡28日起訴Megaspeed - UDN",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yQjh0bEcweUZ3Zmp4UzJ5WEF6cFV5RVM0UEI0amtDbG42UzRkLUExVEkwRmtfWVhSZkNhbFVaS1JacHRtdEt5WXJxZjhTMWtkN0J4b2FpNVZ2enNHbXFSRng5MEtpWmFhS04yTWl3eGdPNk5SSk5jYW0tMmHSAVZBVV95cUxQNjNtOU84TlJYUXM0YThpcE9hQkY4VkVHVnZleDg3V05Xc0V0QW5LcC1qM1kzc081VjY2WGhieXhCeDFJamJoUWVHMlFFMFhmNmhIME9IQQ?oc=5",
           "date": "2026-12-25T18:19:00+08:00"
-        },
-        {
-          "title": "黃仁勳並非Nvidia現時唯一問題 其2027年財務業績更大風險在此 - Yahoo 財經",
-          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPd1RSa3dxX0JsRTJXOGVMbWNqT2psWnEtUm5NNGVRRDc4RWtYTUQ2Q1UxdHM3b3BoelQyMXZXaHBSVWtaSXBsdVkzM3FsTklxV1B3MnBPMjBsREpUWm4taXRfUlZzeWgydWZjUUZSZ1BzNXNGUkVqLW9EQlpRb2k2T1NEZUlZQUcwd1RZQ3BHS2ZkNUwxYm4wTktzWXo3eXlzN0JGTG56UHQxcUFoU0VOMVFwMlpmZFZQVjkzeEpvTUxNSUNfemFSRTZFcjJ1bDhyR2VsVF9BVllZNEJOR2Z4c0IzdjF6WFN5cG5MSmpLRkdNa3pGM2RRTXhIZFNZTVRlSUNvSFMxWlZHQ0lCUWtrR0luNHUzUkQ4LVVjLVNnZTQ4M1NsUmFGZUVDcFBsUlVLYVEtTk0xTUo0M1h1WG9MNUVGY1NKaGVCSktXNHktNHdCekFJTjBfTWlOWHY1RThycU10WGR6VHlXWTVoMzItRF9lMTBPQQ?oc=5",
-          "date": "2026-12-25T17:35:00+08:00"
-        },
-        {
-          "title": "輝達晶片走私中國 美超微遭爆董事會早獲警告 - 新唐人亞太電視台",
-          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNWEx3alVxSWJ5OHpFX3FEb1VUbEI1alo4RElQeFJKM0ZnaldtNGJOMWlwSGpBMlEwU3hxaHFWQWFMZU5WMG1hWlVtVHZnSmQ4TDFsNnJjazQ0OGw4clRQZnpiSnhkdzRNS2Nyd0RQUGotaHlvanBLTXFHeUxDMVEtU0lqSVBjOVJTYWl3LUNPR1hrZ20tYmxLZzh0Qk1vS0hWXy04Z2N4SkJXVi1kcEtEX3d3d1RHNXFyM2ZrWjdSV2QtYVFVY3p3ZG9SRmtwOEdLd1diaWY5NUdxWEs0bWhWVkI4M1djQ0F3Yk9rZEg0eFJ4UElUVmpjOVJvT2MwLVlub1YwTW9UdmxWd3dIVHVWR3ZWWnBWd3dFR3hsbF8ybng1bTd4UWN2VThKOWw2VTgtQXhzaVJYY18wNFROYlNXWUpLN2V4UWR4SDNVR1ZxMGJyMzJxTi1yVUJB?oc=5",
-          "date": "2026-12-25T16:56:48+08:00"
-        },
-        {
-          "title": "軟銀AI開發籌資遇阻 SB Energy傳暫緩IPO Nvidia千億美元擔保也有條件 - 世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WaFNkMnNmQ2RUYkwtTExXVW04YXl1Rk1GNWJpV3dMOXh1U2JqaHFCeVNuSDJOdm54RkFzZFROdEg4WkZmNE1HZFY2WmM0TVNWeldrM21xXzdKUE4xejU5QUJ30gFnQVVfeXFMT19YcVVVbXowczVTWTBGWHBWODNNSHBYT3I4V3ZmbU9OZVhDWTR5YTd3dEdRbzhWVXZlMWRMSWtFUEY5SER4aHJjM2M3aXVqSENkSkZ2ODZISHFoamppQUc1aTA4RjNLcw?oc=5",
-          "date": "2026-12-25T15:45:34+08:00"
         }
       ],
-      "updatedAt": "2026-12-25T21:34:53.749158+08:00"
+      "updatedAt": "2026-12-25T23:48:10.329623+08:00"
     },
     {
       "symbol": "TSLA",
