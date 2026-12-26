@@ -51,19 +51,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 200.08,
-      "high": 200.8,
-      "low": 192.13,
-      "date": "2026-06-25",
-      "close": 195.74,
-      "volume": 149550000,
-      "rsi": 39.58,
-      "ma5": 202.824,
-      "ma20": 208.851,
-      "ma60": 205.5727
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 193.12,
       "high": 195.55,
       "low": 191.22,
@@ -1716,30 +1703,30 @@
   ],
   "news": [
     {
-      "title": "AI晶片與設備管制同步收緊，Nvidia與ASML誰先承壓？-柏宇 KD 獲利模式 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeEhfRHh4WHl0M1BBNkhxRGt0R0VpSzA1MU8xdVZRQ2xuZHItQl9FQnU0OC1yVVZCcUpsbTFnU1JTdWxwLXZXSUlOU19URGZhN2lhM09lUHdWZzJIdUxaMzVUNVo0MGwwSlEyUWJOeEVoanliQXVfUUF2SkZUdVkxRA?oc=5",
-      "date": "2026-12-26T10:47:05+08:00"
+      "title": "NVIDIA 開源 nano-code2video 硬剛OpenAI GPT-Ada！純寫程式生出4K 拉力賽電影，你在家也可以作 - 電腦王阿達",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sM1pKRklWeW85aEdRX1dQSUZvVTRUOUNjMWRFdTg2RTZnZEpSajdlR1lxcVNiWmNUMjdkZ01xRlY0dXpENTdSWlEzZEFLckppOWc?oc=5",
+      "date": "2026-12-26T21:28:03+08:00"
     },
     {
-      "title": "開源專案VRAMShare登場！打破NVIDIA與AMD顯示卡隔閡，跨品牌與跨世代GPU直接共享VRAM - T客邦",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGptWkdMZDlYTHltS0VtdlNIc1A2TjREMmI0QlZkVEtuczFfblZRbXVRRFZOaHdQTkFqcy1vWktrXzJ0ZXdxRzdXcnJxUFZqQjgzZFF1b3NpUjV4V0RiSm5QNnMtVlhULXlENE1TMzE0MHFDdVUxUTFSUWx3dy1qOUtB?oc=5",
-      "date": "2026-12-26T10:30:00+08:00"
+      "title": "The S&P 500's Earnings Growth Runs Through Nvidia and Micron - for Now - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZi11Q0dZdXIwVDdvb09fUF90Y2p5emluNTBkRXdYMFoxZGpGeGl6dkJwdGxiN3JEX3hTVHYtYlR3Z2hzN3lnZmdvVHRwUzFRV0tseDhHZ2ZVcVVhU0VXOGM5S2o0bk5ic29JSXpMR1pROGlsSS1wTWNuREl6ZURoQVNob1ZDdmNKaGlnaVdhYl9tUUd1bFlB?oc=5",
+      "date": "2026-12-26T21:01:00+08:00"
     },
     {
-      "title": "NVIDIA、SpaceXSI正式加入！八AI巨頭聯手制訂「AI事故通報規則」 估2027年初推出 - udn科技玩家",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SZE1qX3E4bnN3YWlLTy1zSHpFNV91Ny15MGpfUzFZN0VJT2FQNkpLa0hwcTdENExPT0RIYzYyMzJHVjRaaWlSLVM5b0I5ZndpN0pQQmxLS0NPQjJ4RGRFTjdJazAxQ0x1TFlzNWc0ZFF5THR0V0czSWhlbFLSAV9BVV95cUxNcjVHVXc1RmkyaDRGLXZ4SmkzQ21kTDFJNi0tVnBzOERDM1BDLXdSVW9Ycm1EQ3o2Q092OEFtU0swT2FrU0ZrbVNUdkdSdUhsQ2xfSjd3UWh0VDQzLW53WQ?oc=5",
-      "date": "2026-12-26T09:44:33+08:00"
+      "title": "Nvidia今年對AI生態系投入700億美元，明年投資步調料放緩 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSG4tbk5ENWNGT25oQ1BRQUVCREt6Ql9mMjVmNWRuX0VzbEdQVk1ZYVJvd2lIaTMtSW1uUFhLQmlacWdZZElvRkh1XzRjVEIxaHNfY0NueTlVRHBBN3R4OFowZkdTZGF5dS1SaS1Fa215aHRuN2NyNlN3?oc=5",
+      "date": "2026-12-26T16:35:00+08:00"
     },
     {
-      "title": "美國AI內戰已無法回頭 從國會聽證會看Anthropic與Nvidia博弈｜余偉龍 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPVUdzbGR6bncxWEVuNEVPRDZLdUR3NmRmZnZtbWtLREhHSmZVeDd3TmR4RHhxTHN2VkdaQjJFTnJEeGR6dEhVWWlybVMzRUhjODJERGt4OV83Yk9LUDU5SUZnbmstZmRhNF9kOXhXak1CQmpFSE45OXhEX3JweXVIQVBlRkc5OWt3NllRMUlxdFNReV96Ym9uYlRTcWVfUWpSNmtCRmNfY2hSdEczZ2VJT05pLUNYSWN2enV3OS03dkxkbjlsV201V20xMU5BLW1aM2dmcXMwVUF1LUNwSnBYVVEzSExncUlKYVM4WXNYbms4aVBmZ2p2RTJGWS1tRDlRTE5LcmZ0NVBEdkt5TjhOV1lZenZ3LWE2ZUstc3dDY1k4WUNmOXM2dFota3NqSU5WTzZ4ZjVZQThFTnM0S1pUUzhpbktGMFVnTkU3Zll0TW40SEFrVXlDNTlYZk5VQTItMDRJdXBXajBzeDFuMFJuX2xkVEV3MzFCSmc?oc=5",
-      "date": "2026-12-26T09:00:00+08:00"
+      "title": "iKnow - 科技產業資訊室",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wQ3FCR01rUWJMNXVSeXhGM3NKVC1DNV9SeC1VQjdzTVc3dUMwYXZ3a21BYXFFVHVOT1IyaWh3VV9BclRxTzE5dnBwWE9aZG9Fd3VaX3NyNkpSZw?oc=5",
+      "date": "2026-12-26T15:56:53+08:00"
     },
     {
-      "title": "NVIDIA and SpaceXSI Join Forces: Eight AI Giants Team Up to Establish \"AI Incident Reporting Framework\" Set for Early 2027 - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONU91eHlNVVRyQ25JYlFRR1ZWQTgyUE9CVHJrMTNQR21WU3JCVHQtc2hsQ3hHMjJ0cE9iMVZGU2FJQVZwX0tnVUlLQTdEazN0WTVucERfLUIzd1E4Y2l3R1J0Ulk2SUhvXzVDSmx5VHN2Y1B3QmdvVi1lZE5RMVZsNDBLWW0?oc=5",
-      "date": "2026-12-26T06:19:54+08:00"
+      "title": "NVIDIA Open Computer Agent：為何連輝達都別信模型自律 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lV3hKbldFUVRLZ21HZVpOSE91N0JrUnpXbF9tekItNlVYT0NaOHVjUDZ2WDFnRjgtUkYzOWZWVC0yRTM3TWQ1cGpDY1o2V1ZQRlBfU2F6NlBmVlFFUHfSAWNBVV95cUxNNmRudnhhUVlIYUF4c3VuNUNEZEVheWFoQ2s0LWFMUWVwQ1A3ZFUwdldadnBSUm5CRkR0cWdlaEhzc2NuMWY1RVBaSUpPdnpRcHZvMmZzNkQxMHRaR0dmay14WVE?oc=5",
+      "date": "2026-12-26T15:32:31+08:00"
     }
   ],
-  "updatedAt": "2026-12-26T11:09:46.691833+08:00"
+  "updatedAt": "2026-12-27T01:43:52.648356+08:00"
 }

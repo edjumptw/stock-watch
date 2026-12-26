@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 375.27,
-      "high": 379.12,
-      "low": 371.22,
-      "date": "2026-06-25",
-      "close": 375.12,
-      "volume": 30138800,
-      "rsi": 38.93,
-      "ma5": 387.56,
-      "ma20": 404.6725,
-      "ma60": 396.9667
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 370.15,
       "high": 387.8,
       "low": 368.6,
@@ -1712,30 +1699,30 @@
   ],
   "news": [
     {
-      "title": "Tesla Cybercab禁商用載客 轉賣或罰5萬美元 停交月費恐停駛 - 香港01",
-      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOb1BMNWJEU3pYaktGMWplMHJSdmZLWDlrVVB6MllDV0txTUh6dnpmcjR2ek1SblRsZ0VnMTJYSDNpQ3NudS1VdjJZX2FQT1NOZ05nNWcwSVRKdnBwZ213VzJ0NDU5YWVMM3ZpakNLZmtzRGs4dkVyQi1CTmRFZ3F5bzl5Yk1NUXFmQVlqN3J6SEtzbTRWYTV6ekxIcy1fX0luY21WemVqMHlXaTZOQTRKUTY0YnVscVFJYzQ0TXlGbVNrS2stNmd5MWY2azVyd0EzSEFJUkNUMjdHNEFzcjN5c0NqSy1Rc19SREN5dzNHemJkN3RwSlF6OUkzbkhEYVBCeFZ6T2x5bDhfQWtSeDNmaVhPT1p2Ti1WTE05SDVoeHgxNzhUV0RWbmxqVm4wYS1wakQ5SC1LcDdUeFpDSjNVZlE5anQ4YmdHODJtS2tCdmc4NmJkbTVOam5ZeDYxUXROOW5HQ1c2a0RHakZlcW5ZYg?oc=5",
-      "date": "2026-12-26T07:00:17+08:00"
+      "title": "日本將於 12 月 27 日實施新規則 但 Tesla 的全自動駕駛仍未獲批准 - TechRitual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YeG9RcFNUaFV5N2V0REJka3BCeWVwNkxUS0sxcFE4X0pyS3Jia1N0ZUtMYzJ1anBvX3FETGg3SnNLaWY3djNGLWx0UzgxMmF4eVNiSi1RbXQ?oc=5",
+      "date": "2026-12-26T23:20:38+08:00"
     },
     {
-      "title": "Tesla｜盤點奇趣周邊產品 Optimus模型現炒賣潮 回力車爛玻璃照樣受歡迎 - 香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOX2xHQUcyZnNtYjhaQ1BJcVpLY0tDZ2c2WkZxVmg2dWJBS0lJdjJTQWswa2lvRlNsOFdJWEVPOFBZamlLMHpFdTJXVlZOUU8tSDFwRzhwRVFQODJFTDJlbi1laXNrLUg0U2FIQ2JwRS1vNXNwc1lQdHFmYVl5ZVBDSWxKQk1pZ3dfU2VOckIwOFJqOGRYU0tTZldLZllUMGhjaVpRT3NicHAxNF9MRGNiNDZ1QWU5bDFnTXhqeTV2MnNySGdnUW5KWmYxWlFzb1hLbzBJXzltZGoybDhuVHpxYVlvaWJ2UlpyX1FUdmFqb1JmTXZkT1FUQ1E0cGNwVDljWnhZbEJ4cjhJTFVaZjVlRjYwYW9PWk1kMkZWUkttU3BOLVZkQnBjUXBCQkdTZ2VXcVdNLWV0Uk81aEI1TWxDdzlMUkpUek9HWEpzbS1pVVpTS09BMTktbFRiZjBFQi1CUmpPMW9jTTV5U1RaV21XSHFRSkVjajJwam5JYnpuQkdhRWttXzFCdTk5YW5uMnRuVklkQWxTcF9MTGR2U1l4MldtWnRMbDhBeGUxcFo1dkFSTHZq?oc=5",
-      "date": "2026-12-26T06:00:00+08:00"
+      "title": "特斯拉智慧輔助駕駛TAD獲准在台路測！12/28正式上路，至少得跑滿5600公里！ - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13VWJzSVgzSHl6dERwQmtOa1B6QUlqc2xUTHF4RTZUUGRVNFhkUTRMVk9hRjVTd1JyUGhSRjhQc3ZqX0FNeEFvbU5rVWQ?oc=5",
+      "date": "2026-12-26T19:57:46+08:00"
     },
     {
-      "title": "特斯拉智慧輔助駕駛獲准在台實測、40項道路情境驗證行車安全 - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzd0tlSUhPYkRfV1ZQZnBBUHRFWDN5aHFJRFIwWkFfaXhpOVpaVl8zTEpzNHhMb2UtQlBVazMwUkhqa1RCZzhDY2gzbWJhdTlEelE?oc=5",
-      "date": "2026-12-25T22:22:48+08:00"
+      "title": "Tesla TAD 道路測試 5,600公里與開放條件 - 車潮誌",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NQ212NDg1eW1vdTFUT1JsVTdFWWhQbmhMSjVUa0d2WThESmFXeGZxSmpoWWtwZllRa2l4Zm90V2g1bXJPb0RYc2tDclJoTzctSDJDV19CVlBDY1laMy1FWkxlbFUtXzdaUkE?oc=5",
+      "date": "2026-12-26T19:29:49+08:00"
     },
     {
-      "title": "Tesla Taiwan提出道路測試計劃，且FSD全自動輔助駕駛，改成TAD特斯拉智慧輔助駕駛。 - SiCAR 愛車酷",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UTm9LRjAyLVlCNXRBQmQ4V0RrTUNMUzBUSDVJVThwQl9BWU1sOWtURlFvUkZrREVvXzZuMktYTjUzY3ozTTNxNTZhUjhjT0h6YWxrNHpGWk81STQ2?oc=5",
-      "date": "2026-12-25T20:19:32+08:00"
+      "title": "放空創五年新低，TSLA 反彈不是軋空？下一步看監管開關｜橘貓看美股 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jUlM4T2RTV0VGTUhDS2xBcW5QeGJET2JuNzZ2RjJZMVZoczZpeGhYMmRGYkRhdXNGQTBOdS1nVnZWMmZaTmVUYXBvaV9ZaFk2VWhfc3ByTTFsTFF6NEE?oc=5",
+      "date": "2026-12-26T18:30:04+08:00"
     },
     {
-      "title": "Tesla傳一夜增登記416輛Robotaxi，車隊變大能更快回本嗎？-下午先生 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XQmxJeG5FWURsb05kOFEtN0xxS1J3NGlHTEtISnkzbFV2Vl9XUXotMGFYSmpjbzhCa1R0alFkT1ZHQjZ5UXhrX1hYVVAtVmNoMVBTUDdCbmF6aVpCeWI1RXhzOGQ5WDBid1RGbnMxanBVNzNHVkFZVEs2bw?oc=5",
-      "date": "2026-12-25T14:25:25+08:00"
+      "title": "百貨歲末購物戰 新櫃快閃吸客 - 翻爆",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DanVhTXZHVVFhdHRwYWJyQm5aY05qZTVUclNqdjc2OWkyWDBaOGZSc0NzdTNjMXptYnpoUjNhakNJQXhnRExvaW8ydm41bFk?oc=5",
+      "date": "2026-12-26T18:22:23+08:00"
     }
   ],
-  "updatedAt": "2026-12-26T09:47:47.312718+08:00"
+  "updatedAt": "2026-12-27T01:44:24.049038+08:00"
 }

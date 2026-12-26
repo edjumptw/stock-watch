@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-25",
-      "close": 1980.0,
-      "volume": 12022420,
-      "rsi": 38.25,
-      "ma5": 2072.0,
-      "ma20": 2249.75,
-      "ma60": 2063.1667
-    },
-    {
       "date": "2026-06-26",
       "close": 1810.0,
       "volume": 23031042,
@@ -1181,14 +1172,14 @@
   ],
   "news": [
     {
+      "title": "2308 台達電- 套在2100樓以上- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VXzRBRzFlNFVfclJIbWd2ZTE4U0stVUo5WjV4bUdqUDlUY3JhR3BpX29FQ2J6WVdidE1VdTVMelA3ZkYwdkQxUGZlckZ6YWprZktBRmtHMkQ?oc=5",
+      "date": "2026-12-26T15:15:40+08:00"
+    },
+    {
       "title": "2303 聯電 - 你名同學問台達電800~1000是好買點嗎好像已經漲上去了- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zWmJ1U2xnQnlfRDdTcFMta01IUlM1LVRrMFRrLVMtd0JtOF9maTcwdk9GckotSDVRZEw4WUxRcWF4bXIxdlVQcDd1elRYcmw0SjlFQmE3XzQ?oc=5",
       "date": "2026-12-26T10:44:40+08:00"
-    },
-    {
-      "title": "2308 台達電- 大家開始搶電了- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56QnlUMnAxckt3M0xHRE1ndjZCNmFReGQ1alFCdWdIRlY1eGNBbUhtN3kzYl9HQktTaTdQTktnbl9TZmVzM2xBZk93anY5blFNdkVuV2lvN2M?oc=5",
-      "date": "2026-12-26T09:34:40+08:00"
     },
     {
       "title": "《投信賣超8-8》台光電(120)、台達電(107) - 富聯網",
@@ -1206,5 +1197,5 @@
       "date": "2026-12-25T21:45:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-26T14:35:37.021055+08:00"
+  "updatedAt": "2026-12-27T01:43:49.698067+08:00"
 }

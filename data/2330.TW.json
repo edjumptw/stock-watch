@@ -45,15 +45,6 @@
   ],
   "history": [
     {
-      "date": "2026-06-25",
-      "close": 2390.0,
-      "volume": 34424468,
-      "rsi": 55.11,
-      "ma5": 2438.0,
-      "ma20": 2366.25,
-      "ma60": 2205.5833
-    },
-    {
       "date": "2026-06-26",
       "close": 2340.0,
       "volume": 39547254,
@@ -1181,30 +1172,30 @@
   ],
   "news": [
     {
-      "title": "台積電傳要漲價了！明年97%產能已被搶光 第一季起先進製程「漲幅上看10%」 | 張大任 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VLTZqb3ROZHNGMjFValVfanpUVVdzUGR4QkF0czdpRktLbDlfQkc1R1l4czhUNllNdnVJQkstbkJQU0o3VzRkR2p2X0h3QQ?oc=5",
-      "date": "2026-12-26T14:31:00+08:00"
+      "title": "捷克學者指台積電赴捷克設廠不太現實！當地條件不如德國，台捷應聚焦人才與技術交流| 中央社 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ydWlzZzVCeHpWSjlrcFlLdlc0dklrNXZmN2ktWlY5VGE2NUpLNmZrWnJrdFQ4czdRa1dGREhTXzdQQlo2MUJqREVLVkRHQQ?oc=5",
+      "date": "2026-12-27T00:22:00+08:00"
     },
     {
-      "title": "台積電股利1/7入帳！1張領7,000元，「3張起扣補充保費」 - TEEPR 亮新聞",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93dDlzNEJ4NHpWQVMzRHg0a3lzV1ZRMDZlZWFaR2pfWjFOM1d2QTFnSURkR2V5NTE0a3dCMkRCajBEV29wX2U0VkZfRHU3bWIzMkc3ODNYVjBORThicWE0R0pWYThfNWNaaWtiWklnT290WWY4MzdHOWlwaw?oc=5",
-      "date": "2026-12-26T14:17:48+08:00"
+      "title": "AI需求推升一極集中！台積電2026年第三季全球純晶圓代工市占衝上75%，單季營收達467億美元 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5paEN0dFRQUWNkV2tfWk9idkZ5dW1oUU9ybHpkNlRuOU1LQVNMcldUaGc2MTU5aDlVRVFKVW9pbFhBbVlyWWd2T0hzc1ZjTmg1NlBKeldQYnBQa1k?oc=5",
+      "date": "2026-12-27T00:00:37+08:00"
     },
     {
-      "title": "2330 台積電 - CPO新星台版Ayar lab 元澄半導體- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MbUVOVUVlQlgtcW9HRnZnN0VDMHhqcnpjN0llZllJbTFVYlMyM1FVLUMtLTV1UVRRNzZoQ1N2cjNoZ3k5TEJ0aUprUk10NUVybHVYTGFnY0E?oc=5",
-      "date": "2026-12-26T12:30:44+08:00"
+      "title": "「買台積電較辛苦一點」！分析師曝最快獲利時間 短期恐難賺錢 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oYjJpWUM3czdwcXBLdlhwT3RlbW9aczJ5LUZXSGViSGdKVlUxMHRCelR2am91LXoyajk5ZHFKanNFd3RYV2lmUEVZWTg1eHFQS1HSAVBBVV95cUxPaEdsdDBBMy1obTJFdWxxRWVnV0xfS2dGY3UtQ2RqaW9HZjJPblZOOG5nRkdYVFMzRW5ZMDlSRFRLX2tyRTRVVVRNY3RmVHc4Uw?oc=5",
+      "date": "2026-12-26T22:05:00+08:00"
     },
     {
-      "title": "台股10萬點不夠看？吳嘉隆喊13萬點起跳：台積電EPS要站上300元 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUFpFUU1XdDNrcE5TUXZhb1pZaG0tdFFhenBzVTNOMDlQSFd1WmhPV0dZZ3pYdUxDcDhuNnFkRC1yWmRxeWN6R3VqZWEyZm05d3JWbWswOUQ1MFBpQjRJcEtsM1g2dFV3YjZXU3JOUWJfNVhrTTZxOE5VOGFJeS1nUGx3Y1ZHMXhnZTlGZ0IyWDN4anpLRmxjbmpYQjJ0V2xmOGExQ2dQVTVETDgwOWlSQlpQaE9qemU3TEwtcDNkdEFva2UtRVdEMnYycFpQV0FCODN4dHd1VkdTajh6SjN4ZWVib0JydE5Mem9na0RicmZxRHp3Z1pjNC05TUJrSnB1eFNTekJhVVVBdUJXQjhKWlpfckxVdDNtV1pZU1pBMlJsV1RSSjBjQTJCZTFoeHJTOC1xRmpNcFR4VEt0MHVJLTV3QkVYSXJhb3ZGaFl6WVhuVmIzR2Q2aVRQc2FOSkZRWnRKRURtdktlaDgzdEQyMklJWQ?oc=5",
-      "date": "2026-12-26T12:05:35+08:00"
+      "title": "TWA00 加權指數- 台積電產能逼近97%，先進製程傳調漲- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CeG9TNmF2QlBaM1hlbThDMFRVdTM5Ul9wVmNWVVR1Z0NhYUZ6bUxiWVVWQXFGcGRIYy12MTd6ZUJJeWoxWmFSLXBZVHJXU3RoOTZmOGo4NVo?oc=5",
+      "date": "2026-12-26T22:03:35+08:00"
     },
     {
-      "title": "中國如何竊取台灣晶片？紐時曝3大手法、台積電列首要目標…新竹7年逾60案，檢憂心產業鏈遭「複製貼上」 - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVJuc2dIR216N1AyVmxxLTVuaHktaTN6aG1aaHR4WmlWbHFRUlo0c1A3M3YwYVptTFFMc0FGaG9iWGtxNWJnMnpmaTZva241WERYM2twSWRpa3RISVoxc1FwRm1jZGgzNDY5eXZia0tuNnN2WU5FMk1BRUdMclhCZA?oc=5",
-      "date": "2026-12-26T11:50:00+08:00"
+      "title": "台積電買了先忍半年？分析師潑冷水：波段要看到3000元 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80cVBwZHoxOF9qN2hDVjhjc0lCUU1yN18zcjEtN0NJaXViaFhndE9ZN1F4R21pTXp5Z2RXRU1VNXZrUmUwbmJZUWpEOS1RVVpmaUE1amcwdXo2djVjMWV6Z2x6eVhXZThIUXNfTTVOejM0UDl4NUJUb0ln?oc=5",
+      "date": "2026-12-26T21:55:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-26T14:35:37.549831+08:00"
+  "updatedAt": "2026-12-27T01:43:50.319141+08:00"
 }
