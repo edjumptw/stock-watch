@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:48:18.713872+08:00",
+  "updatedAt": "2026-12-26T10:29:20.896143+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1184,6 +1184,11 @@
       ],
       "news": [
         {
+          "title": "《自營商買超34-22》國巨*(334)、英業達(101)、遠 百(94) - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTBLckQ5MWNRY1FfRmV1YXcxdUlQSFBkbXBLSi0wTlpYZmt4M2VIdEhPX0NSeEtObTZEdExDT2F6VmNIT0VHTGx2OVpFQTFFejZ0Yko0Nmg5OTV6OFN2ampSNEVCMHRaZWtMM1F5NUJhakJXWU9SNERHbnAwVXoyUzJqU3hKS21H?oc=5",
+          "date": "2026-12-26T09:14:00+08:00"
+        },
+        {
           "title": "國巨慘崩75％、台達電重挫65％！法人點名2檔腰斬黑馬 外資逆勢低接逾32億 - FTNN 新聞網",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82aHFYWDNXR2VlOTd6cG5qaEwyU0VoVnBVd1J2S2MzbVZSY0VMQ2dRdFlPSXd1WlhacjhBdGYySll4VU5FNjg2SGRXaw?oc=5",
           "date": "2026-12-26T07:45:00+08:00"
@@ -1202,14 +1207,9 @@
           "title": "2327 國巨* - 垃圾投信到底賣爽沒? 操你媽- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FUi1waUpNVDVhRWQzcGppYlhxVFZJaFE4NklJVjIyeFpmM3pUS2ZJMzQ0SlMtU0dGRDZFSmxkVDU3QUhNYl82eFRjUldubmhBcHhCTmdTMVE?oc=5",
           "date": "2026-12-24T19:33:55+08:00"
-        },
-        {
-          "title": "這檔營建股成大咖韭菜！認賠賣國巨、聯發科 慘遭吃掉3成淨利 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BYS1CRUxMeW9YSjhHcTd6TkhpaGY3aTktYmVydWNLN2g2a000Qlh3TVYzR251amZYQWRiRXk3bUtQa000THBkU3o2SQ?oc=5",
-          "date": "2026-12-24T19:20:20+08:00"
         }
       ],
-      "updatedAt": "2026-12-26T09:47:12.864664+08:00"
+      "updatedAt": "2026-12-26T10:26:16.119762+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -3604,32 +3604,32 @@
       ],
       "news": [
         {
-          "title": "《紐時》揭中共偷台灣晶片3大黑手！買通台積電副理、設人頭公司 - TVBS新聞",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02dzg2VVc2d1duaUkwWFdfckVSWGxJWF9PZE0tMlM3ZFJkVzVKVXlfWU5ubGxRVHNCOGlob29Ub1EyS2VpRzVfUVdyZlhXZVk?oc=5",
-          "date": "2026-12-26T09:14:00+08:00"
+          "title": "仿人腦海馬迴AI晶片問世！ 台積電22奈米打造可自學導航 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNWkhWRlJEc0NjQUx2LW0yUDlDOVV2dnh1VW40eGtqY3ExWUhFNHN4S1pldVdCTFg2RVZ0UDNwMUEzQXF3V3h6Q3J1RkxtQW5relFrQi01aTMxNWhoMkRvcTZoNVdyRDQ0X2lNQjk4TTdvUzdxSm1QZ2VrUlBaTmdNRWlibGlMQS1TVWo2Qk9NMXRlTWFaOE8yVmxpTWhjQ25tazhEdGVTcWdhaDZsZUpWRHhyS0pPaUtyOGlCQVFjdDBnaEROSXdOS3ZTQjFGbHRfNWRiZGszOE9WMXROYTVwdWRvOTFTc05IbUJZRmZORzVfeThSVUtmS1VSV1lmdENoR08tUGVKWFF0VlI5Sll5NGV4NzM2aVFCX0FkSUJrd3VkbjdaWnJYVkJqMnIxV2tHWU4zYjVOMGVpSFpYblJiQ1lwQlUydXNyVnlDQS1WN0N4VWxJRW03S0JQb2U1dFZFc3c?oc=5",
+          "date": "2026-12-26T10:23:42+08:00"
         },
         {
-          "title": "《外資持股比率5-4》台積電(67.39)、茂矽(3.31) - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzBwX0FOR3dDX0U2cUJ6bEFYRUY4XzdrNXRpcDR5UE9NdDFWSGFrNTdIV2ZXckV2czlBOEU5NnIydzlFMkJxaDU2NjBWOUJxM2pTbzRtcUVFZkoteTJHcVdBcW41RGo1VWE1UE1TaUlKNzdqcEtqMm1xd2ExZnRSakZMWU1xazlP?oc=5",
-          "date": "2026-12-26T09:07:00+08:00"
+          "title": "女股神「二顧茅廬」搶進 加碼台積電ADR近2千萬美元 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxONzhoUEVMcHpnVVV1SU5PTmZPbXUzbUZtQ1A2ZjNZYVlIbWJ2ZjVFcVFTN2p6UkRiWWstUGVDTzhGOWxlRWUwUm44SHZjOC1zZE1sTjdoQ1NjNEk2UW9FVExnbE5meUdNZEhzbXRqZmhEa2tDTGlMTTBHMjRRWmlMaVRuYmRXSEEzdW1oQmpmMDV5ZEpfdWplaTBLRER0Z0hKVHdvYlRQRTdGanBnc2U4ek9Jb2NVTDNsQlJQaHhoV1dBbG12Rlc5T3NtQzhUMTlmd3VxRDhIWTNrdzVnNGxGZk4zbElwVjI5a01oWHlXNGsxaTNwY3hrVjNzb3lid0U4dkxNYXlDX3RsOGd5SlJCTnBzWEpnRU9jWUI1TUprWEdVVDd5YlFHbFZTbV9QVnlHMXhTMUxobDFmemFqN0t6ag?oc=5",
+          "date": "2026-12-26T10:14:18+08:00"
         },
         {
-          "title": "川普將簽署史上最嚴晶片管制法案！台積電還剩多少自主空間？ | 張瀞文 | 財經 - 風傳媒",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0SjlUNkZOMFI1WlhfWV90ekd6RXdESGZwdFhKRWlhNDI5V1QxVVhLendPeWVQbW1IaTdTVVY2eU8wdHFzY3JLOHlJQ2hoQQ?oc=5",
-          "date": "2026-12-26T09:03:00+08:00"
+          "title": "跟著台積電吃香喝辣！「這大廠」前三季EPS賺60.42元 訂單能見度衝2029 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPZkVZLUtINUtqSVlTR1hOQnNlZWJuWVkzZkZRVUxoVnRCeGdWM1oyWjAwbW9iS3VoLU9vbkJPSlc2eTRRZHp6TVN6R25HNDJvWHd1YmRsU2N5dGFRV3gySkZwOHY4NUxYSHpYMlM5MnJlT3JudTJ1aEVaejhjR2plQ20tbExxdnA5dUFVdVFOTWtNZFpCWlktRERtczVodTZWSE5oQzF5T00wemdDUmdCVmtlQ0h4R1lmVzhEcVNucWZ1SkQwVm5MRWprN3RLR0kxd3lIdDk5UmduTUd6cDB4ZnI5ZEtpckhYVU01X0lWZGRJU0NYamNRWHkwaUJzZVFQMUFvQW5VQVNJZm9jWVZMTjAxcFRpdmRvUEVVVjcxekpRN1B2QmZvdHpqS1kyVlhHOVJSYk9FR2hNWjdkUE1CSHFFQ2diMkFCLVJWdUxOcjREU3k0OXlkTUdHY1lxa1VBRnlpM1JnejIySGtuc1drUTE4eGlPTFB5M2FR?oc=5",
+          "date": "2026-12-26T10:08:34+08:00"
         },
         {
-          "title": "女股神出手了！12月兩度爆買台積電「狂掃近6萬股」 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQmd0blFiTTA5WHpGU3F0R09XaFRWdm5rQXZlZGpSWVhXWGdnOVdWZExpVWxmd1o1RlFjU3FiVkVuMEcwd1RmaHVWTHRnQzlvbjE3cGJ4YzFEa043VTJwQk5oN3ZhUDFFYjdWM0d1bER2UHVlTVU1MC1FQ08wX3dMYXZFdy15N2pJVlZkc0U4ejlOTGFEd01FdWkzMjFkN0FqS0Fra0MzWENMb210MldyWF9OcWlJbDg4c1NEUXBGTlNvdGlFNDd3OVYzbEtROUV2R1NjbzZ3QTZaTTZ2ZFlDRWVYMk43QkYxR1VhdUNVRjl2NDg5UEF4dFJsdHNMeGJvZ1FDLUtyaHNoUGtZcmUzTC1jTjRpMWV5MVh1dDQ3U1N3NjFXY3M0SWF4RXVzUWhxSnRqenJQajhYV043LUE?oc=5",
-          "date": "2026-12-26T08:52:01+08:00"
+          "title": "這大廠跟著台積電吃香喝辣 訂單衝至2029 - 鏡週刊Mirror Media",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtSENfTXJsZEVzX2pIRGhTNWNWQ05GdVBGdmc4Q1REMzAzNXZpeUJQS1BSNGsyWTFzQ213Z29UNGstX1hDUGthc1VZUWRvV2tzYTlKYzl5QkFFd2E0?oc=5",
+          "date": "2026-12-26T10:00:00+08:00"
         },
         {
-          "title": "ASIC明年出貨量超車GPU？瑞穗：博通成贏家台積電、聯發科供應鏈迎新戰局- 國際 - 工商時報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKS1huUmp4b3VuSEZscnRiTUdvRGNmTThCbzNNdllwX1Y0aHp3aGpaRFhEWnZ1a2VtZHBYaU83eVFvWU1xVnMtaEhUZjkweHZIR2ZDNVRPR0JYREItN0pr?oc=5",
-          "date": "2026-12-26T08:34:00+08:00"
+          "title": "2330 台積電 - 4大投顧高層展望2027年台股：慢牛走勢5萬點不是夢- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xLW9pajNlWUk2TTBpQUtMSk92cG13VnlZZy1fM3NjaVlVR2s4VTV5NWJjUFZOZk03T0ZPTjFuLXNWVXBCLVFtNi13RjV4VFFqTGM3b0dHUFc?oc=5",
+          "date": "2026-12-26T09:22:46+08:00"
         }
       ],
-      "updatedAt": "2026-12-26T09:47:14.163319+08:00"
+      "updatedAt": "2026-12-26T10:26:17.030539+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7773,6 +7773,11 @@
       ],
       "news": [
         {
+          "title": "NVIDIA、SpaceXSI正式加入！八AI巨頭聯手制訂「AI事故通報規則」 估2027年初推出 - udn科技玩家",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SZE1qX3E4bnN3YWlLTy1zSHpFNV91Ny15MGpfUzFZN0VJT2FQNkpLa0hwcTdENExPT0RIYzYyMzJHVjRaaWlSLVM5b0I5ZndpN0pQQmxLS0NPQjJ4RGRFTjdJazAxQ0x1TFlzNWc0ZFF5THR0V0czSWhlbFLSAV9BVV95cUxNcjVHVXc1RmkyaDRGLXZ4SmkzQ21kTDFJNi0tVnBzOERDM1BDLXdSVW9Ycm1EQ3o2Q092OEFtU0swT2FrU0ZrbVNUdkdSdUhsQ2xfSjd3UWh0VDQzLW53WQ?oc=5",
+          "date": "2026-12-26T09:44:33+08:00"
+        },
+        {
           "title": "美國AI內戰已無法回頭 從國會聽證會看Anthropic與Nvidia博弈｜余偉龍 - 星島頭條",
           "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPVUdzbGR6bncxWEVuNEVPRDZLdUR3NmRmZnZtbWtLREhHSmZVeDd3TmR4RHhxTHN2VkdaQjJFTnJEeGR6dEhVWWlybVMzRUhjODJERGt4OV83Yk9LUDU5SUZnbmstZmRhNF9kOXhXak1CQmpFSE45OXhEX3JweXVIQVBlRkc5OWt3NllRMUlxdFNReV96Ym9uYlRTcWVfUWpSNmtCRmNfY2hSdEczZ2VJT05pLUNYSWN2enV3OS03dkxkbjlsV201V20xMU5BLW1aM2dmcXMwVUF1LUNwSnBYVVEzSExncUlKYVM4WXNYbms4aVBmZ2p2RTJGWS1tRDlRTE5LcmZ0NVBEdkt5TjhOV1lZenZ3LWE2ZUstc3dDY1k4WUNmOXM2dFota3NqSU5WTzZ4ZjVZQThFTnM0S1pUUzhpbktGMFVnTkU3Zll0TW40SEFrVXlDNTlYZk5VQTItMDRJdXBXajBzeDFuMFJuX2xkVEV3MzFCSmc?oc=5",
           "date": "2026-12-26T09:00:00+08:00"
@@ -7788,17 +7793,12 @@
           "date": "2026-12-26T04:31:29+08:00"
         },
         {
-          "title": "NVIDIA加入前沿模型論壇，八大AI巨頭聯手制訂2027年事故通報規則與統一框架 - mashdigi.com",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRakNpTzMwd3pMSVhwNEtVaWZHYVg2Vk5Yd3N6Mk1veU9hTVdubXRJQkp6Y2VSM1pUdEVwempnTmo1NjVzSVYwLXVZWFU3RHB4bi1NNTUwZFplUFAwbnFRSl9kdVpVbkk2VHFocHFnUWhibGRLUDBRVm5B?oc=5",
-          "date": "2026-12-26T03:12:40+08:00"
-        },
-        {
           "title": "SpaceX 股價 155 美元：Nvidia 報告漲幅延續至聖誕 - FinanceFeeds",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zYTNmT0dpbk5udGE5eG95X25QbkRZUUhlMlJ3TWt2ck9rUDQzWTU0akJPX1RsUkxxY0VZNmZlNXM0NDdPQkgxUDh0Zm9fNmlFcmZKQ08yT3VGYV9DaGxXR0l4Qm5lYkxzd3ZjY09scEUybVFvU2FYQWI5Nno?oc=5",
           "date": "2026-12-25T23:35:14+08:00"
         }
       ],
-      "updatedAt": "2026-12-26T09:47:16.147149+08:00"
+      "updatedAt": "2026-12-26T10:26:18.901890+08:00"
     },
     {
       "symbol": "TSLA",
