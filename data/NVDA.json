@@ -51,19 +51,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 193.12,
-      "high": 195.55,
-      "low": 191.22,
-      "date": "2026-06-26",
-      "close": 192.53,
-      "volume": 179304100,
-      "rsi": 37.49,
-      "ma5": 199.192,
-      "ma20": 207.765,
-      "ma60": 205.8748
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 193.85,
       "high": 196.18,
       "low": 189.8,
@@ -1703,30 +1690,30 @@
   ],
   "news": [
     {
-      "title": "NVIDIA 開源 nano-code2video 硬剛OpenAI GPT-Ada！純寫程式生出4K 拉力賽電影，你在家也可以作 - 電腦王阿達",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sM1pKRklWeW85aEdRX1dQSUZvVTRUOUNjMWRFdTg2RTZnZEpSajdlR1lxcVNiWmNUMjdkZ01xRlY0dXpENTdSWlEzZEFLckppOWc?oc=5",
-      "date": "2026-12-26T21:28:03+08:00"
+      "title": "Nvidia中東供應鏈疑遭滲透 犯罪集團行賄員工換晶片 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5URk9hRF90THNXRzltcDZwbTk3MFNKWk5sTGwyeEVwbFlleHZfOTVqTmwzbU5FeGNYN0E1Y0JNbFZ0RGF1cWpDcUpQT3dERWQ4Y2xfMDJORXNrdmRPckVJdHVB0gFnQVVfeXFMTVZfaDl6Sm9nMTlJemxJQWRYSVBfdVJNbWdlVGlZZENjdjBnMzF1VWN1U0ZhLW4ySG5ZdWVMNEUzQU5lM2F1Wk02OUhiZVBsWG96RjViT1Q4cHBPa2dBWWQtZjZNYU11UQ?oc=5",
+      "date": "2026-12-28T00:22:18+08:00"
     },
     {
-      "title": "The S&P 500's Earnings Growth Runs Through Nvidia and Micron - for Now - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZi11Q0dZdXIwVDdvb09fUF90Y2p5emluNTBkRXdYMFoxZGpGeGl6dkJwdGxiN3JEX3hTVHYtYlR3Z2hzN3lnZmdvVHRwUzFRV0tseDhHZ2ZVcVVhU0VXOGM5S2o0bk5ic29JSXpMR1pROGlsSS1wTWNuREl6ZURoQVNob1ZDdmNKaGlnaVdhYl9tUUd1bFlB?oc=5",
-      "date": "2026-12-26T21:01:00+08:00"
+      "title": "【動物農莊】NVIDIA遭標普降評 掌握AI擴張核心恐牽動全球資本布局 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Pd0YyWWhkaXU4YjNlMS1VRjlqeEpBNktzUDFrVUJCSDVHQmxUMzlBdnZUUjgwQ0FvMGpnbVJ0a3I0WC01b1Bvd2xGRWxyb3NGVjhxcTQxZ3ZsMEdERVRTREx5UGxobzR5TXFv?oc=5",
+      "date": "2026-12-28T00:22:02+08:00"
     },
     {
-      "title": "Nvidia今年對AI生態系投入700億美元，明年投資步調料放緩 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSG4tbk5ENWNGT25oQ1BRQUVCREt6Ql9mMjVmNWRuX0VzbEdQVk1ZYVJvd2lIaTMtSW1uUFhLQmlacWdZZElvRkh1XzRjVEIxaHNfY0NueTlVRHBBN3R4OFowZkdTZGF5dS1SaS1Fa215aHRuN2NyNlN3?oc=5",
-      "date": "2026-12-26T16:35:00+08:00"
+      "title": "《沽注一擲》原型Michael Burry料Nvidia光環漸退 押注博通成新贏家 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNaC00YWdldWdvLVpmS2EwR09DZGtRRlBzbkpwSE9jWUo5c0FrdXhfWkNaSE5jZXpaSnhZRGhYNzRGMXRmTllBZ1hLTkVqNTcwdXFxRW10QWhYamxvS3JvSDJfdUlpeUh4TjllSGI4MVp2eU1qMWhCN3dkdHdCWHlNNVctenV2bThrTFZFdEtKRlNsaHBBaE95Y2VnaU5NemN1WVFlRnhFUjZsd2pCMXpuX1RwV1NqUGp1RXdLcVVnOXhxaENZZFdQRWc4eHo1ZE81eTNSRmlrQ0xrb3luSUo5d1BkaWNKb0RqMmZVM2dzZkpWWTNhTXhuUFhJb1NwN3laZ2dCeTFMUnc0MG5aTUpBRzdCLTFiY2syQUdOYnZzMk9ERE1uSXVPMkV6QjlfbU56aTF1TmNNdktCZ2tlYnlSZWZrRUdWWENOc3RDQjZJWHNvcmFQNFB3ckd3aw?oc=5",
+      "date": "2026-12-27T17:06:06+08:00"
     },
     {
-      "title": "iKnow - 科技產業資訊室",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wQ3FCR01rUWJMNXVSeXhGM3NKVC1DNV9SeC1VQjdzTVc3dUMwYXZ3a21BYXFFVHVOT1IyaWh3VV9BclRxTzE5dnBwWE9aZG9Fd3VaX3NyNkpSZw?oc=5",
-      "date": "2026-12-26T15:56:53+08:00"
+      "title": "GitHub 趨勢周報 Vol.48，NVIDIA 替電腦操作代理人劃出權限邊界，AI 滲透測試工具可自架 - https://cyberq.tw/",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwWmwzeFluM2hDLW1Wc2QzWGk3WUhNZjk2YzB1aGZWeGFlR0JMaG9EYVRBN1F6QXNra3dHN3JKX2o1MWV3Mi1oQW1fdmx4UUZwN2d3dGxoRWYzOTN5QVpzWTdUUFg0TVZKMFJCa01zRkFPUQ?oc=5",
+      "date": "2026-12-27T15:30:00+08:00"
     },
     {
-      "title": "NVIDIA Open Computer Agent：為何連輝達都別信模型自律 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lV3hKbldFUVRLZ21HZVpOSE91N0JrUnpXbF9tekItNlVYT0NaOHVjUDZ2WDFnRjgtUkYzOWZWVC0yRTM3TWQ1cGpDY1o2V1ZQRlBfU2F6NlBmVlFFUHfSAWNBVV95cUxNNmRudnhhUVlIYUF4c3VuNUNEZEVheWFoQ2s0LWFMUWVwQ1A3ZFUwdldadnBSUm5CRkR0cWdlaEhzc2NuMWY1RVBaSUpPdnpRcHZvMmZzNkQxMHRaR0dmay14WVE?oc=5",
-      "date": "2026-12-26T15:32:31+08:00"
+      "title": "NVIDIA 商業模式迎重大轉變 黃仁勳計劃改賣為租 GPU - GameApps.hk",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNDJoRXRIWWJWaVFoY0E2QnFSSElxdms2b3FiQ3gtM2liV2VOb25IbVhpS1U1NHFnU29qemQxR2hsMVIyaGhFYk5JN1lIT2xPNkx3TVN2YXlmZzJoNzFtazFXWDgwRGg4SVR2MXZ1ZkFHZEdvbjZPaWZZeGsxNFFKbjVXVExXRTNo?oc=5",
+      "date": "2026-12-27T12:44:54+08:00"
     }
   ],
-  "updatedAt": "2026-12-27T01:43:52.648356+08:00"
+  "updatedAt": "2026-12-28T02:07:32.785958+08:00"
 }

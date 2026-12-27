@@ -47,19 +47,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 370.15,
-      "high": 387.8,
-      "low": 368.6,
-      "date": "2026-06-26",
-      "close": 379.71,
-      "volume": 53434100,
-      "rsi": 41.19,
-      "ma5": 383.404,
-      "ma20": 401.553,
-      "ma60": 397.0993
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 381.79,
       "high": 413.27,
       "low": 379.3,
@@ -1699,30 +1686,30 @@
   ],
   "news": [
     {
-      "title": "日本將於 12 月 27 日實施新規則 但 Tesla 的全自動駕駛仍未獲批准 - TechRitual",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YeG9RcFNUaFV5N2V0REJka3BCeWVwNkxUS0sxcFE4X0pyS3Jia1N0ZUtMYzJ1anBvX3FETGg3SnNLaWY3djNGLWx0UzgxMmF4eVNiSi1RbXQ?oc=5",
-      "date": "2026-12-26T23:20:38+08:00"
+      "title": "特斯拉 FSD 改名 TAD 了！12/28 上路實測，40 個台灣路況與時程一次看 - SiCAR 愛車酷",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZFJMVG5zQmhTdEVDVEhDOGZSazM3NnMxRHhEMU9QOUVYX2V4MGZPN2Jic2ZyMUVEbXV1NU1wRl9hS2VjdWh4dnFXMFdNNUg1NnFlMEZYc0owNjRnZ3haRnNsVlRUZXllOTBjazVfNGRDVXZ1UEtlaDBjanA?oc=5",
+      "date": "2026-12-28T00:53:11+08:00"
     },
     {
-      "title": "特斯拉智慧輔助駕駛TAD獲准在台路測！12/28正式上路，至少得跑滿5600公里！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13VWJzSVgzSHl6dERwQmtOa1B6QUlqc2xUTHF4RTZUUGRVNFhkUTRMVk9hRjVTd1JyUGhSRjhQc3ZqX0FNeEFvbU5rVWQ?oc=5",
-      "date": "2026-12-26T19:57:46+08:00"
+      "title": "Tesla首度向私人交付Cybercab 輕資產算盤改寫汽車業獲利模式？ - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxS0FfNDFfdVdpakpnWDI0VUxQMjVlNjVoUzhneVFOdlk3b0FHNTZGbHVSVmEwMUdvemQyRmxManhQSUhaejFCcWlBbUdZdzJpQ1FfS29pUmZsdG5nbTlYeDZUaTZmQmRDMTJR?oc=5",
+      "date": "2026-12-28T00:22:03+08:00"
     },
     {
-      "title": "Tesla TAD 道路測試 5,600公里與開放條件 - 車潮誌",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NQ212NDg1eW1vdTFUT1JsVTdFWWhQbmhMSjVUa0d2WThESmFXeGZxSmpoWWtwZllRa2l4Zm90V2g1bXJPb0RYc2tDclJoTzctSDJDV19CVlBDY1laMy1FWkxlbFUtXzdaUkE?oc=5",
-      "date": "2026-12-26T19:29:49+08:00"
+      "title": "Tesla FSD在台更名「TAD智慧輔助駕駛」、12月28日啟動道路測試！ - Yahoo - 汽機車",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNS1haRjVMeXZKRTN3Zzd0by0xbk1DcE96aGlvNHNTQktzc3ZOYlBhSFJ5ZXhWb1lBcmhnclBSbElDbGw3S1hEQmxGQ0pweHBUMDlrVkY0UWo4S0szTlFJN3JHMndZcHVvcWhnaUVNVnZQLWVKa2ptTmhGV3ZPd3FJMWtLMEhrSUhZMl9yNTNZRVZKbS1vV3FnN21NNVJVX2xLbGJ0dHhpa0VmWlFiTVpsUW0tVEdVWlJvZVdWZDhZaGI2c0pCaUhPMFFDcXBLR0Q2NVhhQWh6c3RXWlZBSDB6ZV84aHZTa1VYaGhULVV4dWpaekg3dThrZGRPdGRRdXhTUmdXWFNXQk56MGZoVkRxNzlIdmFyS0ljdjJESmFXSDZicExhZ2JYUGxXRFk3Y29hcnI0VzE5T3U3Y0QwZU1DRHF4dVJyQTAyVXJF?oc=5",
+      "date": "2026-12-27T22:07:00+08:00"
     },
     {
-      "title": "放空創五年新低，TSLA 反彈不是軋空？下一步看監管開關｜橘貓看美股 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jUlM4T2RTV0VGTUhDS2xBcW5QeGJET2JuNzZ2RjJZMVZoczZpeGhYMmRGYkRhdXNGQTBOdS1nVnZWMmZaTmVUYXBvaV9ZaFk2VWhfc3ByTTFsTFF6NEE?oc=5",
-      "date": "2026-12-26T18:30:04+08:00"
+      "title": "葵涌道Tesla撞倒過路15歲少年致昏迷 男司機涉危駕被捕 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxORjh3azBIeGhDQXhxN2hnNmFQdXN3RDFLS0pDTUhVVjRPbEZwdl9lMTBUMVU2aF9hVEtIWWJMVkNtd2RPMVJHM2NmYW1WeVBVSHpYU1ZDOE1GU2F0WDMxOWowWG82b25FOXZjQUZ2WGc0Nml1dy1vQ0ZLREgyYVdnVE1DM0hwenhuRmJ6TXFSZHRuUnZrQmRlVWhoNlR0aDZjdnlSU3lXdktXeHgwTU5iVnMxcWxsT3UtQUZCS0FyUFBHd2RWMW9FVHB1TzZiRGlUdFFQTEF0ODNSVDI3TWFVeVFCa1FWR3ptRjBYcE0wLTFhV0xSdE9uMmtkM0F1WmNKZ0JTQ3p1cS12ZnltQnBkbm9rLUNoQkpteFVNSFF1enRfMzhRZGE4REZuTDhpMTlGTXg5Yjhpa3BEbXVIdlhZUTdHU0lOZXNLZkhmUWZXLTU1WjBmWHB6Tzh3?oc=5",
+      "date": "2026-12-27T13:13:27+08:00"
     },
     {
-      "title": "百貨歲末購物戰 新櫃快閃吸客 - 翻爆",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DanVhTXZHVVFhdHRwYWJyQm5aY05qZTVUclNqdjc2OWkyWDBaOGZSc0NzdTNjMXptYnpoUjNhakNJQXhnRExvaW8ydm41bFk?oc=5",
-      "date": "2026-12-26T18:22:23+08:00"
+      "title": "華爾街：特斯拉與 SpaceX 合併談判有機會在新年後重啟 - 動區動趨",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVDFLdUpwU3hVdEJZS0VYcXBqc0s4SExFbkczUjF0R2RnWUNsUzBleTdHRFhSZ0RQUzdwaFJQNlFXU2VPTVlsVEdDckNObFA1RnpfX3hpMy1KSWFzNGx4eGh3SHNJeFZ4bzJKY0tETTFNN1hQLXJDeklYdnNYZVB5Njk4TzZ1aU1ubXJmMDdidw?oc=5",
+      "date": "2026-12-27T13:10:37+08:00"
     }
   ],
-  "updatedAt": "2026-12-27T01:44:24.049038+08:00"
+  "updatedAt": "2026-12-28T02:08:04.294478+08:00"
 }
