@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-24",
-  "dateTaipei": "2026-12-24T00:00:00+08:00",
-  "close": 1035.0,
-  "change": 45.0,
-  "changePct": 4.5455,
-  "volume": 9096609,
+  "date": "2026-12-28",
+  "dateTaipei": "2026-12-28T00:00:00+08:00",
+  "close": 1045.0,
+  "change": 10.0,
+  "changePct": 0.9662,
+  "volume": 9028725,
   "bias": "偏弱",
-  "performance20": -7.59,
-  "volumeRatio": 0.59,
+  "performance20": -7.11,
+  "volumeRatio": 0.61,
   "recommendation": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 1066.0,
+        "price": 1062.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5892
+    "volumeRatio": 0.608
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.59%。",
-    "本日成交量為前 20 日均量的 0.59 倍，量能較平淡。",
-    "RSI(14) 為 45.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.11%。",
+    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
+    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1159,9 +1159,28 @@
       "ma5": 1049.0,
       "ma20": 1066.0,
       "ma60": 1320.4167
+    },
+    {
+      "date": "2026-12-28",
+      "close": 1045.0,
+      "volume": 9028725,
+      "rsi": 46.36,
+      "ma5": 1048.0,
+      "ma20": 1062.0,
+      "ma60": 1306.3333
     }
   ],
   "news": [
+    {
+      "title": "台達電旗下泰達電獲泰國核准136億泰銖投資！擴產AI伺服器設備，將出口美國科技大廠| 國際中心| 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOZHlmaVZSRWxJMEdLUEZMbjZyUzFRUE05eEx2VjdFMm1HTTFLQXRxT3hvd0FxSG02SDNEUVA5YXRvdUVjYU1fWEhwSUNXZw?oc=5",
+      "date": "2026-12-29T06:30:00+08:00"
+    },
+    {
+      "title": "台達電深化東南亞布局 啟用菲律賓新總部 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RRVYtaGpTZ0Ftc1RVX3lCeHlCbmowRFk0UGlnQkFqXzJlYjFRSUxIcXVPQXc3YzQtZGVfcUxfMlIzRl81TUd4dWljcGpHaWpLa25LOWVRWW8?oc=5",
+      "date": "2026-12-29T05:30:00+08:00"
+    },
     {
       "title": "2308 台達電- 台達電砸131億加碼泰國啟動AI產能關鍵布局- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wQmFnMGtUS0xxZmFSeEpNcXc3X2p3bTNaN3FaZ3ZyYmJhWl9rdjE3aHRheWRDMDIzaElkVGtXVjRJQ05ha3R2ZjdIcWVrSHZBNWxKQmdULVc?oc=5",
@@ -1176,17 +1195,7 @@
       "title": "台達電拚擴產！路透：泰國核准泰達電136億泰銖新投資 擴大製造業務 - 聚財網",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZVW9DVUpMNm91WmV3a2w1XzAtWEVDUW5YVjg5Tzd1UVRhZFV1MUZxOVRZelczZWtXTzJMa1VYQWcyRjRxMjItb0lPMEc?oc=5",
       "date": "2026-12-29T01:38:46+08:00"
-    },
-    {
-      "title": "台達電深化泰國布局 砸11億元向致茂採購設備 - 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fc3dZN3lCYU9PaGFUS0IxWm5GRmRqVHJiMXliTTlVQlpkZV9BcVVlN01QQTZWTmZla0hkQ0hLYUx1STRNd0poaUJBcDQ?oc=5",
-      "date": "2026-12-28T23:44:08+08:00"
-    },
-    {
-      "title": "台達電深化東南亞布局 啟用菲律賓新總部 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OMVZwVDJEVUllOXNmYWVBTFRhNjNVVkxWemNZN1R2ZllOWDdvTy1EOWZadzZobDBTTnktY055dm8zOC1ZWkV3MlA3MmFXMzFWcE9uTlpkak8tYmxTVWNN0gFkQVVfeXFMTU1NVTV0SlZiRXFXckZrODdlbmNMbGNtMWZ2OVpWYjlnd0NhMkdKUmY2N3ZFdVJaRkVxc0xfVHZBN05TeXpGLUZwYU41dE1ja19UclQ5N1cxX3pWWEVMYy1JdmF6cg?oc=5",
-      "date": "2026-12-28T20:24:28+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T05:28:00.283893+08:00"
+  "updatedAt": "2026-12-29T06:39:01.453973+08:00"
 }

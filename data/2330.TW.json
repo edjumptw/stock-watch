@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-24",
-  "dateTaipei": "2026-12-24T00:00:00+08:00",
+  "date": "2026-12-28",
+  "dateTaipei": "2026-12-28T00:00:00+08:00",
   "close": 2120.0,
-  "change": 55.0,
-  "changePct": 2.6634,
-  "volume": 13556200,
+  "change": 0.0,
+  "changePct": 0.0,
+  "volume": 17804007,
   "bias": "偏弱",
-  "performance20": -1.17,
-  "volumeRatio": 0.42,
+  "performance20": -2.75,
+  "volumeRatio": 0.57,
   "recommendation": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,19 +28,19 @@
     ],
     "resistance": [
       {
-        "price": 2147.25,
+        "price": 2144.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2280.25,
+        "price": 2274.25,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.4172
+    "volumeRatio": 0.5733
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -1.17%。",
-    "本日成交量為前 20 日均量的 0.42 倍，量能較平淡。",
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -2.75%。",
+    "本日成交量為前 20 日均量的 0.57 倍，量能較平淡。",
     "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1159,9 +1159,28 @@
       "ma5": 2130.0,
       "ma20": 2147.25,
       "ma60": 2280.25
+    },
+    {
+      "date": "2026-12-28",
+      "close": 2120.0,
+      "volume": 17804007,
+      "rsi": 47.45,
+      "ma5": 2129.0,
+      "ma20": 2144.25,
+      "ma60": 2274.25
     }
   ],
   "news": [
+    {
+      "title": "穩了？高盛逆勢喊台積電3,500元、女股神狂砸2千萬美元「網看傻：反指標合體」老先覺：跌破這數字再出手 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwSWI2N0tBUkd0VU9BT0lDUVlBRmIzWXk5bkFucUF2aTlCdEZXREt0bmQwSF9qM1ptNWVpTm03ajF5MDR3V2RHSE5rcXVDdG83b0tRaTg0UTdaREFWN01WdHd6Y1Nsb3ZsYUE?oc=5",
+      "date": "2026-12-29T06:05:13+08:00"
+    },
+    {
+      "title": "2330 台積電 - 大家早安 美國指數供參考! - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Qb1NqZHZ3dFVkVmN5OEhJdUZyWEJBTm5ZY3ZHS2luSXZSUTY1Mm9GQmFfZWJ1Tk1LeVZOWjJDZ21DcTJFdXFVdmIzejdHemtubkZ5UDBlYm4?oc=5",
+      "date": "2026-12-29T05:24:45+08:00"
+    },
     {
       "title": "台積電先進製程明年再漲 業界看好未來四年「價格不是問題」 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00S1pPUmo1SHZENzN4TThKcVZXTy11eXZvbWc1U2FVOWpVWHNWcTYwaWo0T2tfUXNnS2d0ZU1UTVRlb3hHQXFvZlBCZnlLcWRQ0gFWQVVfeXFMTTFoQ1B2azUtdk1URTh3TFdrQTJzdnFSSW5yVldBUC1wbzI1ZnFBdy1CUHFEdEJPd3VYeEJ0RU1Td0FGa3BRdGNqaW9Ka0ZpMU5mbXpObFE?oc=5",
@@ -1176,17 +1195,7 @@
       "title": "【台股盤後】台積電收平盤 台股下跌169點 收37870點 失守38K - 非凡新聞台",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtWG1wUHlleFF6WTJmeUoxU1VrUWRFMG92dU53Y0FZak9NOGJQVlBqeVBBaVFxWkRId2U2RDN3eUs3U1RCSnNiM2Fnak5sNlVWSVZqekdtd182ZDdxZTloUQ?oc=5",
       "date": "2026-12-29T02:45:00+08:00"
-    },
-    {
-      "title": "2330 台積電 - 《台積電》三大法人買超189 張，AI 盤中同步發出起漲訊號- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEOTMzU2FSTTFFMlRPeEQ4czF6QlppMVZUQnIyS1BhYzg5aExONFIzN0tNVWpkeVVNMGpjb2VRWkprenluZEo3a0R3bk0wSUwyd05HZ0FZRWk?oc=5",
-      "date": "2026-12-29T02:42:12+08:00"
-    },
-    {
-      "title": "中芯：與台積電差距擴大 最難複製不是技術 而是文化與交付承諾 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GLWlzN243dnN5aUJSVnoxbzBtd19KYXY5QUFxakxWX2lEalk1cGd2YXM3cUlzMWxYaEljOFI2X0ZyMmw5NzFjd0tVeHlhQkY10gFWQVVfeXFMTW9IR015UWZwblJfc20teEItWjdrN0trbzFtUFFWekItOWFNMGJJSHRaemJLVFBOV25JcmtORmFsaDBUWVJtM2daaVlmWWVzTERIYXM1RGc?oc=5",
-      "date": "2026-12-29T02:34:53+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T04:20:40.681190+08:00"
+  "updatedAt": "2026-12-29T06:39:02.213936+08:00"
 }
