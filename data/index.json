@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:21:45.241459+08:00",
+  "updatedAt": "2026-12-29T05:29:05.984898+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -2358,6 +2358,11 @@
       ],
       "news": [
         {
+          "title": "2308 台達電- 台達電砸131億加碼泰國啟動AI產能關鍵布局- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wQmFnMGtUS0xxZmFSeEpNcXc3X2p3bTNaN3FaZ3ZyYmJhWl9rdjE3aHRheWRDMDIzaElkVGtXVjRJQ05ha3R2ZjdIcWVrSHZBNWxKQmdULVc?oc=5",
+          "date": "2026-12-29T03:56:29+08:00"
+        },
+        {
           "title": "台達電砸131億加碼泰國 啟動 AI 產能關鍵布局 - 經濟日報",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KQXQ0TkNqaVVKUmxuVXF2aDBCWHZ4NEJ0NDIzNEZqUmh0ZVJwaUVEOFZLTjBILThOVmZxajZ2ajM5cXVqeWZzd2Q2OHJQajNWSlp1aG5pY2lmQdIBX0FVX3lxTE1KTFJYT2ZIUnhUVjdPZ1ZqdjhScFU1VVZFNC1rQXdraV9fMURNaldLU0w1SkRza2hYUVlGNmlVRmlCQkhIZHl5R2lRRlRHUF9UNDBxODlVWV96TXZVRzR3?oc=5",
           "date": "2026-12-29T03:05:03+08:00"
@@ -2376,14 +2381,9 @@
           "title": "台達電深化東南亞布局 啟用菲律賓新總部 - 自由財經",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OMVZwVDJEVUllOXNmYWVBTFRhNjNVVkxWemNZN1R2ZllOWDdvTy1EOWZadzZobDBTTnktY055dm8zOC1ZWkV3MlA3MmFXMzFWcE9uTlpkak8tYmxTVWNN0gFkQVVfeXFMTU1NVTV0SlZiRXFXckZrODdlbmNMbGNtMWZ2OVpWYjlnd0NhMkdKUmY2N3ZFdVJaRkVxc0xfVHZBN05TeXpGLUZwYU41dE1ja19UclQ5N1cxX3pWWEVMYy1JdmF6cg?oc=5",
           "date": "2026-12-28T20:24:28+08:00"
-        },
-        {
-          "title": "固態變壓器大減3成AI電力損耗？5家台廠卡位節能新商機 - ESG遠見",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TMGYwaUVsZnladFRzU19YM0FPZEJ6MnMyX25DY1FETFdRZ1E0aWNLR1RnS1JWcERIMUZZYm9kdFpXRW9pdXhSMGJkdEhEQQ?oc=5",
-          "date": "2026-12-28T19:09:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-29T04:20:40.028117+08:00"
+      "updatedAt": "2026-12-29T05:28:00.283893+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -5971,17 +5971,17 @@
       "query": "NVIDIA",
       "currency": "USD",
       "source": "Yahoo Finance",
-      "date": "2026-12-24",
-      "dateTaipei": "2026-12-25T05:00:00+08:00",
-      "close": 141.8300018310547,
-      "change": 1.02,
-      "changePct": 0.7244,
-      "volume": 116821500,
+      "date": "2026-12-28",
+      "dateTaipei": "2026-12-29T05:00:00+08:00",
+      "close": 141.85000610351562,
+      "change": 0.02,
+      "changePct": 0.0141,
+      "volume": 139280600,
       "bias": "中性",
-      "performance20": -5.0,
-      "volumeRatio": 0.42,
+      "performance20": -5.74,
+      "volumeRatio": 0.53,
       "recommendation": {
-        "date": "2026-12-24",
+        "date": "2026-12-28",
         "action": "觀望",
         "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
         "reasons": [
@@ -5990,7 +5990,7 @@
         ],
         "support": [
           {
-            "price": 137.579,
+            "price": 137.147,
             "source": "MA20（近 20 日收盤均價）"
           },
           {
@@ -6004,15 +6004,15 @@
             "source": "近 20 日最高收盤價"
           },
           {
-            "price": 177.9472,
+            "price": 176.4637,
             "source": "MA60（近 60 日收盤均價）"
           }
         ],
-        "volumeRatio": 0.4237
+        "volumeRatio": 0.5292
       },
       "commentary": [
-        "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -5.00%。",
-        "本日成交量為前 20 日均量的 0.42 倍，量能較平淡。",
+        "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -5.74%。",
+        "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
         "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
@@ -7653,9 +7653,32 @@
           "ma5": 140.046,
           "ma20": 137.579,
           "ma60": 177.9472
+        },
+        {
+          "source": "Yahoo Finance",
+          "open": 138.655,
+          "high": 142.29,
+          "low": 137.71,
+          "date": "2026-12-28",
+          "close": 141.85,
+          "volume": 139280600,
+          "rsi": 47.41,
+          "ma5": 140.172,
+          "ma20": 137.147,
+          "ma60": 176.4637
         }
       ],
       "news": [
+        {
+          "title": "美股日誌｜3大指數跌幅收窄 晶片股回彈 Nvidia轉跌為升 - 星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOMHJISzlXcWpRN1dmWXJsMEZ1cHFVdlhIeGZ0ZkRYVEozeklSLTNjM1Q1YjhJalVadlV5bFlvSzNmTFJ2d25jckx3UGszSkFLNW9QMWg3V3liM2tUUzFvSXJPZkxWSE05YnI0Y0VRUTVkZEJJWjVLQUJ4WUVjRXlBTVN4WGZ3Vm9QUFlKTFZsOGRkV082eWtuYVRzd3g5N015OTdRUVI1cTRlNlFCSjl6N25CWVlZV1FqVjZBYU1lMTktT09zNlB5aUJXbGRiR3VYbXZhclc0eW11djJkYXd1RHZoMnRYTWVJYWU3aFlKdGNHeXBDV2xLZTlVRWJTSzVEUW5HY2sySlctN1MyQVFlWnNVX3o2ZnNwdXk5Y3Vob0p4blBpcnZCaWE0Z3lWQmxJS0NLeDl6dmRKWkJHQ201WmRYSUNDQ3dwNExjOU1TRUxETmwxUDBRXw?oc=5",
+          "date": "2026-12-29T05:24:02+08:00"
+        },
+        {
+          "title": "CS2 NVIDIA Reflex 開關、Boost 與 Reflex 2 最新消息 - games.gg",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1kta3dlOVZpbUlHalFrZjREdnFJVXdINUdydzE3NXVnQjhBWFE1VUxzUmtXNDZVZHRaNzh6SWJFRWZrX0NwTzFMbFVySGVJMVNJRC1KNXF1LUppSjh6WmltZmVvWmhVMldKSFJvMGctN2FhT1RMZktEdm56QXVtdnRUM2dHWFlTbjYwQU51ZE85SnBYQU1fVmdyYXM2Q2VQWjNzQmdYSUlSd29HRTFvcjlQVnMyTFd2QWw5ZUFHd0RGZl95OXJ1NWJmNjBUeXREQmRuMzdMNXM4NE9nNVhNcg?oc=5",
+          "date": "2026-12-29T03:39:05+08:00"
+        },
         {
           "title": "韋德布什證券稱，SpaceX的芯片建設將推動英偉達2027年的上行空間 - Moomoo",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGF1VC1CM1h2cFp4NUJYMVlyMGFXaHExV25pRExrLUs2X25VVTNORlpoRnNtQjlxSGhaU2VEckdjdWJhXzg1Q09ieTloVzhaaHVLSlhPU1E3ZFBqY2R3OW1pSDcySnY1UzNuUGdVMTVobjRVcTVtVGN4WUsycGFBd0x6MTdFU0ZHQ25CNlpSWU9CZ3VWcXlOdWY2OUZQd09zaEVoQ3dPMkNLWWM?oc=5",
@@ -7670,19 +7693,9 @@
           "title": "川普不簽字放行晶片禁令成法！美國擴大對華AI晶片出口管制，Nvidia等科技供應鏈面臨衝擊 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDMxa293MGMyYzF6TmJWemYxTGNkSE16d2NnS2dJaFJ1RkNqLVN4UTRHRlVVVVJJYzI3bm44TTVqRkJwVjBiakVXSjhpM21YTVBLTlJCRC1SbjBqdUZDdXZJdFNiMVBvUHdCcEt0RHp2Wmo0dGhLZ24zUHdfOWozVG5YTHA1UUVPTGZGbU9R?oc=5",
           "date": "2026-12-29T01:09:07+08:00"
-        },
-        {
-          "title": "NVIDIA為什麼重組SLT部門？解析AI晶片複雜度飆升與量產驗證關鍵挑戰 - mashdigi.com",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1dThhNUtZaUgxNktHU3k1UXZiajM3V1NWRzZaWkMzNUhobkpwT0RYSm5rcEtYQlpnMkNRcWM5bFhhbkd1ZVczc0ZZUEFFV0NvQXhldFJBQ0Y5TkMzdTdyXzdMbTBXaS1NSk1PaU5iS1E5elE1V2c?oc=5",
-          "date": "2026-12-29T00:00:51+08:00"
-        },
-        {
-          "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed - 聚財網",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04NmFQUVAwMzFjT2dKMmdGc3ZHTk12SFd4dnNuNmpPVHlNeEswQ0NPMHFlYUIzc2YwbVkzZDMzM211QVJoVWlrMm9BTDY?oc=5",
-          "date": "2026-12-28T23:53:57+08:00"
         }
       ],
-      "updatedAt": "2026-12-29T04:20:42.305206+08:00"
+      "updatedAt": "2026-12-29T05:28:03.018391+08:00"
     },
     {
       "symbol": "TSLA",
@@ -7690,17 +7703,17 @@
       "query": "Tesla",
       "currency": "USD",
       "source": "Yahoo Finance",
-      "date": "2026-12-24",
-      "dateTaipei": "2026-12-25T05:00:00+08:00",
-      "close": 393.5199890136719,
-      "change": -0.5,
-      "changePct": -0.1269,
-      "volume": 13762900,
-      "bias": "偏強",
-      "performance20": 3.52,
-      "volumeRatio": 0.4,
+      "date": "2026-12-28",
+      "dateTaipei": "2026-12-29T05:00:00+08:00",
+      "close": 385.8299865722656,
+      "change": -7.69,
+      "changePct": -1.9542,
+      "volume": 21691353,
+      "bias": "中性",
+      "performance20": -3.54,
+      "volumeRatio": 0.64,
       "recommendation": {
-        "date": "2026-12-24",
+        "date": "2026-12-28",
         "action": "續抱",
         "summary": "已有持股可續抱，盯住月線與下方支撐。",
         "reasons": [
@@ -7709,11 +7722,11 @@
         ],
         "support": [
           {
-            "price": 385.499,
+            "price": 384.7905,
             "source": "MA20（近 20 日收盤均價）"
           },
           {
-            "price": 381.4745,
+            "price": 382.0032,
             "source": "MA60（近 60 日收盤均價）"
           }
         ],
@@ -7723,12 +7736,12 @@
             "source": "近 20 日最高收盤價"
           }
         ],
-        "volumeRatio": 0.3952
+        "volumeRatio": 0.6424
       },
       "commentary": [
-        "技術面偏強：短中長均線由上而下排列，近 20 個交易日漲跌 +3.52%。",
-        "本日成交量為前 20 日均量的 0.40 倍，量能較平淡。",
-        "RSI(14) 為 55.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+        "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 -3.54%。",
+        "本日成交量為前 20 日均量的 0.64 倍，量能較平淡。",
+        "RSI(14) 為 51.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
         {
@@ -9368,6 +9381,19 @@
           "ma5": 392.914,
           "ma20": 385.499,
           "ma60": 381.4745
+        },
+        {
+          "source": "Yahoo Finance",
+          "open": 388.907,
+          "high": 391.25,
+          "low": 379.78,
+          "date": "2026-12-28",
+          "close": 385.83,
+          "volume": 21691353,
+          "rsi": 51.54,
+          "ma5": 391.414,
+          "ma20": 384.7905,
+          "ma60": 382.0032
         }
       ],
       "news": [
@@ -9397,7 +9423,7 @@
           "date": "2026-12-28T10:58:37+08:00"
         }
       ],
-      "updatedAt": "2026-12-29T01:12:08.721585+08:00"
+      "updatedAt": "2026-12-29T05:28:34.523616+08:00"
     }
   ]
 }
