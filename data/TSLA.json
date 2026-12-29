@@ -9,10 +9,10 @@
   "close": 385.8299865722656,
   "change": -7.69,
   "changePct": -1.9542,
-  "volume": 21754201,
+  "volume": 21882400,
   "bias": "中性",
   "performance20": -3.54,
-  "volumeRatio": 0.64,
+  "volumeRatio": 0.65,
   "recommendation": {
     "date": "2026-12-28",
     "action": "續抱",
@@ -37,11 +37,11 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6442
+    "volumeRatio": 0.648
   },
   "commentary": [
     "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 -3.54%。",
-    "本日成交量為前 20 日均量的 0.64 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
     "RSI(14) 為 51.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1685,12 +1685,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 388.907,
+      "open": 389.03,
       "high": 391.25,
       "low": 379.78,
       "date": "2026-12-28",
       "close": 385.83,
-      "volume": 21754201,
+      "volume": 21882400,
       "rsi": 51.54,
       "ma5": 391.414,
       "ma20": 384.7905,
@@ -1698,6 +1698,21 @@
     }
   ],
   "news": [
+    {
+      "title": "馬斯克特斯拉預言成績單：28 項只兌現七項，自駕類 18 項僅中三項 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUXhNZU1sVGVOSkpSR3lIOXFrMkNSTUtWZ0RfUG56TjhzSnA4QlpoUEpfUlJYMnpVV3dvYVh1YmZDMC00NHV5d1dVZEN6SV84V0RRZWR2UjlNcU1ndENPdzZ3NTNReHV0dDIzT0FMaEYtX1haUkctRzd0Wmd1QXRXaDZFZmJGeWFsVjM4aDZYeTNZeFpJRVdlZg?oc=5",
+      "date": "2026-12-29T11:42:30+08:00"
+    },
+    {
+      "title": "冷回馬斯克昔日嘲諷「我不在乎」，比亞迪批美系車缺競爭力：關稅保護無法變強 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lXzVHOE53Rk9uRFlmTzZueG9RczN2eS1kMmo3eFdsQmU0V21RMVhHcHdPV3YyNVdXOTlZY2tFSHJidHBib0FQWGZUbTF1dWNmWlUxNWx1SHFucmctb19J?oc=5",
+      "date": "2026-12-29T11:22:27+08:00"
+    },
+    {
+      "title": "BYD天神之眼免費升級300萬輛 Tesla月費模式受挑戰 - CARLINK鏈車網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qdGxzZ0xkSWc4SHNuX0FTOHFjdFdaaTBfTW1jYmp4aVdLNjdjcVk1aVhsbFNZb0NTUW00VTYta1lGamVMWm1qbHQyTUlibDVESDVRTXZfc2hCUHpsX0UtdXBuYk43QQ?oc=5",
+      "date": "2026-12-29T11:10:00+08:00"
+    },
     {
       "title": "馬斯克曾嘲諷中國電動車製造商比亞迪 該公司高層以3個字回應 - Business Insider Taiwan",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nNElIWk9uRHBidTB5Rlh2X0RXdk9MZkItZ01WWHNFZHBrQVkxZEJmdkZmMkdiMktWMVdiblQzdFFscjdKQ3NrVzZYWDlkMVFnUTZFaHFHSQ?oc=5",
@@ -1707,22 +1722,7 @@
       "title": "After the merger with SpaceX fell through, Tesla faces its first major test! Q4 deliveries may exceed expectations, with Deutsche Bank forecasting 495,000 vehicles. - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMWdIbkVhUTVfNDZmMHZ2ekw4bVFKUHdKN1kyay0zT0R3NVFGdmdKNnhvMjd1dTY1VGJtVmI1MjJWLThtM09Cc01qYXM1cHZYTlVkZ1UwNW9HRUEzdTVOaG5WcFJmVnhqNGswSERWUUUtOF9OdzFvUFpmUmVZSDdMYWtDRGhkWWdrSWE1MTAxa2lETi1Oc3B4ZHJEN1RKRXUxM3c?oc=5",
       "date": "2026-12-28T21:35:43+08:00"
-    },
-    {
-      "title": "車頂被整個掀開！醫師駕駛Model 3撞聯結車身亡 特斯拉遭控宣傳誤導 | 謝駒蕥 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zeGdEUko5NG90N0Mwa29NeGdYTWhvU2hyNnVUMURwUFZ5alJlYUE0R3E2RHNNWjFVdTlmbUV6ZDZYc0dob1VMZnk4dXlfQQ?oc=5",
-      "date": "2026-12-28T20:10:00+08:00"
-    },
-    {
-      "title": "比亞迪「天神之眼 C」市區導航輔助終身免費，逾 300 萬用戶分批更新 - INSIDE",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcnNiWVNzNDBTSTRTZEppZmNTNFNGazlGQmNlTHRfTTdGdlRXZjkzVXNQWF93Mm04ZTl2S2hJWjZoei1KTkN6NS1nb2gxWE5kTFlNeWZZSGRYZFlTV3RnWFN3OXRXYTNvUEhnUnVSMDRmbjhqSU1QWHBxblNwU0xUbDhnblFvRDB3OXlNMGxDcWxQTjRFRjl4dG9xQ0kxc2dHLXVJd0x3NnRHMGo4Q09hTG01UXg4YWJVRjg2Rm5hVQ?oc=5",
-      "date": "2026-12-28T14:48:28+08:00"
-    },
-    {
-      "title": "特斯拉FSD在臺更名為TAD智慧輔助駕駛 Tesla公告將正式啟動在臺道路測試 - Yahoo - 汽機車",
-      "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOQXB6cnZwb0lBNFEwNUdMbWQ2WW9YNHNMOWJFTklQMkJDOGp5TTA4MnhnQTFiR0lmVGdrSDBDN3F0aUtlUWtYbjBsdndHcjEtVFlyS3VFcjBTOFI5cC1uLUhjNzRlZHdhNVd2X3RHMHI2WUJ6alpEcDZmc0JJVjU0aWtGeUU4T0VGQ3kzb1lQM3lWNzdmREp1S1ZYeDJCcERSZkJ1aVBFcnFETXh5U0R2Vms5emlzUVhXZkdCbGdwd2VLSkZKUVkxN0dRMTRyVmhyMEdMTFdUaXFaUWViMmM1T1JTdGk1WEotY3VMYTFkTG1mZ0xpcGxRTlBMN1FieDU3SlU1TFlOZHY2TE03Y0xOYVpodmJYWE9kSzJYYXBXZWM1d1pVOW9GQkw4SU9UenhWdDNzU0RldWp6WGxXMlBVX1NpOG1DUEw2T20xaGlxSGhtS09JWDQwSDQycng3Q0hhcVdlYjYxMlVITXhocGotM0xpQWdaNmI0RFRtWHh1LUhNNWFud25uTjFsOWdxRHphUS1HLVd4dklaMUtfOVBGVGh5LTNhc0paWHktcHprYw?oc=5",
-      "date": "2026-12-28T10:58:37+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T06:39:35.631378+08:00"
+  "updatedAt": "2026-12-29T12:01:41.594914+08:00"
 }

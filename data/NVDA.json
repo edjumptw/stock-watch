@@ -9,7 +9,7 @@
   "close": 141.85000610351562,
   "change": 0.02,
   "changePct": 0.0141,
-  "volume": 139791083,
+  "volume": 140549200,
   "bias": "中性",
   "performance20": -5.74,
   "volumeRatio": 0.53,
@@ -41,7 +41,7 @@
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5311
+    "volumeRatio": 0.534
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -5.74%。",
@@ -1689,12 +1689,12 @@
     },
     {
       "source": "Yahoo Finance",
-      "open": 138.655,
+      "open": 138.66,
       "high": 142.29,
       "low": 137.71,
       "date": "2026-12-28",
       "close": 141.85,
-      "volume": 139791083,
+      "volume": 140549200,
       "rsi": 47.41,
       "ma5": 140.172,
       "ma20": 137.147,
@@ -1703,30 +1703,30 @@
   ],
   "news": [
     {
+      "title": "輝達悄悄改組關鍵部門！負責GPU測試團隊重組 背後原因曝光 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XdG0ySk5YSzl2UHl1MFJ2N04wS2dyV2VtYW81WXdER3JpN2RnUFdjcURxd05OcFFPLVFpNUN6dmtvN19zYVcyZnEwN3dIaUVvQWN5Z21fNDI?oc=5",
+      "date": "2026-12-29T11:30:07+08:00"
+    },
+    {
+      "title": "輝達研究員透露開發約 2 兆參數旗艦模型，拚 2027 年稍晚推出 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSzNENW9XaFpTV2tzRlFyQUpxREh3YVVWVkxGZElNejZyNFduNWRZUXV2UkI4cEhDanB5SVIyMmtSemtZSHBFbW95RlhJR2M5dUNHSlQxMVZlbHZjTm5KbDhfalpCZHJqRVlaUkpmczJjaG9xTno2RlYxZXVUeEJZTHVQaThMX1VrLU1ONi1JRC02eGpSRmwwTGIxNjMtUzBpVUI4R0w5UFhLMXJRa0g1VHpmY1NIQlpJOWtObGQyTUJHUUJKOVZ3d0U5Yk9Wd3Q1ZkVzQjNFRFpWQ1B6MWhTRmdMWWUzaGJiajdScm9kWHd4VEV4eW1yMDBCR3I5cmNJWVE?oc=5",
+      "date": "2026-12-29T11:14:08+08:00"
+    },
+    {
+      "title": "NVIDIA推2兆參數開放權重模型Nemotron 正面較勁中系模型 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pSWNHS0pPa2VWQWR6QzI1ZUNTbkFnQXp0ZmdzVXlVdUkzNGc5RXlVMWtjOEY5RlJnTmFZdTh0UFBsNjRCSE53Tkx1TjFiX2Z4Z2lhV0F5elZZVFRlSmdNMzNZR0lueS0ybGxj?oc=5",
+      "date": "2026-12-29T10:59:00+08:00"
+    },
+    {
+      "title": "輝達重組 AI 晶片測試部門！京元電拿 11 億美元預付款先吃香？ - 鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOGY3ZndvUVZmcEZVcldMNy00VW5sYzRBcnBQWWh4SjgyOEtxUWhWdVF3YmhFRDBtTW9WT2ticUFiMlhwUnN3S0x4cFgtd19SVmJEdzcya0lhWDY5N21ZU2dWamlqNTVKQkt0dlpBRjJpdEJDdHc?oc=5",
+      "date": "2026-12-29T10:14:14+08:00"
+    },
+    {
       "title": "美股日誌｜3大指數跌幅收窄 晶片股回彈 Nvidia轉跌為升 - 星島頭條",
       "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOMHJISzlXcWpRN1dmWXJsMEZ1cHFVdlhIeGZ0ZkRYVEozeklSLTNjM1Q1YjhJalVadlV5bFlvSzNmTFJ2d25jckx3UGszSkFLNW9QMWg3V3liM2tUUzFvSXJPZkxWSE05YnI0Y0VRUTVkZEJJWjVLQUJ4WUVjRXlBTVN4WGZ3Vm9QUFlKTFZsOGRkV082eWtuYVRzd3g5N015OTdRUVI1cTRlNlFCSjl6N25CWVlZV1FqVjZBYU1lMTktT09zNlB5aUJXbGRiR3VYbXZhclc0eW11djJkYXd1RHZoMnRYTWVJYWU3aFlKdGNHeXBDV2xLZTlVRWJTSzVEUW5HY2sySlctN1MyQVFlWnNVX3o2ZnNwdXk5Y3Vob0p4blBpcnZCaWE0Z3lWQmxJS0NLeDl6dmRKWkJHQ201WmRYSUNDQ3dwNExjOU1TRUxETmwxUDBRXw?oc=5",
       "date": "2026-12-29T05:24:02+08:00"
-    },
-    {
-      "title": "CS2 NVIDIA Reflex 開關、Boost 與 Reflex 2 最新消息 - games.gg",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1kta3dlOVZpbUlHalFrZjREdnFJVXdINUdydzE3NXVnQjhBWFE1VUxzUmtXNDZVZHRaNzh6SWJFRWZrX0NwTzFMbFVySGVJMVNJRC1KNXF1LUppSjh6WmltZmVvWmhVMldKSFJvMGctN2FhT1RMZktEdm56QXVtdnRUM2dHWFlTbjYwQU51ZE85SnBYQU1fVmdyYXM2Q2VQWjNzQmdYSUlSd29HRTFvcjlQVnMyTFd2QWw5ZUFHd0RGZl95OXJ1NWJmNjBUeXREQmRuMzdMNXM4NE9nNVhNcg?oc=5",
-      "date": "2026-12-29T03:39:05+08:00"
-    },
-    {
-      "title": "韋德布什證券稱，SpaceX的芯片建設將推動英偉達2027年的上行空間 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGF1VC1CM1h2cFp4NUJYMVlyMGFXaHExV25pRExrLUs2X25VVTNORlpoRnNtQjlxSGhaU2VEckdjdWJhXzg1Q09ieTloVzhaaHVLSlhPU1E3ZFBqY2R3OW1pSDcySnY1UzNuUGdVMTVobjRVcTVtVGN4WUsycGFBd0x6MTdFU0ZHQ25CNlpSWU9CZ3VWcXlOdWY2OUZQd09zaEVoQ3dPMkNLWWM?oc=5",
-      "date": "2026-12-29T03:05:00+08:00"
-    },
-    {
-      "title": "因應AI晶片設計愈來愈複雜輝達重組晶片測試團隊| 全球財經| 全球 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5bVJJcDlXYVE4RnlwME1nTGE1dlpZbmtCNXpnSkdKQ2RVUHVTbVlDNklrNEdIdDUxYl9VMWRTUk9GY2F1ZndESWY5LWZtQ3Vo?oc=5",
-      "date": "2026-12-29T02:43:13+08:00"
-    },
-    {
-      "title": "川普不簽字放行晶片禁令成法！美國擴大對華AI晶片出口管制，Nvidia等科技供應鏈面臨衝擊 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDMxa293MGMyYzF6TmJWemYxTGNkSE16d2NnS2dJaFJ1RkNqLVN4UTRHRlVVVVJJYzI3bm44TTVqRkJwVjBiakVXSjhpM21YTVBLTlJCRC1SbjBqdUZDdXZJdFNiMVBvUHdCcEt0RHp2Wmo0dGhLZ24zUHdfOWozVG5YTHA1UUVPTGZGbU9R?oc=5",
-      "date": "2026-12-29T01:09:07+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T06:39:04.175545+08:00"
+  "updatedAt": "2026-12-29T12:01:10.317236+08:00"
 }
