@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 341.0,
-  "change": 14.0,
-  "changePct": 4.2813,
-  "volume": 20209837,
-  "bias": "中性",
-  "performance20": -8.58,
-  "volumeRatio": 0.62,
+  "date": "2026-12-28",
+  "dateTaipei": "2026-12-28T00:00:00+08:00",
+  "close": 327.0,
+  "change": 4.0,
+  "changePct": 1.2384,
+  "volume": 17290414,
+  "bias": "偏弱",
+  "performance20": -4.94,
+  "volumeRatio": 0.51,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-28",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 350.5,
+        "price": 352.1,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6167
+    "volumeRatio": 0.5091
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.58%。",
-    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
-    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -4.94%。",
+    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
+    "RSI(14) 為 41.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,15 +1168,6 @@
       "ma5": 332.7,
       "ma20": 352.1,
       "ma60": 435.4833
-    },
-    {
-      "date": "2026-12-29",
-      "close": 341.0,
-      "volume": 20209837,
-      "rsi": 45.44,
-      "ma5": 329.9,
-      "ma20": 350.5,
-      "ma60": 431.1333
     }
   ],
   "news": [
@@ -1196,15 +1187,15 @@
       "date": "2026-12-29T19:45:24+08:00"
     },
     {
-      "title": "持股大砍剩1成5！股市獅公示警：台股1月恐殺到32500點「南電跌到這價位我一定買」！國巨台達電操作曝光 - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHppWVphVU5pNGstTmNBdUpibVgzSHNUaXBFOUhQN1V4NlhHVXMzNUtySDRleVcwdkZwMU1sMTNkcUppZ1JDbzQ5RUtJbGlvdXdCTHVmX3NfWTdMNThxNTdmamtib1E2N3NSTHhHZ0tna0gyYVhiYll6cDlTdzhrVA?oc=5",
-      "date": "2026-12-29T19:39:51+08:00"
-    },
-    {
       "title": "從千元俱樂部跌回341元！葉育碩笑談抄底「這被動元件廠」恐離婚 網嘆：再買已悲劇 - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HZkRvZGtCeEJTUTFlS1dOZVBnakU1WHc3dlJ1SXUxNU1IdG9pa1hNYVRMazNnQl9VUHNaeC1FRk1zSXJZX1dCUzA5MA?oc=5",
       "date": "2026-12-29T19:15:00+08:00"
+    },
+    {
+      "title": "個股：吉祥全子公司浩瀚動力11/27～12/29取得國巨*股票500張，均價344.4元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNE44eXZlTHRzZTVndEdaeC12MUFjTmc1RGVVR0lnUjNPRTZYMkRKQmVVemJrdEV0QVlrekZGeFhtYzZtdmlvc2lrQXhKSVhoZnk2YmxFMDhlV0NxYmo4NktRMDBTVW1rWUZnVGd4UFptWW9kSVQydHFFUF9PTTdCNndYdkhEUFNI?oc=5",
+      "date": "2026-12-29T16:22:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T23:23:22.999296+08:00"
+  "updatedAt": "2026-12-30T00:36:50.546473+08:00"
 }

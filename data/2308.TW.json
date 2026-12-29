@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 1100.0,
-  "change": 55.0,
-  "changePct": 5.2632,
-  "volume": 9151501,
-  "bias": "中性",
-  "performance20": -5.58,
-  "volumeRatio": 0.63,
+  "date": "2026-12-28",
+  "dateTaipei": "2026-12-28T00:00:00+08:00",
+  "close": 1045.0,
+  "change": 10.0,
+  "changePct": 0.9662,
+  "volume": 9028725,
+  "bias": "偏弱",
+  "performance20": -7.11,
+  "volumeRatio": 0.61,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-28",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 1058.75,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 919.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 1235.0,
-        "source": "近 20 日最高收盤價"
+        "price": 1062.0,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 1292.9167,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 1235.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6278
+    "volumeRatio": 0.608
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -5.58%。",
-    "本日成交量為前 20 日均量的 0.63 倍，量能較平淡。",
-    "RSI(14) 為 50.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.11%。",
+    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
+    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,23 +1168,9 @@
       "ma5": 1048.0,
       "ma20": 1062.0,
       "ma60": 1306.3333
-    },
-    {
-      "date": "2026-12-29",
-      "close": 1100.0,
-      "volume": 9151501,
-      "rsi": 50.81,
-      "ma5": 1046.0,
-      "ma20": 1058.75,
-      "ma60": 1292.9167
     }
   ],
   "news": [
-    {
-      "title": "持股大砍剩1成5！股市獅公示警：台股1月恐殺到32500點「南電跌到這價位我一定買」！國巨台達電操作曝光 - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHppWVphVU5pNGstTmNBdUpibVgzSHNUaXBFOUhQN1V4NlhHVXMzNUtySDRleVcwdkZwMU1sMTNkcUppZ1JDbzQ5RUtJbGlvdXdCTHVmX3NfWTdMNThxNTdmamtib1E2N3NSTHhHZ0tna0gyYVhiYll6cDlTdzhrVA?oc=5",
-      "date": "2026-12-29T19:39:51+08:00"
-    },
     {
       "title": "AI股反攻！「這檔」3日漲逾千元、攜雙鴻、創意漲停 台達電、金像電漲半根 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOblV6eUc0bFNoYkFqZEx6MzFoRnU0a3FIaml4SEZaWlZObUYxZnlZQldReE5odjBXTENadHVIYXpUV2YyYno5U1U3dXhwc01yM0lnQTlxUWJpS1psZG5nNEdYbFJITUpZTlpwV1FES1doc3dlWnNZNFBlZGdsS0NrZ3NkYXBBMmVxWVZrQjVRSGl6clFzMGdnSHlidmV3UlhfeW9oZmNPazhQaW8yblMtUm9CdmNNQWJTWEE4bTdqeTFZMGs5bVJBUzhoQUw4Z3ZqejFjaEl4RmJ3Rkd3cGIxSFZvdkVxSHp0ci1hZ0RsN3dwNHVSQWhzTnViTGQtVWRwUVdnN3lPVE5TVEwwZWp6dmRsWUtBUEFEOTN6cUd5X1RTbXNUQnJ0TjBpYVNSbEZh?oc=5",
@@ -1208,7 +1190,12 @@
       "title": "台達電泰國投資131.9億擴產 搶進全球AI電源製造版圖 - LIFE 生活網",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQYTNWSHBtcEs5Z2EzSE1vLXNWazJZM0VfWXBuUWtaU0dRalRnb1lYSUpvaVB3YVVpNmE0WUY5cUpNNVl4dmFFUVktTzZUcW1WR1lBU3dxSDFoVGlvYTZSUGhfOXBpRm1saGg1R1N3UHFLTHJ0UjBIMVpjWGFVT3hJMUlzOWdubmVheXJmY1B1aXhrX1VVTERLVWkzczdvbjB1NTA1eVNTNXpNX09vWW9NWVdVUmJrTlk0SEs4QjdwLVAyMHhna0x0SVd2SFBXWFV1blBGTnBobWgwdEU3MDZNX3h2MWxHZnp5aTl4R1lWSHVZNmswcnBTai1aS2psOF94THA0SGRDRDkzQnUtWXp1c2Rtb09KMXRTSDhHVmpsYUdKUGhXQlFkNkFLdFN5QzhvbWNaLW1NTUFOV3gxSy1MOQ?oc=5",
       "date": "2026-12-29T14:56:41+08:00"
+    },
+    {
+      "title": "台股大漲904點收38774點 櫃買指數漲逾4％ - 美麗島電子報",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OVHpjYmE1TFpiZUV3NVNiclpESkV4WFV6TjNrd2VKUXJZT1U4RDhEZks5OWU4UmVSUllwWUtsTEJZR2k0MlZvTm9BRVItUDZpemVjSDFFOUNnMUVrWWd4NlRDUzVDSnNpY004em9QOFpVWnJfVFN4YTVB?oc=5",
+      "date": "2026-12-29T13:57:40+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T22:54:29.143108+08:00"
+  "updatedAt": "2026-12-30T00:36:51.468077+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 2140.0,
-  "change": 20.0,
-  "changePct": 0.9434,
-  "volume": 16697240,
-  "bias": "中性",
-  "performance20": -6.14,
-  "volumeRatio": 0.56,
+  "date": "2026-12-28",
+  "dateTaipei": "2026-12-28T00:00:00+08:00",
+  "close": 2120.0,
+  "change": 0.0,
+  "changePct": 0.0,
+  "volume": 17804007,
+  "bias": "偏弱",
+  "performance20": -2.75,
+  "volumeRatio": 0.57,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-28",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,30 +22,26 @@
     ],
     "support": [
       {
-        "price": 2137.25,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 2000.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 2268.0833,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 2144.25,
+        "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 2315.0,
-        "source": "近 20 日最高收盤價"
+        "price": 2274.25,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5555
+    "volumeRatio": 0.5733
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.14%。",
-    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
-    "RSI(14) 為 49.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -2.75%。",
+    "本日成交量為前 20 日均量的 0.57 倍，量能較平淡。",
+    "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,18 +1168,19 @@
       "ma5": 2129.0,
       "ma20": 2144.25,
       "ma60": 2274.25
-    },
-    {
-      "date": "2026-12-29",
-      "close": 2140.0,
-      "volume": 16697240,
-      "rsi": 49.08,
-      "ma5": 2118.0,
-      "ma20": 2137.25,
-      "ma60": 2268.0833
     }
   ],
   "news": [
+    {
+      "title": "特朗普稱控晶片恐釀台海衝突 黃齊元：他只在意台積電 - www.crntt.tw",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KYzV3UWdSYlNHakhMZ0JtOFV1VHNsT1JtcXR5M1ZvRnlIeEdjV25ndjBlNUdqSjM4NFl2TjJvRDNaUEZlampkNGZtUElsdFJZNEt6RnY3czc?oc=5",
+      "date": "2026-12-30T00:27:31+08:00"
+    },
+    {
+      "title": "台積電被勒索集團點名「倒數10天」 超微、日月光同登名單 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOYW1McldsUFAzaDFZM1Q1UzE2dFBta1haQmNwbmxEQzhwWUwycUk2QWNGUGcyR2N5dUY5WVJwcFFNNElSQzNmVE9KRHBQeG5DcWQ5eWtmb3RSUUtiT2Q0YVhrblBKaXRWT1h0MXpqZmlFNEtUSXRxd013bjZyLTF5a0ZFdnJnVEM4Sy1jYU9VNExXdXhqVVhhbzRROEo2ams5M215dGN6VUhYcE5UZXFGUngtamdNcm5FTFdUeGhCWDc1c2xJQlJSeThjZG9QdUZsQ0hNcE1GWlBpQ3pBbWpxVUxwZG9yZG1ZVTlqelRHeGFNekRrSXNRaDVCNVlWUllEenZEeVRZemx6SUs4UGxOQThxVVprcE9qRndnMXNYRm93dHVPeEM5Vm55MG9zOEpBUGxEQUN0VXN1LUQyQWRHQ0VTblJ0NmMyR1ZnSTU4dXhTSk5CZE01LTAxdjZQbXRoYnc?oc=5",
+      "date": "2026-12-30T00:06:05+08:00"
+    },
     {
       "title": "台指期夜盤崩跌近300點！美股4大指數開低狹幅震盪 費半跌1%、台積電ADR下滑0.46% - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQNDRSWVlYSHhOY0NCX2pUemlVUWluaC02cUdIN0tJeFMwT01pc0N0N0NEekdCMDZaUmtGaWNxMDZJQTZSRnh4eXVsaWl4M1pEelpvMWR3N0RRRnRibE1TQm14TldDTlVHR1Jlb0ZWdm5jVElZaXpCdVdZWEVQQ3dYZmttTkxPbXl1djhHQ21aRk9KTk9kUXhuMmc2RkUwX1FvNW9VX2pQQkNreGkzMDFLRnhJT3VVem1ld21wVmhlbnhhZnpDYzZuSGkzXzR4LW1rTlVmdnNxUEw2LXZQX0FLSVVZSHlwQUdIMnM2UEJpdUFZeU9pNXpkN0ZvUVJHdXpTblNURUY4LTJQcl92YWRTSF90NnVtcW84Tmc0R1ZzNm5iLTdpd29SbjE2Qy1nT3RnRjdCN3VsMzkwdUVnaVdJb2x0T0syUU1wdE5GWVlYVVdpOTNhSVZlS09Ed29aUUtqTmlhZXhtcHJxZGo0U3VmUUYzWVVDdXYyTUlJQnBDZVJXOWI0Qy1aU24wTFNkdGQ0bktWbkd2VHVfQXJLdHRQU3NKcE5JR1hFM1M0Vk01eXJHNU12T2x4ZlA5WEVwdGc?oc=5",
@@ -1195,20 +1192,10 @@
       "date": "2026-12-29T22:45:00+08:00"
     },
     {
-      "title": "2330 台積電 - 指數今天上漲視為60分第三四浪不重疊38270有機會走五波- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DSVo1YVFNdUYtLVV6aGRHdFFPR19XdnFuWTJGbXNzdDVlVElyNjhyNjBhOXZPSUNENHlkbDBhZk85VXUtakZzVkQ2X3BlV2VKamZtQTNSLUM?oc=5",
-      "date": "2026-12-29T22:02:29+08:00"
-    },
-    {
-      "title": "大行評級｜大摩：台積電先進製程有望再升價5%-10%，維持“增持”評級 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NYmNoRUxlR016UG1UZkRNOFh5Z05wa3ZzaXpYV2p3Y2VYRE03d0lyMWExQlhvWHlRamFrVTNYbDdpQ0Z5ZEtjLWlsVzNXVWpHWExhVWxCWk01WWoxbl9mUUl5Z3dSVHhuQkE?oc=5",
-      "date": "2026-12-29T21:47:37+08:00"
-    },
-    {
-      "title": "陸晶片製造 落後台積電5至6年 | 中華日報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKUzZkUTRFLTdyR3Z1d1o2Wi1kbkktVjFBOS1FME1MOGU1Njd0OHgzeGVsWFF0Mkt2T3JDNm5ESXFod29Qd1h4bHYtVU90anlxeW42VERR?oc=5",
-      "date": "2026-12-29T21:44:20+08:00"
+      "title": "輝達扁平化組織失靈，台積電亞利桑那廠成本一度達台灣7倍：2027年將面臨的領導力考驗 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOS2lSNW9GNHJnLXNrX0NFTm15VV9kR2RYbTY0TW9aRE9TQTEtNzJFb1IzYktiQXE3UkZxQ3BrT1JvUWllNjVZaXJZSFExQ3NRVnpabnNrdHJSSF9jUlRz?oc=5",
+      "date": "2026-12-29T22:06:04+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T23:48:01.890719+08:00"
+  "updatedAt": "2026-12-30T00:36:52.146344+08:00"
 }
