@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-28T00:00:00+08:00",
-  "close": 2120.0,
-  "change": 0.0,
-  "changePct": 0.0,
-  "volume": 17804007,
-  "bias": "偏弱",
-  "performance20": -2.75,
-  "volumeRatio": 0.57,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-29T00:00:00+08:00",
+  "close": 2140.0,
+  "change": 20.0,
+  "changePct": 0.9434,
+  "volume": 16697240,
+  "bias": "中性",
+  "performance20": -6.14,
+  "volumeRatio": 0.56,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 2137.25,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 2000.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 2144.25,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 2268.0833,
+        "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 2274.25,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 2315.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5733
+    "volumeRatio": 0.5555
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -2.75%。",
-    "本日成交量為前 20 日均量的 0.57 倍，量能較平淡。",
-    "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.14%。",
+    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
+    "RSI(14) 為 49.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1172,43 @@
       "ma5": 2129.0,
       "ma20": 2144.25,
       "ma60": 2274.25
+    },
+    {
+      "date": "2026-12-29",
+      "close": 2140.0,
+      "volume": 16697240,
+      "rsi": 49.08,
+      "ma5": 2118.0,
+      "ma20": 2137.25,
+      "ma60": 2268.0833
     }
   ],
   "news": [
     {
-      "title": "全球網攻頻傳！台積電遭列駭客外洩名單 勒索組織囂張附10天倒數計時 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HSGNLaXNTdkI3THlqOUZuQ3NDcHBKd1BROHFCVXFwQjVYTkZfcWhYdUQ4UkZmRGxMR1FfWW9jeUVwbzNtX2JMOWhSNVF5RXhxSEpucmh4X09sX2c?oc=5",
-      "date": "2026-12-29T12:23:00+08:00"
+      "title": "台積電先進製程傳漲價！00905晶圓代工占35.11％ 連IC設計一併打包| 存股族愛ETF | 股市 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrbHpjS0w0b3g1a3N1MFhMRmtWZi1kTnh3dk5tTjlURHpsQVBmLW52RU9qVVFHZGktNjdUZmROLTRDdEs0cTN4NV9KdkJMZFhsZzNNZl83RmVCUFB0LTg3TnNwR1cxMUhZYnQtNUs0VEt5aWVCMWc?oc=5",
+      "date": "2026-12-29T15:33:50+08:00"
     },
     {
-      "title": "美軍炸古巴、美股收黑 台股照樣噴逾700點 台積電漲25元至2145 股民「這樣說」 - 民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13ODQxZ0JCS3F3NFhRVkNJaWROMEJFbVRBM2cwZE5zZnJadDFheGI3V2ROVmwwS1BEYjg0UVVqX3gzX1VqSmlfcU84OVYxMFYzdm1iTE91dVJYU0F0bWlZck9Wd1JZUQ?oc=5",
-      "date": "2026-12-29T12:03:04+08:00"
+      "title": "研調：台積電今年美元營收衝新高 第4季占市場九成新增業績 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52VXI3YVdWMl9vZ0JGWTVSU0NzTlhOc3ZlS3ROM2Frb1FxSjdYR2Z5b2hscFZzUTY4TTlLUWc4bUoyekF3UVNkOTMwSjk5SS14TDNjN0x4TWN2MHc4bUVZZ08yNUJtSkMyR1o0Z2JnS3g2NHRo0gFWQVVfeXFMT3VidlNNVTJDRU51TTNfdlktU0lZc0FOX3hFWHkwTVdPYjJnQXFlMm50MVJGdlJoM2xrM2FldVhkdlAxbGh1dUJ6QW5vNGY5NWxGWnV5anc?oc=5",
+      "date": "2026-12-29T15:33:24+08:00"
     },
     {
-      "title": "台積電慘遭駭客Gentlemen點名！囂張附上10天倒數計時器 產線受波及嗎 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQbklFNWlDZE9sdHRLYklkWjAyR2x3U3BEZ1AzVmkyMXczdm03TGJIWEtUaVN1MEd1OU9LTDFRbGZnNmVnTTM5VEU4cmJvS1dudjhuUXpiTktFQks4ZWlqbFA3TzRLZTZna0p3bkpOcTJlVEVaeHR3YnVTSm9KbkQ3ZEYwdmx2Vl92TlNZbE5SZW9YUGk5YmdFQVlrWmdQTzlMbE1uQXVPZ1pydHcyVERobjY3SEFyM2VsaVBBRk9GY2pBMmg3LTd4dmRCZGlqRmhUc01MUnBnWHU0N01SNnlfUERQbGYxYldvTUU4S3FpcHFNZC12UGN6dXUzMjV2cTJXXzlIYzVQY2dGY015Q3g5eU90eVFjZ0J6Ukh6V3JGOHVjTDBhemM0OWY4RUxOOGFkV1hYdjFKQS1pdnctSGg1VmZvUC1LX1FMbGNUbG9FN3c0YXZ6Tk9DU2czMkxpRnZWdGM5bGVXUzhROHNRR0VUQzRxcHZwT2NWa01WU2pYTUxCdkZjdzhBdE9CTmxrQ2p4?oc=5",
-      "date": "2026-12-29T11:53:30+08:00"
+      "title": "台積電遭駭客點名倒數10天 日月光、矽品也上榜 - 民報",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WejVjQzlucV84NUktOTQ1LW9Mb0drRTNMWmZvV28yMFFra2hzblJPV29YSE1oNnN5czU2N2ZrTHFEWGthV01zT2JiTGptZ1VTVHFzclZnd1pmaE5wdnlCcF9Uc3c?oc=5",
+      "date": "2026-12-29T15:26:36+08:00"
     },
     {
-      "title": "2330 台積電 - 韓晶片榮景料延續至2027年記憶體獨大成隱憂- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xRmpaZTVvWGNyOGpETkF6aFpVOERYd1VyYWw1TGlPX0VqZVhlRThWMk1YSlpIMnpMMU43dGFobEJQX205NzFEZXZkeHRKR0M2eHRiM0MtTVE?oc=5",
-      "date": "2026-12-29T11:43:14+08:00"
+      "title": "封關行情來了？台積電被點名勒索，台股逆勢狂漲原因曝光｜口袋日報｜2026.12.29 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81LVhKUEZ2VmR5UFFCSk90eUl2WHkyeFZZbEl2OW1nWnF0Y2RSUjQydU5HbzhDWmhTVEtlOFJCeVItM1Y0MnhGY1p3MDBwOFJTQk9vZmZWX2IzWHAxV1FqZw?oc=5",
+      "date": "2026-12-29T15:18:55+08:00"
     },
     {
-      "title": "388億廠房賣台積電、股價仍承壓！友達連4天重挫逾9％ 大摩目標價狠砍至17.5元 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOeTZQTDJtNzZPR3pCUno2UGVZYU1OcGZGdkpZdjBscHdTd1hWeXVvaVdYVUZwNUM5WFFtZmFQRDEwZV9iNFg1M0tfNTJoMU9yT3VlRlRVMURiMy1JR214bzItWnpwdVFxaXFsVlRoZlN6SnV5VzNya0h4UFJsd1ZNQzduNjVFRWlnRXpkOVJ4QmlEeUFIR3ZIV3VBRWpnZHJheHVzcm05UjR0WmNUek05S0xkZS1ZMWN4UGcwV2FhLXR2UTd5TERXME93eElYdm12TjFwTi1FMzNnZFh3QlNFcHBTWkpNZnkzU3I3dGoybm1ibnk1dG1jUFYwU0hqSEdNTGlMS2puUlNNQW5nY3RBVEwtelVoNzJlTFM1Q1FlQzFrTUtQdUJBMV9sdHpuRWthQ3Vva1p5dkN5YzFjOTJmVG90Ui1DbUNzLXIxNnBMMGlZN2pXb21ySGdZeW1YdWZtRTFSc1FDUmJoaTQ3SVQyT2VlVEpUeWRwWWdpZDFoZzg2dlNHUzBYcW9hY2pWOEdTMVpPVEZ5UW9IZU1yaDU4NHJwZkh1V0dLaE5LUFo5TVNJejFabEhWd0pKdw?oc=5",
-      "date": "2026-12-29T11:42:46+08:00"
+      "title": "台積電又爆資安危機？駭客倒數公開資料...多家科技大廠也遭殃 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQMWE0aHFRcmJ4UG5mdEJySmFRR0dCSnFDN1pwNnNycFVkMTYxWG52OU9wVnNVUTBQMWh0VWItaTRsWmVfT2wzYUVjQ3B2MWFyNFFIN0ZQRGEwc3o4dnJmbFkxUUhYTGV3NURIMC1UZjd1SVlocm10aExqT0ZIMnJ3bzZyZ24xWXFTZV9KMEFFa3ZWVnQ4OWNVTVVsTzlDRzhHT0JKQVg1Z3RHaVAyY2taZkljM3NFR2lwV2pxc2dXcngtTUhpVWlzS0JvckJoMkltQ1ctQXZrNXZLYnp3MjJpT3RaVktXZmFaMHlpdE1FbHdZRWxEUmRBTlZXLXlaN1lpbkI2bDExcFEwRllxZ1VWZkUwQVNFVl85ZWJnY282Y0VoalZHVDNqOFlaeDVZNkxZb283SXlQcWVXVHc1UzVHanQxZGdTSFgycldBX25ycEVkSmJXQUI4UzZ1SHkxY2F4SHlwOFZPc1U1VjNXbGl3UjBtbUhoekxndEtkZmNsYUpHeUp2TWx3QTg1bzBlZw?oc=5",
+      "date": "2026-12-29T15:08:38+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T12:44:35.541765+08:00"
+  "updatedAt": "2026-12-29T15:38:33.311287+08:00"
 }

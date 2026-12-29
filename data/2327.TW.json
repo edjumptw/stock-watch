@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-28T00:00:00+08:00",
-  "close": 327.0,
-  "change": 4.0,
-  "changePct": 1.2384,
-  "volume": 17290414,
-  "bias": "偏弱",
-  "performance20": -4.94,
-  "volumeRatio": 0.51,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-29T00:00:00+08:00",
+  "close": 341.0,
+  "change": 14.0,
+  "changePct": 4.2813,
+  "volume": 20209837,
+  "bias": "中性",
+  "performance20": -8.58,
+  "volumeRatio": 0.62,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 352.1,
+        "price": 350.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5091
+    "volumeRatio": 0.6167
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -4.94%。",
-    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
-    "RSI(14) 為 41.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.58%。",
+    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
+    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1168,43 @@
       "ma5": 332.7,
       "ma20": 352.1,
       "ma60": 435.4833
+    },
+    {
+      "date": "2026-12-29",
+      "close": 341.0,
+      "volume": 20209837,
+      "rsi": 45.44,
+      "ma5": 329.9,
+      "ma20": 350.5,
+      "ma60": 431.1333
     }
   ],
   "news": [
     {
-      "title": "MLCC需求強勁！華新科法說報喜噴8%被動元件齊揚…國巨*、蜜望實、禾伸堂上揚「這檔」亮出紅燈 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPQkZQQVhTbTl0U3Q2ZjFKYzlxSXphSjBGN0gybW9jakc4ZjZZWUFpYXRDUmJBUE1YemdSbXBZcm5HRUtpLVhvRVFIMEFKYl9oQ20xZzdWV1FJMFdXaXJiVUlyZnVMZzMyb2NzUDNGRksyUXJaNEhRTmhfanZ2OU9oNlNHR0N0bTVta2FDXzZSUy1KMUFvVkNsSlgySlZQeFVzQmNSSlFTcWlocDV0MFlncGJaZkplUnRCTWJqMm13MmFvb3dBRDduNk1tX010SVRnb1JLVVk3SFRLSi1GcEdlbFVQdVdnVlYtOEhNZ240eTA0b183TXNRRHBFbWhzU2ZSN1BfeGRRak9EZlpSaUpmYy0xM1JVeXJlcEFnOTZHNHZHRngwXzlnbUc3TmZkRFlWdncxcWlYVHF0N3FfSFhZYTNLeGlZa3NYUl8tT2ZLRVBCTGNITjFaT0hsaXBWNWRabFdfUmhZXzVEUkczNUJWbVVwQ1FBaW5FQlZR?oc=5",
-      "date": "2026-12-29T11:18:41+08:00"
+      "title": "被動元件反攻！「這檔」衝漲停同華新科、蜜望實大漲7% 禾伸堂一度亮燈、國巨連3漲 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQZ29MY001ekJjNng1UVNyMTFXbTZwcUhYSW1vTDc3Y1htVEtibzRaZnlPTkE4ZHprTDJodXF0c3kwVXpUamM1RGdKdHJtQ0Nac3NUdUhpbHVhaEw1emFXdXRzWFNIcXZxb2xuT0FTWXlOQ0xHMzdlUVJqV2RPRFZ1U3FsUWVEMjFEdElwczRVQ0JES3VBbW9Obkd0eFBqMlJoZmxPNTRuREVFZTIzeG56cVVHckoxZC1rQ3hTYkZqNndqMWZfZm0xWHB5czF1Zi1fQ3JsOHR1ZHpyMzNIaGdzbDRVSWpibHc2ZXM4dHR3VmxHa1Z4ZnN3UFR6bWVUVlJ2N2RDNGFPREtzNzRhWmlFbWhVS0Fzazl1cloyU1pkSUpEakZmZ3FKQk5nTjJQNlRwVVNsNTRuQmlteUEzX3dySmVnUFRXQldzMjh1bUtEbndQdTFSQWRMdDM0Q1dQQlZqcVp4YjZFR3AyU1RTRUNpdzU5MUYzZw?oc=5",
+      "date": "2026-12-29T15:25:00+08:00"
     },
     {
-      "title": "2327 國巨* - 相信雞排長 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FQ3U2cnkwdDIwNVUzQXBpVDFLQWRvUEtIbGJMa3B3WHRfTXpFTVdfWFg4TkkzZDVDTUM3QXdoMXk5Z0kxakZsX2FSb043T2dlRjlrSy1RYWY?oc=5",
-      "date": "2026-12-29T10:55:02+08:00"
+      "title": "目標價衝253元！不是國巨*、禾伸堂「被動元件黑馬」2027年EPS看22.98元跨AI資料中心、伺服器營運衝 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNQmRLdndrY00tc2lYQkVIVnpmVGJjSVdkbGN2YUM1UkxxQVdBY25nLWRXTm1oR2VsSnJ4Sm5QM3VIRnU0eHk3bTBHTndJWC1lSWRWemx1R0ZvQjFTQ0RZdTlLQWtmN0c4QVVnQ1Z4ZHNtU1M2YzBiUkJWeWJhblRmR3JNenRCekhQbUl3X2lmQ2lLLVJyQlBnM0swcnBQTzBTWE8zWTI4ZlozSGlOMTdFQWwtUEhhQmxkY2dQcEh0SHpCQi1CdnRGZXBGXzNOMHdXOTFTQ2JXdElRRjd5M18yWjRhaW44QVZmNW40LTdDb2hmUVpnY0V5dE1KOGVNOWxEcWR4X2txSjAtUWtEUm1KT1NUSmUwTnRlSy13bXg3NTZ6b3dLUmNFNGJxWlFYbGVnTktjSWcxN1liVm1hOFhkclJXZm1jMVRBb1FzSEE4R0FveHcyR1JsdEM2OUg2bjg5?oc=5",
+      "date": "2026-12-29T14:40:00+08:00"
+    },
+    {
+      "title": "1802 台玻- 🥰籌碼火熱股台玻富喬華通南亞盟立所羅門佳能國巨穩懋全球啟碁- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUV0tVVTJoU2pDbjhUTnZiSnNzY01qMWFpcWFVSlFKN1BhNVVFY1ZRWThBUTdZWVdEeDc3V25JREN3VGlDMnNoeUhNLWZDNG1FVW5jX2NNU24?oc=5",
+      "date": "2026-12-29T14:01:15+08:00"
+    },
+    {
+      "title": "國巨（2327）接單金額近出貨 2 倍，本益比為何腰斬？2028 年獲利看法分歧 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZNW53bWY5YlRLT3ZYZEk4TnV1bG5udVlrQ1R2UUhJcktOaTJZUkxjaVZGVE5JU2JEYXhDT2gxTXhDbmE3ZFpFSzF5cmdqMElCSVJCU1ppTDZORG03X2FTQ0lOQjJBZw?oc=5",
+      "date": "2026-12-29T13:42:06+08:00"
     },
     {
       "title": "持股大砍剩1成5！股市獅公示警：台股1月恐殺到32500點「南電跌到這價位我一定買」！國巨台達電操作曝光 - 今周刊",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHppWVphVU5pNGstTmNBdUpibVgzSHNUaXBFOUhQN1V4NlhHVXMzNUtySDRleVcwdkZwMU1sMTNkcUppZ1JDbzQ5RUtJbGlvdXdCTHVmX3NfWTdMNThxNTdmamtib1E2N3NSTHhHZ0tna0gyYVhiYll6cDlTdzhrVA?oc=5",
-      "date": "2026-12-29T10:30:31+08:00"
-    },
-    {
-      "title": "國巨、華新科、禾伸堂…被動元件3雄拉回6成撿不撿？法人挺「高階MLCC供不應求」喊便宜- 上市櫃 - 旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qOHVvREFWZEtCa1REUHpFOUQ3QkdHU2xDRGxJMWhxT2tNQk9Gckt2bEZGOW5nT3lHZ2xCSGMwWVBteUVhLTZSLS11TjZLRVBBRmR6M3ZHa241WWFJYmY5Y0dadUkwX2VZMmc?oc=5",
-      "date": "2026-12-29T10:29:46+08:00"
-    },
-    {
-      "title": "2327 國巨* - 距離回到900之上越來越近了 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hYmJyUGZzYnJEd1diZGtKRW1aQXdqcUZjYk5KUGx0WlpLazRzY0Ezay0ycVZkcUVuNGdkRXQ5VGxwSTc1eEt4RlhqMng3dkVQLTIzcW8zQkg?oc=5",
-      "date": "2026-12-29T09:15:05+08:00"
+      "date": "2026-12-29T13:33:05+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T12:44:33.662873+08:00"
+  "updatedAt": "2026-12-29T15:38:31.602495+08:00"
 }

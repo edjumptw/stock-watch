@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-28T00:00:00+08:00",
-  "close": 1045.0,
-  "change": 10.0,
-  "changePct": 0.9662,
-  "volume": 9028725,
-  "bias": "偏弱",
-  "performance20": -7.11,
-  "volumeRatio": 0.61,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-29T00:00:00+08:00",
+  "close": 1100.0,
+  "change": 55.0,
+  "changePct": 5.2632,
+  "volume": 9151501,
+  "bias": "中性",
+  "performance20": -5.58,
+  "volumeRatio": 0.63,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 1058.75,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 919.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 1062.0,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 1235.0,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 1292.9167,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.608
+    "volumeRatio": 0.6278
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.11%。",
-    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
-    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -5.58%。",
+    "本日成交量為前 20 日均量的 0.63 倍，量能較平淡。",
+    "RSI(14) 為 50.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,34 +1172,43 @@
       "ma5": 1048.0,
       "ma20": 1062.0,
       "ma60": 1306.3333
+    },
+    {
+      "date": "2026-12-29",
+      "close": 1100.0,
+      "volume": 9151501,
+      "rsi": 50.81,
+      "ma5": 1046.0,
+      "ma20": 1058.75,
+      "ma60": 1292.9167
     }
   ],
   "news": [
     {
-      "title": "泰達電今年漲幅全吐！股價從364泰銖回落 砸136億泰銖擴產AI電源 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPU1Rtd2RJQnNad2NjS2J4LXhFQmVHMTk2Sk85RTF0VHJtRGg3a1BxU29WX1VDUVNPQjVTMHFtVkItendLcWxjMUcxOEtuYUIxYmfSAVBBVV95cUxNYjA3R1Mway1LM05TYXBJcFRIdVROV09zZVJndnkyNUhfWG40Yzl1dUZaMkF2dmU4SmlIRnZDRzZacGVGcVVVMnVXajRkaVdOcQ?oc=5",
-      "date": "2026-12-29T11:17:00+08:00"
+      "title": "砸百億泰國擴廠 泰達電研發團隊翻倍衝刺AI伺服器商機 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAycmhuaTJWYnczcXFHVldSaXBLVmVKRUtYbjFzeEpIbjNBVHFfbXVRN3VrTE1waWtTY21sMUdobDZ3RjFnZFgtejFMQ1VkNVQtdFJ1bW1mcmFEVDF5bGhNRXFsMEVJUQ?oc=5",
+      "date": "2026-12-29T15:25:00+08:00"
     },
     {
-      "title": "持股大砍剩1成5！股市獅公示警：台股1月恐殺到32500點「南電跌到這價位我一定買」！國巨台達電操作曝光 - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHppWVphVU5pNGstTmNBdUpibVgzSHNUaXBFOUhQN1V4NlhHVXMzNUtySDRleVcwdkZwMU1sMTNkcUppZ1JDbzQ5RUtJbGlvdXdCTHVmX3NfWTdMNThxNTdmamtib1E2N3NSTHhHZ0tna0gyYVhiYll6cDlTdzhrVA?oc=5",
-      "date": "2026-12-29T10:30:31+08:00"
-    },
-    {
-      "title": "6245 立端- 立端、台達電（雙劍合璧）強化集團綜效- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kQ09ISnZJQ2t0a0RETHBUWEVtaTJrR0p0eWdMaE83eGpBa0h3aFdnckJ2cThzZFR4SEZCdjNuT3llcFp1VmpLVVZkRl9UR2kwdzFHSXFoc0c?oc=5",
-      "date": "2026-12-29T10:29:17+08:00"
-    },
-    {
-      "title": "台達電全球擴產再下一城，泰國近 4 億美元投資案獲准 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3pMRURLdGhRcEJ4RTlUZzkxM0pIRFhzRkJiOFpsOWc1OGVGUDRVczNxN0Q5blJjWmdyenlMUmZmc3B2WmM0MXBLa040Um9aMTVVZW9fMGt5VUFNbkp3X1NVV2NCaGY1WXdiVnRYZXZNY2ExeXZmNkFTTmJjYWJzTVNSODQ?oc=5",
-      "date": "2026-12-29T10:22:19+08:00"
-    },
-    {
-      "title": "台股站回38K！開盤後彈逾500點 聯發科、台達電領漲 - 知新聞",
+      "title": "外資買超224億！ABF、被動元件及千金股全面反攻 台股收漲904點站上月線 - 知新聞",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44SjhBTzJSQnI2VUQzVUdfcGN6aXZlSW43eXBlTkl6Wm5nRjl0Wk0zMzY5SW95MHRVOHFZelNZRUZEenkzOC1hcUVXLXlZc3dVNEozWjJhTkxoc0FqYzE1aHlyU3AtV25XUU9EbW9LQQ?oc=5",
-      "date": "2026-12-29T09:10:00+08:00"
+      "date": "2026-12-29T15:12:34+08:00"
+    },
+    {
+      "title": "〈台股盤後〉台股封關倒數3天走勢回穩 大漲904點站回3萬8關卡同步收復月線 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XZG81WHo3VHg4cnJHSlVadmRheVVOVzV6N2owNkZQT3Q3dlNNRHJGVkJCdkFFbGI3dlVkdEdZM0U0SWVxYkRFMTRJdDFkLTVlTHRTSmlzRFZqREVLQ1c4N0k2Wlc?oc=5",
+      "date": "2026-12-29T14:43:37+08:00"
+    },
+    {
+      "title": "台股開高震盪走高 反彈904點收38774點 - 芋傳媒 TaroNews",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pS0tPZXBjdm1zaXpTVjk1b012U0hXVXZTSW52LUxzQmM1RG9qWW9EZW5PT1puWk8xemFCd2NBMjlmTmN2SEUzd0hGTDltT3B3?oc=5",
+      "date": "2026-12-29T14:36:24+08:00"
+    },
+    {
+      "title": "台股強彈904點！收復3萬8大關 - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2pBRU9JQ21WT2s3VzdOdjA5WjBKdWJ5NDV5VXFSSTYybGdHbkFVeFJHbGZ4ZXJlaEU2VzVxN3doX3hoRWpVSGJDYmFxTjI1bWNiS3psZWp4X1B1MFNIcWhLemQ1NjFVYlhrcU1tYmlzUG4wMGh5cWg4UFFON2xXOFRBMFBnUFIyVXVR?oc=5",
+      "date": "2026-12-29T14:17:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-29T12:44:34.823833+08:00"
+  "updatedAt": "2026-12-29T15:38:32.616002+08:00"
 }
