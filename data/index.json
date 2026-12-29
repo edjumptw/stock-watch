@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:24:30.900151+08:00",
+  "updatedAt": "2026-12-29T23:49:06.437116+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3622,11 +3622,6 @@
           "date": "2026-12-29T22:45:00+08:00"
         },
         {
-          "title": "台積電被勒索集團點名「倒數10天」 超微、日月光同登名單 | 蕭宥宸 | 新聞 - 風傳媒",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YY2hHY1N0b19HbV9MTk9WTW5PWFI0enlETHBmM0lfSzZOZzBRR3dwLXhIUWxNQU04eGVTQ2hfeTQ1cjlIWWZjY1Zwb1Qxdw?oc=5",
-          "date": "2026-12-29T22:06:00+08:00"
-        },
-        {
           "title": "2330 台積電 - 指數今天上漲視為60分第三四浪不重疊38270有機會走五波- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DSVo1YVFNdUYtLVV6aGRHdFFPR19XdnFuWTJGbXNzdDVlVElyNjhyNjBhOXZPSUNENHlkbDBhZk85VXUtakZzVkQ2X3BlV2VKamZtQTNSLUM?oc=5",
           "date": "2026-12-29T22:02:29+08:00"
@@ -3635,9 +3630,14 @@
           "title": "大行評級｜大摩：台積電先進製程有望再升價5%-10%，維持“增持”評級 - TradingView",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NYmNoRUxlR016UG1UZkRNOFh5Z05wa3ZzaXpYV2p3Y2VYRE03d0lyMWExQlhvWHlRamFrVTNYbDdpQ0Z5ZEtjLWlsVzNXVWpHWExhVWxCWk01WWoxbl9mUUl5Z3dSVHhuQkE?oc=5",
           "date": "2026-12-29T21:47:37+08:00"
+        },
+        {
+          "title": "陸晶片製造 落後台積電5至6年 | 中華日報 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKUzZkUTRFLTdyR3Z1d1o2Wi1kbkktVjFBOS1FME1MOGU1Njd0OHgzeGVsWFF0Mkt2T3JDNm5ESXFod29Qd1h4bHYtVU90anlxeW42VERR?oc=5",
+          "date": "2026-12-29T21:44:20+08:00"
         }
       ],
-      "updatedAt": "2026-12-29T23:23:25.353810+08:00"
+      "updatedAt": "2026-12-29T23:48:01.890719+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -4842,12 +4842,12 @@
           "date": "2026-12-28T16:00:00+08:00"
         },
         {
-          "title": "光寶科:公告本公司本次買回庫藏股達新台幣三億元以上 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40c2l3QTBleDVfOXd1TGh3dFRNN25VbDR0M2JiNjFSY3JvYXdsUmVnMzg2MFNXdENWSkctc3NTdFNXR0h6MVcwaVV2QWQxMkE?oc=5",
-          "date": "2026-12-28T15:35:34+08:00"
+          "title": "個股：光寶科(2301)12/28買回庫藏股1,762張，平均每股214.18元 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYVRQNUYxdkZtWmt5UllVYzFNMmtPNGRkOEQ1akIzbUZxVnE2LUNXdFh5T280aE1YSS1yUXVmNDZVWHdMRVZ5X0twYmJtNXJpZGdKY25ueWxnX2p5Y19mRS1EaXR2UmwxcVNUYnZoaHRsLUstekRBWktrY01aTXowWmQxMFcySTJT?oc=5",
+          "date": "2026-12-28T15:41:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-29T23:23:26.115638+08:00"
+      "updatedAt": "2026-12-29T23:48:02.751743+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -7769,6 +7769,11 @@
           "date": "2026-12-29T22:05:00+08:00"
         },
         {
+          "title": "輝達轉運不只走東南亞？韓版RTX 5090顯卡現身深圳華強北，本地供貨吃緊售價大漲| 李靖棠| 新聞 - 風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkVXZKdzlNaUFtdHVyZ2sxblc5WTg2LVVoaW1CU2RxMmwyRzhwZk8tRlBLQXlsdm1LaHhYRWQ0dENlZUE1Y1dVeE5aeHhhUQ?oc=5",
+          "date": "2026-12-29T21:30:00+08:00"
+        },
+        {
           "title": "華新科搶攻「NVIDIA、AMD、Google」商機！明年產能擴增1成 投顧喊目標價253元 - FTNN 新聞網",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1Ulpxckx0a1FZb2x2ejVaUENmVTNHMG9VRXAtMldQVWNYbFRSeDlPbmdQb1B5S0prNTZlUHNKRkxBY09kbGY5ci1zWQ?oc=5",
           "date": "2026-12-29T21:18:00+08:00"
@@ -7782,14 +7787,9 @@
           "title": "馬斯克真心換黃仁勳絕情？親曝採購Nvidia晶片沒比較便宜 打臉紐時報導 - 世界新聞網",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NWFRMRlk2TjRMU05ZNGJsaTg5ck9lUGdYNms1RHpRbVBHbGc3Q2pjVUxsejNPRGFUTjRmdHN0WlNCZlZONm43TUZNOUp6emd6UWlBcFR1UzI1SDhIcFB2TXd30gFnQVVfeXFMUFRtUDRLQWV5U1pZMVg3XzBhTDljYXpERlV3aHFMZTBuSEp1UnRQWTlaclNEZ0hyNW0zTG82N2otemJkNExnWTc2ZDRndThEOEE4SUF1dUtDSjJDTWhhTkNoRmZjUGJmYw?oc=5",
           "date": "2026-12-29T20:20:05+08:00"
-        },
-        {
-          "title": "輝達研究員透露正開發 2 兆參數 AI 模型，預計 2027 年推出 - 鏈新聞 ABMedia",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqU3R2VlhzWnFSMGNLWlE2c1duakZxc0c0MHF5Nkhvak84TTBPY2NSc2VRVHZiVWd3WGplRWcwTU9NNERBXzMyQjYxWGJ6T3QtbHRUNFMybjhBV0RISmFYcks5aTBoMTJpb1lzRGZ3?oc=5",
-          "date": "2026-12-29T20:00:18+08:00"
         }
       ],
-      "updatedAt": "2026-12-29T23:23:27.795206+08:00"
+      "updatedAt": "2026-12-29T23:48:04.125967+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9492,6 +9492,11 @@
       ],
       "news": [
         {
+          "title": "美國擴大調查「370萬輛特斯拉車款」！釐清隱藏式電子車門把安全性 - ETtoday車雲",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50YUVkOWFtZGFxVU1qTGJQUUtwRWpMT0Nwc0ttTHhaaE1CbnhuWDV2OW9xTVlWb19adGszQy1QS0V4WVUya3ZWZVhyOVlpVVHSAU5BVV95cUxPb1VSeHlkT1pucnVOMXc5a25wUmJyMk5qaTRrdjJkMF9RTXBEZjFlOVlqVV9OM2ZYLUFnUUN6cFdDQXFhVXdBLWNWZGVJWlE?oc=5",
+          "date": "2026-12-29T23:37:00+08:00"
+        },
+        {
           "title": "【美股盤前】特斯拉法說前夕 進場好時機？ - 三立新聞",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mSXg5cEhZdzhCWXd1MlZ0dDdFTnNvMGpENGdHV3AyRFczZkRHeXZLcTlDaGtyb2R2Q1A0czFoRHJsWjA3cTQtOE5TRQ?oc=5",
           "date": "2026-12-29T21:22:46+08:00"
@@ -9510,14 +9515,9 @@
           "title": "ONON On - US dramatically expands Tesla door handle investigation to include all five models - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VUnVBSnpVRDJwdEMxQ25IV3Y1aXBZVzBQRzE5RkVMc19ueVdwMTllTm05ZmVEbGZnRl9oZHdZcHd1ZkZvdzV0TF9aRXk0d1M1S2ZHSEFZdzI?oc=5",
           "date": "2026-12-29T20:59:36+08:00"
-        },
-        {
-          "title": "美國升級特斯拉車門把手安全調查，涵蓋規模擴大至370萬輛 - AASTOCKS.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGdfZ01lV2tWZmtjQ180Uk9vTURQS0RlZmIxZFNPMWdIZm1oU19TR2o5Z2cyRHlOZ19IQ1hvV0MtNHNzYTd0dmsxVDFLdGVPaDdZSGdBS25vRnhldVV4bk5JUllfcDNrVHVmTVp4LXpFY0RDd1dVMU9HUkMyUktIdEhsZXZ3b1YtM1hvMGZQUld4Y2FkLWY5LVVtV1ZFLV9a?oc=5",
-          "date": "2026-12-29T20:58:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-29T23:23:59.408410+08:00"
+      "updatedAt": "2026-12-29T23:48:35.196484+08:00"
     }
   ]
 }
