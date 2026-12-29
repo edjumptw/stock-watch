@@ -9,10 +9,10 @@
   "close": 141.85000610351562,
   "change": 0.02,
   "changePct": 0.0141,
-  "volume": 140549200,
+  "volume": 141822800,
   "bias": "中性",
   "performance20": -5.74,
-  "volumeRatio": 0.53,
+  "volumeRatio": 0.54,
   "recommendation": {
     "date": "2026-12-28",
     "action": "觀望",
@@ -41,11 +41,11 @@
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.534
+    "volumeRatio": 0.5388
   },
   "commentary": [
     "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -5.74%。",
-    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
+    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
     "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
@@ -1694,7 +1694,7 @@
       "low": 137.71,
       "date": "2026-12-28",
       "close": 141.85,
-      "volume": 140549200,
+      "volume": 141822800,
       "rsi": 47.41,
       "ma5": 140.172,
       "ma20": 137.147,
@@ -1706,6 +1706,11 @@
       "title": "Cracker Barrel翻身狂飆近150%！餐飲股逆勢超越Nvidia、晶片巨頭蒸發逾兆美元 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzdaT3o1WmVFZGtkSDZHanowb2lHZjdEb3hlaVVOaWd2MkFJM3FKUzJLTk5EMG5aTEtpemNuQ2gzUmhaMEptTnNnMDY5eUMwamREZmJDWHhWSHJLalBuMzE0N2VjSG5TbGR0eTRaRFg1Ti1GVEk4ZC1tTDdJZ3pYZFZMS3VQeVN1T2oyRGFB?oc=5",
       "date": "2026-12-30T02:38:13+08:00"
+    },
+    {
+      "title": "現代汽車進軍矽谷搶攻Level 4 NVIDIA與自研AI並進 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOenV6YWNUeVZGbnozRWc1bkJESlU5Q1JfeEt3eVdhMWlVSXFGSUkzQXhDejVGb1FlbTltRENuQlNiQUhDU195ZVdCQ2tIMHVxUGpHR2h4UllHSlkxVXZRTVNjTzdrUWFrcnBYYTBILWlBbjZHVGotbGtjRHMxck1uc1l2M0R0MkZubmNKY1NYZVZKWlRHS3ZUVg?oc=5",
+      "date": "2026-12-30T02:22:00+08:00"
     },
     {
       "title": "AI霸主風暴來襲：Google遭駭、Nvidia權勢鬆動 華府緊盯生成式AI權力版圖重洗牌 - CMoney投資網誌",
@@ -1721,12 +1726,7 @@
       "title": "輝達轉運不只走東南亞？韓版RTX 5090顯卡現身深圳華強北，本地供貨吃緊售價大漲| 李靖棠| 新聞 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkVXZKdzlNaUFtdHVyZ2sxblc5WTg2LVVoaW1CU2RxMmwyRzhwZk8tRlBLQXlsdm1LaHhYRWQ0dENlZUE1Y1dVeE5aeHhhUQ?oc=5",
       "date": "2026-12-29T21:30:00+08:00"
-    },
-    {
-      "title": "華新科搶攻「NVIDIA、AMD、Google」商機！明年產能擴增1成 投顧喊目標價253元 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1Ulpxckx0a1FZb2x2ejVaUENmVTNHMG9VRXAtMldQVWNYbFRSeDlPbmdQb1B5S0prNTZlUHNKRkxBY09kbGY5ci1zWQ?oc=5",
-      "date": "2026-12-29T21:18:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T02:46:54.832824+08:00"
+  "updatedAt": "2026-12-30T04:07:10.716493+08:00"
 }

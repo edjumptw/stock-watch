@@ -9,7 +9,7 @@
   "close": 385.8299865722656,
   "change": -7.69,
   "changePct": -1.9542,
-  "volume": 21882400,
+  "volume": 21959000,
   "bias": "中性",
   "performance20": -3.54,
   "volumeRatio": 0.65,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.648
+    "volumeRatio": 0.6503
   },
   "commentary": [
     "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 -3.54%。",
@@ -1690,7 +1690,7 @@
       "low": 379.78,
       "date": "2026-12-28",
       "close": 385.83,
-      "volume": 21882400,
+      "volume": 21959000,
       "rsi": 51.54,
       "ma5": 391.414,
       "ma20": 384.7905,
@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
+      "title": "Tesla（TSLA）股票盘中跌幅达8.27%，现报353.91美元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uamwxYm00LWFSNXNpNUl4Z2FuVl9iZHhOelUwVFlWLUxzdDJpMlNzWFZQZTRGdGluUUg2UmFIVUxnUG1IYnVaZzNFWk9yRUFfcjNEZXBETzh6dTBLa0FQWFpTenN4QQ?oc=5",
+      "date": "2026-12-30T02:48:49+08:00"
+    },
+    {
+      "title": "【漫圖秒懂】Tesla晶圓廠成本愈來愈高 Terafab投資上看80億美元！ - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wVXlOdThCcFJnd0ZPaURnMzl3MmJNd1hRRmhBMU8xTGJuUlhQRTJSRkk5Y3BkQTZHbDlYU0lyaDdPSHZud2hYRndWU0JHMF8tZVhxVGNKMDB5cG85b1JhcEZyeXE2akZ6cndJ?oc=5",
+      "date": "2026-12-30T02:11:00+08:00"
+    },
+    {
       "title": "美國Cybercab首交私人車主！沒方向盤、只能在指定區域跑！ - JUKSY 街星",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pc0VtR0RPMk1VTmNBYWlBbDhMeTgyazdhWHpRZ1IzQ2Q0V0pHaXlib3B6ZmhpT0tsVE9tZ09qMHF3RnRoSzVvM1BtSGc?oc=5",
       "date": "2026-12-30T00:20:43+08:00"
     },
     {
+      "title": "[U-EV]12月底還沒到、Tesla單月交車已突破7,000輛！臺灣電動車全年可望進逼5萬輛大關 - U-CAR新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxUXZweXd3MVFDdFZOZHgwVDNWSGVVMWZKMXUtMGFYSEFPQmJvTEVPOW5sbUdWYXYyVG10YWsxTVZBUTI5c1BwVU5zaGtyZkNzX1A3Y1RzNA?oc=5",
+      "date": "2026-12-29T23:52:34+08:00"
+    },
+    {
       "title": "美國擴大調查「370萬輛特斯拉車款」！釐清隱藏式電子車門把安全性 - ETtoday車雲",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50YUVkOWFtZGFxVU1qTGJQUUtwRWpMT0Nwc0ttTHhaaE1CbnhuWDV2OW9xTVlWb19adGszQy1QS0V4WVUya3ZWZVhyOVlpVVHSAU5BVV95cUxPb1VSeHlkT1pucnVOMXc5a25wUmJyMk5qaTRrdjJkMF9RTXBEZjFlOVlqVV9OM2ZYLUFnUUN6cFdDQXFhVXdBLWNWZGVJWlE?oc=5",
       "date": "2026-12-29T23:37:00+08:00"
-    },
-    {
-      "title": "[U-EV]12月底還沒到、Tesla單月交車已突破7,000輛！臺灣電動車全年可望進逼5萬輛大關 - U-CAR",
-      "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxOa01MNFR1VWFIMW9LRzlZS1NMdG84aWdISWVZRUFrZ3BOM2RFMmU2UFlOejR4eXp4dThrMGQyNnZsbFVWYTY5cHV2Q1p0cXBiODBReUpPbU9tc083ZTdTMDMxMDdNRzZ0Sld4QmRieDk0RWpsTUZodm1XZnExTkJXNXNOS25UQ1dhVE9ia3ZTZEFpTkFfUDZzVEhKWVFENDBEYzc0czZSZlpxb1N2RWJXUzItNGs5cEgwVWRneEhWdWprN1FuZUYtSjBVZTlvOF9XdFFKWGJfMDV0OUhaVG9QLVVyUVJIakJvdDk2b2hzdGRweFFTTHZGR0ZvZnVSUm5IRkRuQjBQZlRVRFpZQ2VIUUxiZngxbks2b3lTdlpub3ZwcDByMFFYelF0cVdzdkw3X0p0YzlfVGY1OWU2anFRVnpOeEt6NTY3eHRCUjEtUTBEcHROcjNCWDdHdUstaHZjQXpSbGZPUy0zTHhfOThrTGl2eVE5Nlkzd3ltNkU0LTEwY0d3R2E1RUZWUjZXNUdTdkZhVlBueFg0T2xZeTMxQVVBeGozbHdzaDMyQS13aUhGdUtQNlBUdk9lV0lha0RrQklDX0VDc01SZFpfTnpj?oc=5",
-      "date": "2026-12-29T23:11:22+08:00"
-    },
-    {
-      "title": "【美股盤前】特斯拉法說前夕 進場好時機？ - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mSXg5cEhZdzhCWXd1MlZ0dDdFTnNvMGpENGdHV3AyRFczZkRHeXZLcTlDaGtyb2R2Q1A0czFoRHJsWjA3cTQtOE5TRQ?oc=5",
-      "date": "2026-12-29T21:22:46+08:00"
-    },
-    {
-      "title": "特斯拉法說前夕 進場好時機？ - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTazA5VUVqX0wxMnpCaFg0WEVScjJaYU9rYmpkeFNjcEtaWlpFbkxyYTFKWC1IVmFXZ3E1b3ZfX0p6TGdiYXZiNFh1YXAzMDA5djZBTFU5UWxkUmhz?oc=5",
-      "date": "2026-12-29T21:10:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T02:47:26.092834+08:00"
+  "updatedAt": "2026-12-30T04:07:42.253516+08:00"
 }
