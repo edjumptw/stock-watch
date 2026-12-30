@@ -9,7 +9,7 @@
   "close": 384.239990234375,
   "change": -1.59,
   "changePct": -0.4121,
-  "volume": 15639800,
+  "volume": 15702400,
   "bias": "中性",
   "performance20": -7.13,
   "volumeRatio": 0.47,
@@ -37,7 +37,7 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.4664
+    "volumeRatio": 0.4683
   },
   "commentary": [
     "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 -7.13%。",
@@ -1690,7 +1690,7 @@
       "low": 382.97,
       "date": "2026-12-29",
       "close": 384.24,
-      "volume": 15639800,
+      "volume": 15702400,
       "rsi": 50.77,
       "ma5": 389.954,
       "ma20": 383.316,
@@ -1699,30 +1699,30 @@
   ],
   "news": [
     {
+      "title": "DIGITIMES Today：中國AI算力「退路」接連關閉| Tesla領航台灣EV總銷售拚5萬輛| 三星首度讓AI代理操作電腦 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBieGhNUEtvTVdVbm8wRVlVNlJ4OG0xVDFUMXBuN1BXbWFYNWhndE9NdldjdFUxaE5QQk9BOTkxOWpBRHpYOUN5MTFBUGJTSnc1LXNZZ28wcWhja2VtQjhIZlNVa3BOeUJ6RURJ?oc=5",
+      "date": "2026-12-31T02:56:15+08:00"
+    },
+    {
+      "title": "馬斯克表示特斯拉與 Anthropic 簽署「長期」協議 短暫爭議後 - Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TNmpDbGFpM05xMzNvU1I0N0lSdDRmS212LXNvLXhjai0xQ2I2aEk4c0JZckstY1d6TUVHWDBzbGVoeDAxRXlkQ0M0LVBmZjg2cHp0dWJEOA?oc=5",
+      "date": "2026-12-31T02:48:25+08:00"
+    },
+    {
+      "title": "【全國新聞】美國交通安全局擴大調查Tesla電子車門把手 或需大規模召回（視頻） - KTSF.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wRS11LTVleE1KbTZEUnc3bFlvUVZ3anFIWGNfeUtRb216TERjckZYM2ktY0JNdXRqQkxGNXZLbjB0bVJlN0xRaE1ZYkVkWUNQQzB0RVZNTjYya2RmdnJKZHRNdFlYNXc?oc=5",
+      "date": "2026-12-31T02:41:09+08:00"
+    },
+    {
+      "title": "Tesla領航台灣EV總銷售拚5萬輛 行車電腦、零件與光學鏈助威 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9haXcybFlqSDJwVVNxMHpNcDhFbU1pXzNJSEZyTEhqSElJcjFtcFhOcThUVHkyUE5Fc1Y2dGZOYVZPcmtveklzN1ZVMzh3S1R3ek5tQlBaN0hiXy1FSlJCVVdiR0JSNVNxWF80?oc=5",
+      "date": "2026-12-31T02:03:00+08:00"
+    },
+    {
       "title": "涵蓋370萬輛全車系！NHTSA升級調查Tesla電子門把手，12V斷電恐致車內受困風險 - SUPERMOTO8 | 超級摩托幫",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kQXRMV25ldERpcmk5SzRYZDlxZzlRa3BGZ3kyY2pwc0gteExJR2dheE5RTlVUQ0pfNGdZUFBhYy1LeWg3SWZzRkhBNU51UTZ0Zm13?oc=5",
       "date": "2026-12-31T00:17:14+08:00"
-    },
-    {
-      "title": "特斯拉門把手或令乘客受困 當局擴大調查 - Singtaousa",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNkR6YUJwOUg2UVhKVXkyZGp5SEUyM2JIdTNIYWROVTI1MV9kcFJXYUhRMWZ3MTlEelk4YThoclk0a0VaUVBxT3VlaGx6Z1BIa215bnZLUFItYnNKZkdxaHd6aWpHMHE0ajk4TV9BUW1Sdjd3Q2otTDBGclJWZy1qYlVyajlCdw?oc=5",
-      "date": "2026-12-30T23:00:00+08:00"
-    },
-    {
-      "title": "美股開市｜道指標普現「死亡交叉」 Tesla全年交付量料回升 - 星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPOVFvSVB1SmNJamg1OU5TdXYyYV8xQ3Rycm00Wl91TTRocmZQTG95aUJrLW9hN1JIMzJQMW91VUFvREZIRlFrYk5lQXlELW5YVm5yUklqOXVIaW9VMElDZGlPT2RNeVNJRmp4UXpOVkdjS3otcG1FT3JEcU0zZmVidFlJTld2dVFPVzBaMldTN1d2YTRfTm4wYUlUaWd5Ujk0czFfdWo2N0J6TEpnUDIwckgtdF9rcW1zdkw2QUptWjZOWU9maHVGal9YdGlwN2Q0RXN0MXNJd3NES2tPbTZvNGtmWU1LUDZBamYyVk5Id1lmdzdZbnpGcFNiVnBNSjdBWklxNmFXWUNtRFJPaFhkQU02ZEc1ZTVCLVpTRFB2cTdiT3lEOGtkcUhlMXJqODB2OXFic0lQcENwbWpzMm96MUZwNm9jRE5lWHJheGRJLXp1TmRZQ3pZQmNpUTF1VmFjTG9HX05aV3pBczMtVUhNMlNOT3ZCUU5k?oc=5",
-      "date": "2026-12-30T22:36:23+08:00"
-    },
-    {
-      "title": "Tesla model y rwd 少跑、原本鈑件 - Mobile01",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WXVONWhreVJfRzE4MWpMR3hTQnRBektLNG5RcWQ1VVJVTzBUUHRkRzdVZkJud3JUa0Z0THd4ZExTbU16OUpvbVNwY3daZWRtQnhQeW4wYmNHQzQ4OGM3azhYYVE3QQ?oc=5",
-      "date": "2026-12-30T21:33:07+08:00"
-    },
-    {
-      "title": "Baird維持Tesla目標價375美元，看淡Robotaxi與Optimus明年業績貢獻 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80T1g1XzNPc2pHNURWaTM1QjdRVEtjMHdiSmlZRi0tcldIbjZvX2taeG9vRXlqXzMtUTFmSEk2eFNHTmtxdWpwVjVidHQ1eC0xcWhjak9TUEE3cnVRWEdXOE1ZcUtfeDI2RWsyT09LNVV2aEVSOU9nekF3?oc=5",
-      "date": "2026-12-30T20:55:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T01:20:37.905429+08:00"
+  "updatedAt": "2026-12-31T03:42:16.810466+08:00"
 }
