@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-28T00:00:00+08:00",
-  "close": 327.0,
-  "change": 4.0,
-  "changePct": 1.2384,
-  "volume": 17290414,
-  "bias": "偏弱",
-  "performance20": -4.94,
-  "volumeRatio": 0.51,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-29T00:00:00+08:00",
+  "close": 341.0,
+  "change": 14.0,
+  "changePct": 4.2813,
+  "volume": 19817541,
+  "bias": "中性",
+  "performance20": -8.58,
+  "volumeRatio": 0.6,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 352.1,
+        "price": 350.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5091
+    "volumeRatio": 0.6047
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -4.94%。",
-    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
-    "RSI(14) 為 41.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.58%。",
+    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
+    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,9 +1168,33 @@
       "ma5": 332.7,
       "ma20": 352.1,
       "ma60": 435.4833
+    },
+    {
+      "date": "2026-12-29",
+      "close": 341.0,
+      "volume": 19817541,
+      "rsi": 45.44,
+      "ma5": 329.9,
+      "ma20": 350.5,
+      "ma60": 431.1333
     }
   ],
   "news": [
+    {
+      "title": "皇翔投資聯發科、國巨失利賠3.7億！財經達人酸：年度最大韭菜 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQWmx6RlJIdkx6bFA4cVY0ak9UNkRLa0dSSFZlaDJFNm9wTDRNN1h2ZXJFTFBYbmsyU3NIWHF2MldqMWlGZVVPQW5sZlVMaVlVRG5ZMFQ2MkN5WUdpVDdGRi05WXdaR05Ic0RHaVFMbXZpdlhPNzdWMDBtalZoM3ZlT0VZT21UQU85anl4VW1YSE1QUnNQbktZc0ZVMHVEWXFnaXYyRjNMZ01rYlR0VXQtcUlrTEh0ckotY1BVMW9PWU4zUURtMFlHaUZzQjZkM0p1QnRPcjI4d1RkdDIyNmxrTVpQY1NpdFhXbWFOdXpHRC1Ga1oyaGNnUEp2MjE1LWpsNkdwZ29nU19UNjNhTmQ1OXB3aEEzb3RMVjltOTZlM2N0Sm5tdWtrdzIyT0pSMGt2bngzLUxTZ0o3YjcwQ0pPTGVkNDBITlplUjJGSFZCcTdfZjhMSWNpUTgwNjdjb3NFY2lIeml2VWMyMmNWWGtXX0ttdkZCb29sR1dr?oc=5",
+      "date": "2026-12-30T10:11:49+08:00"
+    },
+    {
+      "title": "賣聯發科損失近1億元買國巨恐賠4億元這檔營建股遭酸大韭菜- 證券 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFN3VKMHNTV09EZ1dKT0gzMGdwMW1Rd1VETVNEeUF1dHBvRG1uX3ZGMDl4YzJHeTFxQnRMV2JhWkdGeExucjljWnpDSU5GMGhMQ3RBUUlDUGZNbGhYdkhF?oc=5",
+      "date": "2026-12-30T09:47:00+08:00"
+    },
+    {
+      "title": "皇翔賣聯發科損失近1億元！買國巨恐賠4億元遭酸大韭菜- 財經 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13bm1rUk5Nc2Y5ZlZyZFJ0MFE3TVByZjVMUEowcnVZU3BIbWZJNVRGVjc4S1JxM0VrRmRRbkhiNjFraEloWWV2UDNsRmZ5eU1rNWphOEg0Q0dncXEtN2g2MldtdXRQMGJpeEllWEhn?oc=5",
+      "date": "2026-12-30T09:13:33+08:00"
+    },
     {
       "title": "國巨、華新科、禾伸堂被動元件3雄拉回逾6成能撿嗎？法人1原因喊買進 - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JVXRpVE1fa1J6azZsWjlwNGRaay1BX1BHZHpmNjhHeVlicmV0SFZiOWxCQUpQREpVRHpwNThjUElFOGZDSE1qTklKUQ?oc=5",
@@ -1180,22 +1204,7 @@
       "title": "皇翔投資失利連環爆！狂賣聯發科再賠近億 專家：年度最大韭菜獎？ - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44empBVnVZR0FKcjZWaHpkMGhKa2ZEb3FGejdwa2Q2VjZhdlc0bURTMERVYVNzQWl0SVB0SS0wMGlzQW83ZVRaLWI1OA?oc=5",
       "date": "2026-12-29T23:02:41+08:00"
-    },
-    {
-      "title": "皇翔投資失利連環爆！狂賣聯發科再賠近億 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5QmszQ200eWwwT3ppeU5TMzl2LTk4V0RiNG9lRVg1Z3JqWU90eWxsclUwZVJ2VE5SMTA5bS1UNzBDNXNNU2JQelNZVmdZcU9PZWN5cHNqR1dpX3Rp?oc=5",
-      "date": "2026-12-29T23:00:00+08:00"
-    },
-    {
-      "title": "2327 國巨* - 給各位參考 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zNXU3V3ByaWhhSXBlT0tnSWFhVXNvS2IzTHZ3eVNKN3BLYnBTRFdhTnF2OEdoVlppRHFHcGswYTFpZHpZZ2dzWThCSmlWZVdvT1JFa2ZnaWk?oc=5",
-      "date": "2026-12-29T19:45:24+08:00"
-    },
-    {
-      "title": "從千元俱樂部跌回341元！葉育碩笑談抄底「這被動元件廠」恐離婚 網嘆：再買已悲劇 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HZkRvZGtCeEJTUTFlS1dOZVBnakU1WHc3dlJ1SXUxNU1IdG9pa1hNYVRMazNnQl9VUHNaeC1FRk1zSXJZX1dCUzA5MA?oc=5",
-      "date": "2026-12-29T19:15:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T02:46:50.971744+08:00"
+  "updatedAt": "2026-12-30T10:15:58.526124+08:00"
 }

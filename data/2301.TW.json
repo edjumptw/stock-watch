@@ -3,17 +3,17 @@
   "name": "光寶科",
   "query": "光寶科",
   "currency": "TWD",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-28T00:00:00+08:00",
-  "close": 215.5,
-  "change": 0.5,
-  "changePct": 0.2326,
-  "volume": 15298722,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-29T00:00:00+08:00",
+  "close": 230.0,
+  "change": 14.5,
+  "changePct": 6.7285,
+  "volume": 18938121,
   "bias": "中性",
-  "performance20": 10.23,
-  "volumeRatio": 0.96,
+  "performance20": 9.26,
+  "volumeRatio": 1.2,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,37 +22,33 @@
     ],
     "support": [
       {
-        "price": 208.575,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 229.8333,
+        "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 186.0,
-        "source": "近 20 日最低收盤價"
+        "price": 209.55,
+        "source": "MA20（近 20 日收盤均價）"
       }
     ],
     "resistance": [
       {
         "price": 230.0,
         "source": "近 20 日最高收盤價"
-      },
-      {
-        "price": 230.7417,
-        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.9635
+    "volumeRatio": 1.1967
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +10.23%。",
-    "本日成交量為前 20 日均量的 0.96 倍，量能接近平常。",
-    "RSI(14) 為 52.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 +9.26%。",
+    "本日成交量為前 20 日均量的 1.20 倍，量能接近平常。",
+    "RSI(14) 為 57.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
       "date": "2026-06-29",
       "close": 211.5,
       "volume": 21480315,
-      "rsi": 48.55,
+      "rsi": 48.56,
       "ma5": 213.6,
       "ma20": 220.35,
       "ma60": 197.6833
@@ -1172,13 +1168,32 @@
       "ma5": 211.6,
       "ma20": 208.575,
       "ma60": 230.7417
+    },
+    {
+      "date": "2026-12-29",
+      "close": 230.0,
+      "volume": 18938121,
+      "rsi": 57.76,
+      "ma5": 214.5,
+      "ma20": 209.55,
+      "ma60": 229.8333
     }
   ],
   "news": [
     {
+      "title": "《投信買超9-1》宏碁(17999)、光寶科(6433)、和碩(6009) - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmpNQ0Q3b3lydkVkVkc5aVRPVzMxaTVGQkJLS0lpSmNYZV8weWp4ZHFYZjZidWFOZkZab3BaRG1kdlFla3Q4ekt5QldFQjZUSDdGdnQwZVJkd2xDTWtoRlpyX0w5VTBZaHFjdEdyREpNSTZnemMtQk1oUUxtWnd1dGJYbWJCRzhJ?oc=5",
+      "date": "2026-12-30T07:35:00+08:00"
+    },
+    {
       "title": "AI機櫃功耗再跳級！光寶科、台達電搶供電主導權 誰能吃下最大餅？ - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPWHBhUmlMSWlTTTFIQmVmQVpyalB1T09WVG5pcUtQOW9yX1drU3FOOF8xMTkzQ3VDTGRsNENqVkZCOXlDcEEyMWhoanJZNmRJNkVwWVYzODJmVmh1WDJ3VWNfOTBRclRLaWsxTzI5VkRyakhkTGV5aXF0azE4dnZIZFBYUGg0bGJlN1FBdEV5eXRIcUJSRnNlTEMtLURxRnBhcm4wSmNXUjk2bW9MbHI4NW5hTDY5Q1BmOEF0ODZJN2c4Ty0xOEEzTkZ4c3lJMmdWU3p1WkZYNUlpR2ZMNUZUSHJXTTdFNFh5NEQ1dFNvaWgtaXRaaW9uS1BMR0RoU1BjcGNmNW5IMml6NGNNUVFsMlNtR3hWS3RJdndlVU55RkF1aTlvSThHN01TRjV6dXZHTGFLWmg5UFJxbl9wTTFZMmtqMDlZRzhacGJlczNROS1ValVzeHJwRFpieUFURzVTbWJuUWtuSWs0Z0dGT25SdjdlWmxiZFM2Nkhncmd3QTg4SXhzLUs5eVpoOEFTcDFwSWc?oc=5",
       "date": "2026-12-30T02:05:00+08:00"
+    },
+    {
+      "title": "AI機櫃功耗再跳級 這2檔誰能吃下大餅？ - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JYVNnSzVIR2VTUGJfeWR1UWR1MUJPX0NYRUVoVFRoaEczQVkxUzZUNFRKLUhyYUlsSWhoUEZxVm9XelBQTzQ4aHYweTBZZ01yWDB0NHZ1LXluRTBDdXc?oc=5",
+      "date": "2026-12-30T02:00:00+08:00"
     },
     {
       "title": "光寶科貢獻加權指數上漲排第17名。 - CMoney",
@@ -1189,17 +1204,7 @@
       "title": "【12:14 即時新聞】光寶科(2301)盤中走強，庫藏股與AI電源題材受關注 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGwxREdRSjBsM0QtQlVsdEJ3RWp6dTBQcWFqcVF3SHBMZ1k3cDE4YmRjM3RQLUR4MEprbVBxSFRzZVJXT05FTXl1bFR2b1dUQnU0RV9jcjdGdkNpVmlCRjFhYTFJRHBTTE85NE5BaVZaUlJvYkhDOERPbnVoVU1GdzNqOFBveGdvX3dYS3dB?oc=5",
       "date": "2026-12-29T12:14:49+08:00"
-    },
-    {
-      "title": "《投信買超8-2》光寶科(5258)、和碩(5107)、華固(3997) - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXY3YmxJdnF1bnBqd1NOTUc5aWdSNUsweXc4ejRBaHIzYmlvUVMzRWt4Q1dCS2d1OVNFWXNUYXBLVkVGTEdXQjVzc3RzWl9XYzh4LVhlVVE3UWNIZTVuLWlGZXlGbElmU0JKM0ROTUM4UGZiQno1ZmZUNXl6d0hyaktJb1lLcmts?oc=5",
-      "date": "2026-12-29T07:38:00+08:00"
-    },
-    {
-      "title": "《電週邊》光寶科買回庫藏股176.2萬股 每股均價214.18元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYkkxaGFJRUZCWkJ4X3k0SXpvLWlTZ3hXcDJZZ2VmYUt6Wm43bVFGQ05VSUN6clQzZXZwbzJ4eUVCc3lDY2V3WXlBdFZKX0dQRW9UYm11Q2N5dW01QnFjbk1rMldvR0lROTdvWnp6cDE0ZEU1R1JoaDhxcmlpa2RGd2o5b0Y4eF9Z?oc=5",
-      "date": "2026-12-28T16:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T02:46:53.352433+08:00"
+  "updatedAt": "2026-12-30T10:16:00.773747+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-28T00:00:00+08:00",
-  "close": 2120.0,
-  "change": 0.0,
-  "changePct": 0.0,
-  "volume": 17804007,
-  "bias": "偏弱",
-  "performance20": -2.75,
-  "volumeRatio": 0.57,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-29T00:00:00+08:00",
+  "close": 2140.0,
+  "change": 20.0,
+  "changePct": 0.9434,
+  "volume": 16071317,
+  "bias": "中性",
+  "performance20": -6.14,
+  "volumeRatio": 0.53,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 2137.25,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 2000.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 2144.25,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 2268.0833,
+        "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 2274.25,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 2315.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5733
+    "volumeRatio": 0.5347
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -2.75%。",
-    "本日成交量為前 20 日均量的 0.57 倍，量能較平淡。",
-    "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.14%。",
+    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
+    "RSI(14) 為 49.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -57,7 +61,7 @@
       "date": "2026-06-30",
       "close": 2410.0,
       "volume": 42933128,
-      "rsi": 56.33,
+      "rsi": 56.34,
       "ma5": 2380.0,
       "ma20": 2372.0,
       "ma60": 2234.3333
@@ -75,7 +79,7 @@
       "date": "2026-07-02",
       "close": 2465.0,
       "volume": 27485121,
-      "rsi": 58.99,
+      "rsi": 59.0,
       "ma5": 2418.0,
       "ma20": 2380.25,
       "ma60": 2256.0
@@ -795,7 +799,7 @@
       "date": "2026-10-29",
       "close": 2415.0,
       "volume": 16872114,
-      "rsi": 44.36,
+      "rsi": 44.37,
       "ma5": 2402.0,
       "ma20": 2471.0,
       "ma60": 2431.8333
@@ -1168,34 +1172,43 @@
       "ma5": 2129.0,
       "ma20": 2144.25,
       "ma60": 2274.25
+    },
+    {
+      "date": "2026-12-29",
+      "close": 2140.0,
+      "volume": 16071317,
+      "rsi": 49.08,
+      "ma5": 2118.0,
+      "ma20": 2137.25,
+      "ma60": 2268.0833
     }
   ],
   "news": [
     {
-      "title": "台積電鉅資德州建廠- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EbUtuNEFSVlg0RVpfRC1VcWZsX2ZmNHQ4dmlkNGVUUnpENWFhemRNLUJvVDBHWnpnREdodE5XakJjb3lYWmpqd1N4R1JpTzlFTlVkQUJja0tsSzMyTlZ3?oc=5",
-      "date": "2026-12-30T03:00:00+08:00"
+      "title": "【法說會研究觀察】台積電法說最重要三個問題-阮慕驊 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORl9rcWhueWFJUElUQWhidm50RDg3NFBYV29tNjF2cU1yYy1ZaE0yY1Vob1E3TnhxTU1RaF9CNUI5WDBYa1RHdTZTWEZoMXEwNWw0Xy1IRTE0YzY5WF9mRVVtb0dLS0ZudTN2YnVRUGFmendLREt0NVczdE12ZlBERnc5VQ?oc=5",
+      "date": "2026-12-30T10:08:42+08:00"
     },
     {
-      "title": "DIGITIMES Today：三星追不上台積電不只因良率？ | 解讀長鑫反覆進出Section 1260H名單 | NB需求慘兮兮 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVlBzcTI3UE5GQTVfRWpQSVlGcVhiUXBWeHNKeFBFNGlDendwbDZZbTREZFdyOWhvTnMtVXVnU2RBdkJkcUljYzZxUDgtZHFfVjdhUWtjQ0pxbmNBV0RReDhBdHhhekZJckk0?oc=5",
-      "date": "2026-12-30T02:56:15+08:00"
+      "title": "台積電(2330)傳先進製程漲價，毛利率能否跟上獲利想像？-黃勢週期經濟學 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU29JME56RWtnRWNBYV83dHBJR1hIYUY4RF81bWFBOXRkcmFCRlI4QnIyNkpVMEFzTWhPb0ZpZUZuZzJGLXRteklCWjdBRTIxekR6ZFhpeE8xNjVJbVNMQkVEcXRvZFRZQS1mV21sYWtweVpXeks3OGRtNkQtSEhWQkJYT3NaVjA?oc=5",
+      "date": "2026-12-30T10:02:43+08:00"
     },
     {
-      "title": "全球晶圓代工市場第4季新增營收 台積電包辦九成 全年美元業績可望再創高 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Db2c4Zy1vZWNGajJZYXFkNW5xX1cxOERiUWxxM3hua1pET0pkY1NxX1lRbUEtcUU3WGxfajRKbmFOTjMydDg0NHhfWFBseW5TeGZybmVpWEtid9IBX0FVX3lxTFBoWVBJMUNwQXl5TktyWkg0a1AzcEdYeHBWRDIxdEl0Uy16ZlNYd0Qzb0RTemhuUjlicXZERy1XQ3lZMldSQllwaUhlYTAwTW1ycHhhZzNfNll0OFZkUkVR?oc=5",
-      "date": "2026-12-30T02:42:41+08:00"
+      "title": "1.4 奈米競賽白熱化，台積電、英特爾、三星三強布局與量產進度一次看 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oc1Fuc3NsR3FBSlJqNzlvUVVhZTJGUUthS041LUJCUmlOZTZReC1iSE1lVktCQ2NkRjA0eUgyNDU4c1ROekwzMGxJVVlacDRvOHJUNnl1bGJ2SmRMNlZ1VW5kc25hRmZzTGItRnU1N3I?oc=5",
+      "date": "2026-12-30T09:57:05+08:00"
     },
     {
-      "title": "SK 海力士封裝新單 台積電快到手 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3b1ZBb3BscUw4NmdBTGFWSGJKLUVRZVNYWC0xNkpSNTZPLVh2eGx3WVRkUHAta29xdzRFYWEwTTNMRDZfTlJXc0JKYTk3Z0hWLU4zclNxdjVXZ9IBX0FVX3lxTE5VZy1vZkEtWDBJSnZhNVNETGhMa1dQV253a0RWVGl5ODlVcnExSlcyMzVKZExJN01abUpZMnR3bWhTcVhLSjBzQlBXbG13czhmbG1PS2NldEZWanlyVXNF?oc=5",
-      "date": "2026-12-30T02:40:03+08:00"
+      "title": "營收年增34％低預期？台積電法說1月14日登場大摩搶拋「4大問」：3情境目標價同步曝光- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80S1FPZHhEc21tX19YcjdpTlc3MV9McEhmOHg3Wm1CNmlBa0xRNldDTzZ1eENBbEhUUE1IRmlXSzg4N3Qxajg3R0VQdzFaZnJydkRTUU1xd1lSOEcwR3F2NzRna2N6aFlSdVE?oc=5",
+      "date": "2026-12-30T09:51:21+08:00"
     },
     {
-      "title": "台積電產能飆上97%近滿載先進製程Q1傳漲| 科技 - 非凡新聞台",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JMFlXWXUxVjRLdXZNU25BUzFVR2JYaTFCbW1XeTFzMVRFOWNtOG5aZ05odkhDdnl0U0JvZm50YllzMXh0QlBrYVhWaEtSWnFFLVotMlFDQ05XY0xB?oc=5",
-      "date": "2026-12-30T02:30:20+08:00"
+      "title": "有望漲價5～10%！ 大摩喊買台積電 樂觀上看3720元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRGF5S0RKLUM3SkZDUUl5aHFyM3dQbndBMncwMDlpQXZxN25kWkRWaFZDb1cyZXBZeDNjOG0zX1dqODdQay1oTFBsM1lIYTdVdHRiUlY5R2Z2NFRyODUwbkFyZ0pudHA3RTBndE1RQm1aeGxaTkRpN0FReGpnb3pKa0Jsa1Y4Zm5IZmhKeTFpLTN3dDdmbndhX2RfOW9WV0U2RWFpdjFQYng1OWgxR3lONV8xclJ6eElsbmxOdjV5Y3ExN2NEdldpZ3FndXhTTnhoQjN1bHBHZkxSanpQRm1QOWxYUGxDY3RrXzZNb3lBeENnQU5lZkdvVjhYRUs1bHVmd3doTEZDSnRTNUd6eTdjUmFTVjF6ZXdkclgtSDd0R2FPQWJQM1JyMw?oc=5",
+      "date": "2026-12-30T09:33:21+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T04:07:08.258331+08:00"
+  "updatedAt": "2026-12-30T10:15:59.911323+08:00"
 }

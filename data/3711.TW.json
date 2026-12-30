@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-28T00:00:00+08:00",
-  "close": 498.0,
-  "change": -10.0,
-  "changePct": -1.9685,
-  "volume": 13462548,
-  "bias": "偏弱",
-  "performance20": -3.11,
-  "volumeRatio": 0.7,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-29T00:00:00+08:00",
+  "close": 520.0,
+  "change": 22.0,
+  "changePct": 4.4177,
+  "volume": 9713986,
+  "bias": "中性",
+  "performance20": -7.64,
+  "volumeRatio": 0.51,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 530.85,
+        "price": 528.7,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.7009
+    "volumeRatio": 0.5106
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -3.11%。",
-    "本日成交量為前 20 日均量的 0.70 倍，量能較平淡。",
-    "RSI(14) 為 43.6。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -7.64%。",
+    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
+    "RSI(14) 為 47.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,9 +1168,33 @@
       "ma5": 516.1,
       "ma20": 530.85,
       "ma60": 595.0167
+    },
+    {
+      "date": "2026-12-29",
+      "close": 520.0,
+      "volume": 9713986,
+      "rsi": 47.79,
+      "ma5": 510.5,
+      "ma20": 528.7,
+      "ma60": 591.85
     }
   ],
   "news": [
+    {
+      "title": "勒索集團點名台積電、日月光投控、矽品等8家 倒數約10天 未提出入侵證據 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XbXp6Tlc5bDB5dmQ3OUJwcndMZnp0dTBraE00Mzh2cXlqT1otM0VvVEtQVVpQUjBtdUlhWUIyRHJRanBMamNIYTFoZzJ4N1lGdWc?oc=5",
+      "date": "2026-12-30T09:06:59+08:00"
+    },
+    {
+      "title": "日月光投控ADR週二收30.85美元，跌0.24美元或0.77%，折合台幣每股約509.41元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnVLSGFESUs1NXFJUHlWM2F3MnFveVg4dWRpWGFMeUs2RTI3V3J5bml2VDI4RDR4RlRIakltN0FSaUdOQlpiNEd0bHE3ZFdqNG9TMVIxeTFiaERGTmpLWXNUQzV0em9SaUVJVTJQcktkN1pSdWJmbHZKQWo2NFo5R3RUZzhBWFFo?oc=5",
+      "date": "2026-12-30T08:15:00+08:00"
+    },
+    {
+      "title": "日月光投控、京元電權證衝刺 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HYkJ3LU5qYmpjMThNc1htcmN0b2J6OUdGaUttTXI3U2FSZlZMamhKaUR3aEtQYlBnVy13OFZZNUNJcmNLUERFT1pnTzV6RmREYjFLSGdsSGNpUFNHR2tWVGZrU2RvbU5mNnNz?oc=5",
+      "date": "2026-12-30T04:10:00+08:00"
+    },
     {
       "title": "日月光投控、京元電權證衝刺- 日報 - 工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UWFBTdzZsMENQblNKTlJEOFRqeGloUG8zSllWS1FTZ0JCSEhIVGZmOUs5Y2Fwbl9jZ0dGZVgxdmxzc2hwUi1sUkJGVGJGQklNNVNpZE5obXpaZVVwT3Bv?oc=5",
@@ -1180,22 +1204,7 @@
       "title": "日月光投控：台灣福雷電子11/26~12/29向帆宣取得廠務工程一批，計約3.01億元 - 台視全球資訊網",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXFhOHl1N3VMbG1zb3BfRFdvRDZ0cEdCYlZlNFI0SE15YV9VRTREbmhOTzhYcUU1bkc1Yl9OVUg1aUlDQTNBMGkyenVPbTk0aElNZzBURFk0RzZEUzhIUWIxT3E4UnFxYkZyZmtyVEEyTzdYZS1Vc2I0TzZBS0dYd3EwSkhfa21VVTJ1aEctUndQZw?oc=5",
       "date": "2026-12-29T18:32:42+08:00"
-    },
-    {
-      "title": "日月光投控 代子公司台灣福雷電子(股)公司公告向加旺系統科技股份有限公司取得供營業用之廠務工程 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5taXd5TmJLTHZUeHprSFpxRnBMemJ2anp4OEszTFV6ZnZFWHBldnYxNmVqa1hENVZ6N0RJcng1OUp4bkpVbl9JNHJMb3QwVG1DSU5md01WMGI?oc=5",
-      "date": "2026-12-29T16:56:51+08:00"
-    },
-    {
-      "title": "台積電、日月光、矽品、AMD爆資安危機 全球7家半導體大廠遭駭客勒索 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNM3lPTXVOWThPWFp1dFJGT0dMUElTQS1HOC1iN0wzZmJ6dVVvMngxeVhVdHF1QV9pS1FQZW1EX1h0aE1yMFlrQlNxQzZ1WHR0MHQ1Slh6eDg5UTRwajRQMlM4WjFJWlVldG0td2pzQ3hRc0hQTW8zaVc2VkdSRXdIMU1rMkRFQzJkNHg0QXk1QmNCNnJveGFOZEdKb2JkNDYxb0twWGVhSkdRbHhUZk9fZk5GNVNjX0oyWlJ4anZzLTg5a29lbWlCWUxwcDZ6MnA2YTBXQW90VGdYMVFkNFBYa3BYdnhjNVNNclhVZWVEUzV2QzFJSzQ2WEhDVF8wdG5DUVZyb1FYa3lUNElsYjZHLUZmcm1iMlViZS1fNWlxNDZJTGw5NThRNEtfdkZ3QWdQX3Y5WmZmVEdIak5GZVFrVmx0M0N1RUM1R2d3c0JueXRlRGozcjdzRWZrV1pEU041aVBFcTlZWVdMcnc2RWgyZ1Q1bUVMWXdYdEMwUlNuMmFMUXMwX3g4OE5RVGV1YUxvaWJxVHNBOVkzZGYwSmc?oc=5",
-      "date": "2026-12-29T14:54:01+08:00"
-    },
-    {
-      "title": "3711 日月光投控- 今天漲，明天就不妙了1:27分 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80cFpSdDlTc1JYdHNBRjh3U1JKZFJCRFpoRHhTdUZrRDZFeF8yel80b1JfOVRRVmF0VktQSFdidm1jYTNxX0wxaXpxeGViSVhLLW1ZdTcxYVg?oc=5",
-      "date": "2026-12-29T13:27:44+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T04:07:09.946380+08:00"
+  "updatedAt": "2026-12-30T10:16:02.378266+08:00"
 }

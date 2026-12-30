@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-28T00:00:00+08:00",
-  "close": 1045.0,
-  "change": 10.0,
-  "changePct": 0.9662,
-  "volume": 9028725,
-  "bias": "偏弱",
-  "performance20": -7.11,
-  "volumeRatio": 0.61,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-29T00:00:00+08:00",
+  "close": 1100.0,
+  "change": 55.0,
+  "changePct": 5.2632,
+  "volume": 8729379,
+  "bias": "中性",
+  "performance20": -5.58,
+  "volumeRatio": 0.6,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,26 +22,30 @@
     ],
     "support": [
       {
+        "price": 1058.75,
+        "source": "MA20（近 20 日收盤均價）"
+      },
+      {
         "price": 919.0,
         "source": "近 20 日最低收盤價"
       }
     ],
     "resistance": [
       {
-        "price": 1062.0,
-        "source": "MA20（近 20 日收盤均價）"
-      },
-      {
         "price": 1235.0,
         "source": "近 20 日最高收盤價"
+      },
+      {
+        "price": 1292.9167,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.608
+    "volumeRatio": 0.5988
   },
   "commentary": [
-    "技術面偏弱：短中長均線由下而上排列，近 20 個交易日漲跌 -7.11%。",
-    "本日成交量為前 20 日均量的 0.61 倍，量能較平淡。",
-    "RSI(14) 為 46.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -5.58%。",
+    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
+    "RSI(14) 為 50.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,9 +1172,28 @@
       "ma5": 1048.0,
       "ma20": 1062.0,
       "ma60": 1306.3333
+    },
+    {
+      "date": "2026-12-29",
+      "close": 1100.0,
+      "volume": 8729379,
+      "rsi": 50.81,
+      "ma5": 1046.0,
+      "ma20": 1058.75,
+      "ma60": 1292.9167
     }
   ],
   "news": [
+    {
+      "title": "《台股瞭望台》美債殖利率攀高 美股費半收黑等5則 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjY3SEhkVEt1OUJDdUc2X2F6aG9qTUNITHhOcmxWSlB2c1R3cldzZkl4cWRzS2VPdGF4SUNtV1dUbm45LWwzNDV2ZEtlaE42NmJoZnhMVkVQOElPUTllbTdoX3ZMOVNLaGZVN3ZiTnBWRzFGRnROQTlfUnRJSzJLTFpjQlNOYmZIRTJodEp0eUp5UQ?oc=5",
+      "date": "2026-12-30T10:03:46+08:00"
+    },
+    {
+      "title": "【科技早餐】台達電泰國擴產約 132 億元！台灣矽光子產業拚 2031 年全球市占五成 - TechOrange 科技報橘",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10bVhMVmhSZE9KT3lYeEdKb19UNktwQTNhNVE0cVhyTkgzOUREcWxvOVFHR29DUmdQMGRheFVWR1J2U1hEZkhkYVhRWk9qYjRPZHJqS1ZZSHRFLWZsT2doWnpsNUpJRGlLN2RPdHVPVQ?oc=5",
+      "date": "2026-12-30T05:30:00+08:00"
+    },
     {
       "title": "證交所放寬3年財測！台積電長期毛利率拚逾56% 聯電、台達電展望這裡看 - 壹蘋新聞網",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdzg2c2Rua0xpY29LV3JTWDJwQUp4RGRrblI0Q0NsX3lNalFSXzk5M29uSGFvNzE3SlFScFJvdFhyTm1Yc1ZVY3psbnBwbmR1NUk4U05OU1FfUFk1M3FWdWE1bEU3UjhibG52dDlCM0pzRk5KcUc0bXZ4U21MNmJwMUVn?oc=5",
@@ -1182,20 +1205,10 @@
       "date": "2026-12-30T02:05:00+08:00"
     },
     {
-      "title": "AI機櫃功耗再跳級 這2檔誰能吃下大餅？ - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JYVNnSzVIR2VTUGJfeWR1UWR1MUJPX0NYRUVoVFRoaEczQVkxUzZUNFRKLUhyYUlsSWhoUEZxVm9XelBQTzQ4aHYweTBZZ01yWDB0NHZ1LXluRTBDdXc?oc=5",
-      "date": "2026-12-30T02:00:00+08:00"
-    },
-    {
       "title": "2308 台達電- 【12/29盤後】09:00 發出起漲訊號的《台達電》，收盤 +5.26% - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51blNqcngwVWdLbzZfakJMMFFUZG1MYmtseUN3Zm81QUd4ZlUzdFUwTXdZa0xOV0d4VEtQSUtrVGt1aTZSaktGQjdsbFdZNW8tZkxiR1BDU3E?oc=5",
       "date": "2026-12-30T01:06:22+08:00"
-    },
-    {
-      "title": "AI股反攻！「這檔」3日漲逾千元、攜雙鴻、創意漲停 台達電、金像電漲半根 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOblV6eUc0bFNoYkFqZEx6MzFoRnU0a3FIaml4SEZaWlZObUYxZnlZQldReE5odjBXTENadHVIYXpUV2YyYno5U1U3dXhwc01yM0lnQTlxUWJpS1psZG5nNEdYbFJITUpZTlpwV1FES1doc3dlWnNZNFBlZGdsS0NrZ3NkYXBBMmVxWVZrQjVRSGl6clFzMGdnSHlidmV3UlhfeW9oZmNPazhQaW8yblMtUm9CdmNNQWJTWEE4bTdqeTFZMGs5bVJBUzhoQUw4Z3ZqejFjaEl4RmJ3Rkd3cGIxSFZvdkVxSHp0ci1hZ0RsN3dwNHVSQWhzTnViTGQtVWRwUVdnN3lPVE5TVEwwZWp6dmRsWUtBUEFEOTN6cUd5X1RTbXNUQnJ0TjBpYVNSbEZh?oc=5",
-      "date": "2026-12-29T17:46:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T02:46:51.798506+08:00"
+  "updatedAt": "2026-12-30T10:15:59.303237+08:00"
 }
