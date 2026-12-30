@@ -4,17 +4,17 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-29T05:00:00+08:00",
-  "close": 385.8299865722656,
-  "change": -7.69,
-  "changePct": -1.9542,
-  "volume": 21959000,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-30T05:00:00+08:00",
+  "close": 384.239990234375,
+  "change": -1.59,
+  "changePct": -0.4121,
+  "volume": 15639800,
   "bias": "中性",
-  "performance20": -3.54,
-  "volumeRatio": 0.65,
+  "performance20": -7.13,
+  "volumeRatio": 0.47,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "續抱",
     "summary": "已有持股可續抱，盯住月線與下方支撐。",
     "reasons": [
@@ -23,11 +23,11 @@
     ],
     "support": [
       {
-        "price": 384.7905,
+        "price": 383.316,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 382.0032,
+        "price": 382.2307,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6503
+    "volumeRatio": 0.4664
   },
   "commentary": [
-    "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 -3.54%。",
-    "本日成交量為前 20 日均量的 0.65 倍，量能較平淡。",
-    "RSI(14) 為 51.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 -7.13%。",
+    "本日成交量為前 20 日均量的 0.47 倍，量能較平淡。",
+    "RSI(14) 為 50.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1695,6 +1695,19 @@
       "ma5": 391.414,
       "ma20": 384.7905,
       "ma60": 382.0032
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 385.59,
+      "high": 389.6,
+      "low": 382.97,
+      "date": "2026-12-29",
+      "close": 384.24,
+      "volume": 15639800,
+      "rsi": 50.77,
+      "ma5": 389.954,
+      "ma20": 383.316,
+      "ma60": 382.2307
     }
   ],
   "news": [
@@ -1714,15 +1727,15 @@
       "date": "2026-12-30T09:14:00+08:00"
     },
     {
-      "title": "特斯拉車門把手設計恐使人受困，美擴大調查 370 萬輛車 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFAzcktickFsOXpfTmhmWmZfVzVPbWVscERGbWc2S3FQN00xcVNfVmc1YVJlVkxlZDhtdkh5dGxmTl9oRldOQl9YN1NvaUMzeUNwSTFWM3VWVGtOcUtSWFdFSHpDS1ljZEhNTTNYS3Y2ZWY2WVh4cDFCUWxqc2oxY3BsUkRhN1NsYnRtQnNMaDVQZzNFT1FGQldxckJDTTdKTXc?oc=5",
-      "date": "2026-12-30T08:46:56+08:00"
-    },
-    {
       "title": "美擴大調查特斯拉車門把手 涵蓋境內近370萬輛車 - 蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXcFNpQmJSamFGd0l1TVVCVHI0VHNLSVpfUHdsY3dTQlQxTUVPaTNEZmJOQjRQbm5Wak40S2FOQUhIS1VQU0hPNHVoY0diOTBuZUE?oc=5",
       "date": "2026-12-30T08:34:29+08:00"
+    },
+    {
+      "title": "長期看空特斯拉的人表示Cybercab改變了他對這檔股票的看法但沒有改變他對執行長的看法：「我不是在支持馬斯克」 - Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWV0hWeWZvTXZ6UVd1TzVhSGdBdnE0UkxpeE5wUmVZMUhsN2kyWmQ1ZnVmVGFwaG1xSlRMc3FSNk44blNqdDRiYnItUmYxWE9HUE9FMW9Ycw?oc=5",
+      "date": "2026-12-30T05:32:25+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T10:16:34.063109+08:00"
+  "updatedAt": "2026-12-30T10:48:13.925267+08:00"
 }

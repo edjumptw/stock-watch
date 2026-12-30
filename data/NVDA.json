@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-28",
-  "dateTaipei": "2026-12-29T05:00:00+08:00",
-  "close": 141.85000610351562,
-  "change": 0.02,
-  "changePct": 0.0141,
-  "volume": 141822800,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-30T05:00:00+08:00",
+  "close": 140.11000061035156,
+  "change": -1.74,
+  "changePct": -1.2267,
+  "volume": 135419300,
   "bias": "中性",
-  "performance20": -5.74,
-  "volumeRatio": 0.54,
+  "performance20": -8.15,
+  "volumeRatio": 0.52,
   "recommendation": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -23,7 +23,7 @@
     ],
     "support": [
       {
-        "price": 137.147,
+        "price": 136.525,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -37,16 +37,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 176.4637,
+        "price": 174.8997,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5388
+    "volumeRatio": 0.5188
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -5.74%。",
-    "本日成交量為前 20 日均量的 0.54 倍，量能較平淡。",
-    "RSI(14) 為 47.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.15%。",
+    "本日成交量為前 20 日均量的 0.52 倍，量能較平淡。",
+    "RSI(14) 為 46.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1699,9 +1699,37 @@
       "ma5": 140.172,
       "ma20": 137.147,
       "ma60": 176.4637
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 141.86,
+      "high": 143.15,
+      "low": 139.33,
+      "date": "2026-12-29",
+      "close": 140.11,
+      "volume": 135419300,
+      "rsi": 46.19,
+      "ma5": 139.906,
+      "ma20": 136.525,
+      "ma60": 174.8997
     }
   ],
   "news": [
+    {
+      "title": "黃仁勳黃樂｜從新加坡晚宴到數十億美元AI芯片交易Megaspeed如何成為中國獲取美國算力的關鍵渠道？ - 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaENXU2hqM1l4bE83ZFRuZG8xdkdGUm5QeHhSN2twVVhyOUtES2tmb1ZHWDh2aUxNNU9DZ3RGeDQxWmxJRFZpUkdMTnJoWUw0bGRmZkxQUnNnU2x5Q3kyQzdGdG1MdGdUZUFTb1UtdmZoTFhST2dhXzBpcjAteDJWZV81UWNvNFAwSDlnelA4MmY1NzJyUkFNUGZkZUtwbDJJ?oc=5",
+      "date": "2026-12-30T10:23:45+08:00"
+    },
+    {
+      "title": "《美股》焦點股：NVIDIA面臨嚴酷競爭 SpaceX打造月鏈計畫 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTENDbENXNVJtemxlYkVHTEZXQThmbWRPSDN0amNucEpkUkpvdFZ5TUIwWjZRYVFFSWotdE9vWjA5eUNTUExTR3JVNURXQjhHVXFNRDFZcXdPMTNYN0RsNHlRdUlsMFNVZThINEw4Mm96Ui1sMEVvaXNkdi1URDdCYmN1X1JmQXVr?oc=5",
+      "date": "2026-12-30T10:19:00+08:00"
+    },
+    {
+      "title": "Nvidia晶片主導地位面臨挑戰 客戶尋求Google或AMD產品替代 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOQlRGZENDUG5BdGg1dXdBSm02b1N6NHBKcjBuaDN6cjI4alBBWjV0N2E1S0hTYXBYaHQxendZZ0JvOFRmT0FLUUtqdUtqbE5HM3NNMFJWQUwtVllsR1F3dUduRS03Wlp0am5YT0VxblliQWJFclJ3cHZJSkY1aE1QMk5NNHVGS2oyT3cyWkZ2YjQ5NGlNZFplTHp4REV2UFgyandxWlBXeXNQNnpzWlZjSE9lNDctWVZpLU5WV2ZGdmdwcV8yREc4VDZRZWRxUFFSQzN0T0VQSTlJQkwta3pOdF9BWFdhV3QyYjFYU245d25tMTgyUV9CRXlxNTRDSlRva1J2OV9OT00zV1N5SWFWMHYyRDhRMVIxRGhxWlBJb1hXRlBvbUpvUzYwYUVfeDJOSXpvc2RROHJWc0hZa2tyUEliWk5Pa3RyRzZBWnZuZlZPazVzczNQNXdaTQ?oc=5",
+      "date": "2026-12-30T10:17:10+08:00"
+    },
     {
       "title": "黃仁勳夫婦捐出 93.3 萬股輝達股票，價值約 41.5 億元 - TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1IxUTZlRXNhUGxxdmp5NkF5YkRkSzZrZl93TWlST3pnRXZBZ0FPUE5PT01FSHluVDZIbmczRktYZW5OeWZOTXFjRTdPOTlnUTc1NDNZUVVtcGRsd01IU0FhY3Jxbzkzd1VSaElsTzMxck1EMDBza2RTQjMzdUJEYl9BYk1lMktoejFfOVU5ZEh4d0E4RFE?oc=5",
@@ -1711,22 +1739,7 @@
       "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動 - TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOejQ5a3VfbXp0UFU4TmxVb0QxQlJONTA4UmJaMXdUZXBKeU5BcTdxQUdjUkJYczBfcFQxcHVsWHdVaHRZb0xuTW5Cc3RXR1dndlZybkthR0dvTDNpNllPZHgyM3cwVGZXUjZDdFBZQS1yUllzQklJRmVCeG1Ua2txd0lEQlRLdng3Y3lBRmxjSENHdw?oc=5",
       "date": "2026-12-30T09:47:04+08:00"
-    },
-    {
-      "title": "客戶考慮「變心」 傳Google估明年AI晶片產量追平Nvidia - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKVXUtYlFfMmZWVEhTVmdnd2VtTkZGOF9kcEw1M2M5VmJmaFduOHNTdVptd2lHYW1tNUFuTFZMNS1nNlMzMkIyMmlmc0pHREZWVWRGdWNQcVhWUEg4eVVZQWtR0gFnQVVfeXFMUHhqaG5SRFBPSVRpWnJyNlhKN3g5WGhvWHZBUTVsMW1vVEYwX1RfM1pFUHlZdG11T2tyVHJ0QlByNGsyWHQtNUIwdF9Ha1dKVVJzV1N0TDRJX1ZjSjZqS1VIbFRSalZsRQ?oc=5",
-      "date": "2026-12-30T09:19:49+08:00"
-    },
-    {
-      "title": "Is NVIDIA a key risk to AI infrastructure? \"The Big Short\" investor: The bubble has burst, but some stocks may still hit new highs! - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1VIVkNjVnR3c18yMEVxVXJmUjZCeUgycmp4OXB5LWhGYnd4VE5PQWlXX01xVUdQZjBLTFhWX2ZCc3VDN3p6Qm5hVG5rbmhheTRZTlpOVmpmeEFLUHpJLXRoRVpJbzBTYlctNE1FZWNoUkNwTEk4ekhPUF9yQlpFUmxBN0JITkhSM2cwaHBTUnh2M3Yybjlz?oc=5",
-      "date": "2026-12-30T09:10:01+08:00"
-    },
-    {
-      "title": "華碩ProArt P16為什麼能成AI工作站？解析128GB統一記憶體與RTX Spark CPU突破 - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yT2VydU5idnhMWjhjbGp4enAxNTBMN1R0ZGdfZVdXRFdyTVVDazFMa3MzUlBteTNMN1RCTlZTbEg3MzFzbXpaN1FLdU5KX3NpbEk1WlZ6NmY0WkZNN21LMGNWUU04aVNkRGc?oc=5",
-      "date": "2026-12-30T08:00:50+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T10:16:02.949908+08:00"
+  "updatedAt": "2026-12-30T10:47:42.343124+08:00"
 }
