@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:22:08.720848+08:00",
+  "updatedAt": "2026-12-31T02:26:09.312220+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1175,6 +1175,11 @@
       ],
       "news": [
         {
+          "title": "集邦預測下季消費性應用冷 MLCC警訊浮現 - udn",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50TUZjb09Fd0l5OHNpWGJEekxpVDNES1R4cG9xM2NyQjViMF9qR3B3aFFSdlFfeWYwS2R0Wldic2R6dE5QUnF6cE5BMWtaYUd10gFWQVVfeXFMTV8yS1lMdWNIdEFwSndHV1QwNEw4Zm1FRkpJOW9rSDJPOFpTNEF2ZTdBT0JEVVlkbkIzRnZjcm5pcnR0aWk3MVNHZ0todVgtU3hHeEUxTmc?oc=5",
+          "date": "2026-12-31T01:45:55+08:00"
+        },
+        {
           "title": "國巨、華新科、禾伸堂拉回逾6成大反攻！華新科目標價喊253元，2027年擴產1成！ - JUKSY 街星",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqcWM2eHFfekVsTHVIZ1dNZlBaUV9fenp2VnhQWUxxZFdVY2lLWmlSaXZjMGg2d1NvR284MG80a242UDYzWjZqLU9KS24?oc=5",
           "date": "2026-12-30T22:04:26+08:00"
@@ -1193,14 +1198,9 @@
           "title": "2545 皇翔- 皇翔賣聯發科、國巨慘賠3.7億！財經達人酸：年度最大韭菜- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xdjc1Qkp4NmphdloweGZFR1ZLU3J3dk1Id3o4a2MtMDd0bU1yQVRQeEdEdzlYTmFjbWdwblkzbEh4UjhoekFwYkJ6Y2czcURKQUwwajFWVVI?oc=5",
           "date": "2026-12-30T15:27:32+08:00"
-        },
-        {
-          "title": "《電零組》國巨1月6日參加Nomura CES 2027投資人會議 - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ0gyX0U2TXNfM0NNbEYydkNlRUsxSTNSclZNbTdxaWpSdTR1Z0NEMHdCSXFxRVBteGdsZ2h2STU5N3hram5JbGpSSFpFclUtYXYxSjQ1NVpqRVlrcTV1OHNWTGxKXzIwTm9heTJES3pST3h4MkZBeG1VRkhsa1NYdzhNS25ZVjZZ?oc=5",
-          "date": "2026-12-30T15:21:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-31T00:15:49.696656+08:00"
+      "updatedAt": "2026-12-31T02:25:03.037639+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -7719,6 +7719,16 @@
       ],
       "news": [
         {
+          "title": "AI數據中心電力危機倒數計時：地熱能源大爆發，超級熱岩技術搶食Nvidia時代綠電商機 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRkh2ODJ5X1pGNjd2OHVFOW84TDRSXzJYbXdoWEd4bVhqN1Rqb1ROZndMT1RkXzg3bmQzTVVIV0dzVi11ak9xbzJ3eVZUM09Qb1VlNVJTd0tsc0hiZzRYZng3OENSNjhHS0NlZmFONE1OcHZCMnpRUDBPVXYyU2pybGxWRkl6TzJ5MFBUb0dn?oc=5",
+          "date": "2026-12-31T02:00:26+08:00"
+        },
+        {
+          "title": "SpaceX Has More Than 1.2M Nvidia Blackwell Chips Operational, Musk Says - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOER1MVlaRHpIZl9HMnNEcV84TWE0dHMwcE9FNnl0V1Z6VjAxRXJfczhKbk03UjlmWXowb3FLNldTYWxFWVo1WTQtQTZrU19ObEJpUzJYMDd6dUw4bG1jTVBMRE1maE9ZYzQ3TjBHSGJjNTF5ODR2QmZDN0x4TUpRZnozZnZJMkxTYlBzNUFhdVRNeXZIZHBsc2o0WVZUSGdqelpQZnNudkJWWHBweFE?oc=5",
+          "date": "2026-12-31T01:49:00+08:00"
+        },
+        {
           "title": "Dow's 368-Point Fall Led By Losses For Shares Of NVIDIA Corp., Nike - Moomoo",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRWNSRWxBRlB1YWhYdGV5V1RSYmRadjcxSXdTQlZkdGl5aDFDYlU5RGwtblZjcDFVeFdxRWd5WGJuSHplLXpPc0FNN2hLR1Y3NGI1bXBLY2EzRmphMHNiUUpXMDRHMVV5YXgtREFRbno1QWluZDhzaWtZX0duUDlJOXYzeVZaLVlHMnFFd0p3V3RQOHNWdEREdUtn?oc=5",
           "date": "2026-12-31T01:13:00+08:00"
@@ -7732,19 +7742,9 @@
           "title": "把地端AI工作站裝進輕薄機身，搭載NVIDIA RTX Spark、128GB統一記憶體的華碩ProArt P16評測 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOU2o4Ynd5dWw4ZXlwRVJXUUtwZERsUmluakdpRGZvZlVVek9yQzFEX3NNX2V4Q29iMEdYQTdZWGZhTDlUZ2l6bllIZ3djZzV0YmlhRy00VHlHX2R3eDFrVUlIeXVjaHlQcDQyY3RMZkI2ay0zR0pMcmpFZklnOUtZY3Bsdl8zSzVka2d0VnpXX2JQOE5KV0E0SF9xMzdGcjU3bERUazdGZThkUjJyMjc1TFZGSG5yMTN1cmFLQ2R2dGhDX2JwTFBLSzVMQUlhb01ZYW5PSlVSOXZ4VkhTVzdOM2QxUDBNV1F4aU9EU0RuVmZjM1FsTnVIWV80VmVoYmJWWVRSQ2RPY3Jtdy1rQThBZllwVWVadGFYQ04taXk2V1o4M1ptNHFZbDJzc1RNVTZ0V3pULVhENHM2SVNBVXEzb1BPZDNZZHZuSlp1TmJmaVhIUDBjd2VmZUxDdTFqZEl6WmJ0X3RwVGc5WGxiNVAwNEp2aWRQN2NPeEFmYk8ydlRqbndiVjY0T2VWWW5pMERUdlJtWHZrbWF0ektQcmdYNjBBUjhkcmRmSWF5U1RKQkt3X0I0NGtN?oc=5",
           "date": "2026-12-31T00:08:46+08:00"
-        },
-        {
-          "title": "台積電為Nvidia、AMD、Apple及博通生產芯片 這為何是一種超能力 - Yahoo 財經",
-          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNQXFpOUNkbmZKQl95YWRYMWZVM1B4WGpScXhIZkF3M3dXaWlhZXQ4djhKams3WDdHRUotSHdDVjNGaXkzbjZ5Zm1ILUpvU0VMdWRnTEg4WUE2SzdVSlhweWVSeU80bTlRZjBSeHNScWFoX0NKOGtvR2NKS2VRN1VjeEw5VE9wOFNiZ0x1QWFjWmRzUUlOX2dPVkdVTjhWc2xHd2FGY0M3UC0xYXJJRFhzZGprT2k5c1JCVjRZT18zOVl6aEpCRkFEbjlVZlVrXzVIYzl5Nk8tN1VTYjdoZ0h3V2dCanhtUXQzdm94WTI2ZkJ4bFVERTU3UnpTaWplMGx1RkRHWjRNelJBQWJiYk9faDB1ZHJPTWhCRl9SMUs5NF9iWkpRenpxSzZ6WjA3elBNZDZjeTV3YUVUaVlFQ1ZvSXowaUxpYWhPTExaQm5vamZkNWUtaFZXVExB?oc=5",
-          "date": "2026-12-30T21:35:00+08:00"
-        },
-        {
-          "title": "免費開機USB工具解鎖Nvidia RTX 20、GTX 16顯示卡Resizable BAR功能 - BigGo 財經",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54emZNVkFQVC1Gdzc3alhFeXBwQkFFWS04NmRMTDdENV9JeVY3YzFGNV9HUTFhMG5YZTQ1YkRzZVNnTTdPZVlBb1FfTncwdk5HREpMWDUzcDZkdlE1OU1TMDFGelZPTnV1QWpnUnFzV3hpVnB0Wko1bWFn?oc=5",
-          "date": "2026-12-30T21:25:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-31T01:19:07.002382+08:00"
+      "updatedAt": "2026-12-31T02:25:06.587959+08:00"
     },
     {
       "symbol": "TSLA",
