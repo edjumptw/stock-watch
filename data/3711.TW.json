@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 520.0,
-  "change": 22.0,
-  "changePct": 4.4177,
-  "volume": 9713986,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-30T00:00:00+08:00",
+  "close": 514.0,
+  "change": -6.0,
+  "changePct": -1.1538,
+  "volume": 7902094,
   "bias": "中性",
-  "performance20": -7.64,
-  "volumeRatio": 0.51,
+  "performance20": -9.98,
+  "volumeRatio": 0.44,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 528.7,
+        "price": 525.85,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5106
+    "volumeRatio": 0.441
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -7.64%。",
-    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
-    "RSI(14) 為 47.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -9.98%。",
+    "本日成交量為前 20 日均量的 0.44 倍，量能較平淡。",
+    "RSI(14) 為 46.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,9 +1177,23 @@
       "ma5": 510.5,
       "ma20": 528.7,
       "ma60": 591.85
+    },
+    {
+      "date": "2026-12-30",
+      "close": 514.0,
+      "volume": 7902094,
+      "rsi": 46.78,
+      "ma5": 507.3,
+      "ma20": 525.85,
+      "ma60": 588.5333
     }
   ],
   "news": [
+    {
+      "title": "輝達助攻封測商機大爆發！日月光先進封測營收拚翻倍 京元電明年營收估大增45％ - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJU2JRUExvQ291eFdva01tUVNDOThjSjBzTS1ENUhFc2ZxSWI1TGRSXzhma2Nwam5fWFVLVC1raFhzWlFpNm9KN1ZaSQ?oc=5",
+      "date": "2026-12-30T14:05:00+08:00"
+    },
     {
       "title": "勒索集團點名台積電、日月光投控、矽品等8家 倒數約10天 未提出入侵證據 - 蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XbXp6Tlc5bDB5dmQ3OUJwcndMZnp0dTBraE00Mzh2cXlqT1otM0VvVEtQVVpQUjBtdUlhWUIyRHJRanBMamNIYTFoZzJ4N1lGdWc?oc=5",
@@ -1187,7 +1201,7 @@
     },
     {
       "title": "日月光投控ADR週二收30.85美元，跌0.24美元或0.77%，折合台幣每股約509.41元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnVLSGFESUs1NXFJUHlWM2F3MnFveVg4dWRpWGFMeUs2RTI3V3J5bml2VDI4RDR4RlRIakltN0FSaUdOQlpiNEd0bHE3ZFdqNG9TMVIxeTFiaERGTmpLWXNUQzV0em9SaUVJVTJQcktkN1pSdWJmbHZKQWo2NFo5R3RUZzhBWFFo?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3ZKdW5GT3VDWVVZMVlxTHpUcDZhZjNPSUZ5NkpVSDJEbF9jN292bFNtN3ozX0JJcnpNRWZ1MTBIT3diTzRURzdLSW52a0NBYVJrQl93QUhfU0lNdnpPVHdFelRWRUZuWjVtVzZ4SDFzX1hiN2N1RUFWZE81cFJ5cG1WOEw1Q2dx?oc=5",
       "date": "2026-12-30T08:15:00+08:00"
     },
     {
@@ -1199,12 +1213,7 @@
       "title": "日月光投控、京元電權證衝刺- 日報 - 工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UWFBTdzZsMENQblNKTlJEOFRqeGloUG8zSllWS1FTZ0JCSEhIVGZmOUs5Y2Fwbl9jZ0dGZVgxdmxzc2hwUi1sUkJGVGJGQklNNVNpZE5obXpaZVVwT3Bv?oc=5",
       "date": "2026-12-30T03:00:00+08:00"
-    },
-    {
-      "title": "日月光投控：台灣福雷電子11/26~12/29向帆宣取得廠務工程一批，計約3.01億元 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXFhOHl1N3VMbG1zb3BfRFdvRDZ0cEdCYlZlNFI0SE15YV9VRTREbmhOTzhYcUU1bkc1Yl9OVUg1aUlDQTNBMGkyenVPbTk0aElNZzBURFk0RzZEUzhIUWIxT3E4UnFxYkZyZmtyVEEyTzdYZS1Vc2I0TzZBS0dYd3EwSkhfa21VVTJ1aEctUndQZw?oc=5",
-      "date": "2026-12-29T18:32:42+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T10:16:02.378266+08:00"
+  "updatedAt": "2026-12-30T15:12:03.617179+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 2140.0,
-  "change": 20.0,
-  "changePct": 0.9434,
-  "volume": 16071317,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-30T00:00:00+08:00",
+  "close": 2175.0,
+  "change": 35.0,
+  "changePct": 1.6355,
+  "volume": 15618044,
   "bias": "中性",
-  "performance20": -6.14,
-  "volumeRatio": 0.53,
+  "performance20": -4.61,
+  "volumeRatio": 0.56,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2137.25,
+        "price": 2132.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2268.0833,
+        "price": 2262.6667,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,12 +40,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5347
+    "volumeRatio": 0.5581
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.14%。",
-    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
-    "RSI(14) 為 49.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -4.61%。",
+    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
+    "RSI(14) 為 51.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1181,43 @@
       "ma5": 2118.0,
       "ma20": 2137.25,
       "ma60": 2268.0833
+    },
+    {
+      "date": "2026-12-30",
+      "close": 2175.0,
+      "volume": 15618044,
+      "rsi": 51.89,
+      "ma5": 2124.0,
+      "ma20": 2132.0,
+      "ma60": 2262.6667
     }
   ],
   "news": [
     {
-      "title": "哪些台股最受ETF青睞？台積電、聯發科領跑 主動也愛奇鋐 - Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Wkh4TlhjNWZBbFl0MkJwZkZGNDRPU2VyWXZwbzBuSjI1eEticmg5LUZLNDVrN1VLTmxtR05yc082SWZlTjNabjdZeTVnSGlhUXpTV0puTWNaX0k?oc=5",
-      "date": "2026-12-30T11:22:36+08:00"
+      "title": "台積電尾盤拉升 全天貢獻大盤約280點、欣興同步走強 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWZ20tYkxUU2h5TjU4SHhHQkNSQW42WDRMUTg4WExTUXp5eEthbUkxV1Q3OHdXa0ZVb3N2UjNnNkxHcXpsSlF1YTF0WVhRSUFG0gFWQVVfeXFMUEF4SVNiN0lBV090RXRzZEowUUN6SnB5RlhxVS03UW5tYmt4SUtobmNDRXloOWk3VFpEWjVXZ045eTBBdmxhVDVIS2tLazd6LVFWUWloVGc?oc=5",
+      "date": "2026-12-30T15:03:08+08:00"
     },
     {
-      "title": "台股盤中翻紅38700點上下震盪 台積電漲20元 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOU2pyeWl0T05SM2F1eFlzdjNTMFBOdjZONXZvd2QzQWtkQzBaN1BuSHU2R3NFZlpfdjI3SlV6QUQwNjRzaVVCOHJDUUNjVTRhVlU0QXpzblFpaXhicjlNYnlCQVI2cUtGNDMyZFBCbWxSOWJUcHd5U2E5eUJnUUYzNEZGeklHT0xGRlRkX2NKb0QwZWNFNnpXTFR6d29pcElHSzA3ZXliWFFTaEJNRHd5Q2FpLWxpU1RmRGlmNU83aEhjc2tKZ1lpMGVnMm41TU5VYXdhaU5BYnk0RzBsUExQWnNLeW5WVDc2RWpUMDZHS29NMXpfRjBqUnJrajlLT3ptTEc0U09mNjlGdmJ1eUJ4bXltT0RLT01NRkE4SWN3?oc=5",
-      "date": "2026-12-30T11:22:33+08:00"
+      "title": "從巴菲特賣出台積電到輝達風暴，地緣政治牽動全球AI產業版圖 - 遠見雜誌",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00Wm1meWFRYS1oVE1TUDBtUmVEU3lwVDNZX0RNZWJaWjZkMW50SkhnM2g4N2R6ZzRDTVMzZjhGSmdzekYxRjJRM1c5Z0dMdw?oc=5",
+      "date": "2026-12-30T15:00:00+08:00"
     },
     {
-      "title": "晶圓代工第四季新增營收 台積電包辦九成 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VN2VuY21FS3pPM3pBR0dyVkt0blp4SUVJazJmR3piQlpvckZzRjJvcndsckd5UTRPay1waEtnTUVrU2x3ZnRoTFA3V3IyaUZISm9RZjR6VHhvUi1xM0c3R2plcUFwZw?oc=5",
-      "date": "2026-12-30T11:00:00+08:00"
+      "title": "聯電ADR轉折價 台積電ADR跌1.6% - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41X25sNkRqNk1kYk1EcVJTTlc0c1BaNFlBejVrZFBFajExbFRoeklRdUdQT1B1S25ydzFzRlZob3lyLXlMbTg1NVZUZkNFVFZvM2c?oc=5",
+      "date": "2026-12-30T15:00:00+08:00"
     },
     {
-      "title": "李珠珢降臨台積電「與幸運員工擊掌」 網哭：別人的尾牙怎麼都比較好？ - Yahoo運動",
-      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxOeXpJRHc0STZhRnJXb24xVTVtaEJmUWFoQTU1TVR3T3Rfa2xZSkFFcFNyQmQzLTJSdTJVNFkyVVBxYmZtYUdKRU9PUUR4V3BiSzk4NlVvZ2I3aXVIZUdqZ0F6MWd0Wll5amxoaGxuNWZVMkw3UUtGbkFsTmxzMzV6RDRBbkp0RjU4SVp4ajA1c0RERk8wUW9HRVZSS2twdDZVT3FtTmU1R2dXVExKWDVWQndnS3hvQzJIak9xR2NRd2h0OU9rNkdZVE9JMEJ1Q0I3OUEwM3RjeHRqUU5nNWtsYlMxUEtNTjRzM0xLbl9nODkwdG40NmgxdjQ5TXI3TTlNSHFoaUhmYXNDZlEwbDVXd1lpWmdaQXlkVm43R3I4UEFLN0w4VUNYbVliZExjN2RUUnpacFY4b1ZrRVZxMlYtS01KcWtNVHkyZUZQdUpYcFh4WTI4bXMta1lZZHUtQ0t4MENxeGk2QWdwTVl3NFF1ZDR3RXd3czlDdU95MFNlTG82aWh1RjBuR001bWllZUFGZXdONlRzd24xeDlzUXFzOEl1WFZndDcyQnJYakNNQ0c?oc=5",
-      "date": "2026-12-30T10:50:21+08:00"
+      "title": "憂台積電赴美帶走供應鏈 張善政籲制定「晶片國安法」 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VOWg5VGZZTjFSUDYyQk43SjNodnZhanBCV28wc3I2ekt4ZG1VS2d3SS1qNjhkbjRWVnB3anhTcG5NYlJpZm14RE1fazQxcWFRUHVvdUlhQnQ?oc=5",
+      "date": "2026-12-30T14:53:43+08:00"
     },
     {
-      "title": "台積電法說2027開年登場！外資：資本支出不變、營收恐低預期 - TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lR0FSQzh5aVM2QnI1MFNjdTZCRUdLU3FiLU1ZRTVoRFRIdzBzNFdnbTFtd2dzZ2JWZ2tOM1Atc0RyOTU3dHBKa2lOM21PUQ?oc=5",
-      "date": "2026-12-30T10:41:00+08:00"
+      "title": "2027福袋整理包》百元就能抽台積電！7-11祭300萬0050投資金、全家送百萬現金 三大超商大獎一次看 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLWWFZSlRQNlFReXFJVmUzWnFSbWdmOUwxVldLS1JnV1E1eExGaUNtQ3Y4VzNuY0toZVM4bl9nWVNuajdqRDU2U05ab2hVMWFERGZMMUhBT2tzekdKaWJB?oc=5",
+      "date": "2026-12-30T14:53:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T11:35:24.179061+08:00"
+  "updatedAt": "2026-12-30T15:12:02.259295+08:00"
 }

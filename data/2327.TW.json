@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 341.0,
-  "change": 14.0,
-  "changePct": 4.2813,
-  "volume": 19817541,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-30T00:00:00+08:00",
+  "close": 338.5,
+  "change": -2.5,
+  "changePct": -0.7331,
+  "volume": 14028818,
   "bias": "中性",
-  "performance20": -8.58,
-  "volumeRatio": 0.6,
+  "performance20": -12.53,
+  "volumeRatio": 0.45,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 350.5,
+        "price": 348.075,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6047
+    "volumeRatio": 0.451
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.58%。",
-    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
-    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -12.53%。",
+    "本日成交量為前 20 日均量的 0.45 倍，量能較平淡。",
+    "RSI(14) 為 44.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,34 +1177,43 @@
       "ma5": 329.9,
       "ma20": 350.5,
       "ma60": 431.1333
+    },
+    {
+      "date": "2026-12-30",
+      "close": 338.5,
+      "volume": 14028818,
+      "rsi": 44.82,
+      "ma5": 329.7,
+      "ma20": 348.075,
+      "ma60": 426.3417
     }
   ],
   "news": [
     {
+      "title": "個股：國巨*(2327)1/6-1/7受邀參加由Nomura舉辦之Nomura CES 2027投資人會議 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSDJDbnhoVnVVMHBYSE1oU004VDM1eTBFTy1YLUJXVHl2c1gyZDU3QlM3NGh1Mlk3VHQwSkd3T25Fa1hMV3d2R0NmMmFwRnczb1lWRGhFSklNa3dFVDNFRGlYamg0RUFVTDZmbFBSLVlBaDF6LXhZRlJXRTExczBxUXZVSFhFYmU1?oc=5",
+      "date": "2026-12-30T14:56:00+08:00"
+    },
+    {
+      "title": "【上市公司賣聯發科、國巨賠3.7億！財經達人：年度最大韭菜獎】 痛苦果然是比較出來的！ （#豬頭皮） - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNT2Z6NmNveDZ3T2xwYi1nRm40RUYzWVJVZ09HMHZmQkJUeHF6VXRNeW1HZFhNelBIbUtacWNNX2o5NlN0TVRxWXA4R0tCLW1NMGxyd0I2WVlBSDlZelNEN0U0ZEdkN1J6eWczWU9ab1lhbzdMMUZDSkQzSUhjYWZWOTNVMEFwRE9FS3ZmZUpXcUljM1hSQ0JzdGZPMThjWnNvWDh1MVFjUnZXT05rSmpmQUZtVmRNdzVjcmRvN1BvaUJkTWw3eXpKaTZSZHRkdk9DeDdaRDM2MGt6Vl9mVkd5VTdIcnR4MTc1aHg5UGh6eEEwS3RiSmMtS05ULW1SWDBObDJxSHBuYnYzX2RDSHZSdElicFE5aV9YZE5hZlJEZG43MjF2aUVTWXdrYU02QUdRNGdjOFVUU1ZkbExFQ01zdTBUUk4xS2pKalI3NGVxR1BMWnEtNG9UU2FCUjRJQlNyV2dKb1JGbGZGaElSVDhidGNienR2S2VjbkJRUk4wZlp5SllWR3hMaTYyTFFLZXNaUmd4MEpTbjlyQU5KSlVDclg1NVV6WVBaV1ZjWjlWMTlmQ0FlX0I4SFBVWGJoZzdTQ3NaTXhNU2ppeHVkTUg1eU4wbG1sY0xjUG9hWU5qa1gyZTZNTzNoS2hUTjFwQngzbUJaWUV1THhXSzhudFZ6TTljYnpnYjhCZGNJTEJyQktxVDlHT3VXQlNKOV85QQ?oc=5",
+      "date": "2026-12-30T14:12:01+08:00"
+    },
+    {
+      "title": "打開經典的另一條路徑：《蠍子與青蛙：國巨基金會典藏展》臺中市立美術館 - 非池中藝術網",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Uc21PbkJUMER0N1ZjMGxCSzIwcHJrcFRKbUhxZFlzMGpEN1ZuaVdoQl9reUd3MTQ1cDFsS3QwN0tzUW5QWTRZ?oc=5",
+      "date": "2026-12-30T12:18:45+08:00"
+    },
+    {
+      "title": "台股今年最大韭菜？皇翔賣聯發科慘賠近1億、國巨又爆4億潛在虧損 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNejFVaFFXWFlOZEN2QVlCYXFxUDNsa0lwbjhBck1LUTVoNTdOMmRQY25EYXd0SndROHpCZkRCdE0tV3BCNEU1QTZUUmdqdU5aX0I4UW9jcE5wXy1nSEVZLVA0QVNrMGtzQjFvR3ZSM096VUdWdm94M2JXdjFNcUh2Y1RpZWN6cmZoV1lsWS1RZDFPS0ROOVpRM1htSmwzazBsQmlRNHdVSElDeGpIbVZzazF1bWdtdjIxOS15SjNjWkdReGxxUnAtekRJelA5S0Z5MVVqWkNlNW5OOVFjNFNYYTE3WXhxWENFLV95RHpLNGVGa2dQUV9mVXYwYkphZmxxblZBT09tSkc2b3VwSTd4cTZzM1VTOGVwRFczUVpPVmhobGZIWU8yQjNWN3p6M1BmaXdhRFNPdDhMelJWcmtoU1BKcDM1ZWJ6OGFlRnNvemJ2RjlrNFFFSUg4enFJX0dsTlFveEwxalJUOGJ0bm5mUHV1NVRkalJscnhDU283R1BhdjBlQTZHQWR2NWtIdVZxUnBrb1J3QXJXYVhJSXM5bGVMLUM?oc=5",
+      "date": "2026-12-30T11:57:58+08:00"
+    },
+    {
       "title": "台股最大韭菜？皇翔狂賣聯發科、國巨慘賠「這麼多」 網看超傻眼 - 自由財經",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lcXlmTkNfWXBqcWQ2N2ttQV9XU25PZ1lKZElPTzZ6MnhFRjJ2Q2NRTjhCR2NiUHZGUTFXdXA0WXhHazhtYUdma3JxMXZvRzNKdG5QVEVtR01DdkROUW9z0gFkQVVfeXFMTVVvcGpkNWU0WU1JWVhKNVd2bjg1VVRpSkswLUdUVU05Y0dkWkpieWdwd29BTmJKWkRPWjFGTFBqbEhuellqRFNYQzhjTFZyV3FBeTBwaE9Nd3VhTVVfUlU1bFdTdw?oc=5",
       "date": "2026-12-30T10:35:41+08:00"
-    },
-    {
-      "title": "皇翔投資聯發科、國巨失利賠3.7億！財經達人酸：年度最大韭菜 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQWmx6RlJIdkx6bFA4cVY0ak9UNkRLa0dSSFZlaDJFNm9wTDRNN1h2ZXJFTFBYbmsyU3NIWHF2MldqMWlGZVVPQW5sZlVMaVlVRG5ZMFQ2MkN5WUdpVDdGRi05WXdaR05Ic0RHaVFMbXZpdlhPNzdWMDBtalZoM3ZlT0VZT21UQU85anl4VW1YSE1QUnNQbktZc0ZVMHVEWXFnaXYyRjNMZ01rYlR0VXQtcUlrTEh0ckotY1BVMW9PWU4zUURtMFlHaUZzQjZkM0p1QnRPcjI4d1RkdDIyNmxrTVpQY1NpdFhXbWFOdXpHRC1Ga1oyaGNnUEp2MjE1LWpsNkdwZ29nU19UNjNhTmQ1OXB3aEEzb3RMVjltOTZlM2N0Sm5tdWtrdzIyT0pSMGt2bngzLUxTZ0o3YjcwQ0pPTGVkNDBITlplUjJGSFZCcTdfZjhMSWNpUTgwNjdjb3NFY2lIeml2VWMyMmNWWGtXX0ttdkZCb29sR1dr?oc=5",
-      "date": "2026-12-30T10:13:34+08:00"
-    },
-    {
-      "title": "賣聯發科損失近1億元買國巨恐賠4億元這檔營建股遭酸大韭菜- 證券 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFN3VKMHNTV09EZ1dKT0gzMGdwMW1Rd1VETVNEeUF1dHBvRG1uX3ZGMDl4YzJHeTFxQnRMV2JhWkdGeExucjljWnpDSU5GMGhMQ3RBUUlDUGZNbGhYdkhF?oc=5",
-      "date": "2026-12-30T09:47:00+08:00"
-    },
-    {
-      "title": "皇翔賣聯發科損失近1億元！買國巨恐賠4億元遭酸大韭菜- 財經 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13bm1rUk5Nc2Y5ZlZyZFJ0MFE3TVByZjVMUEowcnVZU3BIbWZJNVRGVjc4S1JxM0VrRmRRbkhiNjFraEloWWV2UDNsRmZ5eU1rNWphOEg0Q0dncXEtN2g2MldtdXRQMGJpeEllWEhn?oc=5",
-      "date": "2026-12-30T09:13:33+08:00"
-    },
-    {
-      "title": "國巨、華新科、禾伸堂被動元件3雄拉回逾6成能撿嗎？法人1原因喊買進 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JVXRpVE1fa1J6azZsWjlwNGRaay1BX1BHZHpmNjhHeVlicmV0SFZiOWxCQUpQREpVRHpwNThjUElFOGZDSE1qTklKUQ?oc=5",
-      "date": "2026-12-30T02:08:58+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T11:35:22.894382+08:00"
+  "updatedAt": "2026-12-30T15:12:00.765631+08:00"
 }
