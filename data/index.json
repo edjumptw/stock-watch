@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:16:55.227034+08:00",
+  "updatedAt": "2026-12-31T01:22:08.720848+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3585,6 +3585,11 @@
       ],
       "news": [
         {
+          "title": "【Amy & Dr. Chip】三星只挑大單、台積電大小通吃？晶圓代工勝負藏在接單邏輯 - DIGITIMES",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1scENQb2ZoWlBHRll3TVA4WDFFbHVjZTVXVzdMclRVM1F1TEJwOTJ6UDVXVVVqQjdEQm1icm5WQldfT3JCbkI1M0p1dTVPWE1SbUJrdlFQTGoxQmFDbmQ1VHcwbDNRVjBXVWFN?oc=5",
+          "date": "2026-12-31T00:32:32+08:00"
+        },
+        {
           "title": "2330 台積電 - 發生啥咪代誌？ - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNdF9HelUzZHNkQkZ1VldYaGhSUkJ0dW00dnVHTjVNZnpRTFdTLUNEd29IbWhnYXVraGJCdjZmMlFTVHRsbWh5MUktcFBPa3pDX3JJTEhoZTk?oc=5",
           "date": "2026-12-30T23:07:04+08:00"
@@ -3603,14 +3608,9 @@
           "title": "【即時新聞】台積電尾盤急拉領軍！台股大盤翻紅上漲301.47點，成交量急凍創近期新低 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWU5aXVXU3RHRjhYM1gtcDJtTldaeHpMZ3VVYVVEWVNwRGY5eEdfMk54d0dveDVqUjBuTlpaMUFUVE5zZnRVUGQxZHNiZHJPYVp1LVlWOU5KLWprMU44WTVEVDlkbDVzaEE2c2lTYnA2ZlhCZG1JaDNJTDhBRlI3TUtRd01zeGhSYXc0T0gxWDU?oc=5",
           "date": "2026-12-30T22:43:40+08:00"
-        },
-        {
-          "title": "美股開盤／台積電ADR漲逾1％、輝達開高後急殺！Google遭駭 資安股逆勢噴逾7％ - Yahoo股市",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNeV95c183VzROSWRFM050NERjZ3RqSzV2d1otdEU3WFdteEx0RndnbzJqdnJQR0NiVlJpaTM3eElTYzJmRFV1XzNzSUNycFMyd3loaWJ2cDRlekRzM0ZFUlpmMjNqNjlFajk5Wi1CSGl2TEdLR0NhM254eUNtaExMOUFHa3MtV2VPVS1PUnAyczFvb2kwbC1MX0U1TDlhS3I1T2FGck01U0dQU3lfbFFDaFlnUWVna1o3Wk1OelZwbnpDbEVoR0VSVDhkajJCUzRNbzJuM19PTTNUSlhRVEZra3NydzNvekdjdWFuTVp4eGxTN0J2UHoxYWV0eEd5Wk5RYk5CSDh1QXZ4M1lfUFNlRGNtcHNzamFXXzJKZVVZSUhiVVVpQzRjM2tweENvRk0xQW10VmdwbWtKVExPNjN0T1lXNlZETEdTejNEdVB4MHpwTFBfYWtNd1EtaGcySklTczROR0NsUThPS2VldmhXUzNHVXpnUEVxMGhMczA0cGxtS1RJWGZQVlVxTksxcnBmbnVMazhjalQ2d1E?oc=5",
-          "date": "2026-12-30T22:43:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-31T00:15:51.074119+08:00"
+      "updatedAt": "2026-12-31T01:19:04.787420+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7719,6 +7719,16 @@
       ],
       "news": [
         {
+          "title": "Dow's 368-Point Fall Led By Losses For Shares Of NVIDIA Corp., Nike - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRWNSRWxBRlB1YWhYdGV5V1RSYmRadjcxSXdTQlZkdGl5aDFDYlU5RGwtblZjcDFVeFdxRWd5WGJuSHplLXpPc0FNN2hLR1Y3NGI1bXBLY2EzRmphMHNiUUpXMDRHMVV5YXgtREFRbno1QWluZDhzaWtZX0duUDlJOXYzeVZaLVlHMnFFd0p3V3RQOHNWdEREdUtn?oc=5",
+          "date": "2026-12-31T01:13:00+08:00"
+        },
+        {
+          "title": "AI晶片霸權出現裂痕！黃仁勳風波延燒華府，客戶加速轉向Google TPU與AMD尋求備案 - mashdigi.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMM0NIdGFRTE43MERzaFFfdkwzOXpnM29pOERxV2V6dDgwNDhnaDQ0Z1otdUZiRlQ1TlgtU3VqWUJrUjA5NzFzSS1feWpOWE1KaTNTSWJVeWRtZHVkNFYxVHRYVnNPTW51LU1RLWV6eEtmQQ?oc=5",
+          "date": "2026-12-31T01:00:39+08:00"
+        },
+        {
           "title": "把地端AI工作站裝進輕薄機身，搭載NVIDIA RTX Spark、128GB統一記憶體的華碩ProArt P16評測 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOU2o4Ynd5dWw4ZXlwRVJXUUtwZERsUmluakdpRGZvZlVVek9yQzFEX3NNX2V4Q29iMEdYQTdZWGZhTDlUZ2l6bllIZ3djZzV0YmlhRy00VHlHX2R3eDFrVUlIeXVjaHlQcDQyY3RMZkI2ay0zR0pMcmpFZklnOUtZY3Bsdl8zSzVka2d0VnpXX2JQOE5KV0E0SF9xMzdGcjU3bERUazdGZThkUjJyMjc1TFZGSG5yMTN1cmFLQ2R2dGhDX2JwTFBLSzVMQUlhb01ZYW5PSlVSOXZ4VkhTVzdOM2QxUDBNV1F4aU9EU0RuVmZjM1FsTnVIWV80VmVoYmJWWVRSQ2RPY3Jtdy1rQThBZllwVWVadGFYQ04taXk2V1o4M1ptNHFZbDJzc1RNVTZ0V3pULVhENHM2SVNBVXEzb1BPZDNZZHZuSlp1TmJmaVhIUDBjd2VmZUxDdTFqZEl6WmJ0X3RwVGc5WGxiNVAwNEp2aWRQN2NPeEFmYk8ydlRqbndiVjY0T2VWWW5pMERUdlJtWHZrbWF0ektQcmdYNjBBUjhkcmRmSWF5U1RKQkt3X0I0NGtN?oc=5",
           "date": "2026-12-31T00:08:46+08:00"
@@ -7729,22 +7739,12 @@
           "date": "2026-12-30T21:35:00+08:00"
         },
         {
-          "title": "爆料震撼：Broadcom出手資助Oracle 15.7 billion美元AI晶片案，挑戰Nvidia霸主 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDNzT0dkZ2toN2p4UE1EQURYOTUya2tQWFFxdW1KOGN5X0tuUlRBQzNNMjBoNDFrWS0zYWdMbTB5TzQ3c2otQ0pWM0xwMVdfaC1iekk4NXY5NE9neThfVEVUSGRReHNyR29uSUdPejU5MWpDRjZ0b2xnUDF0MndTOXNhUkV5bGxDTjRRRHl3?oc=5",
-          "date": "2026-12-30T21:23:49+08:00"
-        },
-        {
-          "title": "讓Nvidia心驚？傳甲骨文向博通融資157億美元 買OpenAI自研晶片用於出租 - 世界新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fLTgzaXktT1F5cmlEbUFhR2sxZVQ3VFVFNjZ6S3ptSHRGZ0Y0RkJtRWV0cEVhMElpSU5sMUlHR29iUjBvbGlhUE0tMU5kVDVLRnJOSHRVZ2ZMa1M5amw4c3Zn0gFnQVVfeXFMT3JkN0ZBbklpSVlfS1pTZnhGMlJGUzlxOHBHVm9vWTYwSmkwRzJYVGZPYjZWdVFXZHY1cmR2SHQwTWlJMkxzT3RMWjFpUC1CNVpXRzVMYm5ONnZ0Z25LSWprS3pMSExTOA?oc=5",
-          "date": "2026-12-30T20:10:00+08:00"
-        },
-        {
-          "title": "輝達再砸15億元加碼台灣！ 今年累計增資48億 - ETtoday財經雲",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4taWtQMElMR1duWFJUdzR2V2lNOGtaUlh5bG5qX3RVM3ByYzVRN1dORFp6U1BFN1dLcjNxVVo1ZkZsWFVyUG1VNjZVa3JiNWZxVUHSAVBBVV95cUxPbmNZSnZiTUk2UzJxYUdrd0VsTmlsWDdNVTVJcjh0U05VemNpN3lkNGd1ejFpUEVsQkpFdWxxbWxSWVZ0TVQtbW1sWVFnd2tEVA?oc=5",
-          "date": "2026-12-30T19:32:00+08:00"
+          "title": "免費開機USB工具解鎖Nvidia RTX 20、GTX 16顯示卡Resizable BAR功能 - BigGo 財經",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54emZNVkFQVC1Gdzc3alhFeXBwQkFFWS04NmRMTDdENV9JeVY3YzFGNV9HUTFhMG5YZTQ1YkRzZVNnTTdPZVlBb1FfTncwdk5HREpMWDUzcDZkdlE1OU1TMDFGelZPTnV1QWpnUnFzV3hpVnB0Wko1bWFn?oc=5",
+          "date": "2026-12-30T21:25:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-31T00:15:52.571240+08:00"
+      "updatedAt": "2026-12-31T01:19:07.002382+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9447,6 +9447,11 @@
       ],
       "news": [
         {
+          "title": "涵蓋370萬輛全車系！NHTSA升級調查Tesla電子門把手，12V斷電恐致車內受困風險 - SUPERMOTO8 | 超級摩托幫",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kQXRMV25ldERpcmk5SzRYZDlxZzlRa3BGZ3kyY2pwc0gteExJR2dheE5RTlVUQ0pfNGdZUFBhYy1LeWg3SWZzRkhBNU51UTZ0Zm13?oc=5",
+          "date": "2026-12-31T00:17:14+08:00"
+        },
+        {
           "title": "特斯拉門把手或令乘客受困 當局擴大調查 - Singtaousa",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNkR6YUJwOUg2UVhKVXkyZGp5SEUyM2JIdTNIYWROVTI1MV9kcFJXYUhRMWZ3MTlEelk4YThoclk0a0VaUVBxT3VlaGx6Z1BIa215bnZLUFItYnNKZkdxaHd6aWpHMHE0ajk4TV9BUW1Sdjd3Q2otTDBGclJWZy1qYlVyajlCdw?oc=5",
           "date": "2026-12-30T23:00:00+08:00"
@@ -9457,22 +9462,17 @@
           "date": "2026-12-30T22:36:23+08:00"
         },
         {
-          "title": "特斯拉全年交車量估重返180萬輛 歐洲回暖、儲能展望反下修 - 優分析 UAnalyze",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nY1RWYXJLZzZ2cGlYckRkelFnOGxVaEVuNWVCeVlFb3hiZ29pUTBrME9XZWdFdmR5Z0lYNXBsTXhKZWV4d3JDWjFEOHVNdkkzYXNubm93?oc=5",
-          "date": "2026-12-30T19:15:00+08:00"
+          "title": "Tesla model y rwd 少跑、原本鈑件 - Mobile01",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WXVONWhreVJfRzE4MWpMR3hTQnRBektLNG5RcWQ1VVJVTzBUUHRkRzdVZkJud3JUa0Z0THd4ZExTbU16OUpvbVNwY3daZWRtQnhQeW4wYmNHQzQ4OGM3azhYYVE3QQ?oc=5",
+          "date": "2026-12-30T21:33:07+08:00"
         },
         {
-          "title": "美國加州女司機開Tesla自動駕駛 公路飛馳呼呼大睡涉違規｜有片 - 香港01",
-          "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPY3lSNDRGNnM0d1FXVEdTcHhybW9WWmRHSHMxNTVSaHVIcmhhamVGeXdMYlpTTG13YTV3WHNFR3Z3cjZKampoejVLWWRPc3JtU0t0dV9BbFI5QVZ0aHdrQ2U5VzJhdzF4bUNmLUNiS3ZYckRKaXAzU3RjbVhVMFF6QmJxOFRYS0ZxUVFwOG5TWG5lNXk2RFdlTGFnVWRnbjhZcHJxcm9ZVGd6UldlTzkzN0NrOWxqQ0ZJMDR0MklRajVKT1luenM4WlVyaDg3WEVWOS1ZRjgwSUl3bmE2TEpUUTZQN25TV0ZQWTZpZ1lHX3FWMGU4c1lMTVMyeTRweXpzZERubDc5OTBZYzIwQVVMUEZBS2dvYTB6UmNEQzBVWktncFBHUkZBU1BEUndFWC16UkI1azREQ0ZfeFVZcXgwUjk0X1BPR2txODNLNDN3eWhpczk3aEswLVFJcEF1cHJFak51MU43Y0g0cHl2UkxOdmd3LUpwQUZUYlF2UmF0TmE3a0hCRU14TWhFV092UE5NdUxfUXgwNWNkWnZJQU9Hd3FuYkdBNnd1RXU0?oc=5",
-          "date": "2026-12-30T18:55:16+08:00"
-        },
-        {
-          "title": "胡小禎交車Model Y！曾喊「開過保時捷就再也回不去」！ - JUKSY 街星",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3N0c4SFduQkFSQnIxbHduc3NGUS1vd3dUZDdLbmJmX1NRV2pxbS1aZDk4RHNMM3BtSkFzOTNndjZFem8xSmlEQVZmWXg?oc=5",
-          "date": "2026-12-30T18:44:34+08:00"
+          "title": "Baird維持Tesla目標價375美元，看淡Robotaxi與Optimus明年業績貢獻 - BigGo 財經",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80T1g1XzNPc2pHNURWaTM1QjdRVEtjMHdiSmlZRi0tcldIbjZvX2taeG9vRXlqXzMtUTFmSEk2eFNHTmtxdWpwVjVidHQ1eC0xcWhjak9TUEE3cnVRWEdXOE1ZcUtfeDI2RWsyT09LNVV2aEVSOU9nekF3?oc=5",
+          "date": "2026-12-30T20:55:00+08:00"
         }
       ],
-      "updatedAt": "2026-12-31T00:16:23.909948+08:00"
+      "updatedAt": "2026-12-31T01:20:37.905429+08:00"
     }
   ]
 }
