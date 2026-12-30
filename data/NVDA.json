@@ -51,19 +51,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 193.85,
-      "high": 196.18,
-      "low": 189.8,
-      "date": "2026-06-29",
-      "close": 194.97,
-      "volume": 148835700,
-      "rsi": 40.08,
-      "ma5": 196.456,
-      "ma20": 206.9565,
-      "ma60": 206.1952
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 197.24,
       "high": 200.63,
       "low": 195.11,
@@ -1716,6 +1703,11 @@
   ],
   "news": [
     {
+      "title": "把地端AI工作站裝進輕薄機身，搭載NVIDIA RTX Spark、128GB統一記憶體的華碩ProArt P16評測 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOU2o4Ynd5dWw4ZXlwRVJXUUtwZERsUmluakdpRGZvZlVVek9yQzFEX3NNX2V4Q29iMEdYQTdZWGZhTDlUZ2l6bllIZ3djZzV0YmlhRy00VHlHX2R3eDFrVUlIeXVjaHlQcDQyY3RMZkI2ay0zR0pMcmpFZklnOUtZY3Bsdl8zSzVka2d0VnpXX2JQOE5KV0E0SF9xMzdGcjU3bERUazdGZThkUjJyMjc1TFZGSG5yMTN1cmFLQ2R2dGhDX2JwTFBLSzVMQUlhb01ZYW5PSlVSOXZ4VkhTVzdOM2QxUDBNV1F4aU9EU0RuVmZjM1FsTnVIWV80VmVoYmJWWVRSQ2RPY3Jtdy1rQThBZllwVWVadGFYQ04taXk2V1o4M1ptNHFZbDJzc1RNVTZ0V3pULVhENHM2SVNBVXEzb1BPZDNZZHZuSlp1TmJmaVhIUDBjd2VmZUxDdTFqZEl6WmJ0X3RwVGc5WGxiNVAwNEp2aWRQN2NPeEFmYk8ydlRqbndiVjY0T2VWWW5pMERUdlJtWHZrbWF0ektQcmdYNjBBUjhkcmRmSWF5U1RKQkt3X0I0NGtN?oc=5",
+      "date": "2026-12-31T00:08:46+08:00"
+    },
+    {
       "title": "台積電為Nvidia、AMD、Apple及博通生產芯片 這為何是一種超能力 - Yahoo 財經",
       "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNQXFpOUNkbmZKQl95YWRYMWZVM1B4WGpScXhIZkF3M3dXaWlhZXQ4djhKams3WDdHRUotSHdDVjNGaXkzbjZ5Zm1ILUpvU0VMdWRnTEg4WUE2SzdVSlhweWVSeU80bTlRZjBSeHNScWFoX0NKOGtvR2NKS2VRN1VjeEw5VE9wOFNiZ0x1QWFjWmRzUUlOX2dPVkdVTjhWc2xHd2FGY0M3UC0xYXJJRFhzZGprT2k5c1JCVjRZT18zOVl6aEpCRkFEbjlVZlVrXzVIYzl5Nk8tN1VTYjdoZ0h3V2dCanhtUXQzdm94WTI2ZkJ4bFVERTU3UnpTaWplMGx1RkRHWjRNelJBQWJiYk9faDB1ZHJPTWhCRl9SMUs5NF9iWkpRenpxSzZ6WjA3elBNZDZjeTV3YUVUaVlFQ1ZvSXowaUxpYWhPTExaQm5vamZkNWUtaFZXVExB?oc=5",
       "date": "2026-12-30T21:35:00+08:00"
@@ -1734,12 +1726,7 @@
       "title": "輝達再砸15億元加碼台灣！ 今年累計增資48億 - ETtoday財經雲",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4taWtQMElMR1duWFJUdzR2V2lNOGtaUlh5bG5qX3RVM3ByYzVRN1dORFp6U1BFN1dLcjNxVVo1ZkZsWFVyUG1VNjZVa3JiNWZxVUHSAVBBVV95cUxPbmNZSnZiTUk2UzJxYUdrd0VsTmlsWDdNVTVJcjh0U05VemNpN3lkNGd1ejFpUEVsQkpFdWxxbWxSWVZ0TVQtbW1sWVFnd2tEVA?oc=5",
       "date": "2026-12-30T19:32:00+08:00"
-    },
-    {
-      "title": "投審會二度點頭！輝達增資台灣子公司獲15億 投入地上權開發 | 產業動態 | 財經 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKS015M3pYSUNHb2NIU200dW5tOVZBa2N3NWRReVlKTVJYSXpRc1E0M0J4QUtWNkUxMDhjd0k5WWJHTGN1SWpuSW9hLVY?oc=5",
-      "date": "2026-12-30T18:34:42+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T23:13:02.260294+08:00"
+  "updatedAt": "2026-12-31T00:15:52.571240+08:00"
 }

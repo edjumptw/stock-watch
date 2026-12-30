@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-30",
-  "dateTaipei": "2026-12-30T00:00:00+08:00",
-  "close": 2175.0,
-  "change": 35.0,
-  "changePct": 1.6355,
-  "volume": 15618044,
+  "date": "2026-12-29",
+  "dateTaipei": "2026-12-29T00:00:00+08:00",
+  "close": 2140.0,
+  "change": 20.0,
+  "changePct": 0.9434,
+  "volume": 16071317,
   "bias": "中性",
-  "performance20": -4.61,
-  "volumeRatio": 0.56,
+  "performance20": -6.14,
+  "volumeRatio": 0.53,
   "recommendation": {
-    "date": "2026-12-30",
+    "date": "2026-12-29",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2132.0,
+        "price": 2137.25,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2262.6667,
+        "price": 2268.0833,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,23 +40,14 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5581
+    "volumeRatio": 0.5347
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -4.61%。",
-    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
-    "RSI(14) 為 51.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.14%。",
+    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
+    "RSI(14) 為 49.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-29",
-      "close": 2370.0,
-      "volume": 33267315,
-      "rsi": 52.9,
-      "ma5": 2396.0,
-      "ma20": 2369.25,
-      "ma60": 2225.0833
-    },
     {
       "date": "2026-06-30",
       "close": 2410.0,
@@ -1181,18 +1172,19 @@
       "ma5": 2118.0,
       "ma20": 2137.25,
       "ma60": 2268.0833
-    },
-    {
-      "date": "2026-12-30",
-      "close": 2175.0,
-      "volume": 15618044,
-      "rsi": 51.89,
-      "ma5": 2124.0,
-      "ma20": 2132.0,
-      "ma60": 2262.6667
     }
   ],
   "news": [
+    {
+      "title": "2330 台積電 - 發生啥咪代誌？ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNdF9HelUzZHNkQkZ1VldYaGhSUkJ0dW00dnVHTjVNZnpRTFdTLUNEd29IbWhnYXVraGJCdjZmMlFTVHRsbWh5MUktcFBPa3pDX3JJTEhoZTk?oc=5",
+      "date": "2026-12-30T23:07:04+08:00"
+    },
+    {
+      "title": "美股早盤狹幅震盪、台積電ADR漲逾1% 市場聚焦Fed會議紀錄 - 知新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YbUVkRzNQcFE0MjU2RU81YW5NUDdxUWt6ZEhZcVprdVQ5YjFFVkVlT1RiUzc5UnRPU3puNzZ1ZmZQU3NPTkJSRVh4MHF6Y25DUjZtX0g4WGJpZC1ib2dmdU5sb0RkRW5BWEdKejZwMA?oc=5",
+      "date": "2026-12-30T23:05:00+08:00"
+    },
     {
       "title": "美股開盤／4大指數漲跌互見！台積電ADR升1.64%、台指期夜盤守住39K - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRTdzbE1WeEtqYWdSeXhxb0lRWUtOX0NUUUotWE1KYnpJUGlqWTRKaVljX1Y2eEszSC1CM3BWX2ltZXhxVWZGcVpVajNXTmF0MGtOWUo3X1FheEcxX0lXVm81SWRuZ3BGQVZnWHFVcllZd2NQcmVGQ2pBT0lkYnBWSHhTcnpoT21hZ2gwZmZ3UnlyZHo4NFBId0IySWRQWVdEVGp5dFp6TV9CeG81TjREMnFfQ3R6QV9uQldHYUhUekZsdTN1Z3RMdmVOS2VRM2Job2xDQTlWZXNWSVJ2Nmw1allQXzJtUEdyMFdvT1Qxa2FVYkJCYUYwZHd3aWJReXhocnlJWk05TEFnUTgtU2J1YXJiZnJxQk9HWDRrcUFOQXZFdzVOcGd1U0hoMVVIOXZHcWY5YjRCY2MtNzVxVFhrbF81c29lYmRIdHg0dzQ2MEFwYVFhNGxjeWtTQ2FOSmMzS1hxajhHNUxLM2JYMHc?oc=5",
@@ -1207,17 +1199,7 @@
       "title": "美股開盤／台積電ADR漲逾1％、輝達開高後急殺！Google遭駭 資安股逆勢噴逾7％ - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNeV95c183VzROSWRFM050NERjZ3RqSzV2d1otdEU3WFdteEx0RndnbzJqdnJQR0NiVlJpaTM3eElTYzJmRFV1XzNzSUNycFMyd3loaWJ2cDRlekRzM0ZFUlpmMjNqNjlFajk5Wi1CSGl2TEdLR0NhM254eUNtaExMOUFHa3MtV2VPVS1PUnAyczFvb2kwbC1MX0U1TDlhS3I1T2FGck01U0dQU3lfbFFDaFlnUWVna1o3Wk1OelZwbnpDbEVoR0VSVDhkajJCUzRNbzJuM19PTTNUSlhRVEZra3NydzNvekdjdWFuTVp4eGxTN0J2UHoxYWV0eEd5Wk5RYk5CSDh1QXZ4M1lfUFNlRGNtcHNzamFXXzJKZVVZSUhiVVVpQzRjM2tweENvRk0xQW10VmdwbWtKVExPNjN0T1lXNlZETEdTejNEdVB4MHpwTFBfYWtNd1EtaGcySklTczROR0NsUThPS2VldmhXUzNHVXpnUEVxMGhMczA0cGxtS1RJWGZQVlVxTksxcnBmbnVMazhjalQ2d1E?oc=5",
       "date": "2026-12-30T22:43:00+08:00"
-    },
-    {
-      "title": "2330 台積電 - 台海若開戰全球市場會怎樣？分析師示警：美GDP恐減6.6% 還不只科技股遭殃- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WSkJCaUJ3ZlVWYU94cE45WU95bGJydmdXWjRMR2JaLTRLWHFKY0pyalNtbFFLYlBYckVoWTc3cjRnbllVNFJSZWNPSUJOVkh3MHBKZEl4X3U?oc=5",
-      "date": "2026-12-30T22:24:11+08:00"
-    },
-    {
-      "title": "陽明看2027年「保守中見樂觀」 物流要跟著台積電設廠走 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVVJnUkNJSFloQzYxOTJIT0pjeFU1ME95WEhUZmduZzluT3pFTDBiOTA4RVpfZzdUWmxsMFJ3eDEwNG5wR0FWdTBMQVJEeGZIM1HSAVBBVV95cUxPYmZjamJXbHMzcFJYTktFTHV5MzU2TnFEUC1vWFlRbWRlU2oyOUI2Qno1SGF2U014TTFYM3VTSFNyS1M1bDY5em5ITmE5dFh6eQ?oc=5",
-      "date": "2026-12-30T22:23:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-30T23:13:00.013953+08:00"
+  "updatedAt": "2026-12-31T00:15:51.074119+08:00"
 }
