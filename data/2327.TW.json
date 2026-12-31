@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-30",
-  "dateTaipei": "2026-12-30T00:00:00+08:00",
-  "close": 338.5,
-  "change": -2.5,
-  "changePct": -0.7331,
-  "volume": 13782047,
+  "date": "2026-12-31",
+  "dateTaipei": "2026-12-31T00:00:00+08:00",
+  "close": 334.0,
+  "change": -4.5,
+  "changePct": -1.3294,
+  "volume": 8900241,
   "bias": "中性",
-  "performance20": -12.53,
-  "volumeRatio": 0.44,
+  "performance20": -10.7,
+  "volumeRatio": 0.31,
   "recommendation": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 348.075,
+        "price": 346.075,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.443
+    "volumeRatio": 0.3089
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -12.53%。",
-    "本日成交量為前 20 日均量的 0.44 倍，量能較平淡。",
-    "RSI(14) 為 44.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -10.70%。",
+    "本日成交量為前 20 日均量的 0.31 倍，量能較平淡。",
+    "RSI(14) 為 43.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,9 +1177,28 @@
       "ma5": 329.7,
       "ma20": 348.075,
       "ma60": 426.3417
+    },
+    {
+      "date": "2026-12-31",
+      "close": 334.0,
+      "volume": 8900241,
+      "rsi": 43.66,
+      "ma5": 332.7,
+      "ma20": 346.075,
+      "ma60": 421.475
     }
   ],
   "news": [
+    {
+      "title": "比「下一個國巨」更危險？中華資安關禁閉照鎖漲停內資大戶猛抬轎、外資幾乎沒上車原因曝光- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WQmVfanRGZVl2TnNrUGROWjFWMGdLM1RVeWw1TmlGYXUwbWRxSFJLNjBUQnZoMHhOaXZnQWpZRkVfdTJoLUlvWUpWbmlnVVUtUmlPLWVWM08zSjEzVnpWdUFpdTU0b0xPbXc?oc=5",
+      "date": "2026-12-31T14:16:06+08:00"
+    },
+    {
+      "title": "中華資安連3根衝破800元！股民卻憂「下一個國巨」提醒1件事 這些資安股也在飆 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPSWJubVRIQUEtVHBBaHY0cXZMQ1czU0pZZF9aS2lISE54dkZzMWRVWG1YR0Z2c05TQklidjFNdWxpUHJGbEdPcjRoVDl2bHJ6MFh0YnNWekp0YzhWU2RYY0d2M21WT19FekdILTQ0cTZJZFZUYjBzWHFsMWV3eWZpdV9LTkVXU256S3JYdjJDUzRWYzZWQWhkazJaM0xOZUYxcC1la05LMkRKUzhCWHFQazdkUkpJTlNxem94NTF2NV9USUFCYW1HVUc4cWVRRVBQWms4V29HRGFya1l2Sm93SmtNSkVzY3JQcEk0SGVXLWdpam1SMjFwZjJCTEI2TDlxX0JsS1ZMamdVU2M5dzFLekFSZVRheFR5dXBJVFFsT3pNQUlBWXlHeE9qcF9KM3NXcldxaVRTdVNlLWZDa0xIcGZGT0lVY2F0YW1YbmNuekpCbkpqYVRNU2o2TnZNLUVtcTlv?oc=5",
+      "date": "2026-12-31T12:09:57+08:00"
+    },
     {
       "title": "被動元件封關日臉綠！「這檔」明年看漲2成、盤中仍跌1.58% 新聿科下跌逾3%、鈺邦重挫近4% - FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pLXBLS0NQNGJ1bHl3QV9UMTBXS1pXcEFuLWp1OEFCSVRnNVFoN1FaSDd5NGkzaVg0QlJRTFVPYzFGR1ZzcUpQVUo1VQ?oc=5",
@@ -1191,20 +1210,10 @@
       "date": "2026-12-31T06:45:42+08:00"
     },
     {
-      "title": "國巨、華新科、禾伸堂拉回逾6成大反攻！華新科目標價喊253元，2027年擴產1成！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqcWM2eHFfekVsTHVIZ1dNZlBaUV9fenp2VnhQWUxxZFdVY2lLWmlSaXZjMGg2d1NvR284MG80a242UDYzWjZqLU9KS24?oc=5",
-      "date": "2026-12-30T22:04:26+08:00"
-    },
-    {
-      "title": "國巨Q3 EPS 5.83元：營收創高，本業獲利成長更快 - 口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uVlVPTzEzLWNXZi13MERjdVFVRGFldEpmMVhGY2xhU0pJQ3haci1YTDhNZEZkdms1ekhXcDdRdlQyY29TdGZLenF0czh6Uk5JUzBzY1pad3oxNGttTzBBRUZIU0pwdw?oc=5",
-      "date": "2026-12-30T16:44:44+08:00"
-    },
-    {
-      "title": "2545 皇翔- 皇翔賣聯發科、國巨慘賠3.7億！財經達人酸：年度最大韭菜- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xdjc1Qkp4NmphdloweGZFR1ZLU3J3dk1Id3o4a2MtMDd0bU1yQVRQeEdEdzlYTmFjbWdwblkzbEh4UjhoekFwYkJ6Y2czcURKQUwwajFWVVI?oc=5",
-      "date": "2026-12-30T15:27:32+08:00"
+      "title": "集邦預測下季消費性應用冷 MLCC 警訊浮現 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OM3FLTHBYVlJaNkFhQURVVzk5ckJnQlNVcnVDV3pQcFlMYWZQRnFWMVdIMUs5Qnhsenh6QnI1T0FBR0xUXzR5eUM0UzA1RE9Zd2s4VkpTaGRDZ9IBX0FVX3lxTE9mRlJOSTE3d3U1V2MzTGlWRnFCaFhBNG9JRHM2ZWs0LTRFbW5Nd1JwaUZtOFMzaTA5WkYteXZQRXR1NXN0Y2V1ck1wSi1YN09nZmtFemZmOHNxRGFoVXNN?oc=5",
+      "date": "2026-12-30T23:58:34+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T11:45:10.449102+08:00"
+  "updatedAt": "2026-12-31T15:15:28.994269+08:00"
 }

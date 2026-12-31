@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-30",
-  "dateTaipei": "2026-12-30T00:00:00+08:00",
-  "close": 514.0,
-  "change": -6.0,
-  "changePct": -1.1538,
-  "volume": 7691121,
+  "date": "2026-12-31",
+  "dateTaipei": "2026-12-31T00:00:00+08:00",
+  "close": 511.0,
+  "change": -3.0,
+  "changePct": -0.5837,
+  "volume": 6560228,
   "bias": "中性",
-  "performance20": -9.98,
-  "volumeRatio": 0.43,
+  "performance20": -9.4,
+  "volumeRatio": 0.4,
   "recommendation": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,20 +28,20 @@
     ],
     "resistance": [
       {
-        "price": 525.85,
+        "price": 523.2,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 588.0,
-        "source": "近 20 日最高收盤價"
+        "price": 584.6833,
+        "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.4292
+    "volumeRatio": 0.3961
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -9.98%。",
-    "本日成交量為前 20 日均量的 0.43 倍，量能較平淡。",
-    "RSI(14) 為 46.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -9.40%。",
+    "本日成交量為前 20 日均量的 0.40 倍，量能較平淡。",
+    "RSI(14) 為 46.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1177,6 +1177,15 @@
       "ma5": 507.3,
       "ma20": 525.85,
       "ma60": 588.5333
+    },
+    {
+      "date": "2026-12-31",
+      "close": 511.0,
+      "volume": 6560228,
+      "rsi": 46.25,
+      "ma5": 510.2,
+      "ma20": 523.2,
+      "ma60": 584.6833
     }
   ],
   "news": [
@@ -1201,10 +1210,10 @@
       "date": "2026-12-30T17:11:00+08:00"
     },
     {
-      "title": "聯電ADR轉折價 台積電ADR跌1.6% - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcUVuSFZCVjVrUC15VVZaLVhRSXZ5NUpwQmtLLXljLV9EMmNJdVN3anctX2o4NllISjFrakFNaUFrTXl6OXlsZUxtUm9takliN2xYY2hteU1hVGNkMFZ6SzJRbGVDRWNhU1ZKTXRwZzFxQVlDZDA4djZHbHd4aTZVVy1ObHMzODFzTkpSZWl1MFBLR194eVBod3Y2aWdRc3VIZTJrWndGaFJ1ZUkwODNsVjZYaC03dUlzRmF6UWk0N25sUDdMQUNpaDJiaWE?oc=5",
-      "date": "2026-12-30T15:00:00+08:00"
+      "title": "輝達助攻封測商機大爆發！日月光先進封測營收拚翻倍 京元電明年營收估大增45％ - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJU2JRUExvQ291eFdva01tUVNDOThjSjBzTS1ENUhFc2ZxSWI1TGRSXzhma2Nwam5fWFVLVC1raFhzWlFpNm9KN1ZaSQ?oc=5",
+      "date": "2026-12-30T14:05:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T11:45:12.912005+08:00"
+  "updatedAt": "2026-12-31T15:15:32.496521+08:00"
 }

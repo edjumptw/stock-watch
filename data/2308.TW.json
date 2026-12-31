@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-30",
-  "dateTaipei": "2026-12-30T00:00:00+08:00",
-  "close": 1090.0,
-  "change": -10.0,
-  "changePct": -0.9091,
-  "volume": 7013737,
+  "date": "2026-12-31",
+  "dateTaipei": "2026-12-31T00:00:00+08:00",
+  "close": 1115.0,
+  "change": 25.0,
+  "changePct": 2.2936,
+  "volume": 6905124,
   "bias": "中性",
-  "performance20": -6.44,
-  "volumeRatio": 0.5,
+  "performance20": -0.89,
+  "volumeRatio": 0.52,
   "recommendation": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1055.0,
+        "price": 1054.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1279.6667,
+        "price": 1264.8333,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5041
+    "volumeRatio": 0.5161
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.44%。",
-    "本日成交量為前 20 日均量的 0.50 倍，量能較平淡。",
-    "RSI(14) 為 50.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -0.89%。",
+    "本日成交量為前 20 日均量的 0.52 倍，量能較平淡。",
+    "RSI(14) 為 52.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1181,43 @@
       "ma5": 1052.0,
       "ma20": 1055.0,
       "ma60": 1279.6667
+    },
+    {
+      "date": "2026-12-31",
+      "close": 1115.0,
+      "volume": 6905124,
+      "rsi": 52.06,
+      "ma5": 1077.0,
+      "ma20": 1054.5,
+      "ma60": 1264.8333
     }
   ],
   "news": [
     {
-      "title": "台股封關藏玄機！「6檔」暗藏卡位密碼 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02UWkzZlVXN0pORmpObzRNc19YaFpYNUxHajYybjhpV3REUHU3Y2kxOFd1V1hGTVdLZENIU0hOOGJFRGlkVVlCT0xFdw?oc=5",
-      "date": "2026-12-31T06:35:46+08:00"
+      "title": "台達電發布重訊 92歲創辦人鄭崇華辭世、30萬創業傳奇成絕響 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQTzRfb0pMUFJadWZNLUhVZG5LTlZIN3R0TWs5VUdTV3RvUWNmZWdYc3ZINUNxWDBSbzJxUWxKdEJYNHptNmwzTkc5d0ZjZmJWQzFWLTBuSmRlS0E3WmwxYmtSaWFuc2J4SzVRY2VBb1JUaTJUNlZ1ZzVFMzNOSTZ5NHdFQ1ppZ2FraGpxWjFtQnVaTlJjZ0tRTkRzWFpJclE0VVRWTHEwLURHT2JBZ3c0V01qcV9aekgxSUh5ckItRmFtb1BUdnlyMkRVc2lCUXFsR2Nxb0hFYWh6MFNoQzRyeW9hdk1USHJlV0Z4SXRteEtZQVIzOS1mNWtpdG1VRGRxUUd6LTBFd0lXaHZYbTlRY1praHNkeWJUWnN0U1VzTkhFV2FmSmNUSGJSMUw2WmJUdGo1bGw5bm44TVlnTHFLX3JvLXo3WVYzZU5NMnRCTWJXZWpfSEpEUkZENTY3VzVBNzdhanpGY25vWWY5Q1dqWHg4OGc2djhyYlBn?oc=5",
+      "date": "2026-12-31T15:08:40+08:00"
     },
     {
-      "title": "搶台股50強商機！它權重上限30％ 前十大成分股曝光 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95V0ZRVkluelhWYktqVmxfTXpRMDJMVEMzR0lIYlcyeUt0Tk9ZUlRaLTY2WDhIS1dNbUJsaTk5WE40MVN2eFpydGZScw?oc=5",
-      "date": "2026-12-31T04:25:22+08:00"
+      "title": "快訊／台達電創辦人鄭崇華辭世 享耆壽92歲 - 上報Up Media",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40Z0VFZEJuaHl6Z2JydHpWQVJGeE9sdDZyMzNUYUkxWkFPZHV6VDJvSThia2Z5dXlmaXpILTRDenUtYjlWeVl3Ymp5UG1LcVVzaWFhU193WFhydw?oc=5",
+      "date": "2026-12-31T15:04:00+08:00"
     },
     {
-      "title": "【即時新聞】台達電受惠AWS算力漲價約10%，上調今年資本支出至700億元！ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjNfYnlJamoxZll4TXdKSGlVYTROXzg4eUF5bE1ZMUVpR0U2QVBFRzlrcTdENGRQOXl5Tkp6N29LSnJoZi1UVFVEX0o5MEZVMHpDTm91WG5yNnh0ZHJmZVNQaEtQMW92Mno0akJLTTVGWmhjV0Z2TUM1UXRTSGJJdDd1MGlpU1R5NGxfVFY5NnU?oc=5",
-      "date": "2026-12-30T22:42:13+08:00"
+      "title": "台達電創辦人鄭崇華辭世享壽92歲 從15人小廠打造全球電源龍頭 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqUVJUMzNJUDMyN0dSSlJvRmNQMlhzMDh6aGNPQzR3SUw4XzdwN2hHUlZscXJMLXpDS0R4NUFObHlSRnRydEszMW0xSmt0NFptMFHSAVBBVV95cUxOSHBpOXZGRjhtOXV3S01waHRvZ0pGZGYtTk9IeXRCS1AzNk9IOUFiOWpMSktpeVlnODBQaExROEtqOVVfZkFKZUlrd0JtNzhvVA?oc=5",
+      "date": "2026-12-31T15:00:00+08:00"
     },
     {
-      "title": "2308 台達電- 2027 AI重點在ASIC 與電力瓶頸- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhU21lSmdZT0dBaEF1N0w4Nm1nc2NlY2VIbTN2X1hrLUN6VG01cmZEM3RYNHNsVjlzQnZDYm5DNExDUk9XT0E5bnZ2ODM3dDJJVVpsV3dGLW4?oc=5",
-      "date": "2026-12-30T19:42:50+08:00"
+      "title": "台達電鄭崇華92歲辭世！重溫他與高希均的典範對談與放手智慧 - 遠見雜誌",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CdWpyNVdFR3NydHpubkNvMjF2dGs3WVFvOUpqc3E2SDM0bkdJa192WHVGQWJTM0hrVDRkMGVQcnZrLW1RaWlwZWtaVGYwUQ?oc=5",
+      "date": "2026-12-31T15:00:00+08:00"
     },
     {
-      "title": "非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yR3E1bWNzcXZ6bVFJNE1SZUtPbUNVSmltdHc1d0hMZUJXX2JDSTB5aG1qR0I3YW10dWRFX0h6TjJ1SkFqODFPTldUcWZGamM?oc=5",
-      "date": "2026-12-30T19:26:39+08:00"
+      "title": "台達電證實創辦人鄭崇華辭世 享耆壽92歲 - 非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpbDhyMjB3RXpBcjhYV2FZVjdwQlpkaHN5ZFhpWV90c2NqZ0FRVEs5RU1wRWxuTlJnc2RKNUFDcG9NYWl5aWxfQ2N3UE9kMTFrYzN1ZjZpVmFpX2lGdGpXXw?oc=5",
+      "date": "2026-12-31T15:00:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T11:45:11.272114+08:00"
+  "updatedAt": "2026-12-31T15:15:30.278188+08:00"
 }

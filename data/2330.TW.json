@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-30",
-  "dateTaipei": "2026-12-30T00:00:00+08:00",
-  "close": 2175.0,
-  "change": 35.0,
-  "changePct": 1.6355,
-  "volume": 14843241,
+  "date": "2026-12-31",
+  "dateTaipei": "2026-12-31T00:00:00+08:00",
+  "close": 2150.0,
+  "change": -25.0,
+  "changePct": -1.1494,
+  "volume": 17680777,
   "bias": "中性",
-  "performance20": -4.61,
-  "volumeRatio": 0.53,
+  "performance20": -6.93,
+  "volumeRatio": 0.66,
   "recommendation": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2132.0,
+        "price": 2124.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2262.6667,
+        "price": 2255.5833,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,12 +40,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5304
+    "volumeRatio": 0.6587
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -4.61%。",
-    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
-    "RSI(14) 為 51.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.93%。",
+    "本日成交量為前 20 日均量的 0.66 倍，量能較平淡。",
+    "RSI(14) 為 49.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1181,34 +1181,43 @@
       "ma5": 2124.0,
       "ma20": 2132.0,
       "ma60": 2262.6667
+    },
+    {
+      "date": "2026-12-31",
+      "close": 2150.0,
+      "volume": 17680777,
+      "rsi": 49.78,
+      "ma5": 2141.0,
+      "ma20": 2124.0,
+      "ma60": 2255.5833
     }
   ],
   "news": [
     {
-      "title": "0050近6成是台積電 00430A改從AI五大環節選股 1/4起募集 - 商傳媒 - SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNeEF4MkpfekpKZDhySzd4d2lmVDNHdkhPNXd0YmtYM1pURlIxTHh4Slp4ZWdSNHB4dUFmNmV4QVNVNHhYNXF0RlNaMTBpTTI4VkJtcGlqRDVOUV8xUl9sdFBEREpOWXVYRTdXblJsV1Z6YUJMa2Z6Wmh5dUF6ZC03N2tMODVSYnRzYktYR1JObnZtQTBCUzg2eHp0UUVqZERsU1ZQbHVqODlaeWZJWnRSeFRVa2VPcGtvN2NkWkxJRE9SMDNDTXp6ZEE3LU5DVGhYYUkxZ19RekxITWU1UG1vSWdVYzBqaEw4LTkyRHpwZEFYTzFhOWhnOHZpRXE1SW9Wd0tIbmhXNUFVVHAtOGoyRTVGUE81cEtRQjFSZ3dVUG5CeWxiZWpzbi1IWER6Y25SSC1ldnd4dE1HUXRqM0E?oc=5",
-      "date": "2026-12-31T11:36:06+08:00"
+      "title": "台積電2027強強滾？陳重銘「台幣貶值反而賺」：EUV訂單翻倍、先進製程漲價估明年營收增38％ - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNOVR3SHcwbjdjclB3dEhKbVFlbkV4dkNQSlBkYnlJQVFEUFlLLTRHWnhSU3EzNnJxempTdnVSZDFId1Q5T1VtcHNpb0wwaHZpT2psM0MyUlNFMUtjZGVfUUlDS3ozaTVTOHFTUUQ0Q1lVakIxTmdaRmY3aVctbjlVTlFLVmFCaE8tdDl5a1F0Q3pfRFhBbzh0dHpMNjNZbEllNkVhdmJtNEdrcVFRdGJ3QmROSS0ycElkWVU1bHhxNXByek9IT1o4anU4U3cwOGlVbHZlOE9YdlA2ZmpMOUlINHRvaGpSdmloNElraWxNSkxqNUFJU28tblVlYWpIYkZvUTU2Q0E3OFZMZnZzOHhNM0tmMmw0MUtiVGNnM3IxeWVQbFZfWVJaTzZuLXM0enpBdTdKUDBTbGd2aGpkVUk2SjE3dmNwM254Z2NwbG13M1JLdi0tZEd5NnhmcDNCQzhyajNaNEVXODNMVjE5aVNqVXJrMkRfY09wRjVnNkZ4TFpVSWVYOTYwSXlCQkhkOW5RWXNoczlaa3kyejZ0UDc2SVR3?oc=5",
+      "date": "2026-12-31T15:07:32+08:00"
     },
     {
-      "title": "台積電盤中漲0.7%貢獻大盤118點撐住台股，大摩重申目標價3088元、維持加碼評等！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yZ0hvOXllNGhQeEVvOFNvQzczLTRfT1lKRWYwOWZWc25TMmZnck9nbkdZRkR3cEEtaDhXYVBRTWlFNHRjZ0JEcE5XX18?oc=5",
-      "date": "2026-12-31T11:22:12+08:00"
+      "title": "台股2026年上漲9871.67點、漲幅34％ 台積電一年市值增加15兆 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOdWhnQnZ1OEFNRzJ3RGZLLW5rXzRPZ2tGSWNXdFNKVEpWalBHQjZzUlpQZk5ramFfUFJyZWZ2WFVNVndxckFlbWhxcEtVWVQ5RWhieTZieXF0ZTZxR3psbFBGRnkzUmdCLW9QM3RZY09aaV8zaHFNNUc4UjBvOUVhcnduakZoS0dQYkpJSFFZWF9ZX2NzSmFpUl9nengwd0tXMUJYWG1wR0ZQTkdUeENpYmtFLXJYbHBuYVhabUhuWk1fa1d5MnMyRzVwMndWbklNMWdMNzBnVW5Cem1PR3k5VzNzUVNhbkVOMkFjVjVIWlA5Wk9pZEdPX1V2OENHa0JpSlIwTHA1RW5XTHUxOGY0M3lna1pPMVhCZk11aXNBd25LWm9KMVo3a3lXemxtNzMtYkNqMmY2Yw?oc=5",
+      "date": "2026-12-31T14:37:20+08:00"
     },
     {
-      "title": "【即時新聞】外資力挺台積電(2330)喊3088元，這「3檔概念股」低接買盤浮現？ - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaFFJSGVJMVhzaExfRV9UWHlDVF9VZUM2Ym50bFQxSks3c05hUUVZalhfdlNtbDBDcEk3SHRrT0hSNTkwY1cyZDhTbDlaQXVNOWc5YmpkeFJnWkFmX2F5a3dnZ3oya2E0X3ZkVmdoc0VBenJlREpCOV8wb2hMNjFpdHNadEFyU1kwZ1RIN0M1dUg?oc=5",
-      "date": "2026-12-31T11:20:52+08:00"
+      "title": "2330 台積電 - 台股2026封關日收黑也沒關係全年成績優異連續4年改寫最大漲點紀錄- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45MFc1dGxQdUVYMnl6T3RYZVRUOWxOdWZtR2ZFVW9yYnBJYXpZTF9MMThRcWVnenlRdWQ3eHZkOGxWRDNkamItV3RZMTVQcUlGam5YbUZQb0U?oc=5",
+      "date": "2026-12-31T14:36:31+08:00"
     },
     {
-      "title": "輝達竟沒用2奈米？三星不甩蘋果砍價！2027 ASIC出貨超車GPU、台積電還是一家獨大？ 《雅筑會客室》EP79｜吳金榮、張雅筑｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxNMGQ3VDZHQjQ0WE5XYklzWGpyYmNHa0doNHFReTRTQnU2LWlNQUxNek0xeDhQS01GYzdnY3FxNXlzbjlJQWo1YnVaRmVDOTMxLXRzVGlnMEpBZWlDRF9aSnI2UkV5dGNMQkMyUmNpYVFpdkZFWXQwNjJjZnN5ZGl5UlpaZDJza1VjLThUeDh4V29HSEFmZ3V3QUJlN1cxRHNYb1Ywc2FsLXVRU3l0T29iZ01TNFJ5b192Q3UzUmNUbkFrbUtNd2RXNnFaYWQzUXVrc0ZBVHVzeHNheGhCZkV0S1gwenZRTjZza3FxTURCRkFEWWlIUHYxbzlyaVd5WlZ0RjRTZURubDAwX3JHSW94M2hFYjc0YjRpcEVVcGstTlhhcGp6X3pYYTh0YkFDYWZSYzh6Q3M0alN0ckJxejB0X2lDTDU4ZU5sTUY3RkNTRmhrS1pjNE1INzNwcXNsZEFROVdvdG5ybGQ5NTdDQi03Vk93Yjl5WV85U3Zqc0xhSGtjNzU1Ry10aTN6NUFvb18tMzc3RXBNNkFlQlNURHlIaTN4UGhtYWs0U1E2c0s0REJiSmU3cElpR1hLaXpJWmdPQWY5dm1qYVNCeF9Uc00wMi11cTVVOHFIa0FRQUVaNzVfQVdyVlZjSVoxOVN2S3JlTmpwX25vYzJEdnFJUTV2X1BzWHJZN2IxS1FJSUhKNWR5OWdiZTdSaUhJZGF6ZEhucmhYajMzN2NaaUZ2WWdjR0Uwc0huQnFFcGtQbWdSaVFzQ3oxRW83ZmF3M2Zha0Qxa2pnWlFIRE9FS0tWNzRwaGRHWnR2SVUzdGZJVkoxb25fNmRfS1B3czZ0ZWQ?oc=5",
-      "date": "2026-12-31T11:08:13+08:00"
+      "title": "2330 台積電 - 快訊／台股封關日收跌241點失守39k、月線連3黑台積電跌25元 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03X3ljblVJdXVrdGRRanJkMjdWcktkREtZc2d2WUhnV2xIbXl5UWhYRFByZEo3WHZPeVJIbHRBSEQxdkFWVVBMS0NPdktrRHl5aVJzaE1Ia1M?oc=5",
+      "date": "2026-12-31T14:21:31+08:00"
     },
     {
-      "title": "台海開戰若導致台積電供應中斷，衝擊有多大？美媒引述報告：美國GDP恐減6.6% | 國際中心 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WV0M1VmZCZ3hRWkRiSThtVFgtbW9zcVZlOHdYd2RMNFNkWVRaUGQyenFOYlBSM0h0Tmx3NGJWQ0lTbVhVTmVFWmRTM2RNUQ?oc=5",
-      "date": "2026-12-31T11:07:00+08:00"
+      "title": "2330 台積電 - 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YRUgxdkJwczJzaTBNYlh3SDktZmhTYzh4RGU5SFJrMUlDQndVTTh3d21tTFp3UC04YzdvY1ZpdHZQRGxkaHBhZEYwLWM5Vm1oOW05bDR4ZHo?oc=5",
+      "date": "2026-12-31T14:17:16+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T11:45:11.816294+08:00"
+  "updatedAt": "2026-12-31T15:15:30.898665+08:00"
 }
