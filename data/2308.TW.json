@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-31",
-  "dateTaipei": "2026-12-31T00:00:00+08:00",
-  "close": 1115.0,
-  "change": 25.0,
-  "changePct": 2.2936,
-  "volume": 6905124,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-30T00:00:00+08:00",
+  "close": 1090.0,
+  "change": -10.0,
+  "changePct": -0.9091,
+  "volume": 7013737,
   "bias": "中性",
-  "performance20": -0.89,
-  "volumeRatio": 0.52,
+  "performance20": -6.44,
+  "volumeRatio": 0.5,
   "recommendation": {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1054.5,
+        "price": 1055.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,27 +36,18 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1264.8333,
+        "price": 1279.6667,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5161
+    "volumeRatio": 0.5041
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -0.89%。",
-    "本日成交量為前 20 日均量的 0.52 倍，量能較平淡。",
-    "RSI(14) 為 52.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.44%。",
+    "本日成交量為前 20 日均量的 0.50 倍，量能較平淡。",
+    "RSI(14) 為 50.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-30",
-      "close": 1950.0,
-      "volume": 13304651,
-      "rsi": 40.95,
-      "ma5": 1929.0,
-      "ma20": 2170.25,
-      "ma60": 2085.25
-    },
     {
       "date": "2026-07-01",
       "close": 1990.0,
@@ -1181,22 +1172,18 @@
       "ma5": 1052.0,
       "ma20": 1055.0,
       "ma60": 1279.6667
-    },
-    {
-      "date": "2026-12-31",
-      "close": 1115.0,
-      "volume": 6905124,
-      "rsi": 52.06,
-      "ma5": 1077.0,
-      "ma20": 1054.5,
-      "ma60": 1264.8333
     }
   ],
   "news": [
     {
+      "title": "台達創辦人鄭崇華享耆壽92歲 留名言「不斷創新 驕傲就完了」 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PRTdyM0JvNVRKRnoxUDJyYjFHalEtNElaX3JKTW96LVp3LVZxTXpwQ1JrWjJjWWZNYk5LbTY1ZkdQSDNrd2gzZGVhUDBZUjRV0gFWQVVfeXFMT0RZcVFOWkZLVld5b1dpZloyMDAwSWszM1prWkhwclAwZnhvMXkwLWVvXzNzZjVFWGR6MkFjc3B0XzBLVVhocm51RGJ3UTBGTUZkanl6cmc?oc=5",
+      "date": "2027-01-01T00:04:27+08:00"
+    },
+    {
       "title": "台灣節能先驅，台達電鄭崇華辭世 一生只做少浪費一度電的事 - 天下雜誌",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UbHpRMlhsLVZZbnEzSDdVRW42SDg3b3djejVTcXhsZ0hDQ3ZucGNFdEZyN0E3b2dRbmNxWTBXVldTdlRBeTduTXhHRF9JUQ?oc=5",
-      "date": "2026-12-31T22:45:26+08:00"
+      "date": "2026-12-31T20:52:00+08:00"
     },
     {
       "title": "台達電創辦人鄭崇華辭世 享壽92歲 - Yahoo新聞",
@@ -1212,12 +1199,7 @@
       "title": "聯發科砸8.88億元擴充銅鑼研發資料中心 台達電、擎邦等7家合作廠商曝光 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOaHQ5OVdsLUxfdkZnWmttMWQ3cmVOS3k5Wkw4QnBGOHE4dnEtZWlfWERhU3o4alc4WHY3Z0F6TTJXZGdMbmpxM3Vwa1dBaVB3WUIzWnltSzgzU2lZRXdranljUmNOUHdoN09Oa0pxN1hLVU5zaGNvVS1FOHdEMXk3bHlCR3VQNTFtUVFIamJvZTNCNkRhLXY3bHZ1N3dwMkd4anlWZW1YY2dUV294TmxadVdrOUtyWjdsTGZBV0lfUHdoS1BnR1JhellpeFBGb09qdVhIWkF0dGlFRDRjQmdhT00wTFcyMlVzT1VkWW5zY2FSVjk0VDF0VjgteEhfM3hRNi14LWwtWW5RUi01eENuTFdwc1otWnNzM2ZKRFpvNVRtREF0U1pUcTRHeEF6elZINGViUDR0RlFfXzNIQXRKNW1aNjFhbEJiNTVsWVB4Zjd3cUJVeTcwVlBzT0o3YWlhWWptaUJvd3BMYjMtQkhxTzZjRDk3Y1RRYW50eENod0Y4UFFKTHhDZXQxbnhLRHpIdHIwaXJWMjNsUjNWam1DT3ZlOWh6SjFzdjY1RnAwQTV0Zm1scFQ3NVdZWmwyZG42?oc=5",
       "date": "2026-12-31T20:05:00+08:00"
-    },
-    {
-      "title": "台達電創辦人鄭崇華辭世享壽92歲，打造2.9兆元電源大廠-財經焦點情報站 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3VfdjZlSUpWVTd6U3c2a0xvUlR3dFBTczF5M1ZmLWhKLVNqX0dsWlVTcmJlWlUwUGtLeGw1bWJjVklFZmhXbml3V0dORnhzY21LTWFXb19vX2NaOHlkY0xNNWNaZzFydV9iWUp0TndjRGJvMVBHbGxzS3RFNks2dzRR?oc=5",
-      "date": "2026-12-31T19:07:14+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T22:51:49.003832+08:00"
+  "updatedAt": "2027-01-01T00:29:55.172895+08:00"
 }

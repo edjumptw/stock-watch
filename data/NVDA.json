@@ -51,19 +51,6 @@
   "history": [
     {
       "source": "Yahoo Finance",
-      "open": 197.24,
-      "high": 200.63,
-      "low": 195.11,
-      "date": "2026-06-30",
-      "close": 200.09,
-      "volume": 166476700,
-      "rsi": 45.21,
-      "ma5": 196.466,
-      "ma20": 205.743,
-      "ma60": 206.5735
-    },
-    {
-      "source": "Yahoo Finance",
       "open": 196.2,
       "high": 199.85,
       "low": 193.45,
@@ -1716,6 +1703,11 @@
   ],
   "news": [
     {
+      "title": "失去股市王座的Nvidia將是下個IBM、微軟、GE還是蘋果？ - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPUU1MZmYyNGh0N3NoOVotMTgybThYS3h2V1RwcThUOUQ0cmMtUjdJbk9XaHNleWxTdHFESHViY2pWU0dEcEVZUEpqMW5BUllsVGFWcXNIamtSZDByd25HR0Fn0gFnQVVfeXFMTy1WZlBRNld0NF9SYmhIRlZZazhWWWpiZ2FDSnRkbVF1V0NuU1hLUGc2VnNab3VYVlpPXzlGV2dhWHQ4TFNad2p3cFFrV2ZqcVRJZ3E1aXE2aEtZbWlucHctaUNKQ3NKdw?oc=5",
+      "date": "2026-12-31T23:45:11+08:00"
+    },
+    {
       "title": "Google、Amazon 自研 AI 晶片崛起！Omdia 預估 NVIDIA 全球需求比將大幅下滑 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU013SFFrTmRQTkVQN1FDNHZYMEp1NVNIZkZkeFdLT2c5TG1HVW84cVdlRmRmUXhHbXVwaHI2TVV6Smh4R0dkdE5lSlhWUEFiaXdBMkdBWnhnYllCeWRmNEpKcEpxcmF6cExaWjVFZndIZ3JfYlNjYWVxWGp1LUdEeWs0dFY0WlVjZUtwd0dqQUU4UDBpUFVNRkRqN29OcndwSEpxOTR3V25IV0RtT04wQVIwcw?oc=5",
       "date": "2026-12-31T22:09:03+08:00"
@@ -1734,12 +1726,7 @@
       "title": "一場集結近500 萬資源的台灣機器人挑戰賽：為何 NVIDIA、台灣硬體業者紛紛響應？ | TechOrange 科技報橘 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TT19LTlNzdkNfblNpWTdaeE1XdVhlUTlkTHdzVURIdnQ5MTh1dVBjRk03ai1xT2tscGMwZzFqdWwyVWJMWS1vQV9WalQ2OUlpUU40ZXhn?oc=5",
       "date": "2026-12-31T16:24:06+08:00"
-    },
-    {
-      "title": "Nvidia 擬向地區雲端商租出晶片 或與客戶競逐算力租賃市場 - unwire.pro",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11eHR2WnNZaXN1VlRqRm9kbUw0NC1Ebjk3MzctaWgxeXc0Z0ZOZnpRY1RwY1BVd1RSZDkzQXE0S2FKLVl1MHNmak1kbWVlYmZXcGJQVzM0SGZqOXotek9fYmFFcWhCNFlVVGxJQnRqQW9rRWltbWE1T3kwdXp6UQ?oc=5",
-      "date": "2026-12-31T16:04:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T22:21:35.526561+08:00"
+  "updatedAt": "2027-01-01T00:29:58.832160+08:00"
 }

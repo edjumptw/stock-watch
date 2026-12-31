@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-31",
-  "dateTaipei": "2026-12-31T00:00:00+08:00",
-  "close": 511.0,
-  "change": -3.0,
-  "changePct": -0.5837,
-  "volume": 6560228,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-30T00:00:00+08:00",
+  "close": 514.0,
+  "change": -6.0,
+  "changePct": -1.1538,
+  "volume": 7691121,
   "bias": "中性",
-  "performance20": -9.4,
-  "volumeRatio": 0.4,
+  "performance20": -9.98,
+  "volumeRatio": 0.43,
   "recommendation": {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,31 +28,22 @@
     ],
     "resistance": [
       {
-        "price": 523.2,
+        "price": 525.85,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
-        "price": 584.6833,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 588.0,
+        "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.3961
+    "volumeRatio": 0.4292
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -9.40%。",
-    "本日成交量為前 20 日均量的 0.40 倍，量能較平淡。",
-    "RSI(14) 為 46.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -9.98%。",
+    "本日成交量為前 20 日均量的 0.43 倍，量能較平淡。",
+    "RSI(14) 為 46.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
-    {
-      "date": "2026-06-30",
-      "close": 680.0,
-      "volume": 23388975,
-      "rsi": 65.2,
-      "ma5": 646.6,
-      "ma20": 605.95,
-      "ma60": 534.9167
-    },
     {
       "date": "2026-07-01",
       "close": 703.0,
@@ -1177,18 +1168,14 @@
       "ma5": 507.3,
       "ma20": 525.85,
       "ma60": 588.5333
-    },
-    {
-      "date": "2026-12-31",
-      "close": 511.0,
-      "volume": 6560228,
-      "rsi": 46.25,
-      "ma5": 510.2,
-      "ma20": 523.2,
-      "ma60": 584.6833
     }
   ],
   "news": [
+    {
+      "title": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元 | 市場焦點 | 證券 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCOHBwX3hLemxLZkVRWUc5YVp0TUUzbXlza0ZuZUhISk13d0VzVWNaeU5WbjJKUXBDSUowSHdmeElUc19XUTM5RmxTb2JtM3J2Q1A0THlvQkFoZHBtUlRVejdVX3JlR3NUQ2RRWkRFNG91OFlVQU95SQ?oc=5",
+      "date": "2027-01-01T00:21:11+08:00"
+    },
     {
       "title": "【即時新聞】日月光投控受惠AI先進封裝需求，2026股價大漲104%市值暴增1.18兆 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNUsxOHBSUmE3dkh5aXE1cmF0RmExWFhCQnBoVE5FS3U1M3lYdXZnQ2tzcktuTXI2YUFTRDdhTHRRNjRHS2FkTU9QRDJIWGNoQUZoSkl2a1ZhOUppVk03TzdBdUJ6WFpHSDVET2hnMkptR25PTTc3ZzNZUGtTb002bzJzQ1puXzRZOTI4OFF3Uk8?oc=5",
@@ -1208,12 +1195,7 @@
       "title": "2026台股市值三強出爐！台積電增15.56兆 抱一張聯發科賺231萬 - ETtoday財經雲",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10X0EyeXcza3ZsOHRBZ1U5dGZlVkxJNF9ybHZCcTF6Y0ZYSmdGWnBqUGtpYzVadDBMSXNuUjQzM2tfT0F3ZzI3dXRoODNqQUtpM2fSAVBBVV95cUxNalZndUpNRjc2UkpZcm9OUkRQWmdIWVYwWHpyZ1FlUjRvU2pSMkQ4bENCY2NCVGJVcTJGWkVkb1RLaTJLdUtBNzRpSlJxN2NzSA?oc=5",
       "date": "2026-12-31T17:49:00+08:00"
-    },
-    {
-      "title": "日月光成AI浪潮下的大贏家之一 2026年股價、市值雙雙翻倍 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95ZGFienNuWW1leHFMZjVSQ1NhQTFkMldxUGZzQUQwV2NFYnpWOXMxa2JuR18xVTVYWmFUUjZyY3JJb1diODhZNkJSSEU1SDh00gFWQVVfeXFMT2pKVFJPTEpad181OUVyYUdjZnFPOXk4dUQ2cEdHMmNaa0lMN3haTFZHRG5lX0gwSmpaaU9SNzgzMmJhTWZyalVSNW1TVXdvSWVtRXluS3c?oc=5",
-      "date": "2026-12-31T17:43:48+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T22:51:50.783286+08:00"
+  "updatedAt": "2027-01-01T00:29:58.182816+08:00"
 }
