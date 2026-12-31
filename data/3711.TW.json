@@ -3,17 +3,17 @@
   "name": "日月光投控",
   "query": "日月光投控",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 520.0,
-  "change": 22.0,
-  "changePct": 4.4177,
-  "volume": 9713986,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-30T00:00:00+08:00",
+  "close": 514.0,
+  "change": -6.0,
+  "changePct": -1.1538,
+  "volume": 7691121,
   "bias": "中性",
-  "performance20": -7.64,
-  "volumeRatio": 0.51,
+  "performance20": -9.98,
+  "volumeRatio": 0.43,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 528.7,
+        "price": 525.85,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5106
+    "volumeRatio": 0.4292
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -7.64%。",
-    "本日成交量為前 20 日均量的 0.51 倍，量能較平淡。",
-    "RSI(14) 為 47.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -9.98%。",
+    "本日成交量為前 20 日均量的 0.43 倍，量能較平淡。",
+    "RSI(14) 為 46.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,9 +1168,23 @@
       "ma5": 510.5,
       "ma20": 528.7,
       "ma60": 591.85
+    },
+    {
+      "date": "2026-12-30",
+      "close": 514.0,
+      "volume": 7691121,
+      "rsi": 46.78,
+      "ma5": 507.3,
+      "ma20": 525.85,
+      "ma60": 588.5333
     }
   ],
   "news": [
+    {
+      "title": "日月光投控ADR週三收30.63美元，跌0.22美元或0.71%，折合台幣每股約506.16元 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmpqdW1HQ2xpY045T05IMVBLMTd4NGFDUzZTSF9UUEtRU1p2eFJYTzRiZHN0MWxOckg5aFBWVUxMeDVTcHBwZ2Z2WE1XYkZzWnlpTjAtRXNkUWk1Sm1rYTNRR2hBalV5elVONGwyUFl5cUt1WU1FLUFfSDNNZUpqUVFCc1JqaHNI?oc=5",
+      "date": "2026-12-31T08:15:00+08:00"
+    },
     {
       "title": "《半導體》日月光投控旗下矽品 斥資10.98億元取得設備 - 富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVdfVkd4emhZQWxiMEg1cGRHVjdWV0tpVE5Xc2d5NC1zYmFCQUJiZVB0dHRSRnFRazh5S2ktbDdaSkxheUNqYWoyVDdaNG5XdHBwQXBwUUJad1EtbXdqYXpYMGU2MVdqSzhQN1g0cS1QYndYTm5ZdkZsV2p4QmJVWHBIWXFKQXF4?oc=5",
@@ -1190,12 +1204,7 @@
       "title": "勒索集團點名台積電、日月光投控、矽品等8家 倒數約10天 未提出入侵證據 - 報新聞 Mega News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjJ0ODRFaHBRNmljLWpKN0lHaUFCVXJuMmJINW43Q29JTVo5YkdEeTBmejh1cjlBQ1B6OWE3eFJXVkdkMFlPejBzeEJOYmZYdHNKeURyVDZobEhjeFdlREx6ZDF6U3JCOV9rcmY4dmpTYUVwa0sxQTJPWWo5ZVFtek9qVVF0ZFhLYkRILUdMQUNZMnpyYXVHZzZscVhqcks0UFlIMXkxZG5fZw?oc=5",
       "date": "2026-12-30T09:06:59+08:00"
-    },
-    {
-      "title": "日月光投控ADR週二收30.85美元，跌0.24美元或0.77%，折合台幣每股約509.41元 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3ZKdW5GT3VDWVVZMVlxTHpUcDZhZjNPSUZ5NkpVSDJEbF9jN292bFNtN3ozX0JJcnpNRWZ1MTBIT3diTzRURzdLSW52a0NBYVJrQl93QUhfU0lNdnpPVHdFelRWRUZuWjVtVzZ4SDFzX1hiN2N1RUFWZE81cFJ5cG1WOEw1Q2dx?oc=5",
-      "date": "2026-12-30T08:15:00+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T00:15:52.087676+08:00"
+  "updatedAt": "2026-12-31T09:57:49.456168+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "國巨",
   "query": "國巨",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 341.0,
-  "change": 14.0,
-  "changePct": 4.2813,
-  "volume": 19817541,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-30T00:00:00+08:00",
+  "close": 338.5,
+  "change": -2.5,
+  "changePct": -0.7331,
+  "volume": 13782047,
   "bias": "中性",
-  "performance20": -8.58,
-  "volumeRatio": 0.6,
+  "performance20": -12.53,
+  "volumeRatio": 0.44,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -28,7 +28,7 @@
     ],
     "resistance": [
       {
-        "price": 350.5,
+        "price": 348.075,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,12 +36,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.6047
+    "volumeRatio": 0.443
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -8.58%。",
-    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
-    "RSI(14) 為 45.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -12.53%。",
+    "本日成交量為前 20 日均量的 0.44 倍，量能較平淡。",
+    "RSI(14) 為 44.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1168,13 +1168,22 @@
       "ma5": 329.9,
       "ma20": 350.5,
       "ma60": 431.1333
+    },
+    {
+      "date": "2026-12-30",
+      "close": 338.5,
+      "volume": 13782047,
+      "rsi": 44.82,
+      "ma5": 329.7,
+      "ma20": 348.075,
+      "ma60": 426.3417
     }
   ],
   "news": [
     {
-      "title": "集邦預測下季消費性應用冷 MLCC警訊浮現 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50TUZjb09Fd0l5OHNpWGJEekxpVDNES1R4cG9xM2NyQjViMF9qR3B3aFFSdlFfeWYwS2R0Wldic2R6dE5QUnF6cE5BMWtaYUd10gFWQVVfeXFMTV8yS1lMdWNIdEFwSndHV1QwNEw4Zm1FRkpJOW9rSDJPOFpTNEF2ZTdBT0JEVVlkbkIzRnZjcm5pcnR0aWk3MVNHZ0todVgtU3hHeEUxTmc?oc=5",
-      "date": "2026-12-31T01:45:55+08:00"
+      "title": "【即時新聞】國巨*受MLCC消費應用疲弱牽動，逾八成營收面臨挑戰！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaEV6U0JXNWJreEs1R0lTMlhNYWRFaFZnSm96bWhhY3ZMdnhMQnNrYVp0aFNFNXI5Qm95XzY5NGFOSUZxWlZGampCMVQtdGlWVDJOUmZ5TkQ5TWNGZ19RSU5qdjRGOFJYVlpwMHdRQXdENGJvd0pVem54WEJLVnl6OGdUUXRqZDBHYm43UEg5aGk?oc=5",
+      "date": "2026-12-31T06:45:42+08:00"
     },
     {
       "title": "國巨、華新科、禾伸堂拉回逾6成大反攻！華新科目標價喊253元，2027年擴產1成！ - JUKSY 街星",
@@ -1197,5 +1206,5 @@
       "date": "2026-12-30T15:27:32+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T02:25:03.037639+08:00"
+  "updatedAt": "2026-12-31T09:57:46.217590+08:00"
 }

@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 1100.0,
-  "change": 55.0,
-  "changePct": 5.2632,
-  "volume": 8729379,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-30T00:00:00+08:00",
+  "close": 1090.0,
+  "change": -10.0,
+  "changePct": -0.9091,
+  "volume": 7013737,
   "bias": "中性",
-  "performance20": -5.58,
-  "volumeRatio": 0.6,
+  "performance20": -6.44,
+  "volumeRatio": 0.5,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1058.75,
+        "price": 1055.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1292.9167,
+        "price": 1279.6667,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5988
+    "volumeRatio": 0.5041
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -5.58%。",
-    "本日成交量為前 20 日均量的 0.60 倍，量能較平淡。",
-    "RSI(14) 為 50.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.44%。",
+    "本日成交量為前 20 日均量的 0.50 倍，量能較平淡。",
+    "RSI(14) 為 50.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,13 +1172,32 @@
       "ma5": 1046.0,
       "ma20": 1058.75,
       "ma60": 1292.9167
+    },
+    {
+      "date": "2026-12-30",
+      "close": 1090.0,
+      "volume": 7013737,
+      "rsi": 50.0,
+      "ma5": 1052.0,
+      "ma20": 1055.0,
+      "ma60": 1279.6667
     }
   ],
   "news": [
     {
-      "title": "高階AI需求強勁！亞馬遜算力漲價約10% 台達電、良維等協力廠威風| 科技產業| 產經 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zVXkwVFFZZFBHSGoxeExJTmpBYnFzX0hkeHh3ZDhsT3c2Zm5jNEt2em4xczMwNTVJM3dRS3JrUkphVlRfcVhIQURHVFpXQ1RO?oc=5",
-      "date": "2026-12-31T03:13:17+08:00"
+      "title": "台股封關藏玄機！「6檔」暗藏卡位密碼 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02UWkzZlVXN0pORmpObzRNc19YaFpYNUxHajYybjhpV3REUHU3Y2kxOFd1V1hGTVdLZENIU0hOOGJFRGlkVVlCT0xFdw?oc=5",
+      "date": "2026-12-31T06:35:46+08:00"
+    },
+    {
+      "title": "搶台股50強商機！它權重上限30％ 前十大成分股曝光 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95V0ZRVkluelhWYktqVmxfTXpRMDJMVEMzR0lIYlcyeUt0Tk9ZUlRaLTY2WDhIS1dNbUJsaTk5WE40MVN2eFpydGZScw?oc=5",
+      "date": "2026-12-31T04:25:22+08:00"
+    },
+    {
+      "title": "搶台股50強商機 它前十大成分股曝光！ - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93bVN1YllQaFZfWTNUOVo3Z2dUcF9jYWY1UENFMjlFeElGU2RqdkMzeGd4YnE0cUlDdFFlMHktWDZNRGZKUXFHUm1qbVVVYno0VlZqdHpDOXlWVnhR?oc=5",
+      "date": "2026-12-31T04:21:00+08:00"
     },
     {
       "title": "【即時新聞】台達電受惠AWS算力漲價約10%，上調今年資本支出至700億元！ - CMoney投資網誌",
@@ -1186,20 +1205,10 @@
       "date": "2026-12-30T22:42:13+08:00"
     },
     {
-      "title": "今日台股ETF 2026/12/30 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MVE1wWU5OOWJ4U05POHNMU01iRG0yTFdhT1NKd1B6UVh3U3o1QS1Mc09qWmo0R3J3S2hEODZWeEplb3BKcUxEOGRPWnNyajhTcy1oWGNHd2ozTUJTYlHSAWNBVV95cUxPLWtNMDFaOGRQR2pQTjVfNS16N3E5NGNCdVZ2TW0xeHZLbkpldmRLZjBTYjd1eUUwS2xzdm5ZN2pGblRUdXVLMU5fZ0xYM0dnNWh0NlNxVTYwSzhuWnFrM2dqcVU?oc=5",
-      "date": "2026-12-30T21:13:51+08:00"
-    },
-    {
-      "title": "輝達再砸15億投資台灣！今年增資累計48億 經濟部再准鴻海、緯創擴張海外AI版圖 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNjI2ZGpKckR4OXViYjVydmRfUTUtVk9ZdThFVjlfemxyNHlqVFVlaWxyaUZ1SzJBdjZnUGNaT1YxRkpyWUoxbkRjVQ?oc=5",
-      "date": "2026-12-30T20:35:00+08:00"
-    },
-    {
-      "title": "輝達台灣新總部15億元增資案投審會核准- 上市櫃 - 旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95Z1V0cVdBUVM3RlROc2x5VVVfX3J4REtWSlpBaHE0WUpoVk1kazZSSDZGSF85RkpXelZ0aEl2NUdhTl9IQ1BpZ3NjSlR2OU1RbEdZNXVvN29HcUpoQWxCb2Q5Sl9SZTVuRmc?oc=5",
-      "date": "2026-12-30T19:45:51+08:00"
+      "title": "2308 台達電- 2027 AI重點在ASIC 與電力瓶頸- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhU21lSmdZT0dBaEF1N0w4Nm1nc2NlY2VIbTN2X1hrLUN6VG01cmZEM3RYNHNsVjlzQnZDYm5DNExDUk9XT0E5bnZ2ODM3dDJJVVpsV3dGLW4?oc=5",
+      "date": "2026-12-30T19:42:50+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T03:41:42.684796+08:00"
+  "updatedAt": "2026-12-31T09:57:47.061082+08:00"
 }

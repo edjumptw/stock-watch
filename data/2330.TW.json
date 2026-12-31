@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-29T00:00:00+08:00",
-  "close": 2140.0,
-  "change": 20.0,
-  "changePct": 0.9434,
-  "volume": 16071317,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-30T00:00:00+08:00",
+  "close": 2175.0,
+  "change": 35.0,
+  "changePct": 1.6355,
+  "volume": 14843241,
   "bias": "中性",
-  "performance20": -6.14,
+  "performance20": -4.61,
   "volumeRatio": 0.53,
   "recommendation": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2137.25,
+        "price": 2132.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2268.0833,
+        "price": 2262.6667,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,12 +40,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5347
+    "volumeRatio": 0.5304
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.14%。",
+    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -4.61%。",
     "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
-    "RSI(14) 為 49.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "RSI(14) 為 51.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -790,7 +790,7 @@
       "date": "2026-10-29",
       "close": 2415.0,
       "volume": 16872114,
-      "rsi": 44.37,
+      "rsi": 44.36,
       "ma5": 2402.0,
       "ma20": 2471.0,
       "ma60": 2431.8333
@@ -1172,34 +1172,43 @@
       "ma5": 2118.0,
       "ma20": 2137.25,
       "ma60": 2268.0833
+    },
+    {
+      "date": "2026-12-30",
+      "close": 2175.0,
+      "volume": 14843241,
+      "rsi": 51.89,
+      "ma5": 2124.0,
+      "ma20": 2132.0,
+      "ma60": 2262.6667
     }
   ],
   "news": [
     {
-      "title": "國家隊12月護盤台積電成重心- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rUjk3VUlua3FXel9JdTc2MEJDV2R5OUI5a0lHdzlRdE9DaWVDRUZxRnc0ZEVTTXFJc0lYYmphQXVMc2c5bGx0U1d0bkxrUWtlVll5Qzg1d1Q5WGVVQ200?oc=5",
-      "date": "2026-12-31T03:00:00+08:00"
+      "title": "井友倫：芯片禁令、台積電赴美與台海局勢 - 大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRZmV4T1JCRGp6b3R1bG9LRHRvaGM1SU5CZWVyRlE4UXFzbzFNcXBMTzlUNGFsRm50cUN4cDIxdWMtS2NPVE5KUmx0WXVMOWxuOEpTaG1DeVdzZnA3OGlJc1F30gFnQVVfeXFMUEFjMU1QcXVXLWg1TF81VEduTURQTkNmM21VU1hXcFpJeEdHY0R5ZEpGMDg2ZEx6V2daWFpBeEZKRWZJajh0VEh5eGlvZS10SndfR1A2Qnlicm5pZ1RlblJ5eEJpZ0RLcw?oc=5",
+      "date": "2026-12-31T09:43:00+08:00"
     },
     {
-      "title": "大摩看台積電維持優於大盤評等- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkS09NdmtsLTlEaWVSUVBuNVUwMEZyLVJaSkd1UEJzbVVielZlSnhmOGlsZGE0cDdXc1JPbllDdnpxQ0FKS1BTT2JZOTdpRnhtZ0tsRldkdS1UNFpXako0?oc=5",
-      "date": "2026-12-31T03:00:00+08:00"
+      "title": "北京反制留後手？恐鎖定台積電材料供應鏈 分階段打出反制牌 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSkZURkVDWFlXZ0xfeHhGa0NMNU5Qd1ZheDlDVEh0UWdSRlpXV2ExTTBkMF9KMHRlSWl0eTJUU0I5ZmhwUjlrNFNvZS14RlBsczlaWW8xWDlrX2hsMWxoQ2RTcWJWYlR3WDcwdXdFdDluQkZsVHk1XzJYV2hQbGhWbEh3NWVWVWhmdTdpSGFtY1lJZ1dCSXdv?oc=5",
+      "date": "2026-12-31T09:38:00+08:00"
     },
     {
-      "title": "台積電法說領航 首季挑戰45K - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tQWpMLVNqS201bTk2OGdKVEhEdHc0M18zWk5uNlJlZ0k1elI5Y18zbExQU1NPWGV5bWZFTl9QRkpiSnFiaUxINnpwOTF6R3NmZVF3bGtEV2RMcl9lbjZr?oc=5",
-      "date": "2026-12-31T03:00:00+08:00"
+      "title": "聯準會有人喊「一次升2碼」台股封關日早盤殺逾550點 台積電跌40元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPdkdPMjY2eHdZdl9Ja043bVNMNTVTNVFpZVZNY2ZXeUJHeVE2MVBrQnA2Sm9iNmkwWFg1cGpmMzlkNzRubzE1RDdXTWRYT3AtbEgwQXBEbG4yM3pkTzBIWldUX3pRT3BCOG9xWUhhbnZpbXlrdmZGZ1EwRjZnMDk3UUxlMmFrNV9hZm9yNjYwTFRVMlRLb19VWXRTc0l2bVZrYVItRHNadkZ6QWZ3X0pmSFhkLW54VnY5bHF0SjBtZkRkM24zQ0J0aUFDTHR3Y2wxTGZqT0U5c1J4YklXRWJzSnk0a2pBdnBUbU1XRDdJdU00b0xFUUxJUGpxMldpR1oyTHM5YmtYVHhPZVdhZjRyU0FrOW03ZVMzS1ZXZzVSUkZDcFJvdnlwR0FpTFJ6dGs5a0V0bDVlS05PY1ZYbGQ2M2JxMC1NcjZLbm5wSldWRnFGdlFCamhIbVdxcVRXdlEwY19PQkladDMwQWRyVGVwOTd1RFBmbHRPd3FNZDdfZTRKdUVOZGpZ?oc=5",
+      "date": "2026-12-31T09:37:42+08:00"
     },
     {
-      "title": "不只稀土一張牌！陸反制美晶片管制 有人提議「拿台積電開刀」 - udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MMExydnZoblVwelI4dnlLdnRpMjhHUVhkYUNabzQ3OVBMbFppbEQyWXd4WVNWV2NreGpZQzJXZUdiMEI0OEt2U2RjYlFaVGxZ?oc=5",
-      "date": "2026-12-31T02:01:33+08:00"
+      "title": "台股2026封關日 早盤下跌逾500點台積電走疲 - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FdldLbU02VmJiUE9CREVKdk1nSVZ6UmpyZktxNTZtWnUzS2R1RnVlbmI3T0VUenBDN0taZy0yQzVPb0x3elFfZUpDa195WFQ5eGU4c0FIOGQ?oc=5",
+      "date": "2026-12-31T09:37:19+08:00"
     },
     {
-      "title": "【Amy & Dr. Chip】三星只挑大單、台積電大小通吃？晶圓代工勝負藏在接單邏輯 - DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1scENQb2ZoWlBHRll3TVA4WDFFbHVjZTVXVzdMclRVM1F1TEJwOTJ6UDVXVVVqQjdEQm1icm5WQldfT3JCbkI1M0p1dTVPWE1SbUJrdlFQTGoxQmFDbmQ1VHcwbDNRVjBXVWFN?oc=5",
-      "date": "2026-12-31T00:32:32+08:00"
+      "title": "2330 台積電 - 12/30證交所鉅額交易日成交金額前20名排行- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wbFpaQXpWeFNuQjRqR01wVHlmWVNVbmVqblYtczlnM0Myc1BuemVKcG4temFPUS1Qa19wLTVnd1didzZYVm1RUUZyeVJmVGVTLWI4emlFNGg?oc=5",
+      "date": "2026-12-31T09:32:19+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T03:41:43.350112+08:00"
+  "updatedAt": "2026-12-31T09:57:47.845260+08:00"
 }
