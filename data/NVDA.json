@@ -1716,9 +1716,19 @@
   ],
   "news": [
     {
+      "title": "AI晶片大戰白熱化：Google自製晶片追上Nvidia、Oracle砸逾千億為OpenAI備料 蘋果也被記憶體漲價潮綁進局 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEtseTJuUzdkaTVCNzRxaXFhdzlYaGxGVEg0R2tabDY5LWc2VFBENmlVQW5YTXhSZDhLYkQtQ2llV2lmMlFCTHJDcjhhOFZjbW5sTms2TTZLM1VOSWlEM1NRR1lBVnNWbDNPWjV0WkxzUmROLUJlWFNVbFFnekZ1SXh2WmRqVXhBalhpOV93?oc=5",
+      "date": "2026-12-31T11:00:27+08:00"
+    },
+    {
+      "title": "印尼強調未轉出口NVIDIA晶片 僅供本國資料中心使用 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90LXVMbUkxOHNYUmsxcXphaHQ0bmpyMk12RE9tQW1HWC1CdzBtUjY4bTRQNktqRk9SYm1jR25yRjhkN29IN3JobDlNMFVWaVc3Y2twLUZoc0NzRnJqSGpvRTMtQ2lRdlRPSkdJ?oc=5",
+      "date": "2026-12-31T10:46:00+08:00"
+    },
+    {
       "title": "中國買家赴韓現金掃貨輝達管制 GPU，美方恐擴大列管韓企並強制追蹤晶片 - TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ybER2SS1ONV8wYmd5Z0FzOUtqUUxmX0oxbG5oSEhab3V0T19EQUxpUU8xQ1F4OF9FYXFua01QWmtHbWZWVTlpd0hoZjJ4STAyRWRTVVZHQjdEZDdIa0VSLWUtZUdWRFBEQ2lVUTBONTJ6MEhTQXoxSXBB?oc=5",
-      "date": "2026-12-31T10:37:30+08:00"
+      "date": "2026-12-31T10:42:15+08:00"
     },
     {
       "title": "美超微走私案新指控 訴狀指Nvidia員工遭收買 晶片經台灣或日本輸中 - 世界新聞網",
@@ -1729,17 +1739,7 @@
       "title": "Rapid7 NVIDIA garak integration: RPD hits 52-week high - OrcaRouter",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd0dtWElrdlV1UUk1cHFlMlVUOXBRUEkxYjRucWpBdTVoOExGamFjVll1ZkxlZG92ajU2WlFFX3BPTHptNjlBNl8wRE1FM2NBMmV0SFFvb19kUm9naW9VdG9Bek1JajhTQ0RSTURzVG81SHRJM1ZZb25tS205ZUpsTEJmTzlRZTAyQTRUcDdSdHNIVkR4RF9yc3o0Q0R0Y1BvZzhWQ21WS2ZmUTA?oc=5",
       "date": "2026-12-31T09:19:27+08:00"
-    },
-    {
-      "title": "黃仁勳揭輝達轉向自研AI模型未提RTX 60顯卡引發關注- 科技新聞 - PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakQxaFk3R3hkVmt0Q0JNTERvdVN1V0RKWVZHd0hrZUlIeExaeE45NWJBeXFXbXUwYzRELXY2UlV5cnE3TFdwMnZmTEtzRWRnVWtMa2NEOUdqRnVlUWJrV1lxVWZyM0JvbW9WNTRTbGdNdTlkeDBMalZlMFNfdU00LUFmVmdtOEIyOXNPdA?oc=5",
-      "date": "2026-12-31T08:54:19+08:00"
-    },
-    {
-      "title": "馬斯克秀驚人AI算力！120萬塊輝達Blackwell已上線 GB300占100萬塊 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CNW0wUVF4UlZESko4bng0ZV85eXd1NDg2VTVKS1JtekloOFRxUWJ1aDNfYXdyMXc3bDdtSlp6dXNhZDd3aFMtOEJoNU5uQUNhQkNEb2kzY0c1LTl2Tkpv0gFkQVVfeXFMTUhheWZsaV9GN0Znd1E4ZlVjWTJrNExhRTVoZExCLTE3SHZvTll6RUUtUDZKT0t3TEVsT05QZGdCSGkxekw2Z0hSa1c1bE04MXFVVU44WkFzZElKaV9TQUY2UjdLNA?oc=5",
-      "date": "2026-12-31T08:25:07+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T10:50:25.932043+08:00"
+  "updatedAt": "2026-12-31T11:45:13.388408+08:00"
 }
