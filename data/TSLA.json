@@ -4,31 +4,31 @@
   "query": "Tesla",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-29",
-  "dateTaipei": "2026-12-30T05:00:00+08:00",
-  "close": 384.239990234375,
-  "change": -1.59,
-  "changePct": -0.4121,
-  "volume": 15702400,
+  "date": "2026-12-30",
+  "dateTaipei": "2026-12-31T05:00:00+08:00",
+  "close": 387.5400085449219,
+  "change": 3.3,
+  "changePct": 0.8588,
+  "volume": 19676000,
   "bias": "中性",
-  "performance20": -7.13,
-  "volumeRatio": 0.47,
+  "performance20": -8.7,
+  "volumeRatio": 0.62,
   "recommendation": {
-    "date": "2026-12-29",
-    "action": "續抱",
-    "summary": "已有持股可續抱，盯住月線與下方支撐。",
+    "date": "2026-12-30",
+    "action": "觀望",
+    "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
-      "收盤站在月線之上，月線也未低於季線，趨勢仍有支撐。",
-      "RSI 介於 40 至未滿 75；已有持股可續抱，尚未持股先等更合適的分批買點。"
+      "均線、RSI 或量能尚未同時符合買進與續抱條件。",
+      "先看價格能否站穩月線與季線；RSI 偏低也不代表已止跌，暫緩新增部位。"
     ],
     "support": [
       {
-        "price": 383.316,
-        "source": "MA20（近 20 日收盤均價）"
+        "price": 382.3775,
+        "source": "MA60（近 60 日收盤均價）"
       },
       {
-        "price": 382.2307,
-        "source": "MA60（近 60 日收盤均價）"
+        "price": 381.47,
+        "source": "MA20（近 20 日收盤均價）"
       }
     ],
     "resistance": [
@@ -37,12 +37,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.4683
+    "volumeRatio": 0.615
   },
   "commentary": [
-    "技術面中性：短中長均線由上而下排列，近 20 個交易日漲跌 -7.13%。",
-    "本日成交量為前 20 日均量的 0.47 倍，量能較平淡。",
-    "RSI(14) 為 50.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -8.70%。",
+    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
+    "RSI(14) 為 52.4。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1695,34 +1695,47 @@
       "ma5": 389.954,
       "ma20": 383.316,
       "ma60": 382.2307
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 388.0,
+      "high": 390.5,
+      "low": 382.33,
+      "date": "2026-12-30",
+      "close": 387.54,
+      "volume": 19676000,
+      "rsi": 52.35,
+      "ma5": 389.03,
+      "ma20": 381.47,
+      "ma60": 382.3775
     }
   ],
   "news": [
     {
+      "title": "Elon Musk反駁稱SpaceX、Tesla已恢復Anthropic使用權 雙方關係融洽 - DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSHBDMkh5RE54eHZ3R2xJUk5VU1hOQ1VhbDZrWGg5MUJ6bEdCYjg5X0VxSDVxYUd5LXdGSUM4bjlfSlJrZE9zaFEtUTBfMDM3ODZhOFNvWUF2cGpkNGZMSnhoeGlGSHlXdS02TzloQ0plUGl1MEtLcHZ2SWNjYW9Gc0gwV0Y1ZVZPdTJKZll6MDA2b1FoaU5Z?oc=5",
+      "date": "2026-12-31T10:41:00+08:00"
+    },
+    {
+      "title": "Tesla車門把手疑缺電時失靈美擴大調查370萬部車- 國際 - dotdotnews",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sYzI2YXFxa3ROUmVGanJraFVEY3R0LVNOU3RYWnlWRDFpZDBLWmtTVE8tUmdyQ291c2VQTGFIcDBwdC16SXp2a2x1UEMxX19MalpRNHRFVUY5emJ1cFRxOFE3Wk9rVTFrY1VqSHN2MlBRVkZ6UUx3c2Z3?oc=5",
+      "date": "2026-12-31T10:30:50+08:00"
+    },
+    {
+      "title": "SpaceX和Tesla偷用Anthropic AI模型被抓到！馬斯克：無關緊要 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNLWZ6V2Uwc2FWWk0xdzY0MmxydTNGLVBGNmc2MnNHSVlieVNfbllxc1RNMUVLa2t3UFU5X2F2bUdHN3BqYmdPRWpPdDl1Rm04VkxvMnVrTDJwblJfWjRRT0lCb2hhRF9NazA5eHQybllmcDFuRVBfNUZtcTZYRW9DdDBJS3EwMVpQVHlJdzZIMzN3a21vd0FkbUhfX2VIdERSY2VCVkVMS28zVDczQVpzNG9MTDd4WXBpc29UcXdvb0RkSkd6OHFIOUR0OTkxUE40bnk1WXBGV3h2Z0duZ0J2XzFsYlVRdVA5WFpGZmwxVERia215bVVhYW40SkpCdjdnbGYteXhrZlpRM2xUVWtTQnh0clhoZEhPTjN5UFhONVdjUV80RWNDVDlZSmNMRHkx?oc=5",
+      "date": "2026-12-31T10:25:45+08:00"
+    },
+    {
+      "title": "盤點馬斯克28項Tesla目標僅7項按期完成 自動駕駛兌現率不足17% - 香港01",
+      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNSm83em9zZlpXTVEyYzhXYnpYTHJkMjhBTmFqN3F2aDVzTVdOMFFGZzZUc3NPZTE3U29CTm9seEhSWFBNQ2Y4ZGl0Y1FKdUxsRHlHdEVhZjV2WVRYc3NmcFFrUmFJekI5LXMtVnNmV2NaQmttV0h5LVNGdmVhb1haRFhCYTR3MWxva1BiMV9uM0h2R2pXekFPLS14Zmc1VVVueEs4NUU5RXBGQVh6UWRkREVZSm9NUURETk1vTlpXRWUtSllEOXctWlpUQ0lhSUJIbGlkOF9QLUp6ZkJHMWRoWktBdl9EeHItSERCc2E0V2tGLTM1aXBHeTZhdFYtV1o3aXFIb1R6dXhDbWhEUEU1MXFBT2hhNzdDa2t1eHBETXhjNUJlemFOdTZxOHdnODFIa3dienQzRVdvV0dfT0M3N2MxaDlQLW9ZOTc0R0RDdWxseHNxdlFwWUY2bGZWWjIxUjdQcDZuSUJLLVZCaER0RmJzS2tHNWtrSVZrTlAtQUdRQnpjMUgxbnFqU1hTbnpPN3Z1OU1VbmU?oc=5",
+      "date": "2026-12-31T10:00:47+08:00"
+    },
+    {
       "title": "特斯拉Model S、X停產！Sora、蘋果社群論壇也熄燈了！ - JUKSY 街星",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81YXFhUEo4M2ZJMGd5SFNCdXpnUk9EX2dQOEI1UjFPVko5cXJaTUF3dHFWZTA2dTA3cVpubDd3ZUlYZm1xWDA1M3ZxZEY?oc=5",
       "date": "2026-12-31T09:36:20+08:00"
-    },
-    {
-      "title": "Tesla Cybercab買了不能賣 違約罰5萬美元起還會被遠端停用 - CARLINK鏈車網",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40cXBxX0c3UnQtcDFLSEVyOGRpR2I2UkRHZG41NUlIeDBqTzVQRVhNd2IzWGJMbVJwMHFBOUNXUi1DNDBHeW5kcTRjQnplbXBTbkNSYXBVd1A0T0ZfUTROMU95NWFDT3NaakprTw?oc=5",
-      "date": "2026-12-31T09:05:00+08:00"
-    },
-    {
-      "title": "MKBHD 開箱全球第 3 輛私人 Tesla Cybercab！自己開來還收運費、4 大限制讓他直呼「極度不實用」 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QS2MyRDZwdExmY2hXWHhfY01EQW03ekZKUDhTbml3Vm9rbDd5U2EzOHAtYlpkOUxEU0tRU3NVaDlpdlB0OFk5UUI4RmF2RFh5TkRqX2twRlE?oc=5",
-      "date": "2026-12-31T07:54:14+08:00"
-    },
-    {
-      "title": "創紀錄！特斯拉上海超級工廠2026年產量突破百萬輛 每30多秒下線1輛 - Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPRElLY0lVOWg3VUVXRWlBZHBkc09GdnZ1TXotOUZYLTdGalVLSE12X2I4Rl9BNk1vY01vdkZPeHpwbGFYVW9Kd00wQVQwa0Y5QWdscGxHLTZoZXJsblNNVFFqNHFHenl6Ukhieml5VS1sZF9OVnhPYWV6bDJlNUIxLWduaDl4MEFabl9Td3kwUDBOdWYySm45a0tRYVZmQ09JVWpQX2lRWVJsNGVNa2xaWlowUTlkSXg2RE1CTWdVSFo0ZERvajhRZXBjZUk0S0RBcVhDLV9vTWhBWDY2V0lDZzIzMWpkRUktMHZsVjcyTWtaelYtQ1VDX3g4cnVfMVRqVFI1cmFXa1hkdnZXVlVNSWlGdFk2b0NOX1VPMVV6Y2hXbUNnWjRvWTdpZmRTMGR4aDQzSXJBTmNuT2Q5VGUzZWduZ0lJd3VLejlXV21XY2pQalJEXy13U1FFcHRodnExNTNROEFxWDczVUpIdTRJdjZVS0F1X3FPQ0RoOXczdTVLMU1yTW5mQW9uaHFsTm9TUEZzcjVYVnRPQTNFRkNhWnd3?oc=5",
-      "date": "2026-12-31T07:34:57+08:00"
-    },
-    {
-      "title": "傳 Grok 利用 Claude 進行訓練，馬斯克稱相關資料微乎其微 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KMkpTUzk0M3JwbmFqd2ZlOEo4S1lzVlJmOGp5ZGI2dWlMWnhQY3lYTy0waXhRUS1WY0xIVk1qVUhUNV9TcWRWTS1iMUdWeVdKYlhFWWVTeXI3Q2FLN3FiNDZuZ2cxUDNxeTBGN0VxdGozaUNPZGhGWUQ0UXJVR1U?oc=5",
-      "date": "2026-12-31T07:31:29+08:00"
     }
   ],
-  "updatedAt": "2026-12-31T09:58:21.424369+08:00"
+  "updatedAt": "2026-12-31T10:50:57.440450+08:00"
 }
