@@ -3,17 +3,17 @@
   "name": "台積電",
   "query": "台積電",
   "currency": "TWD",
-  "date": "2026-12-30",
-  "dateTaipei": "2026-12-30T00:00:00+08:00",
-  "close": 2175.0,
-  "change": 35.0,
-  "changePct": 1.6355,
-  "volume": 14843241,
+  "date": "2026-12-31",
+  "dateTaipei": "2026-12-31T00:00:00+08:00",
+  "close": 2150.0,
+  "change": -25.0,
+  "changePct": -1.1494,
+  "volume": 17108111,
   "bias": "中性",
-  "performance20": -4.61,
-  "volumeRatio": 0.53,
+  "performance20": -6.93,
+  "volumeRatio": 0.64,
   "recommendation": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 2132.0,
+        "price": 2124.0,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -32,7 +32,7 @@
     ],
     "resistance": [
       {
-        "price": 2262.6667,
+        "price": 2255.5833,
         "source": "MA60（近 60 日收盤均價）"
       },
       {
@@ -40,12 +40,12 @@
         "source": "近 20 日最高收盤價"
       }
     ],
-    "volumeRatio": 0.5304
+    "volumeRatio": 0.6374
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -4.61%。",
-    "本日成交量為前 20 日均量的 0.53 倍，量能較平淡。",
-    "RSI(14) 為 51.9。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -6.93%。",
+    "本日成交量為前 20 日均量的 0.64 倍，量能較平淡。",
+    "RSI(14) 為 49.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,34 +1172,43 @@
       "ma5": 2124.0,
       "ma20": 2132.0,
       "ma60": 2262.6667
+    },
+    {
+      "date": "2026-12-31",
+      "close": 2150.0,
+      "volume": 17108111,
+      "rsi": 49.78,
+      "ma5": 2141.0,
+      "ma20": 2124.0,
+      "ma60": 2255.5833
     }
   ],
   "news": [
     {
-      "title": "權值股續帶頭衝台積電、聯發科是功臣- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hZmJGcE1hdEJ1M2FmR09lM3RxZUI0ZThKQXZRdEVVVXp2SU90VDRJdHc2X2hHaU56TkJ4WGd1OFpvUWlMUFVJVXl5MFhPd2N0NHJ1MFRUdVVuNmJsVTZR?oc=5",
-      "date": "2027-01-01T03:00:00+08:00"
+      "title": "總統：台積電赴美投資 證明台灣、中國互不隸屬 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPUXJTMFFIS1lGeHduZWRHV1JHVlItNTVocWNJNkhYdE8tbWFNdk9Vc0t3ZVNIV0tYejd6RjZzeGtXT0tRYzUteWpCX1g4eGE2UDY4ZDFVeUR2QjhuMFVFVjVJdnBqSkFxNXdTbmpGWFotWVJBN1BDZnk0SXRWUXE5eTQxX3pVeGJteUwyc0VnSzJaOFhDQ3dDcnF2TW1jQ3pIT2Y0ZWhpSnNCZmRJU1RCSzB4UVRSQTBaX0diWHZqc29vTUk0U2FkUlg1bGkwa1VlOFZMSG1nNmN0QmJoM2h0dVplem52eGtqVXNTUW16UXE5ZlpxSFB2LWJBUGhuOUJHWTE1VVRaSkZOLTBkekNnYnNyY1NQMlFVd21UcmdWbGZlclhVcE94UEdQaHJJUGtsb2VaY3FfWFRvT2M?oc=5",
+      "date": "2027-01-01T10:00:31+08:00"
     },
     {
-      "title": "別只押台積電！它納入台灣50大企業 前5大成分股出爐 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPVlItTnA5T1c1MTN5eGFQVmxDbGlBNzVoYTgzYWZjQ0hwQjZ0LU1Hd0J3WEFlY3R6NVpSLW9NaFljdmNoeGdzWUxUd1ByUjQ3NUlYRlpkVVFpdWNrUy01YUJtMVhrNWE2NGFLQXpReEJlWnpDR18wQzB6RjhnNk8xUHFIV0Z5ZDcxeFVPRVA3MDVrQVlWN01qclU4UVVJem9MLWxMcEotcWtMcDN3R0pBeUk1cndDaWJTLVp6dFp2NWRDWFNrOWxqeU1KeXhuYUgxQTJ3TnZ0aVo5aUFaeE40VFE5bmVuYk5acFctbWRyZVNYRS1FN1ZXZWFnb0twVmlieV9rcHYtQTJnVzYyWVp1RzRXYURGamVIelBYWWYyWVVaVnZvckxGS1ZNaWQybFBXc0U1UG5fUVB3VnhnUjNKWjNBTmoxOWJrc1I5b1BsUTFFUHBBX1E?oc=5",
-      "date": "2027-01-01T02:00:00+08:00"
+      "title": "反駁川普！賴清德：台灣就是台灣 中國不可能讓台積電赴美投資 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91dmE3V19wWkx6ZnIyTmptNUF3UzloRkNjYUNqaThsTUdBZFM3SlhGTEJMT1owaG9LTElONTRJWWdBSnpTUTZpYjZ2WVVnaGdOTHZsbUxzTld1VEd5aS1jTVQ4ZzhJQms4X3fSAW9BVV95cUxPRmlSOHk0N19HUGNsdGtvTmVQdnpISlMwaHFyVUM5WEFtYi1sYzRja0tDdnZaUWJYeWl5WHVJLU9MdHF0bTBVbXV2OEtWSzZEOGJpQXJBLS1QM3ZxQ2FCX0s5TFQtZGVoMks2QkJGazQ?oc=5",
+      "date": "2027-01-01T09:43:04+08:00"
     },
     {
-      "title": "2330 台積電 - 在美元指數與10年國債高據下，2027投資台積電？ - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuZF9YNTRxR3A5TkZWZVlBbkdybEZmak04RkpDb2JNM1ozMFJDWWNLSS14TUltM0Npd1I2SnYwY19nLUlRQjdLNlZiWk9KLVVSNFIzZU5MM0o?oc=5",
-      "date": "2026-12-31T23:57:42+08:00"
+      "title": "輝達目標價多空差167％！2027年AI算力戰大洗牌 台積電握「關鍵王牌」成最大贏家 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDTVZiRmRjaTlTUE05TDVHMWNYdVlta2kxQjBYREdVay1hZGJ2blgtcTVMdEh5UFRZRkFKV3E1YzJ3UThLNjFQbDVCNWFHeVpFQUxmeHBQTXBObzN6dmJz0gFkQVVfeXFMTUcxRlQ4alByYm1tQ1FvdUdzckhVb0lzZTh2WkQ2U2Nwcm1uZUFZNFc2dkVodHFHTGNwN0FCQmVhc2x1QWFSMjhRckZ5X1hBUEhKak8zTUZsbnE3d2N0el9SYUF5RQ?oc=5",
+      "date": "2027-01-01T09:42:42+08:00"
     },
     {
-      "title": "年底大調倉！「木頭姐」大砍輝達掃貨台積電 14天砸6億狂敲近6萬股 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQQ05PdTdaa2k1V2lGU2k0SEJKWlU0V0NpOHdPeG1QanpBLVRQWWo1SjlUa2w2S0ZIdFROYUZpZ3draEhiMV9TUXNRNmZFck80ekZ0OUQzc2sxeHR4N1UyNWRNLTFhdEhZb2podC1EdFVLbHpDQXcxaktmdFFERlloVGlRUUh6WWpSdUt2eXlVZFZCaGNfb2xVOVpCbWJiYXRwUnJGbFEzSC1hVlVfc19oMll0ek5qSXNPUUY1UXpnSDBycllRV285WUl3OEhPbTZLRjBINTluUTd2MkNkZGIxLTNXQWZVdnU3eDB2QURQZVdHaVpVUFNRWTNkaldIMXVnLVZDalY1TkN1UTBnaEJuRTJGNWhhRElyOU5ySjBhanFBbzRwbHZYUElpRmRFdHhGbXQ1a1lJdzQtNVlSVjVzcGtYV0Vja0dmOEtueVJZMzJHRWNQVmF4elp3c0dsZ0o2aG5Eb2oxVC10cUhLUmYxMjRQeXB3cDlDeHlEX2k4MmxUMTdEb0NERUYtZ04tbE5z?oc=5",
-      "date": "2026-12-31T23:00:00+08:00"
+      "title": "台積電2026年封關收2150元 全年漲38.71%市值增逾15兆 - 品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HbFhRWjlvUjctdzd3cFZUc3VQZTYxV2o1MDJDaW4wWDFtWkJJV0NUcV9LZUc2cWZWdVFpMFFCSTJLMVVsZ3Bjd0NoN3BVYkE?oc=5",
+      "date": "2027-01-01T09:40:33+08:00"
     },
     {
-      "title": "快訊／美股封關日賣壓湧現！恐慌指數跳漲逾4%、三大指數全黑 台積電ADR逆勢上漲 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOTXVUbjMtUnRaTVNMTlNiaDZoS2E5SzhVSjBoWHVNQ1dXN3BMZTJmXzJQeDg1Rmt5Tk1TblR1Sk9FNjU5amN1a2pQcUo5cW9uZ2kwWGlvdGNSZnN6dEVKQktuWk54YzBFN052dTl0SEdhWWxPS2oxQ0NPQm5JNWxuNVNTLWVadjIzRVFDaHNYdVNycG5nNkhtZkFFR3hlQUpWRmxKN1ZKYmw5Mk9kQkwyUnI1ZnI3VFUwR2NxWnI3NmNQMGdCcDlHSnljZXlDMGdROHA4LVRjeVlJaHNUUHZNMVNIVlFfNlRpUEdXNjN1alJYUGRwQU9UTUZLOHBxYTlMSGtjTEt0X3JIMWJuUmVVQ3NwcGRYMUx1WDF0Tnhtc0NRODFseXY4QzBTS3VnM1ZnYzl6cTAyaGg5ajZOTWZVZ3dSdWQ1VGhjeDlTaks0a0dDWG9rZ1BTejRteUZ4UEMzQUsyNmoyQTBCMUJLTzQtTVV4M0kxMU1xZVhiMmxJVzNoVzFEVkhsWV9Od3N6WGNhVVhOU1AzQTJEUlk5cHE4a3RPREVCVVFuMTlsRlJxNW1YZ0tDM3cxU2p6STBwV3l6aG02S09ZWk9PMzRpNVdmTTR0bjhwanU1Znc?oc=5",
-      "date": "2026-12-31T22:40:00+08:00"
+      "title": "總統：台積電到美國投資足以證明台灣就是台灣| 政治 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JaFlmV0tWbUxuMy02c0lBMkwyenhTZGpRaHU5NUFySHQ2WHZSZS11enFQMUQ3bF9sNTEtTVIyZFYwOXd5WE5SenlBOTZhLWY0MlZOWEZJdFMyYlgwX2lF?oc=5",
+      "date": "2027-01-01T09:33:00+08:00"
     }
   ],
-  "updatedAt": "2027-01-01T03:57:55.424802+08:00"
+  "updatedAt": "2027-01-01T10:10:10.563965+08:00"
 }

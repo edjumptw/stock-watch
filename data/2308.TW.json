@@ -3,17 +3,17 @@
   "name": "台達電",
   "query": "台達電",
   "currency": "TWD",
-  "date": "2026-12-30",
-  "dateTaipei": "2026-12-30T00:00:00+08:00",
-  "close": 1090.0,
-  "change": -10.0,
-  "changePct": -0.9091,
-  "volume": 7013737,
+  "date": "2026-12-31",
+  "dateTaipei": "2026-12-31T00:00:00+08:00",
+  "close": 1115.0,
+  "change": 25.0,
+  "changePct": 2.2936,
+  "volume": 6610390,
   "bias": "中性",
-  "performance20": -6.44,
-  "volumeRatio": 0.5,
+  "performance20": -0.89,
+  "volumeRatio": 0.49,
   "recommendation": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -22,7 +22,7 @@
     ],
     "support": [
       {
-        "price": 1055.0,
+        "price": 1054.5,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -36,16 +36,16 @@
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 1279.6667,
+        "price": 1264.8333,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.5041
+    "volumeRatio": 0.4941
   },
   "commentary": [
-    "技術面中性：短中長均線由下而上排列，近 20 個交易日漲跌 -6.44%。",
-    "本日成交量為前 20 日均量的 0.50 倍，量能較平淡。",
-    "RSI(14) 為 50.0。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -0.89%。",
+    "本日成交量為前 20 日均量的 0.49 倍，量能較平淡。",
+    "RSI(14) 為 52.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1172,34 +1172,43 @@
       "ma5": 1052.0,
       "ma20": 1055.0,
       "ma60": 1279.6667
+    },
+    {
+      "date": "2026-12-31",
+      "close": 1115.0,
+      "volume": 6610390,
+      "rsi": 52.06,
+      "ma5": 1077.0,
+      "ma20": 1054.5,
+      "ma60": 1264.8333
     }
   ],
   "news": [
     {
+      "title": "2308 台達電- 《台達電》12/31 誰在倒貨？【美商高盛】賣超564 張居冠 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85TFFjRWU3T2FnN1NFUDd3RXJ6N2pOQ29nUWFYRURwUWlfc1JuTVZEZ1RwaG52U29TQThsUmpvSFpuVXhGS2JuZmJiRy0yYVRDaFpKRXpITDA?oc=5",
+      "date": "2027-01-01T06:30:14+08:00"
+    },
+    {
+      "title": "創辦台達電 拚科技也護環保》鄭崇華辭世 享耆壽92歲 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oRmFIQXprSUxLNUhQNGNPVU9fclBNRTViT2lEOTM2MW96QS0xOXI2dlRBbDVCdWs3T1l4VS1jTzRyYzZYUWZ6NTZHQXJnZ0JNTXphUk5n0gFbQVVfeXFMTkQxM1FJQ1lBSGR2Y3JEcmM1ZDhiYlU2RUxVSGctM2c5U1Jack9ndzZYSDF0dDd2SVdFRXVYcHpsQnFSVE0zNFlOMW1Jb3lVM2t5YnI3SDN2MFJxRQ?oc=5",
+      "date": "2027-01-01T05:30:00+08:00"
+    },
+    {
+      "title": "台達電創辦人鄭崇華辭世- 財經要聞- 工商時報 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KTHczN29vdXRVMG55MElVM0ZmbURINWFISjRWamhra0dlal9VNjVWSTFnbGZ1bDNBendybWR3VUdhT2RlSGhwRDYxNm1BRVJmYU0wS1I1bG5EWDJwdUtsRmFYcFViRHhKZFZZ?oc=5",
+      "date": "2027-01-01T04:10:00+08:00"
+    },
+    {
+      "title": "2308 台達電- 台達電鄭崇華愛地球催動永續轉型- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OVHd3WU1ZQU9pTlJ4TUJOMzBUcjA5NXFmWFNGQ2p5SlhKX1N3VzNfb1NWYkt6dV9BZ2puS1FNNW5yMVEtRUNmRWdMOG5neXFwVlNQUjFfXzE?oc=5",
+      "date": "2027-01-01T04:09:08+08:00"
+    },
+    {
       "title": "台灣環保節能教父 台達電鄭崇華辭世 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDd3k0cHhSb1hwVi0xdmk4SlNZM3NzWkV5Wm9TUHN2Vk9FQjZLR1AzdDVURXRZUTFlLW5hNi1semxiSk9HVnB3Rm41YnZsaEtCSWxNTlpzb3ZwUdIBX0FVX3lxTFBjbF9LMlZUT2RNS0RDRXNQU3ZwY3N2X19tZVJSaFM4TllFZUNNM0xZd3ZDUGxtcmR5a0pxUHRBWnAxUnZHUWtKZjNmcXZ0TzlBMzlta1BpeXVnbV9IekRr?oc=5",
       "date": "2027-01-01T03:20:31+08:00"
-    },
-    {
-      "title": "台達電世代交替 鄭崇華寫下接班教科書 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWbTNBS0k3UFB4WE8zMmpWdW51MDBTMHFOZUFxOF9Tc084Szk1WnhvRU4yYWFxSG1RMV8xZEtsUWFFWVpwWC0waWo2cHAxRlloTUhBNGFtaGpDUdIBX0FVX3lxTE5SVjM0UkxITTJGTVpweG9JWGwtal90djBkMFppZ0hFTFRHbVZId2FrdzdUZ2lIUml2NEd5WU1wSi1oS1czb0dDbG9NRGc3NTFOcFNLWmdtcENSUEI3ZVRN?oc=5",
-      "date": "2027-01-01T03:17:44+08:00"
-    },
-    {
-      "title": "台達電鄭崇華重砲預言 封存核四Stupid - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ebk9MNHhiSW1yYU9yc3B4Wk1wcTltVVBITzRKMnBCeUJSTk84dkVYRVZpNGRaWTJLWGtBY1ZqLUM2VGhTLWlMMXhIR05DSThkNC1mQ0NSWTBGd9IBX0FVX3lxTE00X096RGlaTENzRzVlak9RS3ZxdXlUYi1uY3RlazFORF9UUTZvVWFjU2xrUG96LXdDajVZMzhKZ1ZSNWt0aUVZdzlrZ2I1ZFV3UTlGSi1VZDJGT0ZwU3Bv?oc=5",
-      "date": "2027-01-01T03:17:16+08:00"
-    },
-    {
-      "title": "台達電鄭崇華愛地球...催動永續轉型 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zVEFCS3NNU1NkT0FtczV4T2NYd2VsU3l3Z1BXVGhFeHBHVkh0dFNPRWsyNklsdVJKeXJ3cGNUSEZYX2o3OGI3QmZXTmFzYmViSjZiYWpVYTZNQdIBX0FVX3lxTFBIclVoUHVUbE5ZeGxaQWZvRUtwT3hYWDZ1dkhCMjlBZm4wclFZQXVTYVFRcnRQaXNKbWgwcE9TcTcxNng5UVg5WHhwUjAxTm9GOU5XTG5pU0JPRUV6cUZv?oc=5",
-      "date": "2027-01-01T03:13:55+08:00"
-    },
-    {
-      "title": "台達電創辦人鄭崇華辭世- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GaFdzQWFYenl0YWY5Z2RwbVF1Y0x5Rk1KTXBVY2RKaklpYmNRdFRxN3FxX2tnRlpMRmFvS0k4Y3VIUkpETWVhMFpfTVFPWWhFSlFsaVlTWjFfWE5pLUxN?oc=5",
-      "date": "2027-01-01T03:00:00+08:00"
     }
   ],
-  "updatedAt": "2027-01-01T03:57:54.688747+08:00"
+  "updatedAt": "2027-01-01T10:10:09.650424+08:00"
 }
