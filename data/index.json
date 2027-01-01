@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:48:27.732621+08:00",
+  "updatedAt": "2027-01-02T01:45:30.257262+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3585,6 +3585,11 @@
       ],
       "news": [
         {
+          "title": "川普跨年被問兩岸議題未談台灣 致詞卻說到台灣這件事、還提台積電 - 知新聞",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZYzdGbUR5b2pTMzY2YlFNdF9VYURVZGxHdUZ5X1UwajhMUXRZVUktSkdfYXRteFFyN0JRTUxSdVpZX3dJQzE4Qkd5cWV0MjVBa0RnY0xYdWN4VGlSbUpaT0RkWWtiRmctSGg3R2FxQQ?oc=5",
+          "date": "2027-01-02T00:51:43+08:00"
+        },
+        {
           "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxONWIxbC1ROFVUcHdSVy1GbWszU0dHUkNDVDB2X2VqOGZpQ2V4TGZIeWpRNU84OE9kTXF3OWc1R3Y0VUFCWllIS3pjaWhSSzhkNHExekVLcmVMV2owN0ZWSU9xdXdibFF2aDJPRmx1aU9GZU9WUXpvVVNNQ1RLbVFDNHRUT1Y5WFNORFhlbEtDTG81bUpORW91dXRENjNXenlPWkFyWTBrWmY0Y2lueUdqYXZuc2dFVWRlMWZIenp1SGRNUGVUNExUUUtFazJleWgtTEZ5LXlfQWRZUkxLV3lqVWZHdXY0TFV6bmVHVWFWTWdNc3duMS0tcWRpN1hPU3VYMm9tcUZmTVZmX19VTnN3Q1FxV0hQNDYxcTBnMm0xOXhBUlBrbWFhaGc4dlhzRVU5Y3ZNbXh3TlJOck1reGloM1U0MzlJVzI3bWpnQTNFRWtja2RYdzBSaHl4LUEzWEVpUTRWd3Y3U3I4Y29HbXMzc1l4bTNaejkyVFdlcHRnbw?oc=5",
           "date": "2027-01-01T23:31:49+08:00"
@@ -3603,14 +3608,9 @@
           "title": "2330 台積電 - 【元旦看台股】新年計畫寫好了，台股還在等方向- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ub0lOVWNKOExjUkYyUS1vZHVCYTl0WFJ3YjBnTWJubkNCUWlBc1NYUTFNaWxiM1BGMlItTHNNTWtKTkoyaUtXdGsxc0xQcnRybTNlX3QzcjY?oc=5",
           "date": "2027-01-01T21:38:03+08:00"
-        },
-        {
-          "title": "2330 台積電 - 外資賣3.5兆指數還漲34%，誰接的｜1/1專題 - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqZWNTMXJnRnREN1BkZ0ZjVnE5SjJPa3lTaUtYR1FvOVNyeFpsY1NpMGYxUExLQWdXTFVMWnFuTTRWUk5TcHRBV2hLLWxIeGhYdlA1TE9LWFc?oc=5",
-          "date": "2027-01-01T20:33:55+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T00:47:22.386621+08:00"
+      "updatedAt": "2027-01-02T01:44:26.152573+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -4786,11 +4786,6 @@
       ],
       "news": [
         {
-          "title": "台達電、光寶科搶攻 AI 電源商機，HVDC 放量時程、獲利彈性與存貨風險，對照財報一次看懂｜產業熱話 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNdWlfSlRPVDl4T0NwZ296cVdFUnV5b0RWbTdBZ0JEMF9UMmpmejBHZzU3bk5aamdyVXA4WjA1dlN5UWdyOXRiUmpQZFV6Q2VDU0d5MEFnVExiM01GWFQ3czRrWjA3Tm9jWFduSzFDTjREalByWjVyOV9yUnlySmEybUxJS0xRLWc3dEFkS1NfOXE3WHgwMzEyMkxLcjBSMzV4QmE4U3l4dTlqRW1HSmxkekF5aFpvRVZvc2o5b0JTSTRtTVpjLWZPblVqWFY4UFFWLTZIdHpyM3FTaWluTzFhLS1ZNjdnRkprWjRReHhZcWpqLXMtNmhwZTQxUmZnV2RiNGthN0hPTTI1cU5LSElUQ0lvbkdTRzB4TE5aMW5aZlJLOThoaDhNYVFlMnhIRmlSWEVaT2k4bFdUOTN1WEJkZXRPR1BteTByUVpYZmxMNzJHNmEtRFl3TnFzTE43NVNhdXlabWJUTWZDb2lPZklaQUFpUi13S2RqTFh0cDJBSlRWRFk3bGFlRHZVY2JkWWU2Y1l3OHJoUmhiSTdZLWxoSWh3bEVKVG9QSDh3Nl94TnYyNW9PSk81cjNxN3V1aVhqUTdmUXdyQklnUlNhS0Fxck94M3NrenZMUnVlc1N1QWFCX2ZwbWtPSGJEZkxua2pYS2hXQXE4eWl0UjRSdzVNZFlqeTFIYThCN3hMeUlSUmpia3BBOGctZDJLekI3VTBqaFZnX1h1VjJHNGhkbVNLRXR0cVBTUkIyNFpjLVFCT0dmN3hybDNod25BWQ?oc=5",
-          "date": "2027-01-01T23:20:23+08:00"
-        },
-        {
           "title": "馬斯克喊 SST 是未來，台達電、光寶科搶攻 AI 電力商機 - TechNews 科技新報",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xU0JkRU5QOWlfVGdkOHJDYmpqeVQxVDY1SW5XMlg2eVFaN2ZEczdBRzZuRDgzeG1UcWhzUTZHdEdqb0ZmV0ZveHJvQ0p6N0xyaXA4NVhrcUk3d2Y0SmVjWTFMY3NVYlNmdndreEtnM3YyVkkyMEc3dA?oc=5",
           "date": "2026-12-31T13:40:35+08:00"
@@ -4809,9 +4804,14 @@
           "title": "光寶科貢獻加權指數上漲排第17名。 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52eVZUWjNweHpVQ043RW5EVnZOSHB0OWZPeHZmOXhiU0kwZHRTYTJxdnhGUUlIRkUyR01KUDY4QXg0dTVIb3hxbzBtS3hWX0hxQnhNMmV3MUU?oc=5",
           "date": "2026-12-29T13:23:21+08:00"
+        },
+        {
+          "title": "【12:14 即時新聞】光寶科(2301)盤中走強，庫藏股與AI電源題材受關注 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGwxREdRSjBsM0QtQlVsdEJ3RWp6dTBQcWFqcVF3SHBMZ1k3cDE4YmRjM3RQLUR4MEprbVBxSFRzZVJXT05FTXl1bFR2b1dUQnU0RV9jcjdGdkNpVmlCRjFhYTFJRHBTTE85NE5BaVZaUlJvYkhDOERPbnVoVU1GdzNqOFBveGdvX3dYS3dB?oc=5",
+          "date": "2026-12-29T12:14:49+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T00:47:23.186769+08:00"
+      "updatedAt": "2027-01-02T01:44:26.686981+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -5997,7 +5997,7 @@
           "date": "2027-01-01T03:57:00+08:00"
         },
         {
-          "title": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元 - UDN",
+          "title": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元 - udn",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wb20tOU9TWnQzOFpGRDROMVBUNXNvMW5vdllSVFB2SjZ5c0ZsU2RwcXdjSmxzcnJrVnYwRnZVWk9ZUEM5TVItMl9Jek5WS3Ey0gFWQVVfeXFMTUtGVi1TU2g4VlUwWFhzMDNzOWM0RGxad3ZYcnFheVlTWEV3RTI5NklkUkJFYmIxNUpPbkh6MXJGRnZxTFdEakVIN2IzUm1JSmJROHFBRnc?oc=5",
           "date": "2027-01-01T00:21:11+08:00"
         },
@@ -6012,7 +6012,7 @@
           "date": "2026-12-31T20:47:08+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T00:47:24.058613+08:00"
+      "updatedAt": "2027-01-02T01:44:27.456093+08:00"
     },
     {
       "symbol": "NVDA",
@@ -9457,11 +9457,6 @@
           "date": "2027-01-01T23:10:08+08:00"
         },
         {
-          "title": "黃大仙馬仔坑道Tesla失控 越線迎頭猛撼的士 - on.cc東網",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWnZvMVZCOVJzNWFyVFBNTnpja1JNNEptNzhydjJEU0pRbWEtYzI1eDhlQ3p5UFBXTmNSR3F0TkZmZHA5dU5IeFVFRUVLU1NnRFhnWXpURzhzZTl2U3diTW1KQnhmdHZqNWtTeFBRN0xyN1h0NjdpV1Bwb1FLWWhwc1RlMTBxbEg0Smhj?oc=5",
-          "date": "2027-01-01T22:02:49+08:00"
-        },
-        {
           "title": "從Nvidia、Tesla、Anthropic到加密崩盤：5堂殘酷投資課，別讓CEO或潮流決定你的錢 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkhxblNvMVQyS3ppRGNwTHhqWWkwazU3SGJWUnpxX1NIU1l2SXUwanVwSG1IT2oyYVE5RHRqYlR3dHQ3Ql8tZGRYWE5kbmlkYjNITVdyZEs4RkNuVGFiMzZuanZjZHJxcUNOYnFWY3VRUUhScEI0UGtUU1p2Y0N5V1BTZ1JrUk1Sd3EzVDVB?oc=5",
           "date": "2027-01-01T21:36:43+08:00"
@@ -9470,9 +9465,14 @@
           "title": "Tesla首公開Optimus Gen 3實測影片 人形機械人自主踢波搬梳化 - 香港01",
           "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPdWNmNEx6akZWRk5iVEFKZGhFMFlNRXVqYXIxVFFSTGp4QU93ckFnZzNQdzFTVWt4XzdkYVB0V212Uk8yNVZneERVUnlJS2pKOVdGM2JEdlZFcElsaFl5dlR0Y1pORGtjdVo1eElTc3BqMWM5czBFdzluSDd6T1E0elB3aTV4UGh2N09VYlFSY2Q2QTNVZHR1RS1zZDZPb3JTNFB6ODhEWldPYUtkWlRoOHBWTlFTZnY5aFJuWTIzRkdUelpJcnFtNGxQLThNaEtndXVDbE9oOXhyMEJpM1FiUUU3LTRxY1RNTnFvaHRubjh2Mmo3RTV4MXB1Q3dUY1E2TlhSb2stbWl6ZzB0OVdQbnRlUG00UVNIYTRkN2w5ejZrMXhSYS14SThjQVl6SHUxbHlZdHFJenVsbEtRNDhUYmEzMUstZWVMdzd3VXJRMExmTkNoSFRzZ2hiY3NYZFpOVjhCT2xXNVpveC1FcUtkaEFtdw?oc=5",
           "date": "2027-01-01T21:11:38+08:00"
+        },
+        {
+          "title": "Tesla上海廠年產百萬輛98%零件中國製 - CARLINK鏈車網",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54ampzRUNPa3ZZTVlmSm5wUkgtUU5vYmJBZjZQRWtEMWZRV19rUWIyRlZSRTNER3VRejhNdkdUOWVHU29LX24wX0hnaFJoMC1Fd1J6azBGakFoZVdoUU1LZUdaWHNVTTZN?oc=5",
+          "date": "2027-01-01T19:56:00+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T00:47:56.178650+08:00"
+      "updatedAt": "2027-01-02T01:44:59.205988+08:00"
     }
   ]
 }
