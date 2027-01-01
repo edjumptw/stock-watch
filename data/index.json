@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:45:30.257262+08:00",
+  "updatedAt": "2027-01-02T02:51:46.526825+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -2380,11 +2380,6 @@
       ],
       "news": [
         {
-          "title": "臺達電子創辦人鄭崇華辭世 享耆壽92歲開創綠能版圖 - LIFE 生活網",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYkZDVkJTMWRCYlNNUW9GMDZtMlhpQnpwbk5WSl9tbTlEVi13ZDNCYnJrYmdOZEFYZUNucklBQTlNUGExZkN5b0JjdDZMTHEyLXdOSjJnelJjOEFMbU05RUhTUjI5Z0dBTG02X3hvb0JTcXIxZkpUdk5HV2xxZDhLWWx4VUZJYmtpNnZiZV9uRktaaUhHLWZ2V3ZrSVIxZW5XOTlTNlhXOUxEWDRERHd3TkhsYjhoREVmcGk5LVFOcTFUd0RhTTlIcXhFVXdIbnY5Y2Q1UTRqNnd1TVE1bjBsemt0QVRhZjY3c2I4WEFqaDR5OEc0TnNiV1RrdjRRWXhQU2VvS1N0TjF3RWZXZE9IeVZsUlVycWU3dUROcFNGTWhoY1NaOHF1Q2IwUEVYMDZKV2ZTM1piNkhUa3hRbjhfSXNsMkJSZFZiTE5oeVBWemxWNkE?oc=5",
-          "date": "2027-01-01T20:42:50+08:00"
-        },
-        {
           "title": "財經一週：台達電創辦人鄭崇華辭世、金價創13年來最慘紀錄、川普封殺中國車 - 天下雜誌",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tcTB6NVpGVk52TUhQUmNUMUhBRm1nczJwVDhaRnl5RGlyQnVGZFZJM2JQaFFydnRWMjhoN2ZhNGlmb3hGQ2UxSmtnRWdJQQ?oc=5",
           "date": "2027-01-01T16:08:00+08:00"
@@ -2403,9 +2398,14 @@
           "title": "台達電創辦人鄭崇華辭世：從電視線圈做到 AI 機房電源 - 鏈新聞 ABMedia",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZQ0lLRUNCTDlaVkd1NlNmcVFxbi14S3hiUU1IeFBZNEc4SndaT2FZZV84a1p6SmRSajJncXc0LXVkWHRCOXhON2xPVE1EYUZqY2ZYSVNuTWdWZTBvTVVEQUR5c0FQb0RINXhPOTFzZ1hlaUE?oc=5",
           "date": "2027-01-01T12:09:32+08:00"
+        },
+        {
+          "title": "悼！台達電創辦人鄭崇華辭世、享壽92歲！深耕節能環保逾半世紀，依遺願不辦公祭| 魏鑫陽 | 財經 - 風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1LS1FeXBuZXhLdWRSNGVyNXFJVXJFOGhIcUJrV2J4dnBpNEtjWktmbjlQME5vVE1IeTVtbnRSWmFyNUFWdXQ2M1g5RDNXQQ?oc=5",
+          "date": "2027-01-01T11:12:00+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T00:47:21.599882+08:00"
+      "updatedAt": "2027-01-02T02:50:39.312385+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -7719,14 +7719,9 @@
       ],
       "news": [
         {
-          "title": "Apple M4 終於可外接 NVIDIA、AMD 顯示卡 效能暴升 8.7 倍 - GameApps.hk",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSDF4TUxhZnNLVktkRUlnWU5XZkszOVpRTGF5c3dtYWZ4V3NFRm41Q290T1VBWDd6VVVSejNZSWdmUVlWdUxTRzR5TUdZVlVRMjFtQWgtZFVFX1dDSG5oVnNYdUkxYVZCZndNRzlSUUtuRWRTLXVNeHdZQlJzTThzRF9R?oc=5",
-          "date": "2027-01-01T23:20:30+08:00"
-        },
-        {
-          "title": "SpaceX正式發布Grok 5！，動用22萬顆NVIDIA GPU僅11天完成100兆Token訓練 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNbDF4d1FxNFk4NFpfdHFwLU1vcnRLM1AtRW0tOG9LdWpwSTVEZXZOU0pucWdiQXZoM0t3Y1RWZ2UzMS1lXzlMeUxVRjFQa2JIcG1VNW9uazBEMVNmbDY1UkoweTN0eFdFOFZmaVNVQW9PSVJGdTZUdXFSbjhhbEZLVExRLUF0NFhVNGZvSWw2RFgtaWtfYWtuSTBlbnJmZDBjc3dxbEpxaV9DbDc0ZkYyOUFHaUtzQ0VUUzdWdHJiZ2dQNHY3cmxXSERLV1o3aVYyRVF1Ykk3Q1JlUjN1N2NSOWFtOFN3aTFabDR1WnlydkRhb3BnZzZVSVVpdlR6YWUxaGdTTHFqUFpKX1daUGcxYnptRFE1Q1FTZmFFcjItaXZZRGRfTzJNajRxem9iRkNHWnRNZUpRa0ZVQWN2LVpXT1NzUjJkZnEwalhBLQ?oc=5",
-          "date": "2027-01-01T22:55:55+08:00"
+          "title": "SpaceX正式發布Grok 5！，動用22萬顆NVIDIA GPU僅11天完成100兆Token訓練 - mashdigi.com",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sQ1Z2TjJWZlJDV1hVLVIyLUEzZ3d1cXJwUFd2Y2Q3VmlKaTRQOEJhTllkcGVUR29nZElKS013RTlZMlhEWUtpSUxackgyX1NHVnB6d2lNVGdQOWtzMXc?oc=5",
+          "date": "2027-01-02T02:09:25+08:00"
         },
         {
           "title": "從Nvidia、Tesla、Anthropic到加密崩盤：5堂殘酷投資課，別讓CEO或潮流決定你的錢 - CMoney投資網誌",
@@ -7742,9 +7737,14 @@
           "title": "美股三大指數全年升幅4年最差Nvidia累挫27% 蘋果累升24% (16:23) - 20270101 - 即時財經新聞 - 明報財經網",
           "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNdVozYkdmbVh5djlhVE5nVVk0S2hRd05JOGJ1RjM0akdQejZ0TVBQNVRHUk5pWnVfWTJfMDNZQ2xvcTZCUTFPNVBvTnpYc0NaLWMxcWpSNWVVMTE5SEtleHY0Ym1UUDVUTFpnVmJ2bWFUSEozdkZJS1VYUW00Ui1oMTZ5ZDMtdkdqT1d5QXlacDN4LWcyeUNNbF85YXJZRHlPcjZXWFJWcUR3Sng4cloybTlKMlJwZTVvUDZtODN0UHZkV0xNaExXOGx3UjBvY0c3ZW1PR2R1aUNLeWVfRkx4eW9kSnd5NEI5bENJMGZGN3pQNlJjQ0VPOHVTTWxKNldLMTlHQ0Y4T1d1ZzZWcFEwZWp6bkY3d1p2TVhhMFRtNnZyN1NpZzRhdnN4MFAwNGdycUxVVDhJNFpfLWdFanU3NnlaREc1NzlteWJQb0ZwT3pPRGU4TUNuMlZaRUhoQXFCSHd2MDdXOA?oc=5",
           "date": "2027-01-01T16:32:40+08:00"
+        },
+        {
+          "title": "Apple M4 外接 AMD、NVIDIA 顯示卡有新進展，Windfall 實測部分 AI 推論快一倍 - XFastest News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRmVsZWJWNzh5QlVPQ3AxNlZuWWFkV1pEWE04TmNjbzlWaUdFMkVsSC1QR0NwLXJhNnBXRTNFMlp6SnhZWUJ4SUFpV1RYeURmT3l1M0hHQTFJV2NFRXpRU3VfdmFVMjNNSGVIaXI1SE5nV1ptSkZCX3lvVm0tTndGZU1PM0NwRW5HYVJsWg?oc=5",
+          "date": "2027-01-01T15:55:23+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T00:47:24.746459+08:00"
+      "updatedAt": "2027-01-02T02:50:42.741159+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9457,6 +9457,11 @@
           "date": "2027-01-01T23:10:08+08:00"
         },
         {
+          "title": "黃大仙馬仔坑道Tesla失控 越線迎頭猛撼的士 - on.cc東網",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWnZvMVZCOVJzNWFyVFBNTnpja1JNNEptNzhydjJEU0pRbWEtYzI1eDhlQ3p5UFBXTmNSR3F0TkZmZHA5dU5IeFVFRUVLU1NnRFhnWXpURzhzZTl2U3diTW1KQnhmdHZqNWtTeFBRN0xyN1h0NjdpV1Bwb1FLWWhwc1RlMTBxbEg0Smhj?oc=5",
+          "date": "2027-01-01T22:02:49+08:00"
+        },
+        {
           "title": "從Nvidia、Tesla、Anthropic到加密崩盤：5堂殘酷投資課，別讓CEO或潮流決定你的錢 - CMoney投資網誌",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkhxblNvMVQyS3ppRGNwTHhqWWkwazU3SGJWUnpxX1NIU1l2SXUwanVwSG1IT2oyYVE5RHRqYlR3dHQ3Ql8tZGRYWE5kbmlkYjNITVdyZEs4RkNuVGFiMzZuanZjZHJxcUNOYnFWY3VRUUhScEI0UGtUU1p2Y0N5V1BTZ1JrUk1Sd3EzVDVB?oc=5",
           "date": "2027-01-01T21:36:43+08:00"
@@ -9465,14 +9470,9 @@
           "title": "Tesla首公開Optimus Gen 3實測影片 人形機械人自主踢波搬梳化 - 香港01",
           "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPdWNmNEx6akZWRk5iVEFKZGhFMFlNRXVqYXIxVFFSTGp4QU93ckFnZzNQdzFTVWt4XzdkYVB0V212Uk8yNVZneERVUnlJS2pKOVdGM2JEdlZFcElsaFl5dlR0Y1pORGtjdVo1eElTc3BqMWM5czBFdzluSDd6T1E0elB3aTV4UGh2N09VYlFSY2Q2QTNVZHR1RS1zZDZPb3JTNFB6ODhEWldPYUtkWlRoOHBWTlFTZnY5aFJuWTIzRkdUelpJcnFtNGxQLThNaEtndXVDbE9oOXhyMEJpM1FiUUU3LTRxY1RNTnFvaHRubjh2Mmo3RTV4MXB1Q3dUY1E2TlhSb2stbWl6ZzB0OVdQbnRlUG00UVNIYTRkN2w5ejZrMXhSYS14SThjQVl6SHUxbHlZdHFJenVsbEtRNDhUYmEzMUstZWVMdzd3VXJRMExmTkNoSFRzZ2hiY3NYZFpOVjhCT2xXNVpveC1FcUtkaEFtdw?oc=5",
           "date": "2027-01-01T21:11:38+08:00"
-        },
-        {
-          "title": "Tesla上海廠年產百萬輛98%零件中國製 - CARLINK鏈車網",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54ampzRUNPa3ZZTVlmSm5wUkgtUU5vYmJBZjZQRWtEMWZRV19rUWIyRlZSRTNER3VRejhNdkdUOWVHU29LX24wX0hnaFJoMC1Fd1J6azBGakFoZVdoUU1LZUdaWHNVTTZN?oc=5",
-          "date": "2027-01-01T19:56:00+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T01:44:59.205988+08:00"
+      "updatedAt": "2027-01-02T02:51:14.388708+08:00"
     }
   ]
 }
