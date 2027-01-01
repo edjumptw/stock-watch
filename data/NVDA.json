@@ -4,17 +4,17 @@
   "query": "NVIDIA",
   "currency": "USD",
   "source": "Yahoo Finance",
-  "date": "2026-12-30",
-  "dateTaipei": "2026-12-31T05:00:00+08:00",
-  "close": 136.6699981689453,
-  "change": -3.44,
-  "changePct": -2.4552,
-  "volume": 158010000,
+  "date": "2026-12-31",
+  "dateTaipei": "2027-01-01T05:00:00+08:00",
+  "close": 134.85000610351562,
+  "change": -1.82,
+  "changePct": -1.3317,
+  "volume": 140789800,
   "bias": "中性",
-  "performance20": -12.77,
-  "volumeRatio": 0.62,
+  "performance20": -11.12,
+  "volumeRatio": 0.56,
   "recommendation": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "action": "觀望",
     "summary": "買進條件尚未齊備，先等趨勢與量能更明確。",
     "reasons": [
@@ -23,7 +23,7 @@
     ],
     "support": [
       {
-        "price": 135.525,
+        "price": 134.6815,
         "source": "MA20（近 20 日收盤均價）"
       },
       {
@@ -33,20 +33,20 @@
     ],
     "resistance": [
       {
-        "price": 151.72,
+        "price": 150.57,
         "source": "近 20 日最高收盤價"
       },
       {
-        "price": 173.1958,
+        "price": 171.456,
         "source": "MA60（近 60 日收盤均價）"
       }
     ],
-    "volumeRatio": 0.6229
+    "volumeRatio": 0.5633
   },
   "commentary": [
-    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -12.77%。",
-    "本日成交量為前 20 日均量的 0.62 倍，量能較平淡。",
-    "RSI(14) 為 43.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
+    "技術面中性：均線交錯，方向尚未一致，近 20 個交易日漲跌 -11.12%。",
+    "本日成交量為前 20 日均量的 0.56 倍，量能較平淡。",
+    "RSI(14) 為 42.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
   ],
   "history": [
     {
@@ -1699,6 +1699,19 @@
       "ma5": 140.254,
       "ma20": 135.525,
       "ma60": 173.1958
+    },
+    {
+      "source": "Yahoo Finance",
+      "open": 135.45,
+      "high": 136.64,
+      "low": 133.91,
+      "date": "2026-12-31",
+      "close": 134.85,
+      "volume": 140789800,
+      "rsi": 42.54,
+      "ma5": 139.062,
+      "ma20": 134.6815,
+      "ma60": 171.456
     }
   ],
   "news": [
@@ -1706,6 +1719,11 @@
       "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？ - TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kZU9JU1d0bHhEWTNrd3FibnNsSDBZaHV6NU43NXlfVFp5STA1emdfUi1hc3FINWZVb0lsdncwTG90T2h3bTZqN205Zl8xbjViS3BiM2Z3YU9Ibk9lZi1rZW4xd3VOT1lYb0o4?oc=5",
       "date": "2027-01-01T10:04:44+08:00"
+    },
+    {
+      "title": "輝達傳推免費開源模型搶市 恐撞上美國國會AI監管高牆 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zbm45dHUzWC1jVkx1bThEdUdsWDNXTEhyQUVfbzRfRFBXaXJZam9TVzBOUy1NQ1BmVVRnQVhfbXVrUHdmNGZKaUhDVHgyTHZ5TkE?oc=5",
+      "date": "2027-01-01T08:46:09+08:00"
     },
     {
       "title": "NVIDIA GTX 1650成功解鎖完整TU106 GPU，CUDA Core增加157%，Cyberpunk 2077效能最高達3.54倍 - XFastest News",
@@ -1721,12 +1739,7 @@
       "title": "美超微晶片走私案爆內幕 訴狀稱輝達員工遭收買 - 自由財經",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fc2FOOTRDNk16djNWanFiaTJLQUFrVFphdVZzeHpZTEFqWTJwQ3FhQ1ZfN3NFRmk1ZmlfYnBEcWxaOGUzVF8wMzFqQ1N3Ty1kc25DOWNR0gFbQVVfeXFMTzg2MnJTV3F4dk9fQngyb0IwTFdhVjUydmtGOWhDT1NiUFdqWDY4cFc0TW8wQWRXNnhjR09yMVlyX3NzLUxpVmduMklTUlFBcEs4c3dCMFgwRkF1NA?oc=5",
       "date": "2027-01-01T05:30:00+08:00"
-    },
-    {
-      "title": "失去股市王座的Nvidia將是下個IBM、微軟、GE還是蘋果？ - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPUU1MZmYyNGh0N3NoOVotMTgybThYS3h2V1RwcThUOUQ0cmMtUjdJbk9XaHNleWxTdHFESHViY2pWU0dEcEVZUEpqMW5BUllsVGFWcXNIamtSZDByd25HR0Fn0gFnQVVfeXFMTy1WZlBRNld0NF9SYmhIRlZZazhWWWpiZ2FDSnRkbVF1V0NuU1hLUGc2VnNab3VYVlpPXzlGV2dhWHQ4TFNad2p3cFFrV2ZqcVRJZ3E1aXE2aEtZbWlucHctaUNKQ3NKdw?oc=5",
-      "date": "2026-12-31T23:45:11+08:00"
     }
   ],
-  "updatedAt": "2027-01-01T10:10:12.704294+08:00"
+  "updatedAt": "2027-01-01T10:52:59.704162+08:00"
 }
