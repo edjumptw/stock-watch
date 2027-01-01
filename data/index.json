@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:51:46.526825+08:00",
+  "updatedAt": "2027-01-02T04:00:20.189936+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -1175,6 +1175,11 @@
       ],
       "news": [
         {
+          "title": "被動元件類股2026年上沖下洗- 日報 - 工商時報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBUHM1R3FCZUoxZU5ldHFKalEyci05T3cydDBYWk1rOVJ6ZEwxNU1HMUc3d01nQmlCZnVLQUt2VWxBN085Ym9tZEZTTkt5cndyTEpyb1FLUXZzbEU0N1Jv?oc=5",
+          "date": "2027-01-02T03:00:00+08:00"
+        },
+        {
           "title": "《一週投信賣超10-5》豐興(2275)、臻鼎KY(2230)、國巨*(2206) - 富聯網",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFlQZW5tdzZpOU43X0o2WjdjMEVhVjQzOEtrajg1alp3cjdDUXBGY0xZLXVQdFdHVGdWY3hHUXJTU1JMYnVKOXlWbUw3cG8xcWJWMkt4VXl0SXlNWHpjQVFjTXZEUDB2MGkyUUVONGpYcFF6YWs3YkxtMmF5aGZnOFR6aVJJQXpS?oc=5",
           "date": "2027-01-01T09:32:00+08:00"
@@ -1193,14 +1198,9 @@
           "title": "國巨11月營收狂增47%仍有隱憂！消費性MLCC拉貨降溫 明年報價恐反轉 - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQd2lpcXlPVjBIb2lJVmpTZzRCdDR1ZWFZS293ZXp2bkxiN2p5dWhGeHR1cWtYazJJSWpWVkpmbkdZZWdRdUFscTlfNm5Ba0QxRHY5aDZ6UjZuV0FRQmVlckVVeDc4WV95OUhsQWllWkVCLW52RXYtSDhhYXMzUy1kOWVMSjVTYkZ5SUdzYm1NNmxFektqLTJWeWpzQ2h5elVuYnRHWFBPdzAyX2ZuelhzOVU3OFhvOXhuX0ZEYU01cHpaTm9qME9GbTJaNXBVNFBZcHVxamRrbmxqWFN1UnlCdy1qS3VpdVR5ZFNWYlk4NGl2S2FEYkhzMzAxd3BhQjdtdS13alhTTHZ5aEdTaTdxcmtDenJFbVowbEZVWlBlazJFV29sMzNYUUFHWnpTcng2b2IzRTdZaTlSRTE4Z1pzd1UyUlktZDJkQVEwZ09QWlZWN2hvYk9VdHBWRGVyLUYwWW16ZDd1eEp6aHdqRFBfblZTU2R2aFJOc24xZnh1NTJ0MzNvZlliM0xWb2I5ZWgtWl9DbU13?oc=5",
           "date": "2026-12-31T15:40:12+08:00"
-        },
-        {
-          "title": "國巨*:代子公司YAGEO ELECTRONICS (CHINA) CO., LTD. 公告法人董事改派代表人 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FcDdINkJkeTdVZl8zd0RiUndGT1NfcWlOYWp3VGdDckp5cENIQWp6RnlOWjFrcnVIc09DLTdqM1l3R1ZNM3RVVzJPVjNYTzg?oc=5",
-          "date": "2026-12-31T15:08:31+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T00:47:20.132035+08:00"
+      "updatedAt": "2027-01-02T03:59:14.270210+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -3585,9 +3585,9 @@
       ],
       "news": [
         {
-          "title": "川普跨年被問兩岸議題未談台灣 致詞卻說到台灣這件事、還提台積電 - 知新聞",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZYzdGbUR5b2pTMzY2YlFNdF9VYURVZGxHdUZ5X1UwajhMUXRZVUktSkdfYXRteFFyN0JRTUxSdVpZX3dJQzE4Qkd5cWV0MjVBa0RnY0xYdWN4VGlSbUpaT0RkWWtiRmctSGg3R2FxQQ?oc=5",
-          "date": "2027-01-02T00:51:43+08:00"
+          "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YWjFaUXJKS3d2TlBYMDlhUWZ3M29qa0x0Vk1EQTVhUEUxaDY0RmdQRXUzMFVnQkNEdzRQcWludTVzdjR4Z29RdTNIWDJ3dl9ocnRhZ2R6ZHJ5d9IBX0FVX3lxTE1VbmUtMjQ5S1doOXRMeDI5Wm01NFpvZE54WF9MQk5ZMEFaaDU0emZRT3UwSFR5T1k2ZHROQWhlNFRNNDF2dFU0Z1k2WEpibTR2RWMtVDJuY1RVejluclNV?oc=5",
+          "date": "2027-01-02T03:29:19+08:00"
         },
         {
           "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 - Yahoo股市",
@@ -3610,7 +3610,7 @@
           "date": "2027-01-01T21:38:03+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T01:44:26.152573+08:00"
+      "updatedAt": "2027-01-02T03:59:15.699340+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7719,6 +7719,11 @@
       ],
       "news": [
         {
+          "title": "分析師押注輝達股價今年將翻身 但要防兩大隱憂 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IcFRIUEFUYVRoMGFVNjdXY2xkXzBOcjZTNUluYWl0SzlVMEljSGZ1dGZ4TDFtbHJJR2xRUHYwMUNQVDJpcHcyYllkTmJfX25RLTh5d3hSUE52c3ZF0gFiQVVfeXFMUFJ0dmRmVUJOSm05dkk2bEY3TW4tajV2MVd2THk0VmRIZHpPV1p6NmJRaWIwNGIyZG85czFsU1FGRHhURTk4QURrWndjMndGYVVaYzVoMkptQ0lFa0ZjMkdhZVE?oc=5",
+          "date": "2027-01-02T03:22:33+08:00"
+        },
+        {
           "title": "SpaceX正式發布Grok 5！，動用22萬顆NVIDIA GPU僅11天完成100兆Token訓練 - mashdigi.com",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sQ1Z2TjJWZlJDV1hVLVIyLUEzZ3d1cXJwUFd2Y2Q3VmlKaTRQOEJhTllkcGVUR29nZElKS013RTlZMlhEWUtpSUxackgyX1NHVnB6d2lNVGdQOWtzMXc?oc=5",
           "date": "2027-01-02T02:09:25+08:00"
@@ -7737,14 +7742,9 @@
           "title": "美股三大指數全年升幅4年最差Nvidia累挫27% 蘋果累升24% (16:23) - 20270101 - 即時財經新聞 - 明報財經網",
           "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNdVozYkdmbVh5djlhVE5nVVk0S2hRd05JOGJ1RjM0akdQejZ0TVBQNVRHUk5pWnVfWTJfMDNZQ2xvcTZCUTFPNVBvTnpYc0NaLWMxcWpSNWVVMTE5SEtleHY0Ym1UUDVUTFpnVmJ2bWFUSEozdkZJS1VYUW00Ui1oMTZ5ZDMtdkdqT1d5QXlacDN4LWcyeUNNbF85YXJZRHlPcjZXWFJWcUR3Sng4cloybTlKMlJwZTVvUDZtODN0UHZkV0xNaExXOGx3UjBvY0c3ZW1PR2R1aUNLeWVfRkx4eW9kSnd5NEI5bENJMGZGN3pQNlJjQ0VPOHVTTWxKNldLMTlHQ0Y4T1d1ZzZWcFEwZWp6bkY3d1p2TVhhMFRtNnZyN1NpZzRhdnN4MFAwNGdycUxVVDhJNFpfLWdFanU3NnlaREc1NzlteWJQb0ZwT3pPRGU4TUNuMlZaRUhoQXFCSHd2MDdXOA?oc=5",
           "date": "2027-01-01T16:32:40+08:00"
-        },
-        {
-          "title": "Apple M4 外接 AMD、NVIDIA 顯示卡有新進展，Windfall 實測部分 AI 推論快一倍 - XFastest News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRmVsZWJWNzh5QlVPQ3AxNlZuWWFkV1pEWE04TmNjbzlWaUdFMkVsSC1QR0NwLXJhNnBXRTNFMlp6SnhZWUJ4SUFpV1RYeURmT3l1M0hHQTFJV2NFRXpRU3VfdmFVMjNNSGVIaXI1SE5nV1ptSkZCX3lvVm0tTndGZU1PM0NwRW5HYVJsWg?oc=5",
-          "date": "2027-01-01T15:55:23+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T02:50:42.741159+08:00"
+      "updatedAt": "2027-01-02T03:59:17.520520+08:00"
     },
     {
       "symbol": "TSLA",
@@ -9447,11 +9447,6 @@
       ],
       "news": [
         {
-          "title": "黃大仙的士與Tesla迎頭相撞 (23:22) - 20270101 - 港聞 - 明報新聞網",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYU9DazJWSVRUQ1c5RVdfMnRySlp4cWRuSnluUDc5MlFjS1RLX0hWN01QQ25lSmw1M0lRd19jUTdqT3BBLTcxa2NQWDlXUmxud1FOV0tWUkdQNTlWTWpLS1VQRWMtNlRUb3JOSzdHem9HR1gxeGVEX2hjVEY1R1NlVXVuYVFyc0tvSTR0VV9FajhrRkZ2dlQwUWlWQWdRZDJQMG5iWUs5bFdsRWo1VWVBd3FhS1dZaWhPZUg5VDE0Y29BSFdPUndxbmR1OG1xM241Nm14YnNYbml2MElIcG9MNm10NVhWWlBGU3poUEhMWExQRXZGemxibF9MZVlEWDhFTGFEY0Zib19OZk1hOGc?oc=5",
-          "date": "2027-01-01T23:22:27+08:00"
-        },
-        {
           "title": "黃大仙的士Tesla迎頭互撼 的士右車頭嚴重損毀機件外露 - 香港01",
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQTC1CR1JHWDVyVXppTlpQYnNfYWhkdGRZN3M5SlZpWkg0RzlPOU4xajJmV1YtejhTTG1YVV9MbmVjZWkxN1RCSkY3N3VTd3pJUEYtYWp6YXJjbnpPa2o2czUzbF9sdmpWZWF5SC05VEhJbWw0WDVSRDRnam9SbkJkZ1BJTHpQT1pSb2VBZ3dZZkZZc0FaamhEaXJiWmx0QVctYklFaFRYZlU0b2RkamFVeE5fZlRONUF6eFVmRHI1c0h4aWlsYWRMMkpHdWxBTEliSEViNlA4Zl9EemZ4TWJxTTBCSDVLM1ZfNGEzLXZ6eW1WdVNWYXI4UU1PQm1jRmtvaksyX2RRVk4tTkV2ZVpwa2RYX096S3k4WXpQZ0poc1I5NkdyTTlUdmh3S2ZuRE4tazJSOFBpZndkSTZMZzA4bVd5b2ZmUHVwX3B1RC1CbVRxc1g1d2Y4dkpOX09SNEVSdmdGSHR4c1Bra1VoYUE?oc=5",
           "date": "2027-01-01T23:10:08+08:00"
@@ -9470,9 +9465,14 @@
           "title": "Tesla首公開Optimus Gen 3實測影片 人形機械人自主踢波搬梳化 - 香港01",
           "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPdWNmNEx6akZWRk5iVEFKZGhFMFlNRXVqYXIxVFFSTGp4QU93ckFnZzNQdzFTVWt4XzdkYVB0V212Uk8yNVZneERVUnlJS2pKOVdGM2JEdlZFcElsaFl5dlR0Y1pORGtjdVo1eElTc3BqMWM5czBFdzluSDd6T1E0elB3aTV4UGh2N09VYlFSY2Q2QTNVZHR1RS1zZDZPb3JTNFB6ODhEWldPYUtkWlRoOHBWTlFTZnY5aFJuWTIzRkdUelpJcnFtNGxQLThNaEtndXVDbE9oOXhyMEJpM1FiUUU3LTRxY1RNTnFvaHRubjh2Mmo3RTV4MXB1Q3dUY1E2TlhSb2stbWl6ZzB0OVdQbnRlUG00UVNIYTRkN2w5ejZrMXhSYS14SThjQVl6SHUxbHlZdHFJenVsbEtRNDhUYmEzMUstZWVMdzd3VXJRMExmTkNoSFRzZ2hiY3NYZFpOVjhCT2xXNVpveC1FcUtkaEFtdw?oc=5",
           "date": "2027-01-01T21:11:38+08:00"
+        },
+        {
+          "title": "Tesla上海廠年產百萬輛98%零件中國製 - CARLINK鏈車網",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54ampzRUNPa3ZZTVlmSm5wUkgtUU5vYmJBZjZQRWtEMWZRV19rUWIyRlZSRTNER3VRejhNdkdUOWVHU29LX24wX0hnaFJoMC1Fd1J6azBGakFoZVdoUU1LZUdaWHNVTTZN?oc=5",
+          "date": "2027-01-01T19:56:00+08:00"
         }
       ],
-      "updatedAt": "2027-01-02T02:51:14.388708+08:00"
+      "updatedAt": "2027-01-02T03:59:48.963823+08:00"
     }
   ]
 }
