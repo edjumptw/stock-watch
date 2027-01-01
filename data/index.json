@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:51:42.674982+08:00",
+  "updatedAt": "2027-01-02T00:48:27.732621+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -47,15 +47,6 @@
         "RSI(14) 為 43.7。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-07-01",
-          "close": 1140.0,
-          "volume": 69879190,
-          "rsi": 71.79,
-          "ma5": 1092.0,
-          "ma20": 948.7,
-          "ma60": 604.8917
-        },
         {
           "date": "2026-07-02",
           "close": 1055.0,
@@ -1184,11 +1175,6 @@
       ],
       "news": [
         {
-          "title": "中華資安連3根漲停飆854元天價！股民憂「下一個國巨」，中華電信帳面增142億元！ - JUKSY 街星",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Wc1RoNnlTZFdrTTVhTlV5M1hscV9LMzk4bG0waFRCMFNzV1pGNkRKT0hUVFkxLWZzekd3dmNHQ19UVlBhVnhUQ0dZaFc?oc=5",
-          "date": "2027-01-01T10:00:11+08:00"
-        },
-        {
           "title": "《一週投信賣超10-5》豐興(2275)、臻鼎KY(2230)、國巨*(2206) - 富聯網",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFlQZW5tdzZpOU43X0o2WjdjMEVhVjQzOEtrajg1alp3cjdDUXBGY0xZLXVQdFdHVGdWY3hHUXJTU1JMYnVKOXlWbUw3cG8xcWJWMkt4VXl0SXlNWHpjQVFjTXZEUDB2MGkyUUVONGpYcFF6YWs3YkxtMmF5aGZnOFR6aVJJQXpS?oc=5",
           "date": "2027-01-01T09:32:00+08:00"
@@ -1207,9 +1193,14 @@
           "title": "國巨11月營收狂增47%仍有隱憂！消費性MLCC拉貨降溫 明年報價恐反轉 - Yahoo股市",
           "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQd2lpcXlPVjBIb2lJVmpTZzRCdDR1ZWFZS293ZXp2bkxiN2p5dWhGeHR1cWtYazJJSWpWVkpmbkdZZWdRdUFscTlfNm5Ba0QxRHY5aDZ6UjZuV0FRQmVlckVVeDc4WV95OUhsQWllWkVCLW52RXYtSDhhYXMzUy1kOWVMSjVTYkZ5SUdzYm1NNmxFektqLTJWeWpzQ2h5elVuYnRHWFBPdzAyX2ZuelhzOVU3OFhvOXhuX0ZEYU01cHpaTm9qME9GbTJaNXBVNFBZcHVxamRrbmxqWFN1UnlCdy1qS3VpdVR5ZFNWYlk4NGl2S2FEYkhzMzAxd3BhQjdtdS13alhTTHZ5aEdTaTdxcmtDenJFbVowbEZVWlBlazJFV29sMzNYUUFHWnpTcng2b2IzRTdZaTlSRTE4Z1pzd1UyUlktZDJkQVEwZ09QWlZWN2hvYk9VdHBWRGVyLUYwWW16ZDd1eEp6aHdqRFBfblZTU2R2aFJOc24xZnh1NTJ0MzNvZlliM0xWb2I5ZWgtWl9DbU13?oc=5",
           "date": "2026-12-31T15:40:12+08:00"
+        },
+        {
+          "title": "國巨*:代子公司YAGEO ELECTRONICS (CHINA) CO., LTD. 公告法人董事改派代表人 - 鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FcDdINkJkeTdVZl8zd0RiUndGT1NfcWlOYWp3VGdDckp5cENIQWp6RnlOWjFrcnVIc09DLTdqM1l3R1ZNM3RVVzJPVjNYTzg?oc=5",
+          "date": "2026-12-31T15:08:31+08:00"
         }
       ],
-      "updatedAt": "2027-01-01T22:51:52.095380+08:00"
+      "updatedAt": "2027-01-02T00:47:20.132035+08:00"
     },
     {
       "symbol": "2308.TW",
@@ -1261,15 +1252,6 @@
         "RSI(14) 為 52.1。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-07-01",
-          "close": 1990.0,
-          "volume": 7908636,
-          "rsi": 43.46,
-          "ma5": 1927.0,
-          "ma20": 2151.75,
-          "ma60": 2094.5833
-        },
         {
           "date": "2026-07-02",
           "close": 1970.0,
@@ -2423,7 +2405,7 @@
           "date": "2027-01-01T12:09:32+08:00"
         }
       ],
-      "updatedAt": "2027-01-01T22:51:53.261343+08:00"
+      "updatedAt": "2027-01-02T00:47:21.599882+08:00"
     },
     {
       "symbol": "2330.TW",
@@ -2475,15 +2457,6 @@
         "RSI(14) 為 49.8。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-07-01",
-          "close": 2505.0,
-          "volume": 30489002,
-          "rsi": 63.2,
-          "ma5": 2403.0,
-          "ma20": 2378.25,
-          "ma60": 2245.9167
-        },
         {
           "date": "2026-07-02",
           "close": 2465.0,
@@ -3612,19 +3585,14 @@
       ],
       "news": [
         {
-          "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 - 商傳媒 - SUN MEDIA",
-          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQX0tRNU00OGtZd2VTUldYM3NGLU1qc2xnS0FOUHFsMndIOTM0RVBNWkd0RDZWclFkWUYza1JOYUpRMWVpV20tQW45Z2ZCS2xoNlN4R3JLYlBQSy13Nkx1Ync3SWlZZUZOdThjUVp6T0x4Z2xJNVQzeURkMUwtemViSkpYbUVULWdmSElaWTdSVzdmbUFsQ3pTYjRWamJpN1Zna09NNVQ5RC05b2c2T294MnRFQmx2ZUUtM21ua0JmZTdSdFZ5cFY4OWgxQjE2Y3ctV292bDRaSFJaRU5SVFJDRXA1TGdnQ1FSa3VNcTBtZVN2bnM4LXlGY013Z1ZaSWM4eDBfMjl5WWJ4WW4xa1ZHYnp3MlVjdUpkbzNFMXYyNE80Z2xOSlZSeVZDV21fMXJlSXJoZVhNTXlSSElIUTYtdWlKNTZPYWJQMXM1MTdHRUQ2TEFwWUt6YlhBcXhXQ3JhdXNFckg2eEtkYlloUTdwQ3JmSzJRQzZlemtsQ28zX3lDa1lobk1WRG9R?oc=5",
+          "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 - Yahoo股市",
+          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxONWIxbC1ROFVUcHdSVy1GbWszU0dHUkNDVDB2X2VqOGZpQ2V4TGZIeWpRNU84OE9kTXF3OWc1R3Y0VUFCWllIS3pjaWhSSzhkNHExekVLcmVMV2owN0ZWSU9xdXdibFF2aDJPRmx1aU9GZU9WUXpvVVNNQ1RLbVFDNHRUT1Y5WFNORFhlbEtDTG81bUpORW91dXRENjNXenlPWkFyWTBrWmY0Y2lueUdqYXZuc2dFVWRlMWZIenp1SGRNUGVUNExUUUtFazJleWgtTEZ5LXlfQWRZUkxLV3lqVWZHdXY0TFV6bmVHVWFWTWdNc3duMS0tcWRpN1hPU3VYMm9tcUZmTVZmX19VTnN3Q1FxV0hQNDYxcTBnMm0xOXhBUlBrbWFhaGc4dlhzRVU5Y3ZNbXh3TlJOck1reGloM1U0MzlJVzI3bWpnQTNFRWtja2RYdzBSaHl4LUEzWEVpUTRWd3Y3U3I4Y29HbXMzc1l4bTNaejkyVFdlcHRnbw?oc=5",
           "date": "2027-01-01T23:31:49+08:00"
         },
         {
           "title": "老謝開講-台積電的「矽盾」還能撐住嗎？0101 - 美洲台灣日報",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1eXlGZFhhUEFkOHF6Y1BFbTY3bGZwWHRzNHFSdVd0c2hKM0lieHRQaTh5aWVjdHpBNDZsazgxOFF3U2FLOV9uZUlCaDlUMVhFNFpJOGZJX0RUOGtTYU5GZ1U1bmFhY3JRbkxvZERoc05icGQ4NmhN?oc=5",
           "date": "2027-01-01T22:59:58+08:00"
-        },
-        {
-          "title": "川普跨年被問兩岸議題未談台灣 致詞卻點名台積電、稱晶片產業正從台回流 - 知新聞",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZYzdGbUR5b2pTMzY2YlFNdF9VYURVZGxHdUZ5X1UwajhMUXRZVUktSkdfYXRteFFyN0JRTUxSdVpZX3dJQzE4Qkd5cWV0MjVBa0RnY0xYdWN4VGlSbUpaT0RkWWtiRmctSGg3R2FxQQ?oc=5",
-          "date": "2027-01-01T22:10:00+08:00"
         },
         {
           "title": "自營商12月獨愛「這3檔電子股」、買超全破千張！持續敲入台積電3569張、撒76.8億元 - Yahoo股市",
@@ -3635,9 +3603,14 @@
           "title": "2330 台積電 - 【元旦看台股】新年計畫寫好了，台股還在等方向- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ub0lOVWNKOExjUkYyUS1vZHVCYTl0WFJ3YjBnTWJubkNCUWlBc1NYUTFNaWxiM1BGMlItTHNNTWtKTkoyaUtXdGsxc0xQcnRybTNlX3QzcjY?oc=5",
           "date": "2027-01-01T21:38:03+08:00"
+        },
+        {
+          "title": "2330 台積電 - 外資賣3.5兆指數還漲34%，誰接的｜1/1專題 - 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqZWNTMXJnRnREN1BkZ0ZjVnE5SjJPa3lTaUtYR1FvOVNyeFpsY1NpMGYxUExLQWdXTFVMWnFuTTRWUk5TcHRBV2hLLWxIeGhYdlA1TE9LWFc?oc=5",
+          "date": "2027-01-01T20:33:55+08:00"
         }
       ],
-      "updatedAt": "2027-01-01T23:50:37.985607+08:00"
+      "updatedAt": "2027-01-02T00:47:22.386621+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -3685,15 +3658,6 @@
         "RSI(14) 為 57.2。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-07-01",
-          "close": 219.5,
-          "volume": 16896902,
-          "rsi": 52.06,
-          "ma5": 213.9,
-          "ma20": 219.325,
-          "ma60": 200.1667
-        },
         {
           "date": "2026-07-02",
           "close": 221.5,
@@ -4822,6 +4786,11 @@
       ],
       "news": [
         {
+          "title": "台達電、光寶科搶攻 AI 電源商機，HVDC 放量時程、獲利彈性與存貨風險，對照財報一次看懂｜產業熱話 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNdWlfSlRPVDl4T0NwZ296cVdFUnV5b0RWbTdBZ0JEMF9UMmpmejBHZzU3bk5aamdyVXA4WjA1dlN5UWdyOXRiUmpQZFV6Q2VDU0d5MEFnVExiM01GWFQ3czRrWjA3Tm9jWFduSzFDTjREalByWjVyOV9yUnlySmEybUxJS0xRLWc3dEFkS1NfOXE3WHgwMzEyMkxLcjBSMzV4QmE4U3l4dTlqRW1HSmxkekF5aFpvRVZvc2o5b0JTSTRtTVpjLWZPblVqWFY4UFFWLTZIdHpyM3FTaWluTzFhLS1ZNjdnRkprWjRReHhZcWpqLXMtNmhwZTQxUmZnV2RiNGthN0hPTTI1cU5LSElUQ0lvbkdTRzB4TE5aMW5aZlJLOThoaDhNYVFlMnhIRmlSWEVaT2k4bFdUOTN1WEJkZXRPR1BteTByUVpYZmxMNzJHNmEtRFl3TnFzTE43NVNhdXlabWJUTWZDb2lPZklaQUFpUi13S2RqTFh0cDJBSlRWRFk3bGFlRHZVY2JkWWU2Y1l3OHJoUmhiSTdZLWxoSWh3bEVKVG9QSDh3Nl94TnYyNW9PSk81cjNxN3V1aVhqUTdmUXdyQklnUlNhS0Fxck94M3NrenZMUnVlc1N1QWFCX2ZwbWtPSGJEZkxua2pYS2hXQXE4eWl0UjRSdzVNZFlqeTFIYThCN3hMeUlSUmpia3BBOGctZDJLekI3VTBqaFZnX1h1VjJHNGhkbVNLRXR0cVBTUkIyNFpjLVFCT0dmN3hybDNod25BWQ?oc=5",
+          "date": "2027-01-01T23:20:23+08:00"
+        },
+        {
           "title": "馬斯克喊 SST 是未來，台達電、光寶科搶攻 AI 電力商機 - TechNews 科技新報",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xU0JkRU5QOWlfVGdkOHJDYmpqeVQxVDY1SW5XMlg2eVFaN2ZEczdBRzZuRDgzeG1UcWhzUTZHdEdqb0ZmV0ZveHJvQ0p6N0xyaXA4NVhrcUk3d2Y0SmVjWTFMY3NVYlNmdndreEtnM3YyVkkyMEc3dA?oc=5",
           "date": "2026-12-31T13:40:35+08:00"
@@ -4840,14 +4809,9 @@
           "title": "光寶科貢獻加權指數上漲排第17名。 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52eVZUWjNweHpVQ043RW5EVnZOSHB0OWZPeHZmOXhiU0kwZHRTYTJxdnhGUUlIRkUyR01KUDY4QXg0dTVIb3hxbzBtS3hWX0hxQnhNMmV3MUU?oc=5",
           "date": "2026-12-29T13:23:21+08:00"
-        },
-        {
-          "title": "【12:14 即時新聞】光寶科(2301)盤中走強，庫藏股與AI電源題材受關注 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGwxREdRSjBsM0QtQlVsdEJ3RWp6dTBQcWFqcVF3SHBMZ1k3cDE4YmRjM3RQLUR4MEprbVBxSFRzZVJXT05FTXl1bFR2b1dUQnU0RV9jcjdGdkNpVmlCRjFhYTFJRHBTTE85NE5BaVZaUlJvYkhDOERPbnVoVU1GdzNqOFBveGdvX3dYS3dB?oc=5",
-          "date": "2026-12-29T12:14:49+08:00"
         }
       ],
-      "updatedAt": "2027-01-01T15:35:52.050602+08:00"
+      "updatedAt": "2027-01-02T00:47:23.186769+08:00"
     },
     {
       "symbol": "3711.TW",
@@ -4895,15 +4859,6 @@
         "RSI(14) 為 46.3。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "date": "2026-07-01",
-          "close": 703.0,
-          "volume": 20757598,
-          "rsi": 68.01,
-          "ma5": 656.6,
-          "ma20": 611.6,
-          "ma60": 540.6167
-        },
         {
           "date": "2026-07-02",
           "close": 727.0,
@@ -6057,7 +6012,7 @@
           "date": "2026-12-31T20:47:08+08:00"
         }
       ],
-      "updatedAt": "2027-01-01T15:35:53.005188+08:00"
+      "updatedAt": "2027-01-02T00:47:24.058613+08:00"
     },
     {
       "symbol": "NVDA",
@@ -6110,19 +6065,6 @@
         "RSI(14) 為 42.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "source": "Yahoo Finance",
-          "open": 196.2,
-          "high": 199.85,
-          "low": 193.45,
-          "date": "2026-07-01",
-          "close": 197.58,
-          "volume": 146147600,
-          "rsi": 43.26,
-          "ma5": 196.182,
-          "ma20": 204.481,
-          "ma60": 206.9058
-        },
         {
           "source": "Yahoo Finance",
           "open": 197.14,
@@ -7802,7 +7744,7 @@
           "date": "2027-01-01T16:32:40+08:00"
         }
       ],
-      "updatedAt": "2027-01-01T23:50:40.097483+08:00"
+      "updatedAt": "2027-01-02T00:47:24.746459+08:00"
     },
     {
       "symbol": "TSLA",
@@ -7851,19 +7793,6 @@
         "RSI(14) 為 53.5。RSI 位於 30–70 之間，留意價格能否站穩 20 日均線。"
       ],
       "history": [
-        {
-          "source": "Yahoo Finance",
-          "open": 421.46,
-          "high": 432.86,
-          "low": 418.09,
-          "date": "2026-07-01",
-          "close": 425.3,
-          "volume": 40127900,
-          "rsi": 58.23,
-          "ma5": 402.514,
-          "ma20": 400.6695,
-          "ma60": 399.8172
-        },
         {
           "source": "Yahoo Finance",
           "open": 428.01,
@@ -9518,6 +9447,11 @@
       ],
       "news": [
         {
+          "title": "黃大仙的士與Tesla迎頭相撞 (23:22) - 20270101 - 港聞 - 明報新聞網",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYU9DazJWSVRUQ1c5RVdfMnRySlp4cWRuSnluUDc5MlFjS1RLX0hWN01QQ25lSmw1M0lRd19jUTdqT3BBLTcxa2NQWDlXUmxud1FOV0tWUkdQNTlWTWpLS1VQRWMtNlRUb3JOSzdHem9HR1gxeGVEX2hjVEY1R1NlVXVuYVFyc0tvSTR0VV9FajhrRkZ2dlQwUWlWQWdRZDJQMG5iWUs5bFdsRWo1VWVBd3FhS1dZaWhPZUg5VDE0Y29BSFdPUndxbmR1OG1xM241Nm14YnNYbml2MElIcG9MNm10NVhWWlBGU3poUEhMWExQRXZGemxibF9MZVlEWDhFTGFEY0Zib19OZk1hOGc?oc=5",
+          "date": "2027-01-01T23:22:27+08:00"
+        },
+        {
           "title": "黃大仙的士Tesla迎頭互撼 的士右車頭嚴重損毀機件外露 - 香港01",
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQTC1CR1JHWDVyVXppTlpQYnNfYWhkdGRZN3M5SlZpWkg0RzlPOU4xajJmV1YtejhTTG1YVV9MbmVjZWkxN1RCSkY3N3VTd3pJUEYtYWp6YXJjbnpPa2o2czUzbF9sdmpWZWF5SC05VEhJbWw0WDVSRDRnam9SbkJkZ1BJTHpQT1pSb2VBZ3dZZkZZc0FaamhEaXJiWmx0QVctYklFaFRYZlU0b2RkamFVeE5fZlRONUF6eFVmRHI1c0h4aWlsYWRMMkpHdWxBTEliSEViNlA4Zl9EemZ4TWJxTTBCSDVLM1ZfNGEzLXZ6eW1WdVNWYXI4UU1PQm1jRmtvaksyX2RRVk4tTkV2ZVpwa2RYX096S3k4WXpQZ0poc1I5NkdyTTlUdmh3S2ZuRE4tazJSOFBpZndkSTZMZzA4bVd5b2ZmUHVwX3B1RC1CbVRxc1g1d2Y4dkpOX09SNEVSdmdGSHR4c1Bra1VoYUE?oc=5",
           "date": "2027-01-01T23:10:08+08:00"
@@ -9536,14 +9470,9 @@
           "title": "Tesla首公開Optimus Gen 3實測影片 人形機械人自主踢波搬梳化 - 香港01",
           "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPdWNmNEx6akZWRk5iVEFKZGhFMFlNRXVqYXIxVFFSTGp4QU93ckFnZzNQdzFTVWt4XzdkYVB0V212Uk8yNVZneERVUnlJS2pKOVdGM2JEdlZFcElsaFl5dlR0Y1pORGtjdVo1eElTc3BqMWM5czBFdzluSDd6T1E0elB3aTV4UGh2N09VYlFSY2Q2QTNVZHR1RS1zZDZPb3JTNFB6ODhEWldPYUtkWlRoOHBWTlFTZnY5aFJuWTIzRkdUelpJcnFtNGxQLThNaEtndXVDbE9oOXhyMEJpM1FiUUU3LTRxY1RNTnFvaHRubjh2Mmo3RTV4MXB1Q3dUY1E2TlhSb2stbWl6ZzB0OVdQbnRlUG00UVNIYTRkN2w5ejZrMXhSYS14SThjQVl6SHUxbHlZdHFJenVsbEtRNDhUYmEzMUstZWVMdzd3VXJRMExmTkNoSFRzZ2hiY3NYZFpOVjhCT2xXNVpveC1FcUtkaEFtdw?oc=5",
           "date": "2027-01-01T21:11:38+08:00"
-        },
-        {
-          "title": "Tesla上海廠年產百萬輛98%零件中國製 - CARLINK鏈車網",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54ampzRUNPa3ZZTVlmSm5wUkgtUU5vYmJBZjZQRWtEMWZRV19rUWIyRlZSRTNER3VRejhNdkdUOWVHU29LX24wX0hnaFJoMC1Fd1J6azBGakFoZVdoUU1LZUdaWHNVTTZN?oc=5",
-          "date": "2027-01-01T19:56:00+08:00"
         }
       ],
-      "updatedAt": "2027-01-01T23:19:33.282772+08:00"
+      "updatedAt": "2027-01-02T00:47:56.178650+08:00"
     }
   ]
 }
