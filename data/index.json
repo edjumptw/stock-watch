@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:20:04.939368+08:00",
+  "updatedAt": "2027-01-01T23:51:42.674982+08:00",
   "stocks": [
     {
       "symbol": "2327.TW",
@@ -3612,6 +3612,11 @@
       ],
       "news": [
         {
+          "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 - 商傳媒 - SUN MEDIA",
+          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQX0tRNU00OGtZd2VTUldYM3NGLU1qc2xnS0FOUHFsMndIOTM0RVBNWkd0RDZWclFkWUYza1JOYUpRMWVpV20tQW45Z2ZCS2xoNlN4R3JLYlBQSy13Nkx1Ync3SWlZZUZOdThjUVp6T0x4Z2xJNVQzeURkMUwtemViSkpYbUVULWdmSElaWTdSVzdmbUFsQ3pTYjRWamJpN1Zna09NNVQ5RC05b2c2T294MnRFQmx2ZUUtM21ua0JmZTdSdFZ5cFY4OWgxQjE2Y3ctV292bDRaSFJaRU5SVFJDRXA1TGdnQ1FSa3VNcTBtZVN2bnM4LXlGY013Z1ZaSWM4eDBfMjl5WWJ4WW4xa1ZHYnp3MlVjdUpkbzNFMXYyNE80Z2xOSlZSeVZDV21fMXJlSXJoZVhNTXlSSElIUTYtdWlKNTZPYWJQMXM1MTdHRUQ2TEFwWUt6YlhBcXhXQ3JhdXNFckg2eEtkYlloUTdwQ3JmSzJRQzZlemtsQ28zX3lDa1lobk1WRG9R?oc=5",
+          "date": "2027-01-01T23:31:49+08:00"
+        },
+        {
           "title": "老謝開講-台積電的「矽盾」還能撐住嗎？0101 - 美洲台灣日報",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1eXlGZFhhUEFkOHF6Y1BFbTY3bGZwWHRzNHFSdVd0c2hKM0lieHRQaTh5aWVjdHpBNDZsazgxOFF3U2FLOV9uZUlCaDlUMVhFNFpJOGZJX0RUOGtTYU5GZ1U1bmFhY3JRbkxvZERoc05icGQ4NmhN?oc=5",
           "date": "2027-01-01T22:59:58+08:00"
@@ -3630,14 +3635,9 @@
           "title": "2330 台積電 - 【元旦看台股】新年計畫寫好了，台股還在等方向- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ub0lOVWNKOExjUkYyUS1vZHVCYTl0WFJ3YjBnTWJubkNCUWlBc1NYUTFNaWxiM1BGMlItTHNNTWtKTkoyaUtXdGsxc0xQcnRybTNlX3QzcjY?oc=5",
           "date": "2027-01-01T21:38:03+08:00"
-        },
-        {
-          "title": "2330 台積電 - 外資賣3.5兆指數還漲34%，誰接的｜1/1專題 - 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqZWNTMXJnRnREN1BkZ0ZjVnE5SjJPa3lTaUtYR1FvOVNyeFpsY1NpMGYxUExLQWdXTFVMWnFuTTRWUk5TcHRBV2hLLWxIeGhYdlA1TE9LWFc?oc=5",
-          "date": "2027-01-01T20:33:55+08:00"
         }
       ],
-      "updatedAt": "2027-01-01T23:18:59.699845+08:00"
+      "updatedAt": "2027-01-01T23:50:37.985607+08:00"
     },
     {
       "symbol": "2301.TW",
@@ -7777,6 +7777,11 @@
       ],
       "news": [
         {
+          "title": "Apple M4 終於可外接 NVIDIA、AMD 顯示卡 效能暴升 8.7 倍 - GameApps.hk",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSDF4TUxhZnNLVktkRUlnWU5XZkszOVpRTGF5c3dtYWZ4V3NFRm41Q290T1VBWDd6VVVSejNZSWdmUVlWdUxTRzR5TUdZVlVRMjFtQWgtZFVFX1dDSG5oVnNYdUkxYVZCZndNRzlSUUtuRWRTLXVNeHdZQlJzTThzRF9R?oc=5",
+          "date": "2027-01-01T23:20:30+08:00"
+        },
+        {
           "title": "SpaceX正式發布Grok 5！，動用22萬顆NVIDIA GPU僅11天完成100兆Token訓練 - Yahoo新聞",
           "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNbDF4d1FxNFk4NFpfdHFwLU1vcnRLM1AtRW0tOG9LdWpwSTVEZXZOU0pucWdiQXZoM0t3Y1RWZ2UzMS1lXzlMeUxVRjFQa2JIcG1VNW9uazBEMVNmbDY1UkoweTN0eFdFOFZmaVNVQW9PSVJGdTZUdXFSbjhhbEZLVExRLUF0NFhVNGZvSWw2RFgtaWtfYWtuSTBlbnJmZDBjc3dxbEpxaV9DbDc0ZkYyOUFHaUtzQ0VUUzdWdHJiZ2dQNHY3cmxXSERLV1o3aVYyRVF1Ykk3Q1JlUjN1N2NSOWFtOFN3aTFabDR1WnlydkRhb3BnZzZVSVVpdlR6YWUxaGdTTHFqUFpKX1daUGcxYnptRFE1Q1FTZmFFcjItaXZZRGRfTzJNajRxem9iRkNHWnRNZUpRa0ZVQWN2LVpXT1NzUjJkZnEwalhBLQ?oc=5",
           "date": "2027-01-01T22:55:55+08:00"
@@ -7795,14 +7800,9 @@
           "title": "美股三大指數全年升幅4年最差Nvidia累挫27% 蘋果累升24% (16:23) - 20270101 - 即時財經新聞 - 明報財經網",
           "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNdVozYkdmbVh5djlhVE5nVVk0S2hRd05JOGJ1RjM0akdQejZ0TVBQNVRHUk5pWnVfWTJfMDNZQ2xvcTZCUTFPNVBvTnpYc0NaLWMxcWpSNWVVMTE5SEtleHY0Ym1UUDVUTFpnVmJ2bWFUSEozdkZJS1VYUW00Ui1oMTZ5ZDMtdkdqT1d5QXlacDN4LWcyeUNNbF85YXJZRHlPcjZXWFJWcUR3Sng4cloybTlKMlJwZTVvUDZtODN0UHZkV0xNaExXOGx3UjBvY0c3ZW1PR2R1aUNLeWVfRkx4eW9kSnd5NEI5bENJMGZGN3pQNlJjQ0VPOHVTTWxKNldLMTlHQ0Y4T1d1ZzZWcFEwZWp6bkY3d1p2TVhhMFRtNnZyN1NpZzRhdnN4MFAwNGdycUxVVDhJNFpfLWdFanU3NnlaREc1NzlteWJQb0ZwT3pPRGU4TUNuMlZaRUhoQXFCSHd2MDdXOA?oc=5",
           "date": "2027-01-01T16:32:40+08:00"
-        },
-        {
-          "title": "美超微 AI 晶片走私案，股東訴訟指 NVIDIA 員工涉嫌收賄、梁見後可能知情 - INSIDE",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1dKczZtRnBYMkl1RzBvaUhEOFM0M3VUN3lHV1k4SmIwYmZ6eGNEaU44aW50c1g1aXNFVDBwdW5ENU1kTW5xcXVNb3hLTWhrdTlROE9VNEU3b1phcHFvN0M5R0hlVms1R3Bmc2pJVkZrYmdNeEFmV2lldFE1STFLYlk3ZEJxQkNDWDRFbjI0M3RhUQ?oc=5",
-          "date": "2027-01-01T15:44:01+08:00"
         }
       ],
-      "updatedAt": "2027-01-01T23:19:01.774866+08:00"
+      "updatedAt": "2027-01-01T23:50:40.097483+08:00"
     },
     {
       "symbol": "TSLA",
